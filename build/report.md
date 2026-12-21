@@ -1,6 +1,6 @@
-# Croton-Harmon test results: superintendent’s report claims vs public data
+# Croton-Harmon academic performance under Superintendent Walker: what public data show, and how the superintendent's reports compare
 
-> Built from the report's Markdown export (`reports/superintendent-claims-report.md`) by `reports/build_report.ipynb`. Charts are drawn by `reports/charts/charts.ipynb`. Numbers in brackets, like [31], refer to rows of `claims/claims_v2.csv`.
+> Built from the report's Markdown export (`reports/academic-performance-report.md`) by `reports/build_report.ipynb`. Charts are drawn by `reports/charts/charts.ipynb`. Numbers in brackets, like [31], refer to rows of `claims/claims_v2.csv`.
 
 Draft v2 · Dec 21, 2026 · @Person A
 

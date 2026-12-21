@@ -1,4 +1,4 @@
-# Croton-Harmon test results: superintendent’s report claims vs public data
+# Croton-Harmon academic performance under Superintendent Walker: what public data show, and how the superintendent's reports compare
 
 Draft v2 · Dec 21, 2026 · @Person A
 
