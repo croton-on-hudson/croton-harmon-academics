@@ -49,3 +49,16 @@ Tested with Python 3.13, pandas 3.0, statsmodels 0.15, matplotlib and mdbtools 1
 - [Stanford Education Data Archive (SEDA)](https://edopportunity.org/trends/data/downloads/)
 - District slide decks, from the [district data page](https://www.chufsd.org/about-our-district/district-data): [CET, Nov 5, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/ugj17zszsmhayq4vdgpl/SuperintendentsReport-CETDataPresentationNovember6th2025.pdf), [PVC, Dec 4, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/yhxbb1fqmbrnninoay9g/SuperintendentsReport-PVCDataPresentationDecember4th2025.pdf), [CHHS, Jan 8, 2026](https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf), [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf)
 - [Board meeting videos](https://www.youtube.com/@streamchs1645/streams) and their [croton.news transcripts](https://croton.news) (AI-generated; speaker names can be wrong)
+
+## How this was made
+
+The analysis and the report were produced with the help of AI: Anthropic's Claude, working under the direction of a person who set the questions, reviewed the findings and asked for each check and correction.
+
+The AI did not invent the methods. It used standard data analysis techniques and tools:
+
+- **Data:** only public sources, listed above, downloaded from the original publishers (NYSED, NCES/NAEP, College Board, SEDA and the district's own slides and meetings).
+- **Tools:** Python, pandas, statsmodels and matplotlib in Jupyter notebooks, and mdbtools to read NYSED's Access databases.
+- **Methods:** comparing Croton with New York State and with the other Putnam/Northern Westchester BOCES districts, and difference-in-differences (how much Croton's change differed from the state's change over the same years) for any claim made relative to the state. NAEP comparisons use the significance tests published by NCES.
+- **Checking:** each number in the report was checked against the raw data files or the district's slides, and every notebook can be re-run from the public downloads to reproduce the tables and charts.
+
+AI can make mistakes. Because every step is in the notebooks, anyone can re-run the work and check it. If you find an error, please open an issue.
