@@ -1,4 +1,4 @@
-# Croton-Harmon academic performance under Superintendent Walker: what public data show, and how the superintendent's reports compare
+# Croton-Harmon academic performance under Superintendent Walker: what public data show, and how the superintendent’s reports compare
 
 > Built from the report's Markdown export (`reports/academic-performance-report.md`) by `reports/build_report.ipynb`. Charts are drawn by `reports/charts/charts.ipynb`. Numbers in brackets, like [31], refer to rows of `claims/claims_v2.csv`.
 
@@ -142,6 +142,8 @@ The first fix has a weakness: the Regents passing bar is easier to clear than th
 ### Algebra for All: every 8th grader now takes Algebra I
 
 **In 2026 Croton put essentially its whole 8th grade into Algebra I, up from about 60-70% in earlier years. Among its 17 regional neighbors, only Chappaqua and North Salem already did this; most enroll a quarter to a half of their 8th graders.**
+
+**Who led it.** John Griffiths, assistant superintendent from 2018 until he retired in June 2026 ([Highlands Current](https://highlandscurrent.org/2018/05/23/garrison-principal-leaving/)), headed curriculum and instruction; the district sends curriculum and instruction questions to his office ([2024-25 family guide](https://resources.finalsite.net/images/v1727453239/chufsdorg/at48054hjb4jw9aborru/Croton-Harmon_Schools_General_Information_and_Family_Guide_2024-2025.pdf)). He was Algebra for All’s main promoter. At the Nov 21, 2024 work session he made the case to the board: research shows that algebra for every 8th grader leads more students into advanced math, and the old choice made at age 12 kept students out of calculus and advanced physics ([video, 49:04](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=2944s)). Asked how success would be judged, he pointed first to Algebra I results (“we know what the numbers are now: kids that find success in Algebra I”), then to local tests and family exit surveys, and said he wanted to “stay away from another big traditional test” ([video, 71:14](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=4274s)). That makes the Algebra I results below the main public measure of the program he championed.
 
 The table estimates the share of each district’s 8th graders who took the Algebra I Regents in a middle school. Shares above 100% mean some 7th graders or repeat test-takers are included, so treat them as “essentially everyone”.
 
