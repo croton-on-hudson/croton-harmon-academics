@@ -1,10 +1,10 @@
-"""Charts for the v2 report. Inputs: ../croton-data/csv/summary.csv (data thread), data/boces_peers.csv (build_boces_peers.py) and ../trend-adjusted/algebra-attempt/algebra_adjustment.csv."""
+"""Charts for the board-claims report. Inputs: ../../croton-data/csv/summary.csv (data thread), data/boces_peers.csv (build_boces_peers.py) and ../../trend-adjusted/algebra-attempt/algebra_adjustment.csv."""
 import pandas as pd, numpy as np, matplotlib
 matplotlib.use('Agg'); import matplotlib.pyplot as plt
-S=pd.read_csv('../croton-data/csv/summary.csv')
+S=pd.read_csv('../../croton-data/csv/summary.csv')
 # Pooled results for the 17 other BOCES (PNW) districts, from build_boces_peers.py
 S=S.merge(pd.read_csv('data/boces_peers.csv'),on=['metric','year'],how='outer')
-OUT='charts'
+OUT='images'
 # Colors per Person A (Dec 21): Croton orange, NYS black, comparison groups and schools in other colors
 STY={'croton':('Croton-Harmon district','#f47230','o'),'nys':('New York State','#191919','s'),'low_need':('Low-need districts (NY)','#00b894','^'),
      'CET':('CET (grades 3-4)','#257de0','D'),'PVC':('PVC (grades 5-8)','#ee7fac','v'),'CHHS':('CHHS (high school)','#6a4ce2','P'),
@@ -84,7 +84,7 @@ for fn,kind,lab in [('f5_regents_pass','% scoring 65+ (all takers incl. grade 8)
     legend(fig,cols,y=0.0); fig.text(0.01,-0.02,('BOCES districts: 2022-2026 only. ' if 'boces' in cols else '')+'Annual results for all test takers (includes 8th graders and retakes). Several exams changed to new versions in 2024-2026: Algebra I 2024, Geometry 2025, Earth & Space Science and Life Science: Biology 2025, Algebra II, ELA and Global 2026. Most exams waived in 2020-21. Results with fewer than 20 Croton test takers are left out (e.g., Algebra II: 1-2 takers a year).',fontsize=8,color='#666',wrap=True)
     plt.tight_layout(rect=(0,0.04,1,1)); plt.savefig(f'{OUT}/{fn}.png',dpi=140,bbox_inches='tight'); plt.close()
 # F7 Algebra adjustment
-A=pd.read_csv('../trend-adjusted/algebra-attempt/algebra_adjustment.csv')
+A=pd.read_csv('../../trend-adjusted/algebra-attempt/algebra_adjustment.csv')
 fig,axs=plt.subplots(1,2,figsize=(11,4.2),sharey=True)
 for ax,ref,nm in [(axs[0],'NYS','New York State'),(axs[1],'Low-need districts','low-need districts')]:
     for meas,lab,colr,ls in [('grade 8 test only','Grade 8, as reported','#f47230','-'),('grade 8 combined','Grade 8, Algebra I students counted','#f47230','--'),

@@ -4,18 +4,18 @@ This repository checks the test-score claims in Croton-Harmon UFSD superintenden
 
 ## Start here
 
-- `reports/board-claims-report.md`: the main report, exported from the live [report](https://claude.ai/artifact/VHCGVDjekk3MHCtLpwx3nz). The export leaves out the charts; the chart images are in `report-v2/charts/`.
-- `reports/positive-claims-catalog.md`: every positive claim about scores, each with a verdict, exported from the live [catalog](https://claude.ai/artifact/JTNNmDGtWHiM19ARB8fnvP).
+- `reports/board-claims-report.md`: the main report, exported from the live [report](https://claude.ai/artifact/VHCGVDjekk3MHCtLpwx3nz). The export leaves out the charts; the chart images are in `reports/charts/images/`, and `reports/charts/make_charts.py` redraws them.
+- `claims/positive-claims/catalog.md`: every positive claim about scores, each with a verdict, exported from the live [catalog](https://claude.ai/artifact/JTNNmDGtWHiM19ARB8fnvP). Its data and scripts are in the same folder.
 
 ## Folders
 
 | Folder | What it holds |
 |---|---|
-| `claims/` | Claims list (`claims_v2.csv`), slide decks, and `positive-claims/` (AP vs worldwide comparison, Regents ranks, cohort checks) |
+| `reports/` | The main report, plus `charts/` with the chart script, its data and the chart images |
+| `claims/` | Claims list (`claims_v2.csv`), slide decks, and `positive-claims/` (the catalog, AP vs worldwide comparison, Regents ranks, cohort checks) |
 | `croton-data/` | Croton-Harmon NYSED data, 2016-2026, as a workbook, CSVs and a notebook |
 | `trend-adjusted/` | Trend-adjusted (state-relative) analysis, notebook, source files and checksums |
 | `national/` | NAEP comparison of New York with other states |
-| `report-v2/` | Chart scripts and chart images for the report |
 
 Each folder has its own README with sources and steps to reproduce its results.
 

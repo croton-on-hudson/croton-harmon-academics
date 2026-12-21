@@ -411,7 +411,7 @@ NAEP’s “proficient” is a higher bar than New York’s, so compare the dire
 - *trend-adjusted/*: the v1 analysis notebook, claim-by-claim verdicts and rebuild scripts.
 - *trend-adjusted/algebra-attempt/*: the Algebra I adjustment.
 - *croton-data/*: the full data table for every subject and school, 2016-2026.
-- *report-v2/*: this report’s charts and the script that draws them.
+- *reports/charts/*: this report’s charts and the script that draws them.
 - trend-adjusted/algebra2-question/: Advanced Designation by district, 8th-grade Algebra I shares, and the sources README.
 
 ## Appendix

@@ -1,10 +1,10 @@
 """Pooled results for the 17 other Putnam/Northern Westchester BOCES districts (BOCES code 4890), excluding Croton.
-Inputs: ../trend-adjusted/data/region_tidy.csv (SRC 2022-2026, see ../trend-adjusted/build_region.py) and NYSED
-graduation researcher files GRAD2016-GRAD2025 (URLs in ../croton-data/download_manifest.csv), exported with
+Inputs: ../../trend-adjusted/data/region_tidy.csv (SRC 2022-2026, see ../../trend-adjusted/build_region.py) and NYSED
+graduation researcher files GRAD2016-GRAD2025 (URLs in ../../croton-data/download_manifest.csv), exported with
 mdb-export to /tmp/gradall/GRADyyyy.csv. Output: data/boces_peers.csv with metric names matching summary.csv.
 Pooled = sum of proficient / sum of tested across the 17 districts (larger districts weigh more)."""
 import pandas as pd, re, glob, os
-R=pd.read_csv('../trend-adjusted/data/region_tidy.csv',dtype={'entity_cd':str})
+R=pd.read_csv('../../trend-adjusted/data/region_tidy.csv',dtype={'entity_cd':str})
 R=R[R.entity_cd.str.endswith('0000')&~R.entity_cd.str.startswith('660202')]
 rows=[]
 def pool(d): return 100*d.n_prof.sum()/d.n_tested.sum()

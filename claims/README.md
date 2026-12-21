@@ -133,3 +133,7 @@ Not found publicly: the Apr 9, 2026 budget decks, the Jun 11, 2026 math deck and
 - Mid 2025 to Dec 2025: no transcripts. This includes the Nov 2025 (CET) and Dec 2025 (PVC) ELA achievement presentations that Walker referenced on Jan 8, 2026.
 - Sep 17, 2026 onward: no transcripts.
 - BoardDocs slide decks have not been read.
+
+## positive-claims/
+
+`positive-claims/catalog.md` lists every positive claim about scores with a verdict. The same folder holds its data and scripts: `croton_ap.json` (Croton AP score counts from the Fall 2026 report), `ap_vs_global.csv` (Croton vs worldwide AP averages), and `apcompare.py`, `regrank.py` and `cohort.py`.
