@@ -397,37 +397,6 @@ NAEP’s “proficient” is a higher bar than New York’s, so compare the dire
 
 Source: Census American Community Survey, IRS income data, NYSED fiscal and test data. Full tables, a chart and links to every source are in the [wealth analysis notebook](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_analysis.ipynb), the [Census and tax comparison](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/census_vs_tax_gap.ipynb) and the [data notebook](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/build_wealth_data.ipynb).
 
-## Method, caveats and sources
-
-**Every number comes from public files and can be rebuilt from the project folder.**
-
-**Caveats**
-
-- Each grade has about 100-130 students, so single-grade, single-year changes are weak evidence either way.
-- Regents results count every test taken that year, including 8th graders and retakes. They are not pass rates for a graduating class.
-- English Regents takers jumped from 139 (2024) to 242 (2025). This was probably two grades testing in one year, but that’s a guess not yet confirmed.
-- Regional rankings pool each district’s grades. A few districts have some grades hidden for privacy.
-- NAEP (the national test) samples whole states, not districts, so Croton has no NAEP score. From 2022 to 2024, New York’s NAEP grade 4 math rose (28% to 37% proficient). Grade 8 math and reading fell, so NAEP doesn’t confirm New York’s middle-grade gains on its own tests. 2026 NAEP results aren’t out yet.
-- The ratio of 8th graders taking only the Algebra I Regents differs a lot between districts (see the [Algebra I section](#regents-algebra-i-and-the-grade-8-math-mix)). Grade 8 math comparisons should be read with that in mind.
-
-**Sources**
-
-- NYSED School Report Card databases, 2016-17 to 2025-26, and the 2018-19 grades 3-8 research file (data.nysed.gov). Tables: grades 3-8 ELA and math, Regents, graduation, BOCES membership.
-- NAEP Data Service (nationsreportcard.gov).
-- District presentations: CET (Nov 5, 2025), PVC (Dec 4, 2025), CHHS (Jan 8, 2026) and the Fall 2026 Student Achievement Data Report (chufsd.org, District Data page).
-- Board meeting video transcripts and the claims list compiled in this project, with timestamps.
-- Test-change history: NYSED releases for 2016 and 2018 results; NYSED’s 2023 technical report and “Key facts about the 2026 state assessment results”; Education Week (Aug 7, 2013); Syracuse.com (March 2023); Times Union via Yahoo News (Aug 16, 2025); EdTrust-New York.
-- Advanced Designation and Algebra II: [NYSED graduation database 2024-25](https://data.nysed.gov/files/gradrate/24-25/gradrate.zip), [CHHS 2011-12 report card](https://data.nysed.gov/files/reportcards/archive/2011-12/RC-2012-660202030003.pdf), [NYSED math diploma rules](https://nysed.gov/curriculum-instruction/regents-diploma-requirements-mathematics), and the [Nov 21, 2024 board work session](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=4777s).
-
-**Files in the project folder**
-
-- *trend-adjusted/*: the v1 analysis notebook, claim-by-claim verdicts and rebuild scripts.
-- *trend-adjusted/algebra-attempt/*: the Algebra I adjustment.
-- *croton-data/*: the full data table for every subject and school, 2016-2026.
-- *reports/charts/*: this report’s charts and the script that draws them.
-- trend-adjusted/algebra2-question/: Advanced Designation by district, 8th-grade Algebra I shares, and the sources README.
-- *wealth/*: how district income and wealth changed, and the score change expected from it.
-
 ## Appendix
 
 ### How to read this report
@@ -468,6 +437,37 @@ We tested five ways of grouping the 2022-2026 results (by school, by grade band,
 - **Global History Regents, June 2027:** the first class in which every student took Connections instead of Global 9. Watch both the pass rate and the mastery rate against low-need and regional districts.
 - **English Regents, from June 2027:** usually taken in 11th grade, so it will show whether the humanities course affected reading and writing.
 - **The district’s promised evaluation:** whether it compares results with similar districts rather than with Croton’s own past years, and whether it reports mastery rates, not just pass rates.
+
+### Method, caveats and sources
+
+**Every number comes from public files and can be rebuilt from the project folder.**
+
+**Caveats**
+
+- Each grade has about 100-130 students, so single-grade, single-year changes are weak evidence either way.
+- Regents results count every test taken that year, including 8th graders and retakes. They are not pass rates for a graduating class.
+- English Regents takers jumped from 139 (2024) to 242 (2025). This was probably two grades testing in one year, but that’s a guess not yet confirmed.
+- Regional rankings pool each district’s grades. A few districts have some grades hidden for privacy.
+- NAEP (the national test) samples whole states, not districts, so Croton has no NAEP score. From 2022 to 2024, New York’s NAEP grade 4 math rose (28% to 37% proficient). Grade 8 math and reading fell, so NAEP doesn’t confirm New York’s middle-grade gains on its own tests. 2026 NAEP results aren’t out yet.
+- The ratio of 8th graders taking only the Algebra I Regents differs a lot between districts (see the [Algebra I section](#regents-algebra-i-and-the-grade-8-math-mix)). Grade 8 math comparisons should be read with that in mind.
+
+**Sources**
+
+- NYSED School Report Card databases, 2016-17 to 2025-26, and the 2018-19 grades 3-8 research file (data.nysed.gov). Tables: grades 3-8 ELA and math, Regents, graduation, BOCES membership.
+- NAEP Data Service (nationsreportcard.gov).
+- District presentations: CET (Nov 5, 2025), PVC (Dec 4, 2025), CHHS (Jan 8, 2026) and the Fall 2026 Student Achievement Data Report (chufsd.org, District Data page).
+- Board meeting video transcripts and the claims list compiled in this project, with timestamps.
+- Test-change history: NYSED releases for 2016 and 2018 results; NYSED’s 2023 technical report and “Key facts about the 2026 state assessment results”; Education Week (Aug 7, 2013); Syracuse.com (March 2023); Times Union via Yahoo News (Aug 16, 2025); EdTrust-New York.
+- Advanced Designation and Algebra II: [NYSED graduation database 2024-25](https://data.nysed.gov/files/gradrate/24-25/gradrate.zip), [CHHS 2011-12 report card](https://data.nysed.gov/files/reportcards/archive/2011-12/RC-2012-660202030003.pdf), [NYSED math diploma rules](https://nysed.gov/curriculum-instruction/regents-diploma-requirements-mathematics), and the [Nov 21, 2024 board work session](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=4777s).
+
+**Files in the project folder**
+
+- *trend-adjusted/*: the v1 analysis notebook, claim-by-claim verdicts and rebuild scripts.
+- *trend-adjusted/algebra-attempt/*: the Algebra I adjustment.
+- *croton-data/*: the full data table for every subject and school, 2016-2026.
+- *reports/charts/*: this report’s charts and the script that draws them.
+- trend-adjusted/algebra2-question/: Advanced Designation by district, 8th-grade Algebra I shares, and the sources README.
+- *wealth/*: how district income and wealth changed, and the score change expected from it.
 
 [^1]: Claims: [CET deck, Nov 5, 2025, p.10](https://resources.finalsite.net/images/v1768418291/chufsdorg/ugj17zszsmhayq4vdgpl/SuperintendentsReport-CETDataPresentationNovember6th2025.pdf); [PVC deck, Dec 4, 2025, pp.4 and 12](https://resources.finalsite.net/images/v1768418291/chufsdorg/yhxbb1fqmbrnninoay9g/SuperintendentsReport-PVCDataPresentationDecember4th2025.pdf); [CHHS deck, Jan 8, 2026, p.18](https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf); [Supt. Walker, Jun 11, 2026 board meeting](https://www.youtube.com/watch?v=W5r4TvoAzJY&t=1295s). Test changes: see the section on state test changes and its NYSED sources.
 
