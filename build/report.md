@@ -20,21 +20,7 @@ Draft v2 · Dec 21, 2026 · @Person A
 - **Test changes:** New York changed its grades 3-8 tests in 2013, 2016, 2018 and 2023. So “highest ever” or “best in a decade” comparisons across those years mean little. The fair test is Croton against the state and similar districts in the same year.
 - **National trends don’t soften the decline.** On NAEP, the one test given the same way in every state, New York scores at about the national average, and its students in 2024 were at or below their 2019 level. So Croton-Harmon’s shrinking lead over New York isn’t made up for by New York pulling ahead of other states. Adding both gaps, Croton-Harmon lost about 7-8 points against the nation in grade 4 reading and math from 2022 to 2024, and about 2 points in grade 8. Results that look flat against New York are flat or slightly down nationally (see [National context](#national-context-new-york-vs-other-states)).
 
-(See [How to read this report](#how-to-read-this-report), next, for fuller definitions.)
-
-## How to read this report
-
-**The key idea: judge Croton against everyone else taking the same test in the same year, not against its own past scores.**
-
-- **“Proficient”** means a student scored at Level 3 or 4 on the state’s grades 3-8 tests, which the state calls meeting grade-level standards. On Regents exams, it means 65 or higher. All percentages are recalculated from the state’s student counts.
-- **The “gap”** is Croton’s percent proficient minus the comparison group’s. For example, if Croton is at 70% and the state at 55%, the gap is 15 points.
-- **“Change in the gap”** is how much the gap grew or shrank between two years. It equals Croton’s change minus the comparison group’s change over the same years. If Croton rose 8 points while the state rose 7, Croton’s own progress is about 1 point. The rest came from whatever lifted every school that year: an easier test, a scoring change, or a statewide recovery.
-- **Three comparison groups:**
-  - New York State as a whole.
-  - The state’s “low-need” districts. These are the state’s group of districts with few students in poverty, which includes Croton. They are the closest match to Croton. Within this group, Croton’s poverty level is about average: 15% of its tested students in grades 3-8 were economically disadvantaged in 2026, against a typical 19%, ranking it 42nd least poor of 135. Croton is also about average for poverty among the BOCES districts.
-  - The other 17 districts in the Putnam-Northern Westchester BOCES region. The district’s own slides use this group for its rankings.
-- **Small numbers:** each grade has about 100-130 students, so one student is about 1 point. A one-year change of under about 6 points in a single grade could easily be chance.
-- **Charts show Croton in orange and New York State in black.** Other colors are comparison groups or Croton’s own schools. “Other BOCES districts” (purple) pools the 17 other Putnam/Northern Westchester BOCES districts, from Briarcliff to Peekskill, for 2022-2026. That group is less affluent on average than the statewide low-need group, so Croton looks stronger against it: in 2026 Croton led it by about 15 points in ELA and 6 in math (grades 3-8).
+(See [How to read this report](#how-to-read-this-report) in the appendix for fuller definitions.)
 
 ## Grades 3-8: reading and math, by school and by grade
 
@@ -422,6 +408,20 @@ NAEP’s “proficient” is a higher bar than New York’s, so compare the dire
 - trend-adjusted/algebra2-question/: Advanced Designation by district, 8th-grade Algebra I shares, and the sources README.
 
 ## Appendix
+
+### How to read this report
+
+**The key idea: judge Croton against everyone else taking the same test in the same year, not against its own past scores.**
+
+- **“Proficient”** means a student scored at Level 3 or 4 on the state’s grades 3-8 tests, which the state calls meeting grade-level standards. On Regents exams, it means 65 or higher. All percentages are recalculated from the state’s student counts.
+- **The “gap”** is Croton’s percent proficient minus the comparison group’s. For example, if Croton is at 70% and the state at 55%, the gap is 15 points.
+- **“Change in the gap”** is how much the gap grew or shrank between two years. It equals Croton’s change minus the comparison group’s change over the same years. If Croton rose 8 points while the state rose 7, Croton’s own progress is about 1 point. The rest came from whatever lifted every school that year: an easier test, a scoring change, or a statewide recovery.
+- **Three comparison groups:**
+  - New York State as a whole.
+  - The state’s “low-need” districts. These are the state’s group of districts with few students in poverty, which includes Croton. They are the closest match to Croton. Within this group, Croton’s poverty level is about average: 15% of its tested students in grades 3-8 were economically disadvantaged in 2026, against a typical 19%, ranking it 42nd least poor of 135. Croton is also about average for poverty among the BOCES districts.
+  - The other 17 districts in the Putnam-Northern Westchester BOCES region. The district’s own slides use this group for its rankings.
+- **Small numbers:** each grade has about 100-130 students, so one student is about 1 point. A one-year change of under about 6 points in a single grade could easily be chance.
+- **Charts show Croton in orange and New York State in black.** Other colors are comparison groups or Croton’s own schools. “Other BOCES districts” (purple) pools the 17 other Putnam/Northern Westchester BOCES districts, from Briarcliff to Peekskill, for 2022-2026. That group is less affluent on average than the statewide low-need group, so Croton looks stronger against it: in 2026 Croton led it by about 15 points in ELA and 6 in math (grades 3-8).
 
 ### Which way of grouping grades matters most?
 
