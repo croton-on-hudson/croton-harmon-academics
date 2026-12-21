@@ -50,6 +50,19 @@ Tested with Python 3.13, pandas 3.0, statsmodels 0.15, matplotlib and mdbtools 1
 - District slide decks, from the [district data page](https://www.chufsd.org/about-our-district/district-data): [CET, Nov 5, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/ugj17zszsmhayq4vdgpl/SuperintendentsReport-CETDataPresentationNovember6th2025.pdf), [PVC, Dec 4, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/yhxbb1fqmbrnninoay9g/SuperintendentsReport-PVCDataPresentationDecember4th2025.pdf), [CHHS, Jan 8, 2026](https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf), [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf)
 - [Board meeting videos](https://www.youtube.com/@streamchs1645/streams) and their [croton.news transcripts](https://croton.news) (AI-generated; speaker names can be wrong)
 
+## Credits
+
+This project would not have been possible without the people and organizations who make this information public:
+
+- **[croton.news](https://croton.news)**, for publishing searchable, timestamped transcripts of the Croton-Harmon Board of Education meetings. Most of the spoken claims in this report were found and quoted from those transcripts.
+- **The Croton-Harmon Union Free School District**, for posting its data presentations and slide decks on its [website](https://www.chufsd.org/about-our-district/district-data) and streaming board meetings on [YouTube](https://www.youtube.com/@streamchs1645/streams).
+- **The [New York State Education Department](https://data.nysed.gov)**, for its school report card and assessment databases.
+- **The [National Center for Education Statistics](https://nces.ed.gov/nationsreportcard/)**, for the NAEP data and significance tests.
+- **[College Board](https://apstudents.collegeboard.org/about-ap-scores/score-distributions)**, for its published AP score distributions.
+- **The [Stanford Education Data Archive](https://edopportunity.org)** (Educational Opportunity Project), for its national district-level data.
+
+Credit for the data and transcripts goes to these sources. Any errors in how they were used here are this project's own.
+
 ## How this was made
 
 The analysis and the report were produced with the help of AI: Anthropic's Claude, working under the direction of a person who set the questions, reviewed the findings and asked for each check and correction.
