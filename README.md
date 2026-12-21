@@ -42,6 +42,7 @@ Everything is reproducible from public downloads. Run the notebooks in this orde
 10. [`reports/build_report.ipynb`](reports/build_report.ipynb): builds `build/report.md`.
 11. [`wealth/build_wealth_data.ipynb`](wealth/build_wealth_data.ipynb): builds the income and test-score tables for New York districts.
 12. [`wealth/wealth_analysis.ipynb`](wealth/wealth_analysis.ipynb): expected effect of rising income on test scores.
+13. [`wealth/census_vs_tax_gap.ipynb`](wealth/census_vs_tax_gap.ipynb): why Census and state tax records disagree about Croton's income growth.
 
 Tested with Python 3.13, pandas 3.0, statsmodels 0.15, matplotlib and mdbtools 1.0.
 
@@ -84,14 +85,14 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 21, 2026, about 17 hours after the first message. The message count is exact; the sorting into types is a rough hand count.
 
-- **135 messages from the person** directing the AI, across the project chat and its four working threads, plus approval choices such as adding this repository.
-- **About 46 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, and whether "excellent growth" might mean enrollment rather than scores.
-- **About 75 were instructions** that set the scope, methods, content and presentation. The person asked for:
+- **142 messages from the person** directing the AI, across the project chat and its four working threads, plus approval choices such as adding this repository.
+- **About 49 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree.
+- **About 78 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;
   - breakdowns by grade and school;
   - the Algebra I adjustment, kept as a separate attempt;
-  - the check on how much rising local income and wealth should have lifted scores;
+  - the check on how much rising local income and wealth should have lifted scores, added to the report, and a test of how much enrollment and top earners explain the gap between income sources;
   - the COVID, national (NAEP) and AP scoring-change sections;
   - plain language, footnotes and a double-check of every number;
   - reproducible notebooks;
