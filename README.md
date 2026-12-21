@@ -1,10 +1,12 @@
 # Croton-Harmon academic performance: public data and the superintendent's report claims
 
-This repository checks the test-score claims in Croton-Harmon UFSD superintendent reports and board presentations (2022-2026) against public data from NYSED, NAEP and College Board. Claims made relative to the state or nation are tested with difference-in-differences: Croton's change minus the comparison group's change over the same years. Only public sources are used.
+This repository looks at how Croton-Harmon UFSD students have performed academically under Superintendent Walker (2022-2026), using only public data from NYSED, NAEP and College Board. It covers state tests in grades 3-8, Regents exams, AP results and graduation, broken down by school and grade and compared with New York State, similar low-need districts and the other districts in the Putnam/Northern Westchester BOCES region.
+
+As one part of that, it checks the claims made in the superintendent's reports to the Board of Education against the same data. Claims made relative to the state or nation are tested with difference-in-differences: Croton's change minus the comparison group's change over the same years.
 
 ## Start here
 
-**[Read the report](build/report.md)**: what the board heard vs what the data show, with charts.
+**[Read the report](build/report.md)**: Croton-Harmon's academic performance under Superintendent Walker, what public data show and how the superintendent's reports compare, with charts.
 
 Also:
 - [Positive claims catalog](claims/positive-claims/catalog.md): every positive claim about scores, each with a verdict.
@@ -78,9 +80,9 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 21, 2026, about 14 hours after the first message. The message count is exact; the sorting into types is a rough hand count.
 
-- **117 messages from the person** directing the AI, across the project chat and its three working threads, plus approval choices such as adding this repository.
+- **118 messages from the person** directing the AI, across the project chat and its three working threads, plus approval choices such as adding this repository.
 - **About 40 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, and whether "excellent growth" might mean enrollment rather than scores.
-- **About 65 were instructions** that set the scope, methods, content and presentation. The person asked for:
+- **About 66 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;
   - breakdowns by grade and school;
