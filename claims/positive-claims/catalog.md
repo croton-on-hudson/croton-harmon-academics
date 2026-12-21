@@ -74,4 +74,4 @@ Every time a superintendent’s report, school data presentation or board-meetin
 
 ## Files
 
-Scripts and data are in the project folder `claims/positive-claims/`: `croton_ap.json` (Croton AP score counts from the Fall 2026 report), `ap_vs_global.csv` (Croton vs worldwide AP averages), and `apcompare.py`, `regrank.py` and `cohort.py` (reproduce the AP, Regents rank and cohort checks).
+Data and code are in this folder: `positive_claims_checks.ipynb` reproduces the AP, Regents rank and cohort checks; `croton_ap.json` holds Croton's AP score counts from the Fall 2026 report; `ap_vs_global.csv` compares Croton with worldwide AP averages.

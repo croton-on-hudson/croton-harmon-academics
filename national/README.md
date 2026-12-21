@@ -48,13 +48,13 @@ So there is no public, like-for-like national comparison for Croton-Harmon in th
 
 ## Files
 
-- `naep_pull.py`: downloads NAEP averages and percent proficient for all states, 2013-2024 (`python3 naep_pull.py naep_states_2013_2024.csv`).
+- `naep_comparison.ipynb`: downloads NAEP averages and percent proficient for all states (2013-2024), builds the NY vs US summary, compares NAEP with New York's own state tests, and checks statistical significance.
 - `naep_states_2013_2024.csv`: raw pull (2026 rows dropped; NAEP returns 999 placeholders for unreleased results).
 - `naep_ny_vs_us_summary.csv`: NY vs US public, difference and NY rank of 51, 2019/2022/2024.
 
 ## Sources
 
 - NAEP Data Service API: https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx (type=data, sigacrossjuris, sigacrossyear)
-- NY state-test proficiency: /mnt/project-files/croton-data/csv/grades3_8_ela_math.csv (NYSED)
+- NY state-test proficiency: `../croton-data/csv/grades3_8_ela_math.csv` (NYSED)
 - SEDA downloads: https://edopportunity.org/trends/data/downloads/ (files on stacks.stanford.edu)
 - Education Recovery Scorecard, states: https://educationscorecard.org/states/

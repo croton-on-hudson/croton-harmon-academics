@@ -1,24 +1,51 @@
 # Croton-Harmon academic performance: board claims vs public data
 
-This repository checks the test-score claims in Croton-Harmon UFSD superintendent reports and board presentations (2022-2026) against public data from NYSED, NAEP and College Board. Claims made relative to the state or nation are tested with difference-in-differences (Croton's change minus the comparison group's change). Only public sources are used.
+This repository checks the test-score claims in Croton-Harmon UFSD superintendent reports and board presentations (2022-2026) against public data from NYSED, NAEP and College Board. Claims made relative to the state or nation are tested with difference-in-differences: Croton's change minus the comparison group's change over the same years. Only public sources are used.
 
 ## Start here
 
-- `reports/board-claims-report.md`: the main report, exported from the live [report](https://claude.ai/artifact/VHCGVDjekk3MHCtLpwx3nz). The export leaves out the charts; the chart images are in `reports/charts/images/`, and `reports/charts/make_charts.py` redraws them.
-- `claims/positive-claims/catalog.md`: every positive claim about scores, each with a verdict, exported from the live [catalog](https://claude.ai/artifact/JTNNmDGtWHiM19ARB8fnvP). Its data and scripts are in the same folder.
+**[Read the report](build/report.md)**: what the board heard vs what the data show, with charts.
+
+Also:
+- [Positive claims catalog](claims/positive-claims/catalog.md): every positive claim about scores, each with a verdict.
+- [Claims list](claims/claims_v2.csv): every claim checked, with quotes, video links and slide sources.
 
 ## Folders
 
 | Folder | What it holds |
 |---|---|
-| `reports/` | The main report, plus `charts/` with the chart script, its data and the chart images |
-| `claims/` | Claims list (`claims_v2.csv`), slide decks, and `positive-claims/` (the catalog, AP vs worldwide comparison, Regents ranks, cohort checks) |
+| `build/` | The built report (`report.md`) and its chart images. Generated; don't edit by hand. |
+| `reports/` | The report's source (`board-claims-report.md`, exported from the live doc), `build_report.ipynb`, which builds `build/`, and `charts/`, which draws the charts |
+| `claims/` | The claims list, the slide decks, and `positive-claims/` (the catalog and its checks) |
 | `croton-data/` | Croton-Harmon NYSED data, 2016-2026, as a workbook, CSVs and a notebook |
-| `trend-adjusted/` | Trend-adjusted (state-relative) analysis, notebook, source files and checksums |
+| `trend-adjusted/` | Data build, trend-adjusted (state-relative) analysis, the Algebra I adjustment and the Algebra I share question |
 | `national/` | NAEP comparison of New York with other states |
 
 Each folder has its own README with sources and steps to reproduce its results.
 
+## Notebooks
+
+Everything is reproducible from public downloads. Run the notebooks in this order (each one documents its inputs, outputs and sources):
+
+1. [`croton-data/croton_harmon_academic_data.ipynb`](croton-data/croton_harmon_academic_data.ipynb): downloads NYSED data and builds the Croton data workbook and CSVs.
+2. [`trend-adjusted/build_data.ipynb`](trend-adjusted/build_data.ipynb): builds the tidy NYSED tables for Croton, the state and the PNW BOCES districts.
+3. [`claims/claims_list.ipynb`](claims/claims_list.ipynb): searches the meeting transcripts and builds the claims list.
+4. [`trend-adjusted/analysis.ipynb`](trend-adjusted/analysis.ipynb): the main trend-adjusted analysis and claim verdicts.
+5. [`trend-adjusted/algebra-attempt/analysis_algebra.ipynb`](trend-adjusted/algebra-attempt/analysis_algebra.ipynb): the Algebra I adjustment.
+6. [`trend-adjusted/algebra2-question/grade8_algebra1_share.ipynb`](trend-adjusted/algebra2-question/grade8_algebra1_share.ipynb): how many 8th graders take Algebra I in each PNW district.
+7. [`claims/positive-claims/positive_claims_checks.ipynb`](claims/positive-claims/positive_claims_checks.ipynb): AP, Regents rank and cohort checks.
+8. [`national/naep_comparison.ipynb`](national/naep_comparison.ipynb): New York vs the nation on NAEP.
+9. [`reports/charts/charts.ipynb`](reports/charts/charts.ipynb): draws the report's charts.
+10. [`reports/build_report.ipynb`](reports/build_report.ipynb): builds `build/report.md`.
+
+Tested with Python 3.13, pandas 3.0, statsmodels 0.15, matplotlib and mdbtools 1.0.
+
 ## Sources
 
-NYSED School Report Card data (data.nysed.gov), NAEP Data Service (nationsreportcard.gov), College Board AP score distributions and School Honor Roll lists, Stanford Education Data Archive, district slide decks (chufsd.org), and board meeting videos and transcripts.
+- [NYSED School Report Card data](https://data.nysed.gov/downloads.php): grades 3-8 tests, Regents exams, graduation and other outcomes, 2016-2026
+- [NYSED 2018-19 grades 3-8 researcher file](https://data.nysed.gov/files/assessment/18-19/3-8-2018-19.zip)
+- [NAEP Data Service](https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx), the Nation's Report Card
+- [College Board AP score distributions](https://apstudents.collegeboard.org/about-ap-scores/score-distributions) and the [2025 scoring change](https://allaccess.collegeboard.org/2025-ap-exams-scoring-standards-and-security-new-digital-era)
+- [Stanford Education Data Archive (SEDA)](https://edopportunity.org/trends/data/downloads/)
+- District slide decks, from the [district data page](https://www.chufsd.org/about-our-district/district-data): [CET, Nov 5, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/ugj17zszsmhayq4vdgpl/SuperintendentsReport-CETDataPresentationNovember6th2025.pdf), [PVC, Dec 4, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/yhxbb1fqmbrnninoay9g/SuperintendentsReport-PVCDataPresentationDecember4th2025.pdf), [CHHS, Jan 8, 2026](https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf), [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf)
+- [Board meeting videos](https://www.youtube.com/@streamchs1645/streams) and their [croton.news transcripts](https://croton.news) (AI-generated; speaker names can be wrong)

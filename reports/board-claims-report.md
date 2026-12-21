@@ -37,7 +37,7 @@ Draft v2 · Dec 21, 2026 · @Person A
 
 **CET (grades 3-4) has gained ground on the state since 2023. PVC (grades 5-8) has held steady in reading and lost ground in math.**
 
-**Chart 1. Percent proficient, grades 3-k8, 2016-2026.** Croton overall, CET, PVC, low-need districts and the state.
+**Chart 1. Percent proficient, grades 3-8, 2016-2026.** Croton overall, CET, PVC, low-need districts and the state.
 
 &#91;image: Grades 3-8 percent proficient by school, with other BOCES districts, low-need districts and the state, 2016-2026\]
 

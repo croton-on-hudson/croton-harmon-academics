@@ -11,8 +11,8 @@ Sources (all public):
 - NYSED math diploma rules: https://nysed.gov/curriculum-instruction/regents-diploma-requirements-mathematics
 
 ## 8th-grade Algebra I share (Algebra for All comparison)
-- grade8_algebra1_share.py -> grade8_algebra1_share_pnw.csv, middle_school_algebra1_takers.csv
-- Inputs: NYSED SRC 2023-2026 Access files ("Annual Regents Exams", "Annual EM MATH"), exported with mdb-export to /tmp/reg{year}.csv and /tmp/math{year}.csv (see ../extract.sh for download URLs).
+- `grade8_algebra1_share.ipynb` -> grade8_algebra1_share_pnw.csv, middle_school_algebra1_takers.csv
+- Inputs: the full NYSED "Annual Regents Exams" and "Annual EM MATH" tables for 2023-2026, made by step 1 of `../build_data.ipynb`.
 - Share = Algebra I Regents takers at non-high-school buildings / district Combined8Math tested. Over 100% = 7th graders or retakes included.
 - EdTrust-NY statewide figure: https://www.chalkbeat.org/newyork/2026/04/23/ny-schools-algebra-1-access-in-eighth-grade-reveals-equity-gap/
 - Chappaqua program: https://www.chappaquaschools.org/departments/ci/academics/math/algebra-8

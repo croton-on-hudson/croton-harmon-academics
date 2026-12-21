@@ -21,14 +21,11 @@ Not found publicly: the Apr 9, 2026 budget decks, the Jun 11, 2026 math deck and
 
 ## Data sources and how they were retrieved
 1. Video list: yt-dlp 2026.x, `yt-dlp --flat-playlist --print "%(id)s|%(title)s|%(duration)s" https://www.youtube.com/@streamchs1645/streams`
-2. Transcripts: https://croton.news/transcript/yt-<VIDEO_ID>. This is a third-party, AI-generated transcript site with speaker labels. **Speaker names can be wrong**, and the generic "Speaker N" labels are unidentified. Retrieved 2026-12-21 with scripts/fetch.py. Quotes are as transcribed, not checked against the audio.
-3. Sources that were blocked from the cloud sandbox: BoardDocs (go.boarddocs.com, a CloudFront 403), chufsd.org (a Cloudflare challenge) and YouTube captions (a bot check). **None of the slide PDFs have been read yet.** Most numbers were shown on slides and not spoken.
+2. Transcripts: https://croton.news/transcript/yt-<VIDEO_ID>. This is a third-party, AI-generated transcript site with speaker labels. **Speaker names can be wrong**, and the generic "Speaker N" labels are unidentified. Retrieved 2026-12-21 with `claims_list.ipynb` (section 1). Quotes are as transcribed, not checked against the audio.
+3. Sources that were blocked from the cloud sandbox: BoardDocs (go.boarddocs.com, a CloudFront 403), chufsd.org (a Cloudflare challenge) and YouTube captions (a bot check). Most numbers were shown on slides and not spoken; the slides were later read from the copies in `slides/` (see claims v2).
 
-## Scripts (scripts/)
-- fetch.py downloads the transcripts and parses them into segments (time in seconds, speaker, text).
-- kw.py and ctx.py run a keyword search for metrics (Regents, proficiency, AP, state average, etc.).
-- dump.py prints the transcript for a time range.
-- claims.py builds claims_v1.csv.
+## Notebook
+`claims_list.ipynb` rebuilds everything here: it downloads and searches the transcripts (optional), builds `claims_v1.csv` and `claims_v2.csv`, and applies the December 21 additions.
 
 ## Transcript coverage since Jan 2022
 | Video title | ID | Transcript |
@@ -136,4 +133,4 @@ Not found publicly: the Apr 9, 2026 budget decks, the Jun 11, 2026 math deck and
 
 ## positive-claims/
 
-`positive-claims/catalog.md` lists every positive claim about scores with a verdict. The same folder holds its data and scripts: `croton_ap.json` (Croton AP score counts from the Fall 2026 report), `ap_vs_global.csv` (Croton vs worldwide AP averages), and `apcompare.py`, `regrank.py` and `cohort.py`.
+`positive-claims/catalog.md` lists every positive claim about scores with a verdict. `positive_claims_checks.ipynb` produces its numbers: AP scores vs the worldwide and New York averages, Regents ranks in the region, and cohort growth against the state. Its outputs are `croton_ap.json` (Croton AP score counts from the Fall 2026 report) and `ap_vs_global.csv`.
