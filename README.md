@@ -1,4 +1,4 @@
-# Croton-Harmon academic performance: board claims vs public data
+# Croton-Harmon academic performance: superintendent's report claims vs public data
 
 This repository checks the test-score claims in Croton-Harmon UFSD superintendent reports and board presentations (2022-2026) against public data from NYSED, NAEP and College Board. Claims made relative to the state or nation are tested with difference-in-differences: Croton's change minus the comparison group's change over the same years. Only public sources are used.
 
@@ -15,7 +15,7 @@ Also:
 | Folder | What it holds |
 |---|---|
 | `build/` | The built report (`report.md`) and its chart images. Generated; don't edit by hand. |
-| `reports/` | The report's source (`board-claims-report.md`, exported from the live doc), `build_report.ipynb`, which builds `build/`, and `charts/`, which draws the charts |
+| `reports/` | The report's source (`superintendent-claims-report.md`, exported from the live doc), `build_report.ipynb`, which builds `build/`, and `charts/`, which draws the charts |
 | `claims/` | The claims list, the slide decks, and `positive-claims/` (the catalog and its checks) |
 | `croton-data/` | Croton-Harmon NYSED data, 2016-2026, as a workbook, CSVs and a notebook |
 | `trend-adjusted/` | Data build, trend-adjusted (state-relative) analysis, the Algebra I adjustment and the Algebra I share question |
