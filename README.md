@@ -76,18 +76,19 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-These figures are counted from the project's conversation log (Dec 21, 2026, about 13 hours from first message to publication). The sorting into types is a rough hand count.
+These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 21, 2026, about 14 hours after the first message. The message count is exact; the sorting into types is a rough hand count.
 
-- **108 messages from the person** directing the AI, across the project chat and its three working threads.
+- **117 messages from the person** directing the AI, across the project chat and its three working threads, plus approval choices such as adding this repository.
 - **About 40 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, and whether "excellent growth" might mean enrollment rather than scores.
-- **About 60 were instructions** that set the scope, methods and content. The person asked for:
+- **About 65 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;
   - breakdowns by grade and school;
   - the Algebra I adjustment, kept as a separate attempt;
   - the COVID, national (NAEP) and AP scoring-change sections;
   - plain language, footnotes and a double-check of every number;
-  - reproducible notebooks.
-- **8 were corrections or reversals** of the AI's work: undoing an edit, removing sentences or claims, fixing a mislabeled comparison group, and abandoning a restructured third version of the report in favor of the second.
+  - reproducible notebooks;
+  - credit to croton.news and the other sources, and a note on how much of the work the person directed.
+- **10 were corrections or reversals** of the AI's work: undoing an edit, removing sentences or claims, fixing a mislabeled comparison group, abandoning a restructured third version of the report in favor of the second, and retitling the report twice so the title covers the district's overall performance rather than only the claim checks.
 
 AI can make mistakes. Because every step is in the notebooks, anyone can re-run the work and check it. If you find an error, please open an issue.
