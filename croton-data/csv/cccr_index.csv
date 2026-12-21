@@ -1,0 +1,85 @@
+year,ENTITY_CD,subgroup,cohort,cccr_index,source_file,source_table,entity_role,entity
+2018,111111111111,All Students,210303,133.5,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2018,111111111111,Students with Disabilities,35768,78.2,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2018,111111111111,American Indian or Alaska Native,1308,106.9,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2018,111111111111,Asian or Native Hawaiian/Other Pacific Islander,19999,158.2,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2018,111111111111,Black or African American,37177,101.6,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2018,111111111111,Hispanic or Latino,51039,105.1,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2018,111111111111,White,97624,155.7,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2018,111111111111,Multiracial,3156,133.9,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2018,111111111111,English Language Learners,17790,71.8,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2018,111111111111,Economically Disadvantaged,110211,113.1,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2018,660202030000,All Students,142,153.9,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2018,660202030000,Students with Disabilities,27,,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2018,660202030000,Asian or Native Hawaiian/Other Pacific Islander,8,,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2018,660202030000,Black or African American,13,,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2018,660202030000,Hispanic or Latino,39,133.3,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2018,660202030000,White,118,156.8,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2018,660202030000,Multiracial,2,,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2018,660202030000,English Language Learners,2,,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2018,660202030000,Economically Disadvantaged,23,,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2018,660202030003,All Students,136,159.2,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2018,660202030003,Students with Disabilities,21,,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2018,660202030003,Asian or Native Hawaiian/Other Pacific Islander,8,,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2018,660202030003,Black or African American,12,,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2018,660202030003,Hispanic or Latino,38,134.2,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2018,660202030003,White,114,161.4,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2018,660202030003,Multiracial,2,,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2018,660202030003,English Language Learners,2,,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2018,660202030003,Economically Disadvantaged,23,,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,111111111111,All Students,207109,137.9,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2019,111111111111,Students with Disabilities,35291,82.8,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2019,111111111111,American Indian or Alaska Native,1388,115.5,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2019,111111111111,Asian or Native Hawaiian/Other Pacific Islander,19615,160.5,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2019,111111111111,Black or African American,36664,108.0,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2019,111111111111,Hispanic or Latino,51697,112.1,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2019,111111111111,White,94466,159.2,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2019,111111111111,Multiracial,3279,137.0,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2019,111111111111,English Language Learners,19249,79.3,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2019,111111111111,Economically Disadvantaged,109405,118.2,SRC2019,ACC HS CCCR,NYS,New York State (all public schools)
+2019,660202030000,All Students,113,160.1,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2019,660202030000,Students with Disabilities,23,,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2019,660202030000,Asian or Native Hawaiian/Other Pacific Islander,8,,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2019,660202030000,Black or African American,7,,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2019,660202030000,Hispanic or Latino,32,142.4,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2019,660202030000,White,88,161.9,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2019,660202030000,English Language Learners,1,,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2019,660202030000,Economically Disadvantaged,28,,SRC2019,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2019,660202030003,All Students,111,162.1,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,660202030003,Students with Disabilities,17,,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,660202030003,Asian or Native Hawaiian/Other Pacific Islander,8,,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,660202030003,Black or African American,6,,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,660202030003,Hispanic or Latino,31,143.8,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,660202030003,White,86,164.5,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,660202030003,English Language Learners,1,,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,660202030003,Economically Disadvantaged,28,,SRC2019,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,111111111111,All Students,204279,148.4,SRC2025,ACC HS CCCR,NYS,New York State (all public schools)
+2025,111111111111,Students with Disabilities,38299,99.3,SRC2025,ACC HS CCCR,NYS,New York State (all public schools)
+2025,111111111111,American Indian or Alaska Native,1380,132.7,SRC2025,ACC HS CCCR,NYS,New York State (all public schools)
+2025,111111111111,Asian or Native Hawaiian/Other Pacific Islander,21522,172.3,SRC2025,ACC HS CCCR,NYS,New York State (all public schools)
+2025,111111111111,Black or African American,33246,124.8,SRC2025,ACC HS CCCR,NYS,New York State (all public schools)
+2025,111111111111,Hispanic or Latino,61954,129.0,SRC2025,ACC HS CCCR,NYS,New York State (all public schools)
+2025,111111111111,White,80349,167.2,SRC2025,ACC HS CCCR,NYS,New York State (all public schools)
+2025,111111111111,Multiracial,5828,147.7,SRC2025,ACC HS CCCR,NYS,New York State (all public schools)
+2025,111111111111,Economically Disadvantaged,115399,132.8,SRC2025,ACC HS CCCR,NYS,New York State (all public schools)
+2025,111111111111,English Language Learner,23788,96.9,SRC2025,ACC HS CCCR,NYS,New York State (all public schools)
+2025,660202030000,All Students,134,180.6,SRC2025,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2025,660202030000,Students with Disabilities,27,144.4,SRC2025,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2025,660202030000,American Indian or Alaska Native,0,,SRC2025,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2025,660202030000,Asian or Native Hawaiian/Other Pacific Islander,9,,SRC2025,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2025,660202030000,Black or African American,2,,SRC2025,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2025,660202030000,Hispanic or Latino,28,158.9,SRC2025,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2025,660202030000,White,91,187.4,SRC2025,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2025,660202030000,Multiracial,4,,SRC2025,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2025,660202030000,Economically Disadvantaged,24,160.4,SRC2025,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2025,660202030000,English Language Learner,4,,SRC2025,ACC HS CCCR,district,Croton-Harmon UFSD (district)
+2025,660202030003,All Students,132,182.6,SRC2025,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Students with Disabilities,25,152.0,SRC2025,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,American Indian or Alaska Native,0,,SRC2025,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Asian or Native Hawaiian/Other Pacific Islander,9,,SRC2025,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Black or African American,2,,SRC2025,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Hispanic or Latino,27,161.1,SRC2025,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,White,90,189.4,SRC2025,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Multiracial,4,,SRC2025,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Economically Disadvantaged,24,160.4,SRC2025,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,English Language Learner,4,,SRC2025,ACC HS CCCR,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"

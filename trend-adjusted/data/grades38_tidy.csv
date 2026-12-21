@@ -1,0 +1,265 @@
+year,subject,grade,entity,n_tested,n_prof,pct_prof_reported,mean_scale,pct_tested,pct_prof,scale_era
+2019,ELA,3,CET,108.0,71.0,66.0,605.0,,65.74074074074075,pre-2023 (old cut scores)
+2022,ELA,3,CET,107.0,56.0,52.0,603.0,94,52.33644859813084,pre-2023 (old cut scores)
+2023,ELA,3,CET,110.0,61.0,55.0,450.0,95,55.45454545454545,"2023+ (new standards, reset cut scores)"
+2024,ELA,3,CET,99.0,58.0,59.0,450.0,95,58.58585858585859,"2023+ (new standards, reset cut scores)"
+2025,ELA,3,CET,112.0,79.0,71.0,455.0,97,70.53571428571429,"2023+ (new standards, reset cut scores)"
+2026,ELA,3,CET,119.0,70.0,59.0,453.0,96,58.8235294117647,"2023+ (new standards, reset cut scores)"
+2019,ELA,3,District,109.0,71.0,65.0,605.0,,65.13761467889908,pre-2023 (old cut scores)
+2022,ELA,3,District,107.0,56.0,52.0,603.0,93,52.33644859813084,pre-2023 (old cut scores)
+2023,ELA,3,District,110.0,61.0,55.0,450.0,95,55.45454545454545,"2023+ (new standards, reset cut scores)"
+2024,ELA,3,District,100.0,58.0,58.0,450.0,95,58.0,"2023+ (new standards, reset cut scores)"
+2025,ELA,3,District,112.0,79.0,71.0,455.0,97,70.53571428571429,"2023+ (new standards, reset cut scores)"
+2026,ELA,3,District,119.0,70.0,59.0,453.0,96,58.8235294117647,"2023+ (new standards, reset cut scores)"
+2019,ELA,3,NYS,172149.0,89954.0,52.0,600.0,,52.253571034394625,pre-2023 (old cut scores)
+2022,ELA,3,NYS,157186.0,72780.0,46.0,599.0,86,46.30183349662184,pre-2023 (old cut scores)
+2023,ELA,3,NYS,158413.0,71114.0,45.0,445.0,86,44.89151774159949,"2023+ (new standards, reset cut scores)"
+2024,ELA,3,NYS,157147.0,66941.0,43.0,443.0,86,42.59769515167327,"2023+ (new standards, reset cut scores)"
+2025,ELA,3,NYS,161336.0,87356.0,54.0,450.0,87,54.145386026677244,"2023+ (new standards, reset cut scores)"
+2026,ELA,3,NYS,158879.0,67385.0,42.0,445.0,88,42.412779536628506,"2023+ (new standards, reset cut scores)"
+2019,ELA,3-8,CET,,,,,,,pre-2023 (old cut scores)
+2022,ELA,3-8,CET,,,,,,,pre-2023 (old cut scores)
+2023,ELA,3-8,CET,,,,,,,"2023+ (new standards, reset cut scores)"
+2024,ELA,3-8,CET,,,,,,,"2023+ (new standards, reset cut scores)"
+2025,ELA,3-8,CET,,,,,,,"2023+ (new standards, reset cut scores)"
+2026,ELA,3-8,CET,,,,,,,"2023+ (new standards, reset cut scores)"
+2019,ELA,3-8,District,689.0,460.0,,,,66.76342525399129,pre-2023 (old cut scores)
+2022,ELA,3-8,District,680.0,470.0,,,,69.11764705882354,pre-2023 (old cut scores)
+2023,ELA,3-8,District,675.0,454.0,,,,67.25925925925925,"2023+ (new standards, reset cut scores)"
+2024,ELA,3-8,District,659.0,451.0,,,,68.43702579666162,"2023+ (new standards, reset cut scores)"
+2025,ELA,3-8,District,648.0,492.0,,,,75.92592592592592,"2023+ (new standards, reset cut scores)"
+2026,ELA,3-8,District,675.0,465.0,,,,68.88888888888889,"2023+ (new standards, reset cut scores)"
+2019,ELA,3-8,NYS,987398.0,447858.0,,,,45.357393877646096,pre-2023 (old cut scores)
+2022,ELA,3-8,NYS,927317.0,431785.0,,,,46.56282587292156,pre-2023 (old cut scores)
+2023,ELA,3-8,NYS,923608.0,442161.0,,,,47.87323193389403,"2023+ (new standards, reset cut scores)"
+2024,ELA,3-8,NYS,930299.0,430981.0,,,,46.32714858341243,"2023+ (new standards, reset cut scores)"
+2025,ELA,3-8,NYS,937417.0,498732.0,,,,53.20279022036084,"2023+ (new standards, reset cut scores)"
+2026,ELA,3-8,NYS,946426.0,453366.0,,,,47.902952792928346,"2023+ (new standards, reset cut scores)"
+2019,ELA,3-8,PVC,,,,,,,pre-2023 (old cut scores)
+2022,ELA,3-8,PVC,,,,,,,pre-2023 (old cut scores)
+2023,ELA,3-8,PVC,,,,,,,"2023+ (new standards, reset cut scores)"
+2024,ELA,3-8,PVC,,,,,,,"2023+ (new standards, reset cut scores)"
+2025,ELA,3-8,PVC,,,,,,,"2023+ (new standards, reset cut scores)"
+2026,ELA,3-8,PVC,,,,,,,"2023+ (new standards, reset cut scores)"
+2019,ELA,4,CET,113.0,74.0,65.0,606.0,,65.48672566371681,pre-2023 (old cut scores)
+2022,ELA,4,CET,110.0,74.0,67.0,608.0,96,67.27272727272727,pre-2023 (old cut scores)
+2023,ELA,4,CET,108.0,66.0,61.0,454.0,96,61.111111111111114,"2023+ (new standards, reset cut scores)"
+2024,ELA,4,CET,108.0,67.0,62.0,454.0,93,62.03703703703704,"2023+ (new standards, reset cut scores)"
+2025,ELA,4,CET,102.0,81.0,79.0,460.0,93,79.41176470588235,"2023+ (new standards, reset cut scores)"
+2026,ELA,4,CET,114.0,82.0,72.0,459.0,98,71.9298245614035,"2023+ (new standards, reset cut scores)"
+2019,ELA,4,District,113.0,74.0,65.0,606.0,,65.48672566371681,pre-2023 (old cut scores)
+2022,ELA,4,District,110.0,74.0,67.0,608.0,96,67.27272727272727,pre-2023 (old cut scores)
+2023,ELA,4,District,109.0,66.0,61.0,454.0,95,60.55045871559633,"2023+ (new standards, reset cut scores)"
+2024,ELA,4,District,108.0,67.0,62.0,454.0,93,62.03703703703704,"2023+ (new standards, reset cut scores)"
+2025,ELA,4,District,103.0,81.0,79.0,460.0,92,78.64077669902913,"2023+ (new standards, reset cut scores)"
+2026,ELA,4,District,114.0,82.0,72.0,459.0,98,71.9298245614035,"2023+ (new standards, reset cut scores)"
+2019,ELA,4,NYS,172087.0,82142.0,48.0,599.0,,47.73283281131056,pre-2023 (old cut scores)
+2022,ELA,4,NYS,158306.0,65723.0,42.0,596.0,85,41.516430204793245,pre-2023 (old cut scores)
+2023,ELA,4,NYS,156125.0,76168.0,49.0,448.0,85,48.78654923939151,"2023+ (new standards, reset cut scores)"
+2024,ELA,4,NYS,158496.0,74572.0,47.0,445.0,85,47.04976781748435,"2023+ (new standards, reset cut scores)"
+2025,ELA,4,NYS,157597.0,85209.0,54.0,451.0,86,54.06765357208576,"2023+ (new standards, reset cut scores)"
+2026,ELA,4,NYS,162365.0,77317.0,48.0,447.0,88,47.619252917808645,"2023+ (new standards, reset cut scores)"
+2019,ELA,5,District,132.0,80.0,61.0,610.0,,60.60606060606061,pre-2023 (old cut scores)
+2022,ELA,5,District,108.0,80.0,74.0,616.0,91,74.07407407407408,pre-2023 (old cut scores)
+2023,ELA,5,District,113.0,71.0,63.0,456.0,97,62.83185840707964,"2023+ (new standards, reset cut scores)"
+2024,ELA,5,District,107.0,61.0,57.0,449.0,96,57.00934579439252,"2023+ (new standards, reset cut scores)"
+2025,ELA,5,District,109.0,80.0,73.0,461.0,92,73.39449541284404,"2023+ (new standards, reset cut scores)"
+2026,ELA,5,District,110.0,67.0,61.0,453.0,98,60.90909090909091,"2023+ (new standards, reset cut scores)"
+2019,ELA,5,NYS,170345.0,63932.0,38.0,599.0,,37.530893187355076,pre-2023 (old cut scores)
+2022,ELA,5,NYS,157816.0,59528.0,38.0,601.0,84,37.719876311654076,pre-2023 (old cut scores)
+2023,ELA,5,NYS,157561.0,71037.0,45.0,446.0,84,45.085395497616794,"2023+ (new standards, reset cut scores)"
+2024,ELA,5,NYS,157108.0,68624.0,44.0,444.0,84,43.67950709066375,"2023+ (new standards, reset cut scores)"
+2025,ELA,5,NYS,158998.0,90015.0,57.0,451.0,85,56.61391967194556,"2023+ (new standards, reset cut scores)"
+2026,ELA,5,NYS,159051.0,68771.0,43.0,445.0,87,43.23833235880315,"2023+ (new standards, reset cut scores)"
+2019,ELA,5,PVC,132.0,80.0,61.0,610.0,,60.60606060606061,pre-2023 (old cut scores)
+2022,ELA,5,PVC,108.0,80.0,74.0,616.0,91,74.07407407407408,pre-2023 (old cut scores)
+2023,ELA,5,PVC,113.0,71.0,63.0,456.0,97,62.83185840707964,"2023+ (new standards, reset cut scores)"
+2024,ELA,5,PVC,107.0,61.0,57.0,449.0,96,57.00934579439252,"2023+ (new standards, reset cut scores)"
+2025,ELA,5,PVC,109.0,80.0,73.0,461.0,92,73.39449541284404,"2023+ (new standards, reset cut scores)"
+2026,ELA,5,PVC,109.0,67.0,61.0,453.0,99,61.46788990825688,"2023+ (new standards, reset cut scores)"
+2019,ELA,6,District,124.0,100.0,81.0,612.0,,80.64516129032258,pre-2023 (old cut scores)
+2022,ELA,6,District,109.0,86.0,79.0,613.0,97,78.89908256880734,pre-2023 (old cut scores)
+2023,ELA,6,District,109.0,88.0,81.0,462.0,92,80.73394495412845,"2023+ (new standards, reset cut scores)"
+2024,ELA,6,District,113.0,89.0,79.0,462.0,95,78.76106194690266,"2023+ (new standards, reset cut scores)"
+2025,ELA,6,District,98.0,72.0,73.0,459.0,90,73.46938775510205,"2023+ (new standards, reset cut scores)"
+2026,ELA,6,District,111.0,86.0,77.0,459.0,95,77.47747747747748,"2023+ (new standards, reset cut scores)"
+2019,ELA,6,NYS,166682.0,78525.0,47.0,598.0,,47.11066581874468,pre-2023 (old cut scores)
+2022,ELA,6,NYS,154471.0,87482.0,57.0,603.0,81,56.6332839173696,pre-2023 (old cut scores)
+2023,ELA,6,NYS,154473.0,70783.0,46.0,446.0,82,45.82224725356535,"2023+ (new standards, reset cut scores)"
+2024,ELA,6,NYS,157311.0,68647.0,44.0,443.0,83,43.637762139964785,"2023+ (new standards, reset cut scores)"
+2025,ELA,6,NYS,156136.0,79410.0,51.0,448.0,84,50.85950709637752,"2023+ (new standards, reset cut scores)"
+2026,ELA,6,NYS,158981.0,79606.0,50.0,446.0,86,50.07265019090332,"2023+ (new standards, reset cut scores)"
+2019,ELA,6,PVC,124.0,100.0,81.0,612.0,,80.64516129032258,pre-2023 (old cut scores)
+2022,ELA,6,PVC,109.0,86.0,79.0,613.0,97,78.89908256880734,pre-2023 (old cut scores)
+2023,ELA,6,PVC,109.0,88.0,81.0,462.0,92,80.73394495412845,"2023+ (new standards, reset cut scores)"
+2024,ELA,6,PVC,112.0,89.0,79.0,462.0,95,79.46428571428571,"2023+ (new standards, reset cut scores)"
+2025,ELA,6,PVC,98.0,72.0,73.0,459.0,91,73.46938775510205,"2023+ (new standards, reset cut scores)"
+2026,ELA,6,PVC,111.0,86.0,77.0,459.0,95,77.47747747747748,"2023+ (new standards, reset cut scores)"
+2019,ELA,7,District,125.0,78.0,62.0,608.0,,62.4,pre-2023 (old cut scores)
+2022,ELA,7,District,117.0,74.0,63.0,612.0,94,63.24786324786325,pre-2023 (old cut scores)
+2023,ELA,7,District,113.0,75.0,66.0,459.0,100,66.3716814159292,"2023+ (new standards, reset cut scores)"
+2024,ELA,7,District,116.0,86.0,74.0,459.0,94,74.13793103448276,"2023+ (new standards, reset cut scores)"
+2025,ELA,7,District,117.0,97.0,83.0,462.0,96,82.90598290598291,"2023+ (new standards, reset cut scores)"
+2026,ELA,7,District,104.0,69.0,66.0,458.0,95,66.34615384615384,"2023+ (new standards, reset cut scores)"
+2019,ELA,7,NYS,158686.0,63039.0,40.0,600.0,,39.725621667948026,pre-2023 (old cut scores)
+2022,ELA,7,NYS,153159.0,73441.0,48.0,604.0,79,47.95082234801742,pre-2023 (old cut scores)
+2023,ELA,7,NYS,151399.0,72667.0,48.0,448.0,79,47.99701451132438,"2023+ (new standards, reset cut scores)"
+2024,ELA,7,NYS,153720.0,76187.0,50.0,448.0,80,49.562190996617225,"2023+ (new standards, reset cut scores)"
+2025,ELA,7,NYS,155537.0,79314.0,51.0,449.0,82,50.993654243041846,"2023+ (new standards, reset cut scores)"
+2026,ELA,7,NYS,155921.0,79701.0,51.0,449.0,84,51.11627041899423,"2023+ (new standards, reset cut scores)"
+2019,ELA,7,PVC,124.0,78.0,63.0,608.0,,62.903225806451616,pre-2023 (old cut scores)
+2022,ELA,7,PVC,117.0,74.0,63.0,612.0,94,63.24786324786325,pre-2023 (old cut scores)
+2023,ELA,7,PVC,112.0,75.0,67.0,459.0,100,66.96428571428571,"2023+ (new standards, reset cut scores)"
+2024,ELA,7,PVC,116.0,86.0,74.0,459.0,94,74.13793103448276,"2023+ (new standards, reset cut scores)"
+2025,ELA,7,PVC,116.0,97.0,84.0,462.0,96,83.62068965517241,"2023+ (new standards, reset cut scores)"
+2026,ELA,7,PVC,104.0,69.0,66.0,458.0,96,66.34615384615384,"2023+ (new standards, reset cut scores)"
+2019,ELA,8,District,86.0,57.0,66.0,607.0,,66.27906976744185,pre-2023 (old cut scores)
+2022,ELA,8,District,129.0,100.0,78.0,613.0,91,77.51937984496124,pre-2023 (old cut scores)
+2023,ELA,8,District,121.0,93.0,77.0,461.0,96,76.85950413223141,"2023+ (new standards, reset cut scores)"
+2024,ELA,8,District,115.0,90.0,78.0,463.0,96,78.26086956521739,"2023+ (new standards, reset cut scores)"
+2025,ELA,8,District,109.0,83.0,76.0,463.0,91,76.14678899082568,"2023+ (new standards, reset cut scores)"
+2026,ELA,8,District,117.0,91.0,78.0,464.0,94,77.77777777777777,"2023+ (new standards, reset cut scores)"
+2019,ELA,8,NYS,147449.0,70266.0,48.0,600.0,,47.65444323121893,pre-2023 (old cut scores)
+2022,ELA,8,NYS,146379.0,72831.0,50.0,600.0,74,49.75508781997418,pre-2023 (old cut scores)
+2023,ELA,8,NYS,145637.0,80392.0,55.0,451.0,74,55.20025817615029,"2023+ (new standards, reset cut scores)"
+2024,ELA,8,NYS,146517.0,76010.0,52.0,448.0,75,51.87793907874172,"2023+ (new standards, reset cut scores)"
+2025,ELA,8,NYS,147813.0,77428.0,52.0,450.0,77,52.382402089126124,"2023+ (new standards, reset cut scores)"
+2026,ELA,8,NYS,151229.0,80586.0,53.0,450.0,79,53.28739858096,"2023+ (new standards, reset cut scores)"
+2019,ELA,8,PVC,86.0,57.0,66.0,607.0,,66.27906976744185,pre-2023 (old cut scores)
+2022,ELA,8,PVC,128.0,99.0,77.0,613.0,91,77.34375,pre-2023 (old cut scores)
+2023,ELA,8,PVC,121.0,93.0,77.0,461.0,96,76.85950413223141,"2023+ (new standards, reset cut scores)"
+2024,ELA,8,PVC,115.0,90.0,78.0,463.0,96,78.26086956521739,"2023+ (new standards, reset cut scores)"
+2025,ELA,8,PVC,109.0,83.0,76.0,463.0,91,76.14678899082568,"2023+ (new standards, reset cut scores)"
+2026,ELA,8,PVC,116.0,90.0,78.0,464.0,94,77.58620689655173,"2023+ (new standards, reset cut scores)"
+2019,MATH,3,CET,109.0,85.0,78.0,607.0,,77.98165137614679,pre-2023 (old cut scores)
+2022,MATH,3,CET,107.0,71.0,66.0,607.0,96,66.35514018691589,pre-2023 (old cut scores)
+2023,MATH,3,CET,111.0,52.0,47.0,452.0,96,46.846846846846844,"2023+ (new standards, reset cut scores)"
+2024,MATH,3,CET,98.0,66.0,67.0,458.0,94,67.34693877551021,"2023+ (new standards, reset cut scores)"
+2025,MATH,3,CET,111.0,77.0,69.0,462.0,97,69.36936936936937,"2023+ (new standards, reset cut scores)"
+2026,MATH,3,CET,119.0,86.0,72.0,461.0,96,72.26890756302521,"2023+ (new standards, reset cut scores)"
+2019,MATH,3,District,110.0,85.0,77.0,607.0,,77.27272727272727,pre-2023 (old cut scores)
+2022,MATH,3,District,107.0,71.0,66.0,607.0,95,66.35514018691589,pre-2023 (old cut scores)
+2023,MATH,3,District,111.0,52.0,47.0,452.0,96,46.846846846846844,"2023+ (new standards, reset cut scores)"
+2024,MATH,3,District,99.0,66.0,67.0,457.0,94,66.66666666666667,"2023+ (new standards, reset cut scores)"
+2025,MATH,3,District,111.0,77.0,69.0,462.0,97,69.36936936936937,"2023+ (new standards, reset cut scores)"
+2026,MATH,3,District,119.0,86.0,72.0,461.0,96,72.26890756302521,"2023+ (new standards, reset cut scores)"
+2019,MATH,3,NYS,173960.0,94893.0,55.0,600.0,,54.548746838353644,pre-2023 (old cut scores)
+2022,MATH,3,NYS,158987.0,75826.0,48.0,596.0,87,47.693207620748865,pre-2023 (old cut scores)
+2023,MATH,3,NYS,161562.0,86728.0,54.0,453.0,88,53.68093982495884,"2023+ (new standards, reset cut scores)"
+2024,MATH,3,NYS,161132.0,86900.0,54.0,451.0,89,53.930938609338924,"2023+ (new standards, reset cut scores)"
+2025,MATH,3,NYS,164603.0,98261.0,60.0,456.0,89,59.69575281130964,"2023+ (new standards, reset cut scores)"
+2026,MATH,3,NYS,160037.0,94201.0,59.0,455.0,89,58.86201315945688,"2023+ (new standards, reset cut scores)"
+2019,MATH,3-8,CET,,,,,,,pre-2023 (old cut scores)
+2022,MATH,3-8,CET,,,,,,,pre-2023 (old cut scores)
+2023,MATH,3-8,CET,,,,,,,"2023+ (new standards, reset cut scores)"
+2024,MATH,3-8,CET,,,,,,,"2023+ (new standards, reset cut scores)"
+2025,MATH,3-8,CET,,,,,,,"2023+ (new standards, reset cut scores)"
+2026,MATH,3-8,CET,,,,,,,"2023+ (new standards, reset cut scores)"
+2019,MATH,3-8,District,666.0,474.0,,,,71.17117117117117,pre-2023 (old cut scores)
+2022,MATH,3-8,District,674.0,435.0,,,,64.54005934718101,pre-2023 (old cut scores)
+2023,MATH,3-8,District,666.0,465.0,,,,69.81981981981981,"2023+ (new standards, reset cut scores)"
+2024,MATH,3-8,District,655.0,464.0,,,,70.83969465648855,"2023+ (new standards, reset cut scores)"
+2025,MATH,3-8,District,648.0,471.0,,,,72.68518518518519,"2023+ (new standards, reset cut scores)"
+2026,MATH,3-8,District,666.0,470.0,,,,70.57057057057057,"2023+ (new standards, reset cut scores)"
+2019,MATH,3-8,NYS,948606.0,443248.0,,,,46.72624883249737,pre-2023 (old cut scores)
+2022,MATH,3-8,NYS,868294.0,334746.0,,,,38.55214938718913,pre-2023 (old cut scores)
+2023,MATH,3-8,NYS,878906.0,442149.0,,,,50.30674497614079,"2023+ (new standards, reset cut scores)"
+2024,MATH,3-8,NYS,890769.0,465694.0,,,,52.27999627288332,"2023+ (new standards, reset cut scores)"
+2025,MATH,3-8,NYS,895119.0,492878.0,,,,55.06284639249083,"2023+ (new standards, reset cut scores)"
+2026,MATH,3-8,NYS,891413.0,497055.0,,,,55.76034901891716,"2023+ (new standards, reset cut scores)"
+2019,MATH,3-8,PVC,,,,,,,pre-2023 (old cut scores)
+2022,MATH,3-8,PVC,,,,,,,pre-2023 (old cut scores)
+2023,MATH,3-8,PVC,,,,,,,"2023+ (new standards, reset cut scores)"
+2024,MATH,3-8,PVC,,,,,,,"2023+ (new standards, reset cut scores)"
+2025,MATH,3-8,PVC,,,,,,,"2023+ (new standards, reset cut scores)"
+2026,MATH,3-8,PVC,,,,,,,"2023+ (new standards, reset cut scores)"
+2019,MATH,4,CET,114.0,81.0,71.0,608.0,,71.05263157894737,pre-2023 (old cut scores)
+2022,MATH,4,CET,112.0,72.0,64.0,607.0,97,64.28571428571429,pre-2023 (old cut scores)
+2023,MATH,4,CET,109.0,78.0,72.0,463.0,97,71.55963302752293,"2023+ (new standards, reset cut scores)"
+2024,MATH,4,CET,108.0,74.0,69.0,464.0,93,68.51851851851852,"2023+ (new standards, reset cut scores)"
+2025,MATH,4,CET,100.0,73.0,73.0,464.0,91,73.0,"2023+ (new standards, reset cut scores)"
+2026,MATH,4,CET,114.0,90.0,79.0,472.0,98,78.94736842105263,"2023+ (new standards, reset cut scores)"
+2019,MATH,4,District,114.0,81.0,71.0,608.0,,71.05263157894737,pre-2023 (old cut scores)
+2022,MATH,4,District,112.0,72.0,64.0,607.0,97,64.28571428571429,pre-2023 (old cut scores)
+2023,MATH,4,District,109.0,78.0,72.0,463.0,95,71.55963302752293,"2023+ (new standards, reset cut scores)"
+2024,MATH,4,District,108.0,74.0,69.0,464.0,93,68.51851851851852,"2023+ (new standards, reset cut scores)"
+2025,MATH,4,District,101.0,73.0,72.0,463.0,90,72.27722772277228,"2023+ (new standards, reset cut scores)"
+2026,MATH,4,District,114.0,90.0,79.0,472.0,98,78.94736842105263,"2023+ (new standards, reset cut scores)"
+2019,MATH,4,NYS,173855.0,87650.0,50.0,600.0,,50.415576198556266,pre-2023 (old cut scores)
+2022,MATH,4,NYS,159545.0,68428.0,43.0,596.0,86,42.88946692155818,pre-2023 (old cut scores)
+2023,MATH,4,NYS,159252.0,85763.0,54.0,453.0,87,53.85364077060257,"2023+ (new standards, reset cut scores)"
+2024,MATH,4,NYS,162083.0,94060.0,58.0,456.0,87,58.031995952690906,"2023+ (new standards, reset cut scores)"
+2025,MATH,4,NYS,160796.0,94290.0,59.0,457.0,88,58.63951839598,"2023+ (new standards, reset cut scores)"
+2026,MATH,4,NYS,163317.0,99137.0,61.0,458.0,88,60.70219266824642,"2023+ (new standards, reset cut scores)"
+2019,MATH,5,District,134.0,97.0,72.0,611.0,,72.38805970149254,pre-2023 (old cut scores)
+2022,MATH,5,District,107.0,68.0,64.0,609.0,90,63.55140186915888,pre-2023 (old cut scores)
+2023,MATH,5,District,107.0,81.0,76.0,466.0,91,75.70093457943925,"2023+ (new standards, reset cut scores)"
+2024,MATH,5,District,107.0,65.0,61.0,459.0,96,60.74766355140187,"2023+ (new standards, reset cut scores)"
+2025,MATH,5,District,108.0,79.0,73.0,465.0,92,73.14814814814815,"2023+ (new standards, reset cut scores)"
+2026,MATH,5,District,109.0,73.0,67.0,458.0,97,66.97247706422019,"2023+ (new standards, reset cut scores)"
+2019,MATH,5,NYS,171118.0,79144.0,46.0,600.0,,46.25112495470962,pre-2023 (old cut scores)
+2022,MATH,5,NYS,156878.0,57900.0,37.0,595.0,83,36.90766072999401,pre-2023 (old cut scores)
+2023,MATH,5,NYS,159212.0,79120.0,50.0,451.0,85,49.694746627138656,"2023+ (new standards, reset cut scores)"
+2024,MATH,5,NYS,159794.0,78187.0,49.0,450.0,86,48.92987221047098,"2023+ (new standards, reset cut scores)"
+2025,MATH,5,NYS,161436.0,87431.0,54.0,454.0,86,54.15830421962883,"2023+ (new standards, reset cut scores)"
+2026,MATH,5,NYS,159324.0,86226.0,54.0,453.0,87,54.11990660540785,"2023+ (new standards, reset cut scores)"
+2019,MATH,5,PVC,134.0,97.0,72.0,611.0,,72.38805970149254,pre-2023 (old cut scores)
+2022,MATH,5,PVC,107.0,68.0,64.0,609.0,90,63.55140186915888,pre-2023 (old cut scores)
+2023,MATH,5,PVC,107.0,81.0,76.0,466.0,91,75.70093457943925,"2023+ (new standards, reset cut scores)"
+2024,MATH,5,PVC,107.0,65.0,61.0,459.0,96,60.74766355140187,"2023+ (new standards, reset cut scores)"
+2025,MATH,5,PVC,108.0,79.0,73.0,465.0,92,73.14814814814815,"2023+ (new standards, reset cut scores)"
+2026,MATH,5,PVC,108.0,73.0,68.0,459.0,98,67.5925925925926,"2023+ (new standards, reset cut scores)"
+2019,MATH,6,District,123.0,97.0,79.0,613.0,,78.86178861788618,pre-2023 (old cut scores)
+2022,MATH,6,District,109.0,81.0,74.0,612.0,96,74.31192660550458,pre-2023 (old cut scores)
+2023,MATH,6,District,109.0,86.0,79.0,470.0,92,78.89908256880734,"2023+ (new standards, reset cut scores)"
+2024,MATH,6,District,113.0,87.0,77.0,466.0,95,76.99115044247787,"2023+ (new standards, reset cut scores)"
+2025,MATH,6,District,103.0,77.0,75.0,463.0,94,74.75728155339806,"2023+ (new standards, reset cut scores)"
+2026,MATH,6,District,109.0,77.0,71.0,461.0,93,70.64220183486239,"2023+ (new standards, reset cut scores)"
+2019,MATH,6,NYS,165814.0,77873.0,47.0,600.0,,46.9640681727719,pre-2023 (old cut scores)
+2022,MATH,6,NYS,151542.0,58100.0,38.0,597.0,80,38.339206292644946,pre-2023 (old cut scores)
+2023,MATH,6,NYS,154343.0,74195.0,48.0,450.0,82,48.071503080800554,"2023+ (new standards, reset cut scores)"
+2024,MATH,6,NYS,158254.0,80013.0,51.0,451.0,84,50.55985946642739,"2023+ (new standards, reset cut scores)"
+2025,MATH,6,NYS,157356.0,80563.0,51.0,452.0,84,51.19792063855207,"2023+ (new standards, reset cut scores)"
+2026,MATH,6,NYS,157744.0,82331.0,52.0,452.0,85,52.19279338675322,"2023+ (new standards, reset cut scores)"
+2019,MATH,6,PVC,123.0,97.0,79.0,613.0,,78.86178861788618,pre-2023 (old cut scores)
+2022,MATH,6,PVC,109.0,81.0,74.0,612.0,96,74.31192660550458,pre-2023 (old cut scores)
+2023,MATH,6,PVC,109.0,86.0,79.0,470.0,92,78.89908256880734,"2023+ (new standards, reset cut scores)"
+2024,MATH,6,PVC,112.0,87.0,78.0,467.0,95,77.67857142857143,"2023+ (new standards, reset cut scores)"
+2025,MATH,6,PVC,103.0,77.0,75.0,463.0,95,74.75728155339806,"2023+ (new standards, reset cut scores)"
+2026,MATH,6,PVC,109.0,77.0,71.0,461.0,93,70.64220183486239,"2023+ (new standards, reset cut scores)"
+2019,MATH,7,District,112.0,75.0,67.0,608.0,,66.96428571428571,pre-2023 (old cut scores)
+2022,MATH,7,District,118.0,73.0,62.0,608.0,94,61.86440677966102,pre-2023 (old cut scores)
+2023,MATH,7,District,112.0,79.0,71.0,462.0,99,70.53571428571429,"2023+ (new standards, reset cut scores)"
+2024,MATH,7,District,115.0,86.0,75.0,472.0,93,74.78260869565217,"2023+ (new standards, reset cut scores)"
+2025,MATH,7,District,115.0,86.0,75.0,465.0,94,74.78260869565217,"2023+ (new standards, reset cut scores)"
+2026,MATH,7,District,101.0,67.0,66.0,464.0,93,66.33663366336634,"2023+ (new standards, reset cut scores)"
+2019,MATH,7,NYS,156602.0,68055.0,43.0,601.0,,43.45729939592087,pre-2023 (old cut scores)
+2022,MATH,7,NYS,148059.0,52315.0,35.0,597.0,76,35.3338871666025,pre-2023 (old cut scores)
+2023,MATH,7,NYS,149230.0,77513.0,52.0,453.0,78,51.941968773034915,"2023+ (new standards, reset cut scores)"
+2024,MATH,7,NYS,152366.0,86975.0,57.0,457.0,80,57.0829450139795,"2023+ (new standards, reset cut scores)"
+2025,MATH,7,NYS,154652.0,87330.0,56.0,456.0,81,56.46871686108165,"2023+ (new standards, reset cut scores)"
+2026,MATH,7,NYS,152965.0,90069.0,59.0,458.0,82,58.882097211780476,"2023+ (new standards, reset cut scores)"
+2019,MATH,7,PVC,111.0,75.0,68.0,608.0,,67.56756756756756,pre-2023 (old cut scores)
+2022,MATH,7,PVC,118.0,73.0,62.0,608.0,94,61.86440677966102,pre-2023 (old cut scores)
+2023,MATH,7,PVC,112.0,79.0,71.0,462.0,99,70.53571428571429,"2023+ (new standards, reset cut scores)"
+2024,MATH,7,PVC,115.0,86.0,75.0,472.0,93,74.78260869565217,"2023+ (new standards, reset cut scores)"
+2025,MATH,7,PVC,114.0,86.0,75.0,465.0,94,75.43859649122807,"2023+ (new standards, reset cut scores)"
+2026,MATH,7,PVC,101.0,67.0,66.0,464.0,94,66.33663366336634,"2023+ (new standards, reset cut scores)"
+2019,MATH,8,District,73.0,39.0,53.0,608.0,,53.42465753424658,pre-2023 (old cut scores)
+2022,MATH,8,District,121.0,70.0,58.0,612.0,86,57.85123966942149,pre-2023 (old cut scores)
+2023,MATH,8,District,118.0,89.0,75.0,464.0,94,75.42372881355932,"2023+ (new standards, reset cut scores)"
+2024,MATH,8,District,113.0,86.0,76.0,468.0,94,76.10619469026548,"2023+ (new standards, reset cut scores)"
+2025,MATH,8,District,110.0,79.0,72.0,467.0,92,71.81818181818181,"2023+ (new standards, reset cut scores)"
+2026,MATH,8,District,114.0,77.0,68.0,460.0,91,67.54385964912281,"2023+ (new standards, reset cut scores)"
+2019,MATH,8,NYS,107257.0,35633.0,33.0,599.0,,33.22207408374278,pre-2023 (old cut scores)
+2022,MATH,8,NYS,93283.0,22177.0,24.0,595.0,47,23.773892349088257,pre-2023 (old cut scores)
+2023,MATH,8,NYS,95307.0,38830.0,41.0,444.0,49,40.742023146253686,"2023+ (new standards, reset cut scores)"
+2024,MATH,8,NYS,97140.0,39559.0,41.0,445.0,50,40.723697755816346,"2023+ (new standards, reset cut scores)"
+2025,MATH,8,NYS,96276.0,45003.0,47.0,447.0,50,46.74373675682413,"2023+ (new standards, reset cut scores)"
+2026,MATH,8,NYS,98026.0,45091.0,46.0,447.0,52,45.999020667986045,"2023+ (new standards, reset cut scores)"
+2019,MATH,8,PVC,73.0,39.0,53.0,608.0,,53.42465753424658,pre-2023 (old cut scores)
+2022,MATH,8,PVC,120.0,70.0,58.0,612.0,86,58.333333333333336,pre-2023 (old cut scores)
+2023,MATH,8,PVC,118.0,89.0,75.0,464.0,94,75.42372881355932,"2023+ (new standards, reset cut scores)"
+2024,MATH,8,PVC,113.0,86.0,76.0,468.0,94,76.10619469026548,"2023+ (new standards, reset cut scores)"
+2025,MATH,8,PVC,110.0,79.0,72.0,467.0,92,71.81818181818181,"2023+ (new standards, reset cut scores)"
+2026,MATH,8,PVC,113.0,77.0,68.0,461.0,91,68.14159292035399,"2023+ (new standards, reset cut scores)"

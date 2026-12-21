@@ -1,0 +1,9 @@
+subject,model,adjR2,AIC,trend_points_per_year
+ELA,one district-wide trend,0.45,151.8,t +0.6/yr (p=0.51)
+ELA,trend by school,0.56,147.2,[CET] +3.3/yr (p=0.04); [PVC] -0.7/yr (p=0.50)
+ELA,trend by grade band,0.55,148.0,[3-4] +3.3/yr (p=0.04); [5-6] -1.6/yr (p=0.29); [7-8] +0.2/yr (p=0.90)
+ELA,trend by grade,0.54,149.1,grade [3] +1.9/yr (p=0.39); grade [4] +4.7/yr (p=0.04); grade [5] +0.3/yr (p=0.88); grade [6] -3.5/yr (p=0.12); grade [7] -0.2/yr (p=0.92); grade [8] +0.6/yr (p=0.78)
+MATH,one district-wide trend,0.53,162.4,t -1.5/yr (p=0.20)
+MATH,trend by school,0.74,148.8,[CET] +3.1/yr (p=0.05); [PVC] -3.9/yr (p=0.00)
+MATH,trend by grade band,0.72,150.7,[3-4] +3.1/yr (p=0.06); [5-6] -3.6/yr (p=0.03); [7-8] -4.1/yr (p=0.02)
+MATH,trend by grade,0.73,150.7,grade [3] +5.8/yr (p=0.02); grade [4] +0.5/yr (p=0.83); grade [5] -3.2/yr (p=0.16); grade [6] -4.0/yr (p=0.09); grade [7] -3.3/yr (p=0.15); grade [8] -5.0/yr (p=0.04)

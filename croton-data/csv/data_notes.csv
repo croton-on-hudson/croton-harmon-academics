@@ -1,0 +1,11 @@
+topic,note,where
+Advanced Designation diplomas,"Croton's share of graduates earning a Regents diploma with Advanced Designation fell from 35.8% (class of 2016) to about 0-1.5% for every class since 2017, while the NYS share is 31-42%. Croton's Regents data show almost no Algebra II Regents takers (1-2 a year) and only 20-30 US History takers; Advanced Designation requires Algebra II, so this looks like a local exam policy rather than lower achievement. Not confirmed with the district.","graduation, regents_annual sheets"
+New Biology Regents,"Croton has no 'Life Science: Biology' Regents rows in the 2025 or 2026 data, while about 120 students a year took Living Environment before (mostly grade 8 at PVC). Either the exam was not given or results were suppressed; ask the district.",regents_annual
+Suppressed totals,NYSED suppressed Croton's grades 3-8 math total in 2023 and 2024 and the grade 8 combined math figure in 2023-2024 (small Regents group). The 3-8 total is rebuilt here from grade-level counts and labelled in the 'note' column.,grades3_8_ela_math
+Regents annual results,"Annual Regents results count every test taken that year, including grade 8 students at PVC (Algebra I, Living Environment, Earth Science) and retakes, so they are not cohort pass rates. See regents_cohort for 4-year cohort results.",regents_annual
+Mastery rates,"Regents mastery shares for exam families combine rounded published level percentages, so they can be off by about 1 point.",summary
+Low Need comparison,NYSED's Low Need/Resource group is the closest published peer group for Croton (which NYSED classifies as Low Need). Westchester County totals are only published in the newer report card files.,summary
+2021 results,"2021 tests were optional; Croton tested 87-89% of students vs 42% statewide, so the state average that year reflects a self-selected group.",summary
+Small groups,"Each Croton grade has about 100-130 test takers, so one student is about 1 point. School-level and subgroup figures are noisier still.",all
+NAEP,"NAEP samples states, not districts. Croton has no NAEP score; NY and national figures are context for the statewide trend. 2026 NAEP results are not yet released.",naep
+Not yet released,"2025-26 graduation, college enrollment, chronic absenteeism and AP data are not yet in NYSED's downloads (as of Dec 21, 2026).",all

@@ -1,0 +1,11 @@
+item,detail
+Scope,"Croton-Harmon UFSD (district, CET K-4, PVC 5-8, CHHS 9-12) vs New York State, Low Need/Resource districts and Westchester County, 2016-2026, from public NYSED and NAEP data."
+Year convention,year = spring of school year (2026 = 2025-26). Graduation metrics are labelled by class (cohort entry year + 4).
+Walker tenure,"Supt. Stephen Walker started Jan 4, 2022 (Patch, Nov 8 2021; Daily Voice, Nov 5 2021), so 2022 onward is his tenure; 2022 tests were his first spring."
+% proficient,Share of students tested scoring Level 3 or 4 (Level 3+ for Regents = 65+).
+State-adjusted change,gap_change = (Croton change) - (NYS change). Positive means Croton gained relative to the statewide trend.
+Comparability,See 'comparability' sheet; break_flag marks year-over-year changes that cross a format or standards change.
+Sources,Every row carries source_file (key in 'sources' sheet) and source_table (Access table name).
+Reproduce,"Run croton_harmon_academic_data.ipynb; it downloads the files in 'sources', checks SHA-256 against download_manifest.csv, and rebuilds every sheet."
+Grade 8 math,MATH8 excludes accelerated students who took Algebra I Regents; Combined8Math includes them.
+Small numbers,"Croton grades have about 100-130 students, so one student is roughly 1 point; year-to-year swings of a few points can be noise."

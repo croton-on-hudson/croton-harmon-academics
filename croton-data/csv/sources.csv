@@ -1,0 +1,28 @@
+key,description,url,bytes,sha256,downloaded_utc
+ASSESS2016,Grades 3-8 ELA & Math researcher file 2015-16,https://data.nysed.gov/files/assessment/15-16/3-8-2015-16.zip,39460882,9d85bc06ef9b84ed2d6135d4250d709cd5db2511ecf99176d0a3f7590b7f0f8f,2026-12-21T05:43Z
+ASSESS2017,Grades 3-8 ELA & Math researcher file 2016-17,https://data.nysed.gov/files/assessment/16-17/3-8-2016-17.zip,29082433,d2296baf0bf07549cec628311c99b20984f691bb81832eba2e3b2cca8aecf2f1,2026-12-21T05:43Z
+SRC2018,NYS School Report Card database 2017-18,https://data.nysed.gov/files/essa/17-18/SRC2018.zip,251132584,5c9d7e6de159aed3f1f92a15e16d52ec79e0b790ada51b92cb91eb6eaca93615,2026-12-21T06:05Z
+SRC2019,NYS School Report Card database 2018-19,https://data.nysed.gov/files/essa/18-19/SRC2019.zip,320123488,5d6e5c7b33734ad3d8dffdcbe891eadb1f92c274c66a3801d1848659a9b42119,2026-12-21T05:54Z
+SRC2021,NYS School Report Card database 2020-21,https://data.nysed.gov/files/essa/20-21/SRC2021.zip,139647141,96e1b83655ea61967055e50c934fb0d1b621b35ac983d1977c9858931786adb9,2026-12-21T05:53Z
+SRC2022,NYS School Report Card database 2021-22,https://data.nysed.gov/files/essa/21-22/SRC2022.zip,322163318,0de139eb8f31c3f8ffe159887e1544ea1017cc8267e10c0e54319d4b8a5456cf,2026-12-21T05:44Z
+SRC2023,NYS School Report Card database 2022-23,https://data.nysed.gov/files/essa/22-23/SRC2023.zip,348770176,eaa5d2e4d3272c7f891d65f417ec9195b98594eb938241752a26e7c9b3af3315,2026-12-21T05:44Z
+SRC2024,NYS School Report Card database 2023-24,https://data.nysed.gov/files/essa/23-24/SRC2024.zip,354144686,b3a53e7f5b3e3ab76136355ae2e64184fd1f8fa87fe5c7bd8d2aec1ca2bc5165,2026-12-21T05:44Z
+SRC2025,NYS School Report Card database 2024-25,https://data.nysed.gov/files/essa/24-25/SRC2025.zip,390458081,fe9d2e0e2a365077560d6f7656c4a94e273d154d92bcd02d24f19f587b60e67a,2026-12-21T05:44Z
+SRC2026,"NYS School Report Card database 2025-26 (assessment release, Group 1)",https://data.nysed.gov/files/essa/25-26/SRC2026.zip,287555644,39223a547a04d83851300dc3c4b55773093783b1fff55306e61d696454c24252,2026-12-21T05:44Z
+GRAD2016,NYS graduation rate database 15-16,https://data.nysed.gov/files/gradrate/15-16/gradrate_2016.zip,8612814,791228234e71d6bdb822b307c08df7c60b9b66ee5ce073ab824d60c21771feb1,2026-12-21T05:43Z
+GRAD2017,NYS graduation rate database 16-17,https://data.nysed.gov/files/gradrate/16-17/gradrate_2017.zip,8782018,2ca78976f3a8a366682f837dd7754824ded69e209b33d7e982fce5c4c58b8f6d,2026-12-21T05:43Z
+GRAD2018,NYS graduation rate database 17-18,https://data.nysed.gov/files/gradrate/17-18/gradrate_2018.zip,9160564,0627347da585237f4ce966ec476f2ee1fcb85a3b2120a8e18a4b1f89e22cf731,2026-12-21T05:43Z
+GRAD2019,NYS graduation rate database 18-19,https://data.nysed.gov/files/gradrate/18-19/gradrate.zip,15063027,57021dcc29c4634551110095c105cd44ccded8529cdbe86ad218aa9aa388a04c,2026-12-21T05:43Z
+GRAD2020,NYS graduation rate database 19-20,https://data.nysed.gov/files/gradrate/19-20/gradrate.zip,16076617,1991d7d985c5cbfd3e884331198b27b96ac8ba36de1aca820ec3c3ae75a77b2b,2026-12-21T05:43Z
+GRAD2021,NYS graduation rate database 20-21,https://data.nysed.gov/files/gradrate/20-21/gradrate.zip,15573708,96d16908ec774a0f5b69d4320fde2c944814cb28beb9129c27866602a7097421,2026-12-21T05:43Z
+GRAD2022,NYS graduation rate database 21-22,https://data.nysed.gov/files/gradrate/21-22/gradrate.zip,15526541,39835c227c9b190cfcf019f6589693a228322cbefb2138f84f34c9f59d650ee8,2026-12-21T05:43Z
+GRAD2023,NYS graduation rate database 22-23,https://data.nysed.gov/files/gradrate/22-23/gradrate.zip,12894933,eaa7b70394abf6f82a1fb97bfe7c1aa49ccc5fdde69e52844a93242cde4bc87d,2026-12-21T05:43Z
+GRAD2024,NYS graduation rate database 23-24,https://data.nysed.gov/files/gradrate/23-24/gradrate.zip,8192641,c91ef60364a528b426159ddd93b607e2bb9db36e492ee53188217c20d88a5608,2026-12-21T05:43Z
+GRAD2025,NYS graduation rate database 24-25,https://data.nysed.gov/files/gradrate/24-25/gradrate.zip,7271071,d28ca2604ae9374058ce2d4e2b1fab076b7a0acba6b71543fc117ecad73b02b9,2026-12-21T05:43Z
+APIB2019,AP/IB database 2018-19,https://data.nysed.gov/files/apib/1819/APIB19.zip,22573943,d9c0d2cc8c71769df9431970f99fc5070d7220d79324a8392a893891f0c37209,2026-12-21T05:53Z
+APIB2020,AP/IB database 2019-20,https://data.nysed.gov/files/apib/1920/APIB20.zip,16529906,8e7843dff561c8552d4ac482a38409005fb12035ea3b845c9ff80be62fc763fc,2026-12-21T05:53Z
+APIB2021,AP/IB database 2020-21,https://data.nysed.gov/files/apib/2021/APIB21.zip,24339624,2e6cf6e97252520bfb6a9cc1889954a69c60fe50af8148e5a754c02e787fa6e4,2026-12-21T05:53Z
+APIB2022,AP/IB database 2021-22,https://data.nysed.gov/files/apib/2122/APIB22.zip,34882802,bda21ae3bc75f13df214b570e4b1781b1853b5bee97e635cf11702e21db835c1,2026-12-21T05:53Z
+APIB2023,AP/IB database 2022-23,https://data.nysed.gov/files/apib/2223/APIB23.zip,45316519,2beeaa5eab92b4627e5494b3c858be79c508844b4fa9c3188b5014da3a9b813b,2026-12-21T05:53Z
+APIB2024,AP/IB database 2023-24,https://data.nysed.gov/files/apib/2324/APIB24.zip,18977346,d25ecf83f982585283c5fd3cf29babbf74e16f943f2f4402e3473e1cf79bc8d8,2026-12-21T05:53Z
+APIB2025,AP/IB database 2024-25,https://data.nysed.gov/files/apib/2425/APIB25.zip,38349200,8ecc008e514bef3094876ba4ac426fd9b426394bac6d569c83d5cc7bc08cc05f,2026-12-21T05:53Z

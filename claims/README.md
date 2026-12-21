@@ -1,0 +1,135 @@
+# Superintendent / administrator claims (v1 and v2, 2026-12-21)
+
+**Latest:** claims_v2.csv, with 51 rows (47 original plus 4 added Dec 21 from the positive-claims check). It adds the columns slide_value, transcript_vs_slide and slide_source, plus 9 claims that appear only on the slides.
+
+## Slide decks used (copies in slides/)
+- Jan 8, 2026 CHHS data deck: https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf
+- Nov 5, 2025 CET data deck: https://resources.finalsite.net/images/v1768418291/chufsdorg/ugj17zszsmhayq4vdgpl/SuperintendentsReport-CETDataPresentationNovember6th2025.pdf
+- Dec 4, 2025 PVC data deck: https://resources.finalsite.net/images/v1768418291/chufsdorg/yhxbb1fqmbrnninoay9g/SuperintendentsReport-PVCDataPresentationDecember4th2025.pdf
+- Fall 2026 district data report: https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf
+
+These were found through https://www.chufsd.org/about-our-district/district-data. Each chufsd.org/fs/resource-manager/view/<id> link redirects to resources.finalsite.net, which the sandbox can download directly. The routine 2026 superintendent's reports (Feb 12, Sep 3, Sep 17, Oct 1, Nov 5, Nov 19, Dec 3), listed at https://www.chufsd.org/about-our-district/office-of-the-superintendent/superintendents-report, contain no academic metrics. Slide values were read from the PDF text layer, and charts were read visually from rendered pages.
+
+Not found publicly: the Apr 9, 2026 budget decks, the Jun 11, 2026 math deck and the Aug 27, 2026 US News deck. These are probably only on BoardDocs. The Fall 2026 report covers the same math data that was presented on Jun 11.
+
+
+**File:** claims_v1.csv, with 38 claims. Each row has the speaker, the exact quote, a timestamped YouTube link and a croton.news transcript link.
+
+## Scope
+- Superintendent Stephen Walker's tenure began Jan 4, 2022 (Patch, Nov 8, 2021: https://patch.com/new-york/ossining/croton-harmon-names-new-schools-superintendent).
+- Board meeting videos come from the YouTube channel @streamchs1645 (streams tab). The full list is in board_videos_list.txt (id|title|seconds).
+
+## Data sources and how they were retrieved
+1. Video list: yt-dlp 2026.x, `yt-dlp --flat-playlist --print "%(id)s|%(title)s|%(duration)s" https://www.youtube.com/@streamchs1645/streams`
+2. Transcripts: https://croton.news/transcript/yt-<VIDEO_ID>. This is a third-party, AI-generated transcript site with speaker labels. **Speaker names can be wrong**, and the generic "Speaker N" labels are unidentified. Retrieved 2026-12-21 with scripts/fetch.py. Quotes are as transcribed, not checked against the audio.
+3. Sources that were blocked from the cloud sandbox: BoardDocs (go.boarddocs.com, a CloudFront 403), chufsd.org (a Cloudflare challenge) and YouTube captions (a bot check). **None of the slide PDFs have been read yet.** Most numbers were shown on slides and not spoken.
+
+## Scripts (scripts/)
+- fetch.py downloads the transcripts and parses them into segments (time in seconds, speaker, text).
+- kw.py and ctx.py run a keyword search for metrics (Regents, proficiency, AP, state average, etc.).
+- dump.py prints the transcript for a time range.
+- claims.py builds claims_v1.csv.
+
+## Transcript coverage since Jan 2022
+| Video title | ID | Transcript |
+|---|---|---|
+| CHUFSD Board of Education Work Session 12/17/26 | Ti1UprE_RYI | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting 12/3/26 | yC0HurvBcrg | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session 11/19/26 | waIUn3Mm3YM | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting 11/5/26 | 2-4Ns3qUSeA | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session 10/15/26 | KowD7MxfTaw | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session 10/15/26 | g9B5iqcyFUE | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting 10/1/26 | 0vvFtw4Pyuk | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session 9/17/26 | BilOVtaFHaw | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting 9/3/26 | _zp0ZXQwIt8 | yes |
+| CHUFSD Board of Education Work Session 8/27/26 | EEjvJ3ScJ-s | yes |
+| CHUFSD Board of Education Regular Meeting 6/11/26 | W5r4TvoAzJY | yes |
+| CHUFSD Board of Education Work Session 6/4/26 | WiKJF3I9b8g | yes |
+| CHUFSD Board of Education Candidate Forum 5/12/26 | -GtY1hmZU3s | yes |
+| CHUFSD Board of Education Regular Meeting 5/7/26 | KPmxBVoOaVo | yes |
+| CHUFSD Board of Education Work Session 4/9/26 | Y_KIyzHCnbs | yes |
+| CHUFSD Board of Education Regular Meeting 3/12/26 | 3JzGYFFFFFk | yes |
+| CHUFSD Board of Education Work Session 2/26/26 | VbgEFwXamTo | yes |
+| CHUFSD Board of Education Regular Meeting 2/12/26 | RRwsK3F-BEQ | yes |
+| CHUFSD Board of Education Work Session 1/22/26 | p27Z1GdnRl8 | yes |
+| CHUFSD Board of Education Regular Meeting 1/8/26 | TzciddgWZcE | yes |
+| CHUFSD Board of Education Regular Meeting | eUDigHQncn8 | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session | gAnoJissRaQ | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting | OCB-OCObhIA | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session | OSzQOCgd-nA | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting | J1-OB8UuQF8 | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session | uSlP_QSKds0 | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting | xBCca1hZhGs | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session | nhy9LX-eaOo | no (404 on croton.news) |
+| CHUFSD Board of Education Business Meeting | P-88M8ja7EA | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session | SaOauCiRia8 | no (404 on croton.news) |
+| CHUFSD Board of Education Candidate Forum | SK5Pj-lvmAs | no (404 on croton.news) |
+| CHUFSD Board of Education Meeting - May 8, 2025 | MqDUuLOvLbQ | yes |
+| CHUFSD Board of Education Meeting - April 10, 2025 | cBTo3vCudiQ | yes |
+| CHUFSD Board of Education Meeting - March 27, 2025 | awSTEKQyTaU | yes |
+| CHUFSD Board of Education Meeting - March 13, 2025 | 53vV66enyG8 | yes |
+| CHUFSD Board of Education Meeting - February 27, 2025 | dH6Bg1ukVt8 | yes |
+| CHUFSD Board of Education Meeting - February 13, 2025 | zodeWX25CJ8 | yes |
+| CHUFSD Board of Education Regular Meeting - January 9, 2025 | 6DBu2fCHQMo | yes |
+| CHUFSD Board of Education Regular Meeting - December 5, 2024 | RsiQIof4ZBs | yes |
+| CHUFSD Board of Education Work Session - November 21, 2024 | HAT-jdNYwlY | yes |
+| CHUFSD Board of Education Work Session - October 24, 2024 | yBgf-6v0tCE | yes |
+| CHUFSD Board of Education Regular Meeting - October 10, 2024 | lxE06e6IiXQ | yes |
+| CHUFSD Board of Education Work Session - September 19, 2024 | v0IqVG732zQ | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting - September 5, 2024 | 80ebI973dlU | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting - June 20, 2024 | P87mPkILFtk | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session - June 6, 2024 | z7FgousACwc | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session - April 16, 2024 | rOm5ov-M1jU | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting - April 4, 2024 | URJKEYmqIfw | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session - March 21, 2024 | hcHLXD5_vtE | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting - March 7, 2024 | _5VtZF_E6oo | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session - February 15, 2024 | VcEJrPb388Q | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session - January 18, 2024 | 0B3e1RXr8S8 | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting - January 11, 2024 | nOQ29N6LlSk | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting - December 7, 2023 | 2jkt6HayZek | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session - November 16, 2023 | r013iPHIz4M | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting - November 2, 2023 | ORiC6Qr4XHs | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session - October 19, 2023 | Xz_xPdxZobI | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting - October 5, 2023 | 6QwiN8psAdw | no (404 on croton.news) |
+| CHUFSD Board of Education Work Session - September 21, 2023 | tiyblN9sFRo | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting - September 7, 2023 | a1eC45PYcgw | no (404 on croton.news) |
+| Board of Education Regular Meeting - August 10, 2023 | Azk4gnaXsZo | no (404 on croton.news) |
+| Board of Education Special Meeting - July 27, 2023 | SqeNrOuImwo | no (404 on croton.news) |
+| Board of Education Business Meeting - June 15, 2023 | We2uHv0MhBQ | no (404 on croton.news) |
+| Board of Education Business Meeting - June 1, 2023 | ZBtKXK1Astc | no (404 on croton.news) |
+| Board of Education Business Meeting - May 4, 2023 | K46kzT15Cno | no (404 on croton.news) |
+| Board of Education Business Meeting - April 13, 2023 | zpZPkR6V4yg | no (404 on croton.news) |
+| Board of Education Work Session - March 23, 2023 | ukph4lt6tBo | no (404 on croton.news) |
+| Board of Education Business Meeting - March 2, 2023 | msCnU7wCTZ8 | no (404 on croton.news) |
+| Board of Education Work Session - February 16, 2023 | dJIuN7Nu4R0 | no (404 on croton.news) |
+| Board of Education Business Meeting - February 2, 2023 | ewf4jfPmiTE | no (404 on croton.news) |
+| Board of Education Work Session - January 19, 2023 | DsKZMvf7Hb8 | no (404 on croton.news) |
+| Board of Education Business Meeting - January 12, 2023 | zZcQT7FZ-aQ | no (404 on croton.news) |
+| Board of Education Business Meeting - December 1, 2022 | _6mQ5TOAw0U | no (404 on croton.news) |
+| Board of Education Work Session - November 17, 2022 | dClgACR2ajw | no (404 on croton.news) |
+| Board of Education Business Meeting - November 3, 2022 | UKXeJTgTzl8 | no (404 on croton.news) |
+| Board of Education Work Session - October 20, 2022 | WgWnUeRfPHE | no (404 on croton.news) |
+| Board of Education Business Meeting - October 6, 2022 | MwrbOjFfr_w | no (404 on croton.news) |
+| Board of Education Business Meeting - September 15, 2022 | 9wHmgjY2t4Q | no (404 on croton.news) |
+| Board of Education Business Meeting - September 1, 2022 | XOkG1h0ChuI | no (404 on croton.news) |
+| Board of Education Business Meeting - August 18, 2022 | azFXJhYI1lk | no (404 on croton.news) |
+| Board of Education Business Meeting - August 4, 2022 | RaddEkRi7T4 | no (404 on croton.news) |
+| Board of Education Business Meeting - July 13, 2022 | s2FIWzHzJ4M | no (404 on croton.news) |
+| Board of Education Business Meeting - June 16, 2022 | Od598J7lt9U | no (404 on croton.news) |
+| Board of Education Work Session - June 2, 2022 | 61ntCZlc2rs | no (404 on croton.news) |
+| Board of Education Budget Public Hearing/Business Meeting - May 5, 2022 | CNdXQbF0ono | no (404 on croton.news) |
+| Board of Education Work Session Meeting - April 19, 2022 | IyPY1cz6MUU | no (404 on croton.news) |
+| Board of Education Business Meeting - April 7, 2022 | SV6qLVv43tc | no (404 on croton.news) |
+| Board of Education Special Meeting - March 28, 2022 | dsmJLmEvFN4 | no (404 on croton.news) |
+| Board of Education Business Meeting - March 24, 2022 | P5i6yDS7XPs | no (404 on croton.news) |
+| Board of Education Business Meeting - March 3, 2022 | KNxwXsUH6tE | no (404 on croton.news) |
+| Board of Education Work Session - February 17, 2022 | BiSDBe-K8dM | no (404 on croton.news) |
+| Board of Education Business Meeting - February 3, 2022 | bO8TmFJpEf4 | no (404 on croton.news) |
+| Board of Education Work Session - January 24, 2022 | e1dMc1P7zss | no (404 on croton.news) |
+| Board of Education Business Meeting - January 6, 2022 | ViGebwcmanE | no (404 on croton.news) |
+
+## Known gaps
+- Jan 2022 to Sep 2024: no transcripts.
+- Mid 2025 to Dec 2025: no transcripts. This includes the Nov 2025 (CET) and Dec 2025 (PVC) ELA achievement presentations that Walker referenced on Jan 8, 2026.
+- Sep 17, 2026 onward: no transcripts.
+- BoardDocs slide decks have not been read.

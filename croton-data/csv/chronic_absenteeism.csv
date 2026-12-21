@@ -1,0 +1,489 @@
+year,ENTITY_CD,level,subgroup,enrollment,chronic_absent_rate,source_file,source_table,entity_role,entity
+2018,111111111111,38_CA,All Students,1636289.0,15.0,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,38_CA,Students with Disabilities,296601.0,21.4,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,38_CA,American Indian or Alaska Native,11327.0,22.0,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,38_CA,Asian or Native Hawaiian/Other Pacific Islander,158264.0,7.9,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,38_CA,Black or African American,275932.0,21.7,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,38_CA,Hispanic or Latino,454029.0,20.6,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,38_CA,White,693717.0,10.0,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,38_CA,Multiracial,43020.0,16.3,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,38_CA,English Language Learners,225762.0,16.6,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,38_CA,Economically Disadvantaged,966847.0,20.8,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2018,660202030000,38_CA,All Students,1000.0,4.9,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,38_CA,Students with Disabilities,136.0,11.8,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,38_CA,American Indian or Alaska Native,2.0,,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,38_CA,Asian or Native Hawaiian/Other Pacific Islander,74.0,0.0,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,38_CA,Black or African American,54.0,13.0,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,38_CA,Hispanic or Latino,186.0,6.5,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,38_CA,White,683.0,4.4,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,38_CA,Multiracial,32.0,12.5,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,38_CA,English Language Learners,44.0,6.8,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,38_CA,Economically Disadvantaged,87.0,11.5,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030001,38_CA,All Students,490.0,3.5,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2018,660202030001,38_CA,Students with Disabilities,63.0,7.9,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2018,660202030001,38_CA,Asian or Native Hawaiian/Other Pacific Islander,41.0,0.0,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2018,660202030001,38_CA,Black or African American,12.0,,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2018,660202030001,38_CA,Hispanic or Latino,85.0,5.9,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2018,660202030001,38_CA,White,342.0,3.5,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2018,660202030001,38_CA,Multiracial,33.0,,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2018,660202030001,38_CA,English Language Learners,41.0,,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2018,660202030001,38_CA,Economically Disadvantaged,39.0,,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2018,660202030002,38_CA,All Students,510.0,6.3,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2018,660202030002,38_CA,Students with Disabilities,73.0,15.1,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2018,660202030002,38_CA,American Indian or Alaska Native,2.0,,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2018,660202030002,38_CA,Asian or Native Hawaiian/Other Pacific Islander,33.0,0.0,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2018,660202030002,38_CA,Black or African American,42.0,,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2018,660202030002,38_CA,Hispanic or Latino,101.0,6.9,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2018,660202030002,38_CA,White,341.0,5.3,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2018,660202030002,38_CA,Multiracial,32.0,,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2018,660202030002,38_CA,English Language Learners,43.0,,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2018,660202030002,38_CA,Economically Disadvantaged,48.0,12.5,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2019,111111111111,38_CA,All Students,1625311.0,15.6,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,38_CA,Students with Disabilities,293500.0,22.3,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,38_CA,American Indian or Alaska Native,11323.0,23.4,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,38_CA,Asian or Native Hawaiian/Other Pacific Islander,160186.0,8.4,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,38_CA,Black or African American,271019.0,22.9,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,38_CA,Hispanic or Latino,457625.0,21.3,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,38_CA,White,679090.0,10.3,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,38_CA,Multiracial,46068.0,17.2,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,38_CA,English Language Learners,224402.0,17.5,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,38_CA,Economically Disadvantaged,949521.0,21.7,SRC2019,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2019,660202030000,38_CA,All Students,983.0,5.5,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,38_CA,Students with Disabilities,156.0,9.0,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,38_CA,Asian or Native Hawaiian/Other Pacific Islander,75.0,1.3,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,38_CA,Black or African American,35.0,11.4,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,38_CA,Hispanic or Latino,170.0,8.8,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,38_CA,White,694.0,5.3,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,38_CA,Multiracial,33.0,0.0,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,38_CA,English Language Learners,46.0,8.7,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,38_CA,Economically Disadvantaged,87.0,12.6,SRC2019,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030001,38_CA,All Students,475.0,5.9,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2019,660202030001,38_CA,Students with Disabilities,78.0,9.0,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2019,660202030001,38_CA,Asian or Native Hawaiian/Other Pacific Islander,38.0,0.0,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2019,660202030001,38_CA,Black or African American,9.0,,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2019,660202030001,38_CA,Hispanic or Latino,70.0,11.4,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2019,660202030001,38_CA,White,349.0,5.7,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2019,660202030001,38_CA,Multiracial,31.0,0.0,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2019,660202030001,38_CA,English Language Learners,44.0,6.8,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2019,660202030001,38_CA,Economically Disadvantaged,36.0,16.7,SRC2019,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2019,660202030002,38_CA,All Students,508.0,5.1,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2019,660202030002,38_CA,Students with Disabilities,78.0,9.0,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2019,660202030002,38_CA,Asian or Native Hawaiian/Other Pacific Islander,37.0,2.7,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2019,660202030002,38_CA,Black or African American,26.0,,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2019,660202030002,38_CA,Hispanic or Latino,100.0,7.0,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2019,660202030002,38_CA,White,345.0,4.9,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2019,660202030002,38_CA,Multiracial,34.0,11.8,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2019,660202030002,38_CA,English Language Learners,46.0,8.7,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2019,660202030002,38_CA,Economically Disadvantaged,51.0,9.8,SRC2019,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2021,111111111111,38_CA,English Language Learners,218415.0,28.5,SRC2021,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2021,660202030000,38_CA,English Language Learners,26.0,,SRC2021,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030001,38_CA,English Language Learners,13.0,,SRC2021,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2021,660202030002,38_CA,English Language Learners,13.0,,SRC2021,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2021,111111111111,38_CA,All Students,1538188.0,21.5,SRC2022,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,38_CA,Students with Disabilities,276920.0,29.6,SRC2022,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,38_CA,American Indian or Alaska Native,10890.0,30.6,SRC2022,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,38_CA,Asian or Native Hawaiian/Other Pacific Islander,155994.0,11.0,SRC2022,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,38_CA,Black or African American,244932.0,34.3,SRC2022,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,38_CA,Hispanic or Latino,443803.0,29.0,SRC2022,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,38_CA,White,632754.0,13.5,SRC2022,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,38_CA,Multiracial,49815.0,24.1,SRC2022,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,38_CA,English Language Learner,218415.0,28.5,SRC2022,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,38_CA,Economically Disadvantaged,892177.0,30.7,SRC2022,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2021,660202030000,38_CA,All Students,952.0,2.5,SRC2022,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,38_CA,Students with Disabilities,160.0,5.0,SRC2022,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,38_CA,Asian or Native Hawaiian/Other Pacific Islander,71.0,0.0,SRC2022,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,38_CA,Black or African American,10.0,,SRC2022,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,38_CA,Hispanic or Latino,155.0,3.9,SRC2022,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,38_CA,White,685.0,2.3,SRC2022,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,38_CA,Multiracial,31.0,3.2,SRC2022,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,38_CA,English Language Learner,26.0,,SRC2022,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,38_CA,Economically Disadvantaged,111.0,6.3,SRC2022,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030001,38_CA,All Students,453.0,2.0,SRC2022,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2021,660202030001,38_CA,Students with Disabilities,71.0,1.4,SRC2022,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2021,660202030001,38_CA,Asian or Native Hawaiian/Other Pacific Islander,26.0,,SRC2022,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2021,660202030001,38_CA,Black or African American,5.0,,SRC2022,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2021,660202030001,38_CA,Hispanic or Latino,67.0,6.0,SRC2022,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2021,660202030001,38_CA,White,341.0,1.5,SRC2022,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2021,660202030001,38_CA,Multiracial,14.0,,SRC2022,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2021,660202030001,38_CA,English Language Learner,13.0,,SRC2022,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2021,660202030001,38_CA,Economically Disadvantaged,45.0,6.7,SRC2022,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2021,660202030002,38_CA,All Students,500.0,3.0,SRC2022,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2021,660202030002,38_CA,Students with Disabilities,90.0,7.8,SRC2022,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2021,660202030002,38_CA,Asian or Native Hawaiian/Other Pacific Islander,45.0,0.0,SRC2022,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2021,660202030002,38_CA,Black or African American,5.0,,SRC2022,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2021,660202030002,38_CA,Hispanic or Latino,88.0,2.3,SRC2022,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2021,660202030002,38_CA,White,345.0,3.2,SRC2022,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2021,660202030002,38_CA,Multiracial,17.0,,SRC2022,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2021,660202030002,38_CA,English Language Learner,13.0,,SRC2022,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2021,660202030002,38_CA,Economically Disadvantaged,67.0,6.0,SRC2022,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2022,111111111111,38_CA,All Students,1510784.0,29.8,SRC2023,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,38_CA,Students with Disabilities,274272.0,38.5,SRC2023,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,38_CA,American Indian or Alaska Native,10956.0,41.5,SRC2023,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,38_CA,Asian or Native Hawaiian/Other Pacific Islander,154961.0,17.7,SRC2023,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,38_CA,Black or African American,238190.0,42.4,SRC2023,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,38_CA,Hispanic or Latino,442119.0,38.5,SRC2023,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,38_CA,White,613801.0,21.3,SRC2023,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,38_CA,Multiracial,50757.0,31.5,SRC2023,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,38_CA,Economically Disadvantaged,857454.0,39.9,SRC2023,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,38_CA,English Language Learner,226507.0,32.3,SRC2023,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2022,660202030000,38_CA,All Students,953.0,11.4,SRC2023,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,38_CA,Students with Disabilities,157.0,15.9,SRC2023,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,38_CA,American Indian or Alaska Native,,,SRC2023,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,38_CA,Asian or Native Hawaiian/Other Pacific Islander,58.0,3.4,SRC2023,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,38_CA,Black or African American,14.0,,SRC2023,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,38_CA,Hispanic or Latino,157.0,21.7,SRC2023,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,38_CA,White,684.0,10.2,SRC2023,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,38_CA,Multiracial,40.0,5.0,SRC2023,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,38_CA,Economically Disadvantaged,120.0,24.2,SRC2023,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,38_CA,English Language Learner,34.0,20.6,SRC2023,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030001,38_CA,All Students,449.0,13.4,SRC2023,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2022,660202030001,38_CA,Students with Disabilities,67.0,14.9,SRC2023,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2022,660202030001,38_CA,American Indian or Alaska Native,,,SRC2023,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2022,660202030001,38_CA,Asian or Native Hawaiian/Other Pacific Islander,20.0,,SRC2023,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2022,660202030001,38_CA,Black or African American,8.0,,SRC2023,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2022,660202030001,38_CA,Hispanic or Latino,72.0,27.8,SRC2023,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2022,660202030001,38_CA,White,332.0,11.1,SRC2023,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2022,660202030001,38_CA,Multiracial,17.0,,SRC2023,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2022,660202030001,38_CA,Economically Disadvantaged,53.0,32.1,SRC2023,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2022,660202030001,38_CA,English Language Learner,16.0,,SRC2023,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2022,660202030002,38_CA,All Students,504.0,9.7,SRC2023,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2022,660202030002,38_CA,Students with Disabilities,90.0,16.7,SRC2023,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2022,660202030002,38_CA,American Indian or Alaska Native,,,SRC2023,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2022,660202030002,38_CA,Asian or Native Hawaiian/Other Pacific Islander,38.0,0.0,SRC2023,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2022,660202030002,38_CA,Black or African American,6.0,,SRC2023,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2022,660202030002,38_CA,Hispanic or Latino,85.0,16.5,SRC2023,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2022,660202030002,38_CA,White,352.0,9.4,SRC2023,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2022,660202030002,38_CA,Multiracial,23.0,,SRC2023,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2022,660202030002,38_CA,Economically Disadvantaged,67.0,17.9,SRC2023,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2022,660202030002,38_CA,English Language Learner,9.0,,SRC2023,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2023,111111111111,38_CA,All Students,1504257.0,26.4,SRC2024,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,38_CA,Students with Disabilities,278700.0,33.7,SRC2024,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,38_CA,American Indian or Alaska Native,11101.0,36.9,SRC2024,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,38_CA,Asian or Native Hawaiian/Other Pacific Islander,155330.0,16.3,SRC2024,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,38_CA,Black or African American,231217.0,35.6,SRC2024,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,38_CA,Hispanic or Latino,450627.0,34.2,SRC2024,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,38_CA,White,603595.0,19.4,SRC2024,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,38_CA,Multiracial,52387.0,28.0,SRC2024,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,38_CA,Economically Disadvantaged,886007.0,34.9,SRC2024,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,38_CA,English Language Learner,242428.0,29.6,SRC2024,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2023,660202030000,38_CA,All Students,935.0,10.9,SRC2024,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,38_CA,Students with Disabilities,131.0,9.9,SRC2024,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,38_CA,American Indian or Alaska Native,,,SRC2024,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,38_CA,Asian or Native Hawaiian/Other Pacific Islander,56.0,5.4,SRC2024,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,38_CA,Black or African American,13.0,,SRC2024,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,38_CA,Hispanic or Latino,164.0,17.7,SRC2024,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,38_CA,White,658.0,9.7,SRC2024,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,38_CA,Multiracial,44.0,6.8,SRC2024,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,38_CA,Economically Disadvantaged,122.0,21.3,SRC2024,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,38_CA,English Language Learner,42.0,14.3,SRC2024,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030001,38_CA,All Students,451.0,14.9,SRC2024,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2023,660202030001,38_CA,Students with Disabilities,55.0,12.7,SRC2024,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2023,660202030001,38_CA,American Indian or Alaska Native,,,SRC2024,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2023,660202030001,38_CA,Asian or Native Hawaiian/Other Pacific Islander,23.0,,SRC2024,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2023,660202030001,38_CA,Black or African American,8.0,,SRC2024,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2023,660202030001,38_CA,Hispanic or Latino,83.0,20.5,SRC2024,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2023,660202030001,38_CA,White,318.0,13.2,SRC2024,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2023,660202030001,38_CA,Multiracial,19.0,,SRC2024,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2023,660202030001,38_CA,Economically Disadvantaged,56.0,26.8,SRC2024,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2023,660202030001,38_CA,English Language Learner,20.0,,SRC2024,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2023,660202030002,38_CA,All Students,484.0,7.2,SRC2024,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2023,660202030002,38_CA,Students with Disabilities,76.0,7.9,SRC2024,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2023,660202030002,38_CA,American Indian or Alaska Native,,,SRC2024,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2023,660202030002,38_CA,Asian or Native Hawaiian/Other Pacific Islander,33.0,0.0,SRC2024,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2023,660202030002,38_CA,Black or African American,5.0,,SRC2024,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2023,660202030002,38_CA,Hispanic or Latino,81.0,14.8,SRC2024,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2023,660202030002,38_CA,White,340.0,6.5,SRC2024,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2023,660202030002,38_CA,Multiracial,25.0,,SRC2024,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2023,660202030002,38_CA,Economically Disadvantaged,66.0,16.7,SRC2024,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2023,660202030002,38_CA,English Language Learner,22.0,,SRC2024,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2024,111111111111,38_CA,All Students,1478504.0,25.1,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,38_CA,Students with Disabilities,276992.0,31.6,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,38_CA,American Indian or Alaska Native,10963.0,36.5,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,38_CA,Asian or Native Hawaiian/Other Pacific Islander,156615.0,15.5,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,38_CA,Black or African American,214259.0,36.2,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,38_CA,Hispanic or Latino,453198.0,33.2,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,38_CA,White,589315.0,17.0,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,38_CA,Multiracial,54154.0,25.9,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,38_CA,Economically Disadvantaged,880294.0,33.8,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,38_CA,English Language Learner,254174.0,30.1,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2024,660202030000,38_CA,All Students,938.0,9.8,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,38_CA,Students with Disabilities,146.0,11.6,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,38_CA,American Indian or Alaska Native,0.0,,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,38_CA,Asian or Native Hawaiian/Other Pacific Islander,46.0,13.0,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,38_CA,Black or African American,14.0,,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,38_CA,Hispanic or Latino,167.0,12.6,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,38_CA,White,661.0,9.1,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,38_CA,Multiracial,50.0,4.0,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,38_CA,Economically Disadvantaged,132.0,17.4,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,38_CA,English Language Learner,47.0,14.9,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030001,38_CA,All Students,463.0,11.9,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2024,660202030001,38_CA,Students with Disabilities,69.0,14.5,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2024,660202030001,38_CA,American Indian or Alaska Native,0.0,,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2024,660202030001,38_CA,Asian or Native Hawaiian/Other Pacific Islander,19.0,,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2024,660202030001,38_CA,Black or African American,7.0,,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2024,660202030001,38_CA,Hispanic or Latino,80.0,13.8,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2024,660202030001,38_CA,White,330.0,10.6,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2024,660202030001,38_CA,Multiracial,27.0,,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2024,660202030001,38_CA,Economically Disadvantaged,63.0,19.0,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2024,660202030001,38_CA,English Language Learner,22.0,,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2024,660202030002,38_CA,All Students,475.0,7.8,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2024,660202030002,38_CA,Students with Disabilities,77.0,9.1,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2024,660202030002,38_CA,American Indian or Alaska Native,0.0,,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2024,660202030002,38_CA,Asian or Native Hawaiian/Other Pacific Islander,27.0,,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2024,660202030002,38_CA,Black or African American,7.0,,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2024,660202030002,38_CA,Hispanic or Latino,87.0,11.5,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2024,660202030002,38_CA,White,331.0,7.6,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2024,660202030002,38_CA,Multiracial,23.0,,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2024,660202030002,38_CA,Economically Disadvantaged,69.0,15.9,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2024,660202030002,38_CA,English Language Learner,25.0,,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2025,111111111111,38_CA,All Students,1466428.0,24.6,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,38_CA,Students with Disabilities,289016.0,31.3,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,38_CA,American Indian or Alaska Native,11133.0,35.3,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,38_CA,Asian or Native Hawaiian/Other Pacific Islander,159550.0,15.9,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,38_CA,Black or African American,211847.0,34.8,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,38_CA,Hispanic or Latino,449826.0,32.7,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,38_CA,White,578396.0,16.8,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,38_CA,Multiracial,55676.0,25.5,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,38_CA,Economically Disadvantaged,871949.0,33.2,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,38_CA,English Language Learner,271616.0,28.8,SRC2025,ACC EM Chronic Absenteeism,NYS,New York State (all public schools)
+2025,660202030000,38_CA,All Students,948.0,6.8,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,38_CA,Students with Disabilities,159.0,9.4,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,38_CA,American Indian or Alaska Native,0.0,,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,38_CA,Asian or Native Hawaiian/Other Pacific Islander,40.0,7.5,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,38_CA,Black or African American,17.0,,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,38_CA,Hispanic or Latino,174.0,8.0,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,38_CA,White,656.0,5.8,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,38_CA,Multiracial,61.0,8.2,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,38_CA,Economically Disadvantaged,153.0,15.7,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,38_CA,English Language Learner,44.0,4.5,SRC2025,ACC EM Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030001,38_CA,All Students,479.0,8.1,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2025,660202030001,38_CA,Students with Disabilities,89.0,13.5,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2025,660202030001,38_CA,American Indian or Alaska Native,0.0,,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2025,660202030001,38_CA,Asian or Native Hawaiian/Other Pacific Islander,22.0,4.5,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2025,660202030001,38_CA,Black or African American,6.0,,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2025,660202030001,38_CA,Hispanic or Latino,98.0,13.3,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2025,660202030001,38_CA,White,322.0,6.2,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2025,660202030001,38_CA,Multiracial,31.0,6.5,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2025,660202030001,38_CA,Economically Disadvantaged,82.0,23.2,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2025,660202030001,38_CA,English Language Learner,26.0,7.7,SRC2025,ACC EM Chronic Absenteeism,CET,"Carrie E. Tompkins (CET, grades K-4)"
+2025,660202030002,38_CA,All Students,469.0,5.3,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2025,660202030002,38_CA,Students with Disabilities,70.0,4.3,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2025,660202030002,38_CA,American Indian or Alaska Native,0.0,,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2025,660202030002,38_CA,Asian or Native Hawaiian/Other Pacific Islander,18.0,,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2025,660202030002,38_CA,Black or African American,11.0,,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2025,660202030002,38_CA,Hispanic or Latino,76.0,1.3,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2025,660202030002,38_CA,White,334.0,5.4,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2025,660202030002,38_CA,Multiracial,30.0,10.0,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2025,660202030002,38_CA,Economically Disadvantaged,71.0,7.0,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2025,660202030002,38_CA,English Language Learner,18.0,,SRC2025,ACC EM Chronic Absenteeism,PVC,"Pierre Van Cortlandt (PVC, grades 5-8)"
+2018,111111111111,HS_CA,All Students,839205.0,23.2,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,HS_CA,Students with Disabilities,140475.0,33.4,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,HS_CA,American Indian or Alaska Native,5684.0,34.0,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,79984.0,14.3,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,HS_CA,Black or African American,150275.0,32.8,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,HS_CA,Hispanic or Latino,215896.0,32.6,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,HS_CA,White,372842.0,15.6,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,HS_CA,Multiracial,14524.0,23.2,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,HS_CA,English Language Learners,89768.0,33.7,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2018,111111111111,HS_CA,Economically Disadvantaged,462868.0,31.8,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2018,660202030000,HS_CA,All Students,517.0,1.7,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,HS_CA,Students with Disabilities,53.0,1.9,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,46.0,,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,HS_CA,Black or African American,42.0,,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,HS_CA,Hispanic or Latino,72.0,2.8,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,HS_CA,White,394.0,1.8,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,HS_CA,Multiracial,11.0,,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,HS_CA,English Language Learners,12.0,,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030000,HS_CA,Economically Disadvantaged,53.0,,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2018,660202030003,HS_CA,All Students,517.0,1.7,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2018,660202030003,HS_CA,Students with Disabilities,53.0,1.9,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2018,660202030003,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,46.0,,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2018,660202030003,HS_CA,Black or African American,42.0,,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2018,660202030003,HS_CA,Hispanic or Latino,72.0,2.8,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2018,660202030003,HS_CA,White,394.0,1.8,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2018,660202030003,HS_CA,Multiracial,11.0,,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2018,660202030003,HS_CA,English Language Learners,12.0,,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2018,660202030003,HS_CA,Economically Disadvantaged,53.0,,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,111111111111,HS_CA,All Students,833671.0,24.5,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,HS_CA,Students with Disabilities,140206.0,35.0,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,HS_CA,American Indian or Alaska Native,6145.0,34.9,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,80689.0,15.4,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,HS_CA,Black or African American,147265.0,35.2,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,HS_CA,Hispanic or Latino,219207.0,34.0,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,HS_CA,White,365177.0,16.3,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,HS_CA,Multiracial,15188.0,24.7,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,HS_CA,English Language Learners,88800.0,36.2,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2019,111111111111,HS_CA,Economically Disadvantaged,456629.0,33.6,SRC2019,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2019,660202030000,HS_CA,All Students,512.0,4.7,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,HS_CA,Students with Disabilities,67.0,7.5,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,HS_CA,American Indian or Alaska Native,1.0,,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,30.0,0.0,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,HS_CA,Black or African American,45.0,0.0,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,HS_CA,Hispanic or Latino,89.0,12.4,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,HS_CA,White,361.0,3.3,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,HS_CA,Multiracial,12.0,,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,HS_CA,English Language Learners,23.0,,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030000,HS_CA,Economically Disadvantaged,70.0,11.4,SRC2019,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2019,660202030003,HS_CA,All Students,512.0,4.7,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,660202030003,HS_CA,Students with Disabilities,67.0,7.5,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,660202030003,HS_CA,American Indian or Alaska Native,1.0,,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,660202030003,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,30.0,0.0,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,660202030003,HS_CA,Black or African American,45.0,0.0,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,660202030003,HS_CA,Hispanic or Latino,89.0,12.4,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,660202030003,HS_CA,White,361.0,3.3,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,660202030003,HS_CA,Multiracial,12.0,,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,660202030003,HS_CA,English Language Learners,23.0,,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2019,660202030003,HS_CA,Economically Disadvantaged,70.0,11.4,SRC2019,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2021,111111111111,HS_CA,English Language Learners,85877.0,43.9,SRC2021,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2021,660202030000,HS_CA,English Language Learners,19.0,,SRC2021,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030003,HS_CA,English Language Learners,19.0,,SRC2021,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2021,111111111111,HS_CA,All Students,803646.0,29.1,SRC2022,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,HS_CA,Students with Disabilities,138206.0,40.2,SRC2022,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,HS_CA,American Indian or Alaska Native,5902.0,39.9,SRC2022,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,80162.0,16.8,SRC2022,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,HS_CA,Black or African American,135518.0,43.3,SRC2022,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,HS_CA,Hispanic or Latino,220011.0,39.2,SRC2022,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,HS_CA,White,342716.0,19.5,SRC2022,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,HS_CA,Multiracial,19337.0,30.4,SRC2022,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,HS_CA,English Language Learner,85877.0,43.9,SRC2022,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2021,111111111111,HS_CA,Economically Disadvantaged,446985.0,39.1,SRC2022,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2021,660202030000,HS_CA,All Students,479.0,0.4,SRC2022,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,HS_CA,Students with Disabilities,67.0,0.0,SRC2022,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,HS_CA,American Indian or Alaska Native,1.0,,SRC2022,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,31.0,0.0,SRC2022,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,HS_CA,Black or African American,17.0,,SRC2022,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,HS_CA,Hispanic or Latino,98.0,2.0,SRC2022,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,HS_CA,White,316.0,0.0,SRC2022,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,HS_CA,Multiracial,16.0,,SRC2022,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,HS_CA,English Language Learner,19.0,,SRC2022,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030000,HS_CA,Economically Disadvantaged,83.0,1.2,SRC2022,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2021,660202030003,HS_CA,All Students,479.0,0.4,SRC2022,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2021,660202030003,HS_CA,Students with Disabilities,67.0,0.0,SRC2022,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2021,660202030003,HS_CA,American Indian or Alaska Native,1.0,,SRC2022,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2021,660202030003,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,31.0,0.0,SRC2022,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2021,660202030003,HS_CA,Black or African American,17.0,,SRC2022,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2021,660202030003,HS_CA,Hispanic or Latino,98.0,2.0,SRC2022,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2021,660202030003,HS_CA,White,316.0,0.0,SRC2022,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2021,660202030003,HS_CA,Multiracial,16.0,,SRC2022,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2021,660202030003,HS_CA,English Language Learner,19.0,,SRC2022,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2021,660202030003,HS_CA,Economically Disadvantaged,83.0,1.2,SRC2022,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,111111111111,HS_CA,All Students,806130.0,37.8,SRC2023,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,HS_CA,Students with Disabilities,140459.0,49.4,SRC2023,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,HS_CA,American Indian or Alaska Native,5769.0,52.0,SRC2023,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,81469.0,24.6,SRC2023,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,HS_CA,Black or African American,135239.0,52.8,SRC2023,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,HS_CA,Hispanic or Latino,229927.0,47.9,SRC2023,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,HS_CA,White,332576.0,27.6,SRC2023,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,HS_CA,Multiracial,21150.0,38.7,SRC2023,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,HS_CA,Economically Disadvantaged,442050.0,49.3,SRC2023,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2022,111111111111,HS_CA,English Language Learner,90921.0,48.2,SRC2023,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2022,660202030000,HS_CA,All Students,488.0,11.3,SRC2023,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,HS_CA,Students with Disabilities,84.0,14.3,SRC2023,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,HS_CA,American Indian or Alaska Native,1.0,,SRC2023,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,32.0,6.3,SRC2023,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,HS_CA,Black or African American,17.0,,SRC2023,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,HS_CA,Hispanic or Latino,105.0,18.1,SRC2023,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,HS_CA,White,312.0,8.7,SRC2023,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,HS_CA,Multiracial,21.0,,SRC2023,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,HS_CA,Economically Disadvantaged,85.0,23.5,SRC2023,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030000,HS_CA,English Language Learner,20.0,,SRC2023,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2022,660202030003,HS_CA,All Students,488.0,11.3,SRC2023,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,HS_CA,Students with Disabilities,84.0,14.3,SRC2023,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,HS_CA,American Indian or Alaska Native,1.0,,SRC2023,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,32.0,6.3,SRC2023,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,HS_CA,Black or African American,17.0,,SRC2023,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,HS_CA,Hispanic or Latino,105.0,18.1,SRC2023,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,HS_CA,White,312.0,8.7,SRC2023,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,HS_CA,Multiracial,21.0,,SRC2023,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,HS_CA,Economically Disadvantaged,85.0,23.5,SRC2023,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,HS_CA,English Language Learner,20.0,,SRC2023,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,111111111111,HS_CA,All Students,805669.0,34.1,SRC2024,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,HS_CA,Students with Disabilities,140481.0,44.8,SRC2024,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,HS_CA,American Indian or Alaska Native,5683.0,47.3,SRC2024,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,81830.0,21.3,SRC2024,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,HS_CA,Black or African American,133302.0,46.4,SRC2024,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,HS_CA,Hispanic or Latino,240493.0,43.7,SRC2024,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,HS_CA,White,322096.0,24.7,SRC2024,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,HS_CA,Multiracial,22265.0,36.3,SRC2024,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,HS_CA,Economically Disadvantaged,463658.0,43.9,SRC2024,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2023,111111111111,HS_CA,English Language Learner,98194.0,43.5,SRC2024,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2023,660202030000,HS_CA,All Students,491.0,5.1,SRC2024,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,HS_CA,Students with Disabilities,90.0,10.0,SRC2024,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,HS_CA,American Indian or Alaska Native,,,SRC2024,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,31.0,0.0,SRC2024,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,HS_CA,Black or African American,6.0,,SRC2024,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,HS_CA,Hispanic or Latino,104.0,8.7,SRC2024,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,HS_CA,White,323.0,4.6,SRC2024,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,HS_CA,Multiracial,27.0,,SRC2024,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,HS_CA,Economically Disadvantaged,76.0,11.8,SRC2024,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030000,HS_CA,English Language Learner,20.0,,SRC2024,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2023,660202030003,HS_CA,All Students,490.0,5.1,SRC2024,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,HS_CA,Students with Disabilities,89.0,10.1,SRC2024,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,HS_CA,American Indian or Alaska Native,,,SRC2024,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,31.0,0.0,SRC2024,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,HS_CA,Black or African American,6.0,,SRC2024,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,HS_CA,Hispanic or Latino,104.0,8.7,SRC2024,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,HS_CA,White,322.0,4.7,SRC2024,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,HS_CA,Multiracial,27.0,,SRC2024,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,HS_CA,Economically Disadvantaged,75.0,12.0,SRC2024,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,HS_CA,English Language Learner,20.0,,SRC2024,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,111111111111,HS_CA,All Students,807606.0,31.5,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,HS_CA,Students with Disabilities,140836.0,41.6,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,HS_CA,American Indian or Alaska Native,5483.0,42.6,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,83229.0,19.5,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,HS_CA,Black or African American,132370.0,42.2,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,HS_CA,Hispanic or Latino,249161.0,40.4,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,HS_CA,White,313133.0,22.9,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,HS_CA,Multiracial,24230.0,32.0,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,HS_CA,Economically Disadvantaged,473091.0,40.9,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2024,111111111111,HS_CA,English Language Learner,104689.0,41.7,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2024,660202030000,HS_CA,All Students,511.0,3.9,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,HS_CA,Students with Disabilities,84.0,7.1,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,HS_CA,American Indian or Alaska Native,0.0,,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,35.0,0.0,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,HS_CA,Black or African American,8.0,,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,HS_CA,Hispanic or Latino,99.0,8.1,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,HS_CA,White,339.0,3.2,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,HS_CA,Multiracial,30.0,0.0,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,HS_CA,Economically Disadvantaged,88.0,6.8,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030000,HS_CA,English Language Learner,18.0,,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2024,660202030003,HS_CA,All Students,511.0,3.9,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,HS_CA,Students with Disabilities,84.0,7.1,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,HS_CA,American Indian or Alaska Native,0.0,,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,35.0,0.0,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,HS_CA,Black or African American,8.0,,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,HS_CA,Hispanic or Latino,99.0,8.1,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,HS_CA,White,339.0,3.2,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,HS_CA,Multiracial,30.0,0.0,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,HS_CA,Economically Disadvantaged,88.0,6.8,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,HS_CA,English Language Learner,18.0,,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,111111111111,HS_CA,All Students,805114.0,31.3,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,HS_CA,Students with Disabilities,142851.0,40.6,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,HS_CA,American Indian or Alaska Native,5504.0,41.5,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,84716.0,20.5,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,HS_CA,Black or African American,131973.0,41.2,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,HS_CA,Hispanic or Latino,252884.0,39.4,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,HS_CA,White,304329.0,23.0,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,HS_CA,Multiracial,25708.0,31.7,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,HS_CA,Economically Disadvantaged,475548.0,40.4,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2025,111111111111,HS_CA,English Language Learner,120279.0,40.6,SRC2025,ACC HS Chronic Absenteeism,NYS,New York State (all public schools)
+2025,660202030000,HS_CA,All Students,509.0,5.3,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,HS_CA,Students with Disabilities,81.0,17.3,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,HS_CA,American Indian or Alaska Native,0.0,,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,40.0,2.5,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,HS_CA,Black or African American,8.0,,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,HS_CA,Hispanic or Latino,93.0,7.5,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,HS_CA,White,341.0,5.3,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,HS_CA,Multiracial,27.0,3.7,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,HS_CA,Economically Disadvantaged,91.0,11.0,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030000,HS_CA,English Language Learner,17.0,,SRC2025,ACC HS Chronic Absenteeism,district,Croton-Harmon UFSD (district)
+2025,660202030003,HS_CA,All Students,509.0,5.3,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,HS_CA,Students with Disabilities,81.0,17.3,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,HS_CA,American Indian or Alaska Native,0.0,,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,HS_CA,Asian or Native Hawaiian/Other Pacific Islander,40.0,2.5,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,HS_CA,Black or African American,8.0,,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,HS_CA,Hispanic or Latino,93.0,7.5,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,HS_CA,White,341.0,5.3,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,HS_CA,Multiracial,27.0,3.7,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,HS_CA,Economically Disadvantaged,91.0,11.0,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,HS_CA,English Language Learner,17.0,,SRC2025,ACC HS Chronic Absenteeism,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"

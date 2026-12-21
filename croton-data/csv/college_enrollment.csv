@@ -1,0 +1,432 @@
+year,ENTITY_CD,class,subgroup,graduates,pct_any_college,pct_4yr,pct_2yr,pct_any_college_published,source_file,source_table,entity_role,entity
+2022,000000000006,Class of 2021,All Students,30665,87.18734713843143,74.5768791782162,12.61046796021523,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Female,15142,90.60890239070136,80.44511953506802,10.163782855633338,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Male,15523,83.8497713070927,68.85267023126973,14.997101075822972,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,General Education Students,26933,90.10507555786582,79.22622804737682,10.878847510488992,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Students with Disabilities,3732,66.13076098606645,41.02357984994641,25.107181136120044,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,American Indian or Alaska Native,47,70.2127659574468,63.829787234042556,6.382978723404255,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Asian or Native Hawaiian/Other Pacific Islander,3506,92.98345693097546,84.94010268111808,8.043354249857387,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Black or African American,1552,82.1520618556701,62.5,19.6520618556701,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Hispanic or Latino,3672,77.12418300653594,54.00326797385621,23.12091503267974,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,White,21316,88.40307750046914,77.36911240382811,11.03396509664102,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Multiracial,572,86.01398601398601,72.72727272727273,13.286713286713287,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Economically Disadvantaged,5265,76.41025641025641,54.41595441595442,21.994301994301996,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Not Economically Disadvantaged,25400,89.42125984251969,78.75590551181102,10.665354330708661,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,English Language Learner,496,45.96774193548387,22.983870967741936,22.983870967741936,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Non-English Language Learner,30169,87.86502701448507,75.42510524047864,12.43992177400643,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,In Foster Care,17,58.8235294117647,29.41176470588235,29.41176470588235,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Not in Foster Care,30648,87.2030801357348,74.60193161054555,12.601148525189245,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Homeless,143,61.53846153846154,40.55944055944056,20.97902097902098,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Not Homeless,30522,87.30751589017758,74.73625581547736,12.571260074700216,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Migrant,3,0.0,0.0,0.0,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Not Migrant,30662,0.0,0.0,0.0,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Parent in Armed Forces,5,100.0,80.0,20.0,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000000000006,Class of 2021,Parent Not in Armed Forces,30660,87.18525766470972,74.57599478147424,12.609262883235486,,SRC2023,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2022,000066000000,Class of 2021,All Students,10614,80.83663086489543,67.10947804786132,13.727152817034106,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,Female,5402,85.00555349870419,72.47315808959645,12.532395409107737,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,Male,5212,76.51573292402149,61.55026861089793,14.965464313123562,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,General Education Students,9256,83.63223854796888,71.24027657735523,12.391961970613655,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,Students with Disabilities,1358,61.7820324005891,38.954344624447714,22.827687776141385,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,American Indian or Alaska Native,10,80.0,60.0,20.0,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,Asian or Native Hawaiian/Other Pacific Islander,677,87.74002954209749,80.79763663220089,6.942392909896602,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,Black or African American,1236,67.55663430420712,49.433656957928804,18.12297734627832,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,Hispanic or Latino,3343,70.77475321567455,46.57493269518397,24.199820520490576,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,White,5115,89.28641251221896,82.52199413489735,6.764418377321603,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,Multiracial,233,90.12875536480686,77.6824034334764,12.446351931330472,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,Economically Disadvantaged,3927,69.5187165775401,46.32034632034632,23.198370257193787,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,Not Economically Disadvantaged,6687,87.48317631224765,79.31807985643786,8.16509645580978,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,English Language Learner,432,39.120370370370374,18.055555555555557,21.064814814814813,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,Non-English Language Learner,10182,82.60656059713219,69.19072873698684,13.415831860145355,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,In Foster Care,8,62.5,37.5,25.0,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,Not in Foster Care,10606,80.85046200264001,67.1318121817839,13.71864982085612,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,Homeless,108,54.629629629629626,32.407407407407405,22.22222222222222,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,Not Homeless,10506,81.10603464686845,67.46620978488482,13.639824861983628,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,Not Migrant,10614,80.83663086489543,67.10947804786132,13.727152817034106,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,000066000000,Class of 2021,Parent Not in Armed Forces,10614,80.83663086489543,67.10947804786132,13.727152817034106,,SRC2023,Postsecondary Enrollment,Westchester,Westchester County
+2022,111111111111,Class of 2021,All Students,186283,68.72124670528174,50.50434017060064,18.216906534681105,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Female,93415,74.85735695552106,56.966225980838196,17.891130974682866,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Male,92868,62.548994271439035,44.00439333247189,18.544600938967136,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,General Education Students,160459,72.65532005060483,55.098187075826225,17.557132974778604,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Students with Disabilities,25824,44.276641883519204,21.960192069392814,22.316449814126393,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,American Indian or Alaska Native,1280,63.046875,46.171875,16.875,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Asian or Native Hawaiian/Other Pacific Islander,19269,85.56230214333904,73.29908142612486,12.263220717214178,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Black or African American,30231,60.2560285799345,41.48390724752737,18.77212133240713,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Hispanic or Latino,46293,59.734733112997645,37.3015358693539,22.433197243643747,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,White,85625,72.87007299270073,55.68700729927007,17.183065693430656,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Multiracial,3585,68.56345885634589,52.30125523012552,16.262203626220362,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Economically Disadvantaged,93078,60.88012204817465,40.83456885622811,20.04555319194654,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Not Economically Disadvantaged,93205,76.55168714124778,60.16093557212596,16.39075156912183,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,English Language Learner,10008,38.17945643485212,16.177058353317346,22.00239808153477,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Non-English Language Learner,176275,70.45525457381932,52.4532690398525,18.001985533966813,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,In Foster Care,419,43.914081145584724,22.195704057279237,21.718377088305488,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Not in Foster Care,185864,68.77717040416648,50.56815736237249,18.209013041793998,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Homeless,6047,49.82636017860096,31.652058872168016,18.17430130643294,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Not Homeless,180236,69.3551787656184,51.13684280609867,18.21833595951974,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Migrant,63,41.26984126984127,25.396825396825395,15.873015873015873,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Not Migrant,186220,68.73053377725272,50.512834282032,18.217699495220707,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Parent in Armed Forces,244,68.85245901639344,49.59016393442623,19.262295081967213,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,111111111111,Class of 2021,Parent Not in Armed Forces,186039,68.72107461338751,50.50553916114363,18.215535452243884,,SRC2023,Postsecondary Enrollment,NYS,New York State (all public schools)
+2022,660202030000,Class of 2021,All Students,120,88.33333333333333,80.83333333333333,7.5,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,Female,76,90.78947368421052,86.84210526315789,3.9473684210526314,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,Male,44,84.0909090909091,70.45454545454545,13.636363636363637,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,General Education Students,109,88.9908256880734,83.4862385321101,5.504587155963303,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,Students with Disabilities,11,81.81818181818181,54.54545454545455,27.272727272727273,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,Asian or Native Hawaiian/Other Pacific Islander,7,85.71428571428571,85.71428571428571,0.0,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,Black or African American,4,0.0,0.0,0.0,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,Hispanic or Latino,21,80.95238095238095,61.904761904761905,19.047619047619047,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,White,87,90.80459770114942,85.05747126436782,5.747126436781609,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,Multiracial,1,0.0,0.0,0.0,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,Small Group Total,5,80.0,80.0,0.0,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,Economically Disadvantaged,18,88.88888888888889,72.22222222222223,16.666666666666668,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,Not Economically Disadvantaged,102,88.23529411764706,82.3529411764706,5.882352941176471,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,English Language Learner,2,0.0,0.0,0.0,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,Non-English Language Learner,118,0.0,0.0,0.0,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,Not in Foster Care,120,88.33333333333333,80.83333333333333,7.5,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,Not Homeless,120,88.33333333333333,80.83333333333333,7.5,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,Not Migrant,120,88.33333333333333,80.83333333333333,7.5,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030000,Class of 2021,Parent Not in Armed Forces,120,88.33333333333333,80.83333333333333,7.5,,SRC2023,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2022,660202030003,Class of 2021,All Students,119,89.07563025210084,81.5126050420168,7.563025210084033,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,Female,75,92.0,88.0,4.0,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,Male,44,84.0909090909091,70.45454545454545,13.636363636363637,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,General Education Students,109,88.9908256880734,83.4862385321101,5.504587155963303,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,Students with Disabilities,10,90.0,60.0,30.0,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,Asian or Native Hawaiian/Other Pacific Islander,7,85.71428571428571,85.71428571428571,0.0,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,Black or African American,4,0.0,0.0,0.0,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,Hispanic or Latino,21,80.95238095238095,61.904761904761905,19.047619047619047,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,White,86,91.86046511627907,86.04651162790698,5.813953488372093,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,Multiracial,1,0.0,0.0,0.0,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,Small Group Total,5,80.0,80.0,0.0,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,Economically Disadvantaged,18,88.88888888888889,72.22222222222223,16.666666666666668,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,Not Economically Disadvantaged,101,89.10891089108911,83.16831683168317,5.9405940594059405,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,English Language Learner,2,0.0,0.0,0.0,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,Non-English Language Learner,117,0.0,0.0,0.0,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,Not in Foster Care,119,89.07563025210084,81.5126050420168,7.563025210084033,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,Not Homeless,119,89.07563025210084,81.5126050420168,7.563025210084033,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,Not Migrant,119,89.07563025210084,81.5126050420168,7.563025210084033,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2022,660202030003,Class of 2021,Parent Not in Armed Forces,119,89.07563025210084,81.5126050420168,7.563025210084033,,SRC2023,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,000000000006,Class of 2022,All Students,30197,87.37622942676425,74.85511805808524,12.521111368679009,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Female,14848,90.89439655172414,80.34078663793103,10.553609913793103,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Male,15338,83.99400182553136,69.57230408136654,14.421697744164819,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Non-Binary,11,54.54545454545455,36.36363636363637,18.181818181818183,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,General Education Students,26372,90.19414530562717,79.29622326710147,10.897922038525708,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Students with Disabilities,3825,67.94771241830065,44.23529411764706,23.712418300653596,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,American Indian or Alaska Native,39,69.23076923076923,48.717948717948715,20.512820512820515,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Asian or Native Hawaiian/Other Pacific Islander,3621,93.31676332504833,85.72217619442144,7.594587130626898,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Black or African American,1492,81.36729222520107,59.85254691689008,21.514745308310992,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Hispanic or Latino,3741,76.66399358460305,52.793370756482226,23.870622828120823,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,White,20698,88.78635616967823,78.08000773021548,10.70634843946275,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Multiracial,606,85.8085808580858,74.58745874587459,11.221122112211221,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Economically Disadvantaged,5346,77.34754956977179,55.12532734754957,22.22222222222222,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Not Economically Disadvantaged,24851,89.5336203774496,79.0994326184057,10.434187759043901,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,English Language Learner,508,44.09448818897638,19.68503937007874,24.409448818897637,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Non-English Language Learner,29689,88.11681094007882,75.79911751827277,12.317693421806057,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,In Foster Care,7,57.142857142857146,28.571428571428573,28.571428571428573,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Not in Foster Care,30190,87.3832394832726,74.86584961907917,12.517389864193442,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Homeless,147,55.10204081632653,38.095238095238095,17.006802721088434,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Not Homeless,30050,87.53410981697171,75.03494176372712,12.499168053244592,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Migrant,4,0.0,0.0,0.0,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Not Migrant,30193,0.0,0.0,0.0,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Parent in Armed Forces,8,87.5,75.0,12.5,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000000000006,Class of 2022,Parent Not in Armed Forces,30189,87.37619662791083,74.85507966477856,12.521116963132267,,SRC2024,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2023,000066000000,Class of 2022,All Students,10666,81.22070129383087,66.79167447965497,14.429026814175886,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Female,5352,85.78101644245142,72.6644245142003,13.116591928251122,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Male,5312,0.0,0.0,0.0,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Non-Binary,2,0.0,0.0,0.0,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Small Group Total: Gender,5314,76.62777568686488,60.8769288671434,15.75084681972149,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,General Education Students,9269,83.74150393785737,70.44988671917143,13.291617218685943,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Students with Disabilities,1397,64.49534717251252,42.51968503937008,21.97566213314245,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,American Indian or Alaska Native,13,84.61538461538461,46.15384615384615,38.46153846153846,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Asian or Native Hawaiian/Other Pacific Islander,674,87.68545994065282,81.30563798219585,6.379821958456973,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Black or African American,1208,71.44039735099338,50.24834437086093,21.192052980132452,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Hispanic or Latino,3549,70.63961679346295,46.26655395886165,24.373062834601296,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,White,4981,90.06223649869504,82.975306163421,7.086930335274041,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Multiracial,241,85.06224066390041,78.00829875518673,7.053941908713693,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Economically Disadvantaged,3963,70.62831188493566,47.186474892758014,23.44183699217764,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Not Economically Disadvantaged,6703,87.48321647023721,78.3828136655229,9.100402804714307,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,English Language Learner,580,46.03448275862069,19.482758620689655,26.551724137931036,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Non-English Language Learner,10086,83.24410073369026,69.51219512195122,13.731905611739045,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,In Foster Care,6,33.333333333333336,16.666666666666668,16.666666666666668,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Not in Foster Care,10660,81.24765478424015,66.81988742964353,14.427767354596623,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Homeless,103,58.25242718446602,37.86407766990291,20.388349514563107,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Not Homeless,10563,81.44466534128561,67.0737479882609,14.370917353024709,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Not Migrant,10666,81.22070129383087,66.79167447965497,14.429026814175886,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,000066000000,Class of 2022,Parent Not in Armed Forces,10666,81.22070129383087,66.79167447965497,14.429026814175886,,SRC2024,Postsecondary Enrollment,Westchester,Westchester County
+2023,111111111111,Class of 2022,All Students,181997,70.2379709555652,52.06294609251801,18.17502486304719,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Female,90660,76.53761305978381,58.634458416060006,17.903154643723802,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Male,91306,63.993603925262306,45.5457472674304,18.447856657831906,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Non-Binary,31,38.70967741935484,29.032258064516128,9.67741935483871,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,General Education Students,156178,73.88172469874118,56.46377850913701,17.41794618960417,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Students with Disabilities,25819,48.197064177543666,25.442503582632945,22.754560594910725,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,American Indian or Alaska Native,1360,65.73529411764706,49.411764705882355,16.323529411764707,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Asian or Native Hawaiian/Other Pacific Islander,19416,86.93345694272764,75.49958796868562,11.433868974042028,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Black or African American,29176,63.38428845626542,44.176720592267614,19.207567863997806,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Hispanic or Latino,46225,62.180638182801516,38.734451054624124,23.446187128177392,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,White,81938,73.36156606214455,56.83931753276868,16.52224852937587,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Multiracial,3882,69.83513652756311,52.936630602782074,16.89850592478104,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Economically Disadvantaged,90257,63.06657655361911,42.71026070000111,20.356315853618003,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Not Economically Disadvantaged,91740,77.29343797689121,61.2644429910617,16.028994985829517,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,English Language Learner,11671,46.294233570388144,23.734041641675947,22.560191928712193,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Non-English Language Learner,170326,71.87863273957,54.00408628160117,17.874546457968837,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,In Foster Care,399,45.86466165413534,23.30827067669173,22.55639097744361,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Not in Foster Care,181598,70.29152303439466,52.12612473705658,18.165398297338076,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Homeless,5946,53.04406323578876,33.7874201143626,19.25664312142617,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Not Homeless,176051,70.8186832224753,52.68018926333846,18.13849395913684,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Migrant,76,31.57894736842105,11.842105263157896,19.736842105263158,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Not Migrant,181921,70.25412129440801,52.07974890199592,18.174372392412092,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Parent in Armed Forces,327,69.72477064220183,49.235474006116206,20.489296636085626,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,111111111111,Class of 2022,Parent Not in Armed Forces,181670,70.23889469917984,52.068035448890846,18.170859250288984,,SRC2024,Postsecondary Enrollment,NYS,New York State (all public schools)
+2023,660202030000,Class of 2022,Male,66,81.81818181818181,68.18181818181819,13.636363636363637,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,General Education Students,112,90.17857142857143,83.03571428571429,7.142857142857143,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,Students with Disabilities,17,47.05882352941177,17.647058823529413,29.41176470588235,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,American Indian or Alaska Native,1,0.0,0.0,0.0,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,Asian or Native Hawaiian/Other Pacific Islander,8,0.0,0.0,0.0,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,Black or African American,11,81.81818181818181,81.81818181818181,0.0,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,Hispanic or Latino,24,70.83333333333333,54.166666666666664,16.666666666666668,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,White,84,89.28571428571429,78.57142857142857,10.714285714285714,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,Multiracial,1,0.0,0.0,0.0,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,Small Group Total: Race & Ethnicity,10,80.0,80.0,0.0,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,Economically Disadvantaged,29,65.51724137931035,44.827586206896555,20.689655172413794,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,Not Economically Disadvantaged,100,90.0,83.0,7.0,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,English Language Learner,3,0.0,0.0,0.0,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,Non-English Language Learner,126,0.0,0.0,0.0,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,Not in Foster Care,129,84.49612403100775,74.4186046511628,10.077519379844961,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,Not Homeless,129,84.49612403100775,74.4186046511628,10.077519379844961,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,Not Migrant,129,84.49612403100775,74.4186046511628,10.077519379844961,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,Parent Not in Armed Forces,129,84.49612403100775,74.4186046511628,10.077519379844961,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030003,Class of 2022,All Students,128,85.15625,75.0,10.15625,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,Female,63,87.3015873015873,80.95238095238095,6.349206349206349,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,Male,65,83.07692307692308,69.23076923076923,13.846153846153847,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,General Education Students,112,90.17857142857143,83.03571428571429,7.142857142857143,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,Students with Disabilities,16,50.0,18.75,31.25,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,American Indian or Alaska Native,1,0.0,0.0,0.0,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,Asian or Native Hawaiian/Other Pacific Islander,8,0.0,0.0,0.0,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,Black or African American,10,90.0,90.0,0.0,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,Hispanic or Latino,24,70.83333333333333,54.166666666666664,16.666666666666668,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,White,84,89.28571428571429,78.57142857142857,10.714285714285714,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,Multiracial,1,0.0,0.0,0.0,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,Small Group Total: Race & Ethnicity,10,80.0,80.0,0.0,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,Economically Disadvantaged,29,65.51724137931035,44.827586206896555,20.689655172413794,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,Not Economically Disadvantaged,99,90.9090909090909,83.83838383838383,7.070707070707071,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,English Language Learner,3,0.0,0.0,0.0,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,Non-English Language Learner,125,0.0,0.0,0.0,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,Not in Foster Care,128,85.15625,75.0,10.15625,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,Not Homeless,128,85.15625,75.0,10.15625,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,Not Migrant,128,85.15625,75.0,10.15625,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030003,Class of 2022,Parent Not in Armed Forces,128,85.15625,75.0,10.15625,,SRC2024,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2023,660202030000,Class of 2022,All Students,129,84.49612403100775,74.4186046511628,10.077519379844961,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2023,660202030000,Class of 2022,Female,63,87.3015873015873,80.95238095238095,6.349206349206349,,SRC2024,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,000000000006,Class of 2023,Parent in Armed Forces,19,68.42105263157895,47.36842105263158,21.05263157894737,68.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Parent Not in Armed Forces,29147,87.97131780286136,75.58239269907709,12.388925103784265,88.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000066000000,Class of 2023,All Students,10213,82.58102418486243,68.19739547635366,14.383628708508763,83.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,Female,5049,86.29431570608041,73.16300257476728,13.131313131313131,86.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,Male,5154,79.00659681800543,63.36825766395033,15.638339154055103,79.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,Non-Binary,10,50.0,50.0,0.0,50.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,General Education Students,8888,84.75472547254725,71.57965796579659,13.175067506750676,85.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,Students with Disabilities,1325,68.0,45.509433962264154,22.49056603773585,68.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,American Indian or Alaska Native,15,93.33333333333333,73.33333333333333,20.0,93.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,Asian or Native Hawaiian/Other Pacific Islander,714,91.87675070028011,83.33333333333333,8.543417366946779,92.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,Black or African American,1135,74.27312775330397,54.008810572687224,20.26431718061674,74.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,Hispanic or Latino,3440,73.05232558139535,48.633720930232556,24.41860465116279,73.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,White,4644,90.31007751937985,83.65633074935401,6.6537467700258395,90.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,Multiracial,265,80.75471698113208,70.94339622641509,9.81132075471698,81.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,Economically Disadvantaged,3879,73.1374065480794,48.90435679298788,24.233049755091518,73.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,Not Economically Disadvantaged,6334,88.36438269655825,80.01263024944743,8.351752447110831,88.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,English Language Learner,382,43.455497382198956,19.63350785340314,23.82198952879581,43.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,Non-English Language Learner,9831,84.10131217577052,70.0844268131421,14.01688536262842,84.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,In Foster Care,11,36.36363636363637,18.181818181818183,18.181818181818183,36.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,Not in Foster Care,10202,82.63085669476573,68.25132326994706,14.379533424818662,83.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,Homeless,120,56.666666666666664,39.166666666666664,17.5,57.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,Not Homeless,10093,82.8891310809472,68.5425542455167,14.346576835430497,83.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,Not Migrant,10213,82.58102418486243,68.19739547635366,14.383628708508763,83.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000066000000,Class of 2023,Parent Not in Armed Forces,10213,82.58102418486243,68.19739547635366,14.383628708508763,83.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2024,000000000006,Class of 2023,All Students,29166,87.95858191044367,75.56401289172324,12.394569018720428,88.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Female,14352,91.07441471571906,80.78316610925306,10.291248606465997,91.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Male,14797,84.96992633641955,70.5278096911536,14.442116645265932,85.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Non-Binary,17,58.8235294117647,52.94117647058823,5.882352941176471,59.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,General Education Students,25463,90.65310450457527,79.93559282095589,10.71751168361937,91.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Students with Disabilities,3703,69.43019173642992,45.50364569268161,23.926546043748314,69.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,American Indian or Alaska Native,43,86.04651162790698,67.44186046511628,18.6046511627907,86.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Asian or Native Hawaiian/Other Pacific Islander,3631,94.02368493527953,85.59625447535115,8.427430459928395,94.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Black or African American,1505,84.25249169435216,64.0531561461794,20.19933554817276,84.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Hispanic or Latino,4127,79.08892658105161,55.70632420644536,23.38260237460625,79.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,White,19188,89.05044819678966,78.91390452366062,10.136543673129038,89.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Multiracial,672,86.9047619047619,73.95833333333333,12.946428571428571,87.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Economically Disadvantaged,5696,78.72191011235955,55.96910112359551,22.752808988764045,79.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Not Economically Disadvantaged,23470,90.2002556455049,80.31955688112484,9.88069876438006,90.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,English Language Learner,404,42.32673267326733,15.099009900990099,27.22772277227723,42.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Non-English Language Learner,28762,88.59954106112231,76.41332313469161,12.186217926430707,89.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,In Foster Care,14,50.0,21.428571428571427,28.571428571428573,50.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Not in Foster Care,29152,87.97681119648738,75.5900109769484,12.386800219538967,88.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Homeless,137,59.85401459854015,37.956204379562045,21.8978102189781,60.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Not Homeless,29029,88.09121912570188,75.74149987943092,12.34971924627097,88.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Migrant,5,60.0,0.0,60.0,60.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,000000000006,Class of 2023,Not Migrant,29161,87.96337574157265,75.576969239738,12.386406501834642,88.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2024,111111111111,Class of 2023,All Students,177423,72.27924226284078,53.60578955377826,18.673452709062524,72.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Female,88005,78.36600193170842,60.06817794443498,18.29782398727345,78.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,In Foster Care,357,51.260504201680675,25.49019607843137,25.7703081232493,51.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Not in Foster Care,177066,72.321620186823,53.66247613884089,18.659144047982107,72.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Homeless,6148,55.77423552374756,36.17436564736499,19.599869876382563,56.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Not Homeless,171275,72.87169756239965,54.2314990512334,18.640198511166254,73.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Migrant,47,42.5531914893617,23.404255319148938,19.148936170212767,43.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Not Migrant,177376,72.28711888868844,53.61379217030489,18.673326718383546,72.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Parent in Armed Forces,420,68.57142857142857,51.19047619047619,17.38095238095238,69.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Parent Not in Armed Forces,177003,72.28804031570087,53.61152070868855,18.67651960701231,72.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Male,89299,66.32997010044906,47.27264583030045,19.0573242701486,66.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Non-Binary,119,35.294117647058826,26.89075630252101,8.403361344537815,35.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,General Education Students,151734,75.9071796696851,58.0641121963436,17.843067473341506,76.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Students with Disabilities,25689,50.85055860485033,27.272373389388456,23.578185215461872,51.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,American Indian or Alaska Native,1268,65.53627760252365,46.451104100946374,19.085173501577287,66.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Asian or Native Hawaiian/Other Pacific Islander,18951,88.8396390691784,77.05661970344573,11.78301936573268,89.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Black or African American,28194,67.26253812867986,47.00290842023126,20.259629708448607,67.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Hispanic or Latino,47257,65.26228918467105,40.93785047717798,24.32443870749307,65.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,White,77787,74.57672875930426,58.232095337267154,16.344633422037102,75.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Multiracial,3966,69.51588502269288,50.983358547655065,18.532526475037823,70.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Economically Disadvantaged,92074,65.85246649434151,44.466407454873256,21.386059039468254,66.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Not Economically Disadvantaged,85349,79.21241022156089,63.46530129234086,15.747108929220026,79.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,English Language Learner,8219,42.64509064363061,19.880764083221802,22.764326560408808,43.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,111111111111,Class of 2023,Non-English Language Learner,169204,73.71870641355996,55.243965863691166,18.474740549868798,74.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2024,660202030000,Class of 2023,All Students,95,88.42105263157895,74.73684210526316,13.68421052631579,88.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,Female,41,0.0,0.0,0.0,,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,Male,53,86.79245283018868,71.69811320754717,15.09433962264151,87.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,Non-Binary,1,0.0,0.0,0.0,,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,Small Group Total: Gender,42,90.47619047619048,78.57142857142857,11.904761904761905,90.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,General Education Students,79,91.13924050632912,79.74683544303798,11.39240506329114,91.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,Students with Disabilities,16,75.0,50.0,25.0,75.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,Asian or Native Hawaiian/Other Pacific Islander,5,80.0,80.0,0.0,80.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,Hispanic or Latino,24,83.33333333333333,58.333333333333336,25.0,83.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,White,59,91.52542372881356,81.35593220338983,10.169491525423728,92.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,Multiracial,7,85.71428571428571,71.42857142857143,14.285714285714286,86.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,Economically Disadvantaged,8,75.0,25.0,50.0,75.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,Not Economically Disadvantaged,87,89.65517241379311,79.3103448275862,10.344827586206897,90.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,Non-English Language Learner,95,88.42105263157895,74.73684210526316,13.68421052631579,88.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,Not in Foster Care,95,88.42105263157895,74.73684210526316,13.68421052631579,88.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,Not Homeless,95,88.42105263157895,74.73684210526316,13.68421052631579,88.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,Not Migrant,95,88.42105263157895,74.73684210526316,13.68421052631579,88.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030000,Class of 2023,Parent Not in Armed Forces,95,88.42105263157895,74.73684210526316,13.68421052631579,88.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2024,660202030003,Class of 2023,All Students,95,88.42105263157895,74.73684210526316,13.68421052631579,88.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,Female,41,0.0,0.0,0.0,,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,Male,53,86.79245283018868,71.69811320754717,15.09433962264151,87.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,Non-Binary,1,0.0,0.0,0.0,,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,Small Group Total: Gender,42,90.47619047619048,78.57142857142857,11.904761904761905,90.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,General Education Students,79,91.13924050632912,79.74683544303798,11.39240506329114,91.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,Students with Disabilities,16,75.0,50.0,25.0,75.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,Asian or Native Hawaiian/Other Pacific Islander,5,80.0,80.0,0.0,80.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,Hispanic or Latino,24,83.33333333333333,58.333333333333336,25.0,83.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,White,59,91.52542372881356,81.35593220338983,10.169491525423728,92.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,Multiracial,7,85.71428571428571,71.42857142857143,14.285714285714286,86.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,Economically Disadvantaged,8,75.0,25.0,50.0,75.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,Not Economically Disadvantaged,87,89.65517241379311,79.3103448275862,10.344827586206897,90.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,Non-English Language Learner,95,88.42105263157895,74.73684210526316,13.68421052631579,88.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,Not in Foster Care,95,88.42105263157895,74.73684210526316,13.68421052631579,88.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,Not Homeless,95,88.42105263157895,74.73684210526316,13.68421052631579,88.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,Not Migrant,95,88.42105263157895,74.73684210526316,13.68421052631579,88.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2024,660202030003,Class of 2023,Parent Not in Armed Forces,95,88.42105263157895,74.73684210526316,13.68421052631579,88.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,000000000006,Class of 2024,All Students,29116,86.9006731693914,75.58387141090809,11.316801758483308,87.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Female,14253,90.42306882761524,81.09169999298393,9.331368834631306,90.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Male,14839,83.5703214502325,70.33492822966507,13.235393220567424,84.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Non-Binary,24,54.166666666666664,50.0,4.166666666666667,54.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,General Education Students,25326,89.58382689725973,79.99684119087104,9.586985706388692,90.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Students with Disabilities,3790,68.97097625329815,46.09498680738786,22.87598944591029,69.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,American Indian or Alaska Native,47,91.48936170212765,76.59574468085107,14.893617021276595,91.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Asian or Native Hawaiian/Other Pacific Islander,3738,92.0545746388443,84.24291064740503,7.811663991439272,92.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Black or African American,1599,83.73983739837398,63.85240775484678,19.887429643527206,84.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Hispanic or Latino,4461,78.88365837256221,57.25173727863708,21.63192109392513,79.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,White,18462,88.14862961759289,79.27635142454771,8.872278193045174,88.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Multiracial,809,84.79604449938195,75.52533992583436,9.27070457354759,85.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Economically Disadvantaged,5889,77.82305994226525,56.597045338767195,21.226014603498047,78.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Not Economically Disadvantaged,23227,89.20222155250354,80.39781289017093,8.80440866233263,89.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,English Language Learner,403,44.66501240694789,11.662531017369727,33.002481389578165,45.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Non-English Language Learner,28713,87.49346985685926,76.4810364643193,11.012433392539965,87.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,In Foster Care,17,76.47058823529412,52.94117647058823,23.529411764705884,76.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Not in Foster Care,29099,86.90676655555174,75.59709955668579,11.309666998865941,87.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Homeless,174,58.04597701149425,31.60919540229885,26.436781609195403,58.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Not Homeless,28942,87.07414829659318,75.8482482205791,11.225900076014097,87.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Migrant,4,0.0,0.0,0.0,,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Not Migrant,29112,0.0,0.0,0.0,,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Parent in Armed Forces,11,81.81818181818181,45.45454545454545,36.36363636363637,82.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000000000006,Class of 2024,Parent Not in Armed Forces,29105,86.90259405600412,75.59525854664147,11.307335509362652,87.0,SRC2025,Postsecondary Enrollment,LowNeed,Low Need/Resource districts (NYS peer group)
+2025,000066000000,Class of 2024,English Language Learner,372,39.516129032258064,13.709677419354838,25.806451612903224,40.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Non-English Language Learner,9895,84.18393127842344,70.9954522486104,13.188479029813037,84.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,In Foster Care,7,71.42857142857143,42.857142857142854,28.571428571428573,71.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Not in Foster Care,10260,82.57309941520468,68.93762183235867,13.635477582846004,83.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Homeless,125,65.6,36.8,28.8,66.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Not Homeless,10142,82.7746006704792,69.31571682113982,13.458883849339381,83.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Not Migrant,10267,82.5655011200935,68.91984026492646,13.64566085516704,83.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Parent in Armed Forces,1,0.0,0.0,0.0,,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Parent Not in Armed Forces,10266,0.0,0.0,0.0,,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,All Students,10267,82.5655011200935,68.91984026492646,13.64566085516704,83.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Female,5052,87.07442596991291,74.34679334916865,12.72763262074426,87.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Male,5208,78.2642089093702,63.70967741935484,14.55453149001536,78.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Non-Binary,7,28.571428571428573,28.571428571428573,0.0,29.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,General Education Students,8884,85.08554705087798,72.4898694281855,12.595677622692481,85.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Students with Disabilities,1383,66.37744034707158,45.98698481561822,20.390455531453362,66.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,American Indian or Alaska Native,8,75.0,62.5,12.5,75.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Asian or Native Hawaiian/Other Pacific Islander,671,90.61102831594634,84.50074515648286,6.110283159463488,91.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Black or African American,1152,76.5625,57.03125,19.53125,77.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Hispanic or Latino,3618,74.32283029297955,51.13322277501382,23.189607517965726,74.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,White,4496,89.30160142348754,83.16281138790036,6.1387900355871885,89.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Multiracial,322,86.0248447204969,80.12422360248448,5.900621118012422,86.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Economically Disadvantaged,3884,73.53244078269825,50.51493305870237,23.01750772399588,74.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,000066000000,Class of 2024,Not Economically Disadvantaged,6383,88.06203979320068,80.1190662697791,7.942973523421589,88.0,SRC2025,Postsecondary Enrollment,Westchester,Westchester County
+2025,111111111111,Class of 2024,All Students,176475,72.62955092789348,54.1668791613543,18.46267176653917,73.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Female,87743,78.98065942582315,60.39342169745735,18.587237728365796,79.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Male,88563,66.40357711459639,48.04376545509976,18.35981165949663,66.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Non-Binary,169,37.8698224852071,30.17751479289941,7.6923076923076925,38.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,General Education Students,150809,76.18643449661492,58.54425133778488,17.642183158830044,76.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Students with Disabilities,25666,51.7299150627289,28.446193407620978,23.283721655107925,52.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,American Indian or Alaska Native,1190,67.05882352941177,50.252100840336134,16.80672268907563,67.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Asian or Native Hawaiian/Other Pacific Islander,19136,89.89339464882943,78.501254180602,11.392140468227424,90.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Black or African American,27386,68.83078945446579,48.03914408822026,20.791645366245525,69.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Hispanic or Latino,48360,66.5963606286187,42.367659222497934,24.22870140612076,67.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,White,75999,73.69965394281503,57.949446703246096,15.750207239568942,74.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Multiracial,4404,70.52679382379655,51.88465031789283,18.642143505903725,71.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Economically Disadvantaged,92713,66.94530432625415,45.45317269422843,21.492131632025714,67.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Not Economically Disadvantaged,83762,78.92122919701058,63.811752345932526,15.109476851078055,79.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,English Language Learner,7246,41.95418161744411,16.919679823350815,25.03450179409329,42.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Non-English Language Learner,169229,73.9430003131851,55.76171932706569,18.1812809861194,74.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,In Foster Care,348,57.758620689655174,34.48275862068966,23.275862068965516,58.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Not in Foster Care,176127,72.65893361040612,54.20577197136157,18.453161639044552,73.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Homeless,6549,57.59657963047793,36.814780882577494,20.781798747900442,58.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Not Homeless,169926,73.20892623848027,54.8356343349458,18.37329190353448,73.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Migrant,85,27.058823529411764,12.941176470588236,14.117647058823529,27.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Not Migrant,176390,72.65151085662453,54.18674528034469,18.464765576279834,73.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Parent in Armed Forces,368,68.20652173913044,46.19565217391305,22.01086956521739,68.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,111111111111,Class of 2024,Parent Not in Armed Forces,176107,72.63879346079372,54.18353614563873,18.45525731515499,73.0,SRC2025,Postsecondary Enrollment,NYS,New York State (all public schools)
+2025,660202030000,Class of 2024,All Students,128,87.5,74.21875,13.28125,88.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,Female,66,90.9090909090909,80.3030303030303,10.606060606060606,91.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,Male,62,83.87096774193549,67.74193548387096,16.129032258064516,84.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,General Education Students,111,90.990990990991,78.37837837837837,12.612612612612613,91.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,Students with Disabilities,17,64.70588235294117,47.05882352941177,17.647058823529413,65.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,Asian or Native Hawaiian/Other Pacific Islander,8,0.0,0.0,0.0,,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,Black or African American,3,0.0,0.0,0.0,,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,Hispanic or Latino,27,74.07407407407408,33.333333333333336,40.74074074074074,74.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,White,81,90.12345679012346,83.95061728395062,6.172839506172839,90.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,Multiracial,9,100.0,88.88888888888889,11.11111111111111,100.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,Small Group Total: Race & Ethnicity,11,90.9090909090909,90.9090909090909,0.0,91.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,Economically Disadvantaged,26,76.92307692307692,38.46153846153846,38.46153846153846,77.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,Not Economically Disadvantaged,102,90.19607843137256,83.33333333333333,6.862745098039215,90.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,English Language Learner,2,0.0,0.0,0.0,,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,Non-English Language Learner,126,0.0,0.0,0.0,,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,Not in Foster Care,128,87.5,74.21875,13.28125,88.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,Not Homeless,128,87.5,74.21875,13.28125,88.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,Not Migrant,128,87.5,74.21875,13.28125,88.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030000,Class of 2024,Parent Not in Armed Forces,128,87.5,74.21875,13.28125,88.0,SRC2025,Postsecondary Enrollment,district,Croton-Harmon UFSD (district)
+2025,660202030003,Class of 2024,All Students,124,90.3225806451613,76.61290322580645,13.709677419354838,90.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,Female,63,95.23809523809524,84.12698412698413,11.11111111111111,95.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,Male,61,85.24590163934427,68.85245901639344,16.39344262295082,85.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,General Education Students,111,90.990990990991,78.37837837837837,12.612612612612613,91.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,Students with Disabilities,13,84.61538461538461,61.53846153846154,23.076923076923077,85.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,Asian or Native Hawaiian/Other Pacific Islander,8,0.0,0.0,0.0,,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,Black or African American,2,0.0,0.0,0.0,,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,Hispanic or Latino,27,74.07407407407408,33.333333333333336,40.74074074074074,74.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,White,78,93.58974358974359,87.17948717948718,6.410256410256411,94.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,Multiracial,9,100.0,88.88888888888889,11.11111111111111,100.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,Small Group Total: Race & Ethnicity,10,100.0,100.0,0.0,100.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,Economically Disadvantaged,25,80.0,40.0,40.0,80.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,Not Economically Disadvantaged,99,92.92929292929293,85.85858585858585,7.070707070707071,93.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,English Language Learner,2,0.0,0.0,0.0,,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,Non-English Language Learner,122,0.0,0.0,0.0,,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,Not in Foster Care,124,90.3225806451613,76.61290322580645,13.709677419354838,90.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,Not Homeless,124,90.3225806451613,76.61290322580645,13.709677419354838,90.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,Not Migrant,124,90.3225806451613,76.61290322580645,13.709677419354838,90.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"
+2025,660202030003,Class of 2024,Parent Not in Armed Forces,124,90.3225806451613,76.61290322580645,13.709677419354838,90.0,SRC2025,Postsecondary Enrollment,CHHS,"Croton-Harmon High School (CHHS, grades 9-12)"

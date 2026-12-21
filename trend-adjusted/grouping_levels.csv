@@ -1,0 +1,17 @@
+subject,grouping,adjR2,AIC,resid_var
+ELA,none,-0.0,207.2,56.7
+ELA,school (CET/PVC),0.17,202.4,46.8
+ELA,grade band (3-4/5-6/7-8),0.15,204.2,48.1
+ELA,grade,0.29,201.3,40.3
+ELA,cohort,0.34,201.4,37.2
+ELA,year,-0.13,214.4,63.9
+ELA,grade + year,0.19,207.9,46.1
+ELA,grade + cohort,0.61,187.3,22.1
+MATH,none,0.0,220.8,89.1
+MATH,school (CET/PVC),0.27,212.4,65.3
+MATH,grade band (3-4/5-6/7-8),0.24,214.4,67.6
+MATH,grade,0.45,207.1,48.9
+MATH,cohort,0.44,210.2,49.8
+MATH,year,0.05,222.8,84.6
+MATH,grade + year,0.6,199.9,35.3
+MATH,grade + cohort,0.72,191.1,25.2
