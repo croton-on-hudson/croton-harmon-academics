@@ -19,7 +19,7 @@ Draft v2 · Dec 21, 2026 · @Person A
 - **Croton held steady through COVID.** From 2019 to 2022, math fell from 71% to 65% proficient, about the same as low-need districts (69% to 63%). The state fell more (47% to 39%). Reading held at 67-69%. The slide against other districts began after 2022 and can’t be explained away as an after-effect of the COVID pandemic, since other districts in the state faced those same challenges (see [Aside: the pandemic vs the years since](#aside-the-pandemic-vs-the-years-since)).
 - **Test changes:** New York changed its grades 3-8 tests in 2013, 2016, 2018 and 2023. So “highest ever” or “best in a decade” comparisons across those years mean little. The fair test is Croton against the state and similar districts in the same year.
 - **National trends don’t soften the decline.** On NAEP, the one test given the same way in every state, New York scores at about the national average, and its students in 2024 were at or below their 2019 level. So Croton-Harmon’s shrinking lead over New York isn’t made up for by New York pulling ahead of other states. Adding both gaps, Croton-Harmon lost about 7-8 points against the nation in grade 4 reading and math from 2022 to 2024, and about 2 points in grade 8. Results that look flat against New York are flat or slightly down nationally (see [National context](#national-context-new-york-vs-other-states)).
-- **Rising local wealth makes the math decline look worse, not better.** Typical household income rose about 51% between the 2015-19 and 2020-24 averages. That should have lifted Croton’s math by roughly 0.5 to 2 points against similar districts since 2019, probably nearer the low end, but it fell more than 6 (see [Rising wealth and expected scores](#rising-wealth-and-expected-scores)).
+- **Rising local wealth makes the math decline look worse, not better.** Typical household income rose about 51% between the 2015-19 and 2020-24 averages. That should have lifted Croton’s math by roughly 0.3 to 1.5 points against similar districts since 2022, probably nearer the low end, but it fell about 6 (see [Rising wealth and expected scores](#rising-wealth-and-expected-scores)).
 
 (See [How to read this report](#how-to-read-this-report) in the appendix for fuller definitions.)
 
@@ -388,14 +388,12 @@ NAEP’s “proficient” is a higher bar than New York’s, so compare the dire
 
 | Grades 3-8, points against low-need districts | Expected from wealth | Actual |
 | --- | --- | --- |
-| Math, 2019 to 2026 | +0.5 to +2.3 | −6.5 |
 | Math, 2022 to 2026 | +0.3 to +1.5 | −6.1 |
-| Reading, 2019 to 2026 | +0.2 to +1.1 | +2.0 |
 | Reading, 2022 to 2026 | +0.2 to +1.1 | +0.7 |
 
-- **How it’s estimated:** across about 610 New York districts, those whose income grew 10% faster than others gained about 1 more point in math and half a point in reading from 2019 to 2026. That rate is applied to Croton’s extra income growth.
-- **Compared with districts of the same income,** Croton’s math scores were 2 to 5 points above what its income predicts in 2019 and 2022, and 6 to 8 points below in 2026. Reading was still 2 to 3 points above in 2026.
-- **Limits:** this is a pattern across districts, not proof of cause. Income data stop at 2024, and both start years use income growth over the whole period. The actual changes can differ slightly from other sections because only districts with income data are included. Regents results were not modeled.
+- **How it’s estimated:** across about 610 New York districts, those whose income grew 10% faster than others gained about 0.8 more points in math and 0.6 in reading from 2022 to 2026. That rate is applied to Croton’s extra income growth. Income growth is measured from 2015-19 to 2020-24, because the data can’t isolate growth since 2022.
+- **Compared with districts of the same income,** Croton’s math scores were about 3 points above what its income predicts in 2022, and 6 to 8 points below in 2026. Reading went from 4 to 5 points above to 2 to 3 points above.
+- **Limits:** this is a pattern across districts, not proof of cause. Income data stop at 2024. The actual changes can differ slightly from other sections because only districts with income data are included. Regents results were not modeled.
 
 Source: Census American Community Survey, IRS income data, NYSED fiscal and test data. Full tables, a chart and links to every source are in the [wealth analysis notebook](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_analysis.ipynb), the [Census and tax comparison](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/census_vs_tax_gap.ipynb) and the [data notebook](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/build_wealth_data.ipynb).
 
