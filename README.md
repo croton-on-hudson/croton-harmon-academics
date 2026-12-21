@@ -61,4 +61,20 @@ The AI did not invent the methods. It used standard data analysis techniques and
 - **Methods:** comparing Croton with New York State and with the other Putnam/Northern Westchester BOCES districts, and difference-in-differences (how much Croton's change differed from the state's change over the same years) for any claim made relative to the state. NAEP comparisons use the significance tests published by NCES.
 - **Checking:** each number in the report was checked against the raw data files or the district's slides, and every notebook can be re-run from the public downloads to reproduce the tables and charts.
 
+### How much the person directed the work
+
+These figures are counted from the project's conversation log (Dec 21, 2026, about 13 hours from first message to publication). The sorting into types is a rough hand count.
+
+- **108 messages from the person** directing the AI, across the project chat and its three working threads.
+- **About 40 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, and whether "excellent growth" might mean enrollment rather than scores.
+- **About 60 were instructions** that set the scope, methods and content. The person asked for:
+  - the years to cover (Superintendent Walker's tenure);
+  - the core method of judging claims against state and national trends;
+  - breakdowns by grade and school;
+  - the Algebra I adjustment, kept as a separate attempt;
+  - the COVID, national (NAEP) and AP scoring-change sections;
+  - plain language, footnotes and a double-check of every number;
+  - reproducible notebooks.
+- **8 were corrections or reversals** of the AI's work: undoing an edit, removing sentences or claims, fixing a mislabeled comparison group, and abandoning a restructured third version of the report in favor of the second.
+
 AI can make mistakes. Because every step is in the notebooks, anyone can re-run the work and check it. If you find an error, please open an issue.
