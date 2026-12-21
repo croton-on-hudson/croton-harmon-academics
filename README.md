@@ -78,11 +78,11 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 21, 2026, about 14 hours after the first message. The message count is exact; the sorting into types is a rough hand count.
+These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 21, 2026, about 15 hours after the first message. The message count is exact; the sorting into types is a rough hand count.
 
-- **131 messages from the person** directing the AI, across the project chat and its three working threads, plus approval choices such as adding this repository.
-- **About 44 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, and whether "excellent growth" might mean enrollment rather than scores.
-- **About 73 were instructions** that set the scope, methods, content and presentation. The person asked for:
+- **134 messages from the person** directing the AI, across the project chat and its three working threads, plus approval choices such as adding this repository.
+- **About 46 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, and whether "excellent growth" might mean enrollment rather than scores.
+- **About 74 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;
   - breakdowns by grade and school;
