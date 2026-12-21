@@ -22,6 +22,7 @@ Also:
 | `croton-data/` | Croton-Harmon NYSED data, 2016-2026, as a workbook, CSVs and a notebook |
 | `trend-adjusted/` | Data build, trend-adjusted (state-relative) analysis, the Algebra I adjustment and the Algebra I share question |
 | `national/` | NAEP comparison of New York with other states |
+| `wealth/` | How district income and wealth changed, and the test-score change that would be expected from it |
 
 Each folder has its own README with sources and steps to reproduce its results.
 
@@ -39,6 +40,8 @@ Everything is reproducible from public downloads. Run the notebooks in this orde
 8. [`national/naep_comparison.ipynb`](national/naep_comparison.ipynb): New York vs the nation on NAEP.
 9. [`reports/charts/charts.ipynb`](reports/charts/charts.ipynb): draws the report's charts.
 10. [`reports/build_report.ipynb`](reports/build_report.ipynb): builds `build/report.md`.
+11. [`wealth/build_wealth_data.ipynb`](wealth/build_wealth_data.ipynb): builds the income and test-score tables for New York districts.
+12. [`wealth/wealth_analysis.ipynb`](wealth/wealth_analysis.ipynb): expected effect of rising income on test scores.
 
 Tested with Python 3.13, pandas 3.0, statsmodels 0.15, matplotlib and mdbtools 1.0.
 
@@ -49,6 +52,7 @@ Tested with Python 3.13, pandas 3.0, statsmodels 0.15, matplotlib and mdbtools 1
 - [NAEP Data Service](https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx), the Nation's Report Card
 - [College Board AP score distributions](https://apstudents.collegeboard.org/about-ap-scores/score-distributions) and the [2025 scoring change](https://allaccess.collegeboard.org/2025-ap-exams-scoring-standards-and-security-new-digital-era)
 - [Stanford Education Data Archive (SEDA)](https://edopportunity.org/trends/data/downloads/)
+- [Census American Community Survey](https://www2.census.gov/programs-surveys/acs/summary_file/), [NYSED fiscal profiles](https://www.nysed.gov/fiscal-analysis-research/school-district-fiscal-profiles) and [state aid data](https://www.nysed.gov/fiscal-analysis-research/state-aid-data-files), and [IRS zip code income data](https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-zip-code-data-soi), for district income and wealth
 - District slide decks, from the [district data page](https://www.chufsd.org/about-our-district/district-data): [CET, Nov 5, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/ugj17zszsmhayq4vdgpl/SuperintendentsReport-CETDataPresentationNovember6th2025.pdf), [PVC, Dec 4, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/yhxbb1fqmbrnninoay9g/SuperintendentsReport-PVCDataPresentationDecember4th2025.pdf), [CHHS, Jan 8, 2026](https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf), [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf)
 - [Board meeting videos](https://www.youtube.com/@streamchs1645/streams) and their [croton.news transcripts](https://croton.news) (AI-generated; speaker names can be wrong)
 
@@ -78,15 +82,16 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 21, 2026, about 15 hours after the first message. The message count is exact; the sorting into types is a rough hand count.
+These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 21, 2026, about 17 hours after the first message. The message count is exact; the sorting into types is a rough hand count.
 
-- **134 messages from the person** directing the AI, across the project chat and its three working threads, plus approval choices such as adding this repository.
+- **135 messages from the person** directing the AI, across the project chat and its four working threads, plus approval choices such as adding this repository.
 - **About 46 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, and whether "excellent growth" might mean enrollment rather than scores.
-- **About 74 were instructions** that set the scope, methods, content and presentation. The person asked for:
+- **About 75 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;
   - breakdowns by grade and school;
   - the Algebra I adjustment, kept as a separate attempt;
+  - the check on how much rising local income and wealth should have lifted scores;
   - the COVID, national (NAEP) and AP scoring-change sections;
   - plain language, footnotes and a double-check of every number;
   - reproducible notebooks;
