@@ -45,4 +45,3 @@ Give each checked statement one of:
 Rules:
 - Never guess a value. If your recomputation differs, show both and say which inputs might explain the difference (different grades, years, group or rounding) before calling it wrong.
 - Put any scripts or downloads in a scratch folder outside the repo.
-- If the file is `reports/academic-performance-report.md`, note at the top that the repo copy may be behind the version being edited on claude.ai.

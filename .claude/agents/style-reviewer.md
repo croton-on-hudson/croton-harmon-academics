@@ -27,6 +27,5 @@ Use `grep -n` to find exact line numbers for each finding. Quote the text exactl
 - Group repeated small issues (for example, 12 double spaces) into one finding that lists the lines.
 - Don't rewrite whole sections. If a section's structure is the problem, describe the structure you'd suggest in a few bullets.
 - Respect deliberate choices that the file applies consistently.
-- If the file is `reports/academic-performance-report.md`, note at the top that the repo copy may be behind the version being edited on claude.ai.
 
 End with the summary the guide asks for, and a list of the three changes that would most improve the piece for a non-specialist reader.

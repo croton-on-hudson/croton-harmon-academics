@@ -9,7 +9,8 @@ As one part of that, it checks the claims made in the superintendent's reports t
 **[Read the report.](reports/academic-performance-report.md)** Croton-Harmon's academic performance under Superintendent Walker, what public data show and how the superintendent's reports compare, with charts.
 
 Also:
-- [Positive claims catalog](claims/positive-claims/catalog.md): every positive claim about scores, each with a verdict, and what the district itself acknowledged.
+
+- [Positive claims catalog](claims/positive-claims/catalog.md): every positive claim made to the Board about scores, each with a verdict, and what the district itself acknowledged.
 - [District initiatives, 2022-2026](initiatives/initiatives-report.md): what the district did to raise performance, and whether results changed.
 - [Rising wealth and scores](wealth/wealth-effect-report.md): why rising local wealth didn't lift scores. An [earlier estimate](wealth/wealth-estimate-report.md) covers how much wealth grew and the gain to expect.
 - [Staffing changes](staffing/staffing-report.md): whether hirings, departures or other staffing changes explain the math decline.
@@ -19,22 +20,22 @@ Also:
 
 This repository is the source of truth for the report and every write-up.
 
-**The report is being edited elsewhere right now.** Since Dec 22, 2026 it is being edited in a [document on claude.ai](https://claude.ai/artifact/PuHHWad6ouqj1yazi7MQ55), made from this repository's version. Until those edits are copied back here, don't change `reports/academic-performance-report.md`. Every other file can be edited here directly.
+The report was edited for a time in a [document on claude.ai](https://claude.ai/artifact/PuHHWad6ouqj1yazi7MQ55). Since Dec 22, 2026 the copy here is the current one again; that document is not kept up to date.
 
 ## Folders
 
-| Folder | What it holds |
-|---|---|
-| `reports/` | The report (`academic-performance-report.md`), `charts/`, which draws the charts, and `number_checks.ipynb`, which reproduces figures no other notebook covers |
-| `claims/` | The claims list, the slide decks, and `positive-claims/` (the catalog and its checks) |
-| `croton-data/` | Croton-Harmon NYSED data, 2016-2026, as a workbook, CSVs and a notebook |
-| `trend-adjusted/` | Data build, trend-adjusted (state-relative) analysis, the Algebra I adjustment and the Algebra I share question |
-| `initiatives/` | The district's academic initiatives since 2022 and what changed after each, with the data and scripts behind it |
-| `national/` | NAEP comparison of New York with other states |
-| `wealth/` | How district income and wealth changed, and the test-score change that would be expected from it, with two written reports (`wealth-estimate-report.md`, then `wealth-effect-report.md`) |
-| `staffing/` | Whether hirings, departures or other staffing changes could explain the math decline, with a written report (`staffing-report.md`) |
-| `facts/` | Every key fact and the tags for every claim, as CSVs that generate the [project board](https://github.com/orgs/croton-on-hudson/projects/3) (`scripts/sync_board.py`) |
-| `reappointment/` | What each board member praised when extending the superintendent's contract on June 12, 2025, whether academic results came up, and how trustees asked for a yearly performance report that had stopped |
+| Folder            | What it holds                                                                                                                                                                                           |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `reports/`        | The report (`academic-performance-report.md`), `charts/`, which draws the charts, and `number_checks.ipynb`, which reproduces figures no other notebook covers                                          |
+| `claims/`         | The claims list, the slide decks, and `positive-claims/` (the catalog and its checks)                                                                                                                   |
+| `croton-data/`    | Croton-Harmon NYSED data, 2016-2026, as a workbook, CSVs and a notebook                                                                                                                                 |
+| `trend-adjusted/` | Data build, trend-adjusted (state-relative) analysis, the Algebra I adjustment and the Algebra I share question                                                                                         |
+| `initiatives/`    | The district's academic initiatives since 2022 and what changed after each, with the data and scripts behind it                                                                                         |
+| `national/`       | NAEP comparison of New York with other states                                                                                                                                                           |
+| `wealth/`         | How district income and wealth changed, and the test-score change that would be expected from it, with two written reports (`wealth-estimate-report.md`, then `wealth-effect-report.md`)                |
+| `staffing/`       | Whether hirings, departures or other staffing changes could explain the math decline, with a written report (`staffing-report.md`)                                                                      |
+| `facts/`          | Every key fact and the tags for every claim, as CSVs that generate the [project board](https://github.com/orgs/croton-on-hudson/projects/3) (`scripts/sync_board.py`)                                   |
+| `reappointment/`  | What each board member praised when extending the superintendent's contract on June 12, 2025, whether academic results came up, and how trustees asked for a yearly performance report that had stopped |
 
 Each folder has its own README with sources and steps to reproduce its results.
 
@@ -104,11 +105,11 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 40 hours after the first message. The message count may be off by one or two, and the sorting into types is a rough hand count.
+These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 41 hours after the first message. The message count may be off by one or two, and the sorting into types is a rough hand count.
 
-- **About 233 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, using corrected wording on how the middle school's new programs line up with its math decline, and tracking facts and claims as issues in this repository.
+- **About 244 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, using corrected wording on how the middle school's new programs line up with its math decline, tracking facts and claims as issues in this repository, starting with a fact-check of every item on the board, unlocking the report to apply every correction, and the ratings for claims 5 and 7, 18 and 23 and the attribution of claims 52 and 54.
 - **About 77 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree, what the source is for worldwide AP averages, and how the errors in the AI's own report happened and were caught, and whether staffing changes or new initiatives might explain the math decline, or whether it is better explained by lower-performing classes, what caused the 2025 statewide reading swing, and how experts say rising wealth affects scores, how long that takes, and why it didn't lift Croton's, and whether richer families moving in, rather than the same families getting richer, explains the rise, and how economic disadvantage is linked to the score gap and which state data show it, and why the board extended the superintendent's contract, and whether the environment's lock file should be shared.
-- **About 135 were instructions** that set the scope, methods, content and presentation. The person asked for:
+- **About 146 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;
   - breakdowns by grade and school;
@@ -134,6 +135,8 @@ These figures are counted from the project's conversation log and are updated wi
   - making the dashed lines visible in a chart legend, and adding the grade-by-grade pattern of the 2025 statewide reading swing;
   - AI reviewers for the writing style, the facts against their sources, the notebook analysis and the repository's structure;
   - a project board tracking every key fact and district claim, with fields and labels by school, test, grade and comparison, status values suited to reviewing data rather than building a product, and IDs that show what each item is about, kept in sync with every change to a fact or claim and linked from this README, with step-by-step setup of the token that syncs it and a test push;
+  - permissions broad enough that routine commands, pushes and fetches from public sources don't each need approval;
+  - a writer agent as the only one that edits the reports and catalog, with researchers and fact-checkers limited to reporting;
   - updating these figures with every commit;
   - a pipenv environment for the notebooks and scripts, and a list of files for git to ignore.
 - **15 were corrections or reversals** of the AI's work: pointing out that not every meeting's slides had been reviewed, undoing an edit, pointing out a missing high school math decline, removing sentences or claims, fixing a mislabeled comparison group, pointing out that a draft made the 2023 test change sound like the cause of Croton's drop in top math scores when every district took the same tests, correcting how the AI described a former administrator's role, abandoning a restructured third version of the report in favor of the second, retitling the report twice so the title covers the district's overall performance rather than only the claim checks, and pointing out that the board's status values had already been set.

@@ -14,7 +14,6 @@ Read the root `README.md` first, as a newcomer would, and follow its "Start here
 - Does the first screen say what the project is, who did it, what it concludes and where to start? Is the main conclusion stated anywhere in the README, or only in the report?
 - Is there a short path for the non-technical reader (read the report) and a separate one for someone who wants to check the work (notebooks and data)?
 - Are terms that a newcomer meets in the README (DiD, low-need, BOCES, PNW, Regents) explained or linked?
-- Does the README say plainly that the main report is being edited on claude.ai, and where the latest version is?
 
 Then open every folder README. For each folder, check that it says: what question the folder answers; its conclusion in a sentence or two, with a link to where the full finding is written; its files and what each is; its sources; and how to reproduce it. Note folders that lack any of these.
 

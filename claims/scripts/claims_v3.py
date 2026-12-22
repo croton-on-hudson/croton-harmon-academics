@@ -141,4 +141,29 @@ for r in rows:
 # Rows 39-42 were logged from slides. The captions show the same claims were also said aloud.
 for n,v,t in (('39','OCB-OCObhIA',1325),('40','OCB-OCObhIA',1303),('41','eUDigHQncn8',5591),('42','eUDigHQncn8',5695)):
     assert not byn[n]['video_link']; byn[n]['video_link']=YT+f'{v}&t={t}s'
+# Corrections from the Dec 22, 2026 fact-check of every claim.
+byn={r['#']:r for r in rows}
+def fix(n, **k):
+    r = byn[n]
+    for col, (old, new) in k.items():
+        if old is None: r[col] = new
+        else:
+            assert old in r[col], (n, col, old); r[col] = r[col].replace(old, new)
+fix('5', slide_source=('p.~20', 'p.18'))
+for n in ('26', '27'):
+    fix(n, transcript_vs_slide=(None, 'MATCHES SLIDE (see claims 60 and 61)'), slide_source=(None, 'https://croton.news/document/8519'))
+fix('41', slide_source=('p.4,12', 'p.7,11'))
+fix('42', slide_source=('p.7-8', 'p.9-11'))
+fix('48', meeting=(None, "Superintendent's Report: PVC data (slides)"), slide_source=(None, 'PVC deck, Dec 4, 2025, p.11'))
+fix('16', notes_and_flags=('College Board changed APUSH/AP scoring in 2025; national score distributions shifted. Worth checking against national 2025 APUSH results.', 'AP US History was not among the nine subjects College Board rescored in 2025.'))
+fix('11', notes_and_flags=('Holds when said.', 'Holds when said. The "719" quote is at t=3189.'))
+fix('1', notes_and_flags=(None, 'CHECKED Dec 22, 2026: College Board\'s 2024 national Honor Roll report lists Croton-Harmon High School as "Platinum with Access".'))
+for n in ('17', '24'):
+    fix(n, notes_and_flags=('"1 of 3 in the region" cannot be checked because the 2024 list was taken down.', '"1 of 3 in the region" is confirmed by College Board\'s 2024 national report: Croton, John Jay (Katonah-Lewisboro) and North Salem.'))
+for n in ('52', '54'):
+    fix(n, speaker=(None, 'Stephen Walker'), role=(None, 'Superintendent (transcript label "Speaker 6"; attributed from context, not confirmed on video)'))
+fix('58', meeting=('BOE meeting Nov 19, 2026', 'BOE work session Nov 19, 2026'))
+fix('64', notes_and_flags=('6th only on NYSED combined figure, which is blank for Katonah-Lewisboro.', '6th only on the deck\'s unweighted average of the six grade rates, which puts Garrison (90 students) below Croton.'))
+fix('71', notes_and_flags=('rose 8.3, 6.5 and 20.6 points', 'rose 8.2, 6.6 and 20.6 points'))
+fix('71', notes_and_flags=('rose 2.5, 2.1 and 11.5 statewide', 'rose 2.5, 2.2 and 11.5 statewide'))
 w=csv.DictWriter(open(OUT,'w',newline=''),fieldnames=F); w.writeheader(); w.writerows(rows); print(len(rows))

@@ -8,9 +8,9 @@ Croton-Harmon parents, residents, trustees and journalists. Most are not statist
 
 ## Ground rules for reviewers
 
-- **Reviewers report. They don't edit.** Return findings and let the person decide what to change.
-- **The main report is locked.** `reports/academic-performance-report.md` is being edited on claude.ai (see the README's "Start here"). Review it if asked, but never change it, and say in the findings that the repo copy may be behind the claude.ai version.
-- **Use the Anaconda Python.** On this machine the default `python3` has no pandas. Use `/opt/anaconda3/bin/python3` and `/opt/anaconda3/bin/jupyter`, or use the `csv` module for quick checks.
+- **Reviewers report. They don't edit.** Return findings and let the person decide what to change. Approved changes to the write-ups are made only by the `report-writer` agent. Never write to a report, sub-report or the catalog, even with Bash.
+- **Use the project's pipenv environment.** The default `python3` has no pandas. Use `.venv/bin/python` (or `pipenv run python`) from the repository root, and `.venv/bin/jupyter` for notebooks. Plain `python3` with the `csv` module is fine for quick checks.
+- **Keep shell commands simple so they don't need approval.** Avoid shell loops and `$(...)` substitutions. For anything more than one command, put the work in a short Python script (for PDFs, call `pdftotext` from Python with `subprocess`) and run it with `.venv/bin/python`. Scratch scripts go in the session scratchpad under `/private/tmp/claude-503/`.
 - **Keep checks separate from the repo.** Write any scratch files, re-run notebooks or downloads outside the repository (use the session scratchpad or a `mktemp -d` folder). Never let a check change tracked files.
 - **Don't name teachers.** Leaders (superintendent, principals, assistant superintendents, trustees) may be named, because their roles are public. Teachers appear only as counts or roles ("a PVC math teacher").
 - **Separate facts from judgment.** A finding about a wrong number is different from a finding about tone. Say which one each finding is.

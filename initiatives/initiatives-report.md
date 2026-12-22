@@ -58,7 +58,7 @@ Pierre Van Cortlandt added passion periods in 2023-24, extra literacy and specia
 
 In October 2026 the superintendent said [fewer of the added staff had gone to math](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5955) and that the district would look at this in the next budget.
 
-**Algebra for All** did widen access: every 8th grader now takes Algebra I, and 102 of 122 passed the Regents in 2026. The district-wide pass rate, which includes high school students, fell from 88% to 77%, while similar districts held at about 87%. The [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md) covers this in detail.
+**Algebra for All** did widen access: nearly all 8th graders (98%) now take Algebra I, and 102 of 122 passed the Regents in 2026. The district-wide pass rate, which includes high school students, fell from 88% to 77%, while similar districts held at about 87%. The [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md) covers this in detail.
 
 ## High school results show no clear gain from coaching
 
@@ -73,7 +73,7 @@ Croton-Harmon High School has had two part-time instructional coaches since 2022
 | Global History, top level | 31% | 35% | 43% | 50% |
 | English, top level | 65% | 50% | 65% | 60% |
 
-More students took some of these exams, which can lower the rate while helping more students. Chemistry takers doubled from 50 to 100, and the number passing rose from 40 to 65. Geometry takers rose from 75 to 101, and the number passing rose from 73 to 91.
+More students took some of these exams, which can lower the rate while helping more students. Chemistry takers doubled from about 50 in 2022 to about 100 in 2026, and the number passing rose from 40 to 65. Geometry takers rose from 75 to 101, and the number passing rose from 73 to 91.
 
 **AP Environmental Science** switched to a project-based course in 2024-25. The share scoring 3 or higher went from 54% to 89% in the first year, against 69% worldwide, which is too large a gap to be chance. In 2026 it was 79%, against 71% worldwide, a difference that could be chance with 39 students.
 
