@@ -25,6 +25,7 @@ Also:
 | `initiatives/` | The district's academic initiatives since 2022 and what changed after each, with the data and scripts behind it |
 | `national/` | NAEP comparison of New York with other states |
 | `wealth/` | How district income and wealth changed, and the test-score change that would be expected from it, with two written reports (`wealth-estimate-report.md`, then `wealth-effect-report.md`) |
+| `staffing/` | Whether hirings, departures or other staffing changes could explain the math decline, with a written report (`staffing-report.md`) |
 
 Each folder has its own README with sources and steps to reproduce its results.
 
@@ -48,6 +49,7 @@ Everything is reproducible from public downloads. Run the notebooks in this orde
 14. [`wealth/wealth_timing.ipynb`](wealth/wealth_timing.ipynb): when income rose, whether score gains arrive years later, which students lost ground, and how closely disadvantage tracks scores.
 15. [`wealth/movers.ipynb`](wealth/movers.ipynb): whether richer families moving in explains the income growth.
 16. [`reports/number_checks.ipynb`](reports/number_checks.ipynb): top scores (Level 4), the English Regents near-ties, the rough national comparison, and Croton's yearly gaps with the state and similar districts.
+17. [`staffing/staffing_checks.ipynb`](staffing/staffing_checks.ipynb): teacher turnover, experience and class sizes against similar districts, and when math fell. The hire and departure counts were made by hand from board votes, so they are the one part that can't be re-run.
 
 After step 3, `python3 claims/scripts/claims_v3.py` turns `claims_v2.csv` into the current list, `claims_v3.csv`.
 

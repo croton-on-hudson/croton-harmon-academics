@@ -1,0 +1,83 @@
+# Staffing changes and Croton-Harmon’s math decline
+
+December 22, 2026. Exported from the [live document](https://claude.ai/artifact/7N9T2MHJjDcVJeGQJGmtAt).
+
+No hiring or departure found in the public record explains the math decline. Teacher turnover and the share of new teachers were ordinary for a low-need district. Two changes at the middle school in 2025-26 fit the timing of its largest drop, but that is not evidence that either caused it.
+
+“Similar districts” means the state’s low-need group. Leaders are named because their roles are public. Teachers appear only as counts.
+
+## Two separate drops need explaining
+
+- **Elementary, spring 2023:** the drop was 3rd grade math alone. Proficiency fell from 66.4% to 46.8%, while similar districts gained 5.6 points. None of 114 similar districts fell as far. It was back to 66.7% a year later.
+- **Middle school, 2022 to 2026:** grades 5-7 went from 4.5 points ahead of similar districts to 6.8 behind. The largest single-year loss was 2025 to 2026, when Croton fell from 74.2% to 68.0%.
+
+## Elementary school: staffing doesn’t explain a one-year, one-subject drop
+
+**What changed at Carrie E. Tompkins (CET)**
+
+- Principal Kern Mojica left in March 2021 after seven months. Kerri Bianchi, the assistant principal, took over.
+- The votes show no one appointed to her old job until Craig Campanaro in August 2022, about a week before school opened.
+- Four teacher leaves in 2021-22 were covered by replacements.
+- Three new classroom teachers and one special education teacher were appointed for 2022-23.
+
+**Why this is a weak explanation**
+
+- The same 3rd graders’ reading held up. Third grade reading rose 3.1 points in 2023 while similar districts fell 3.5. A general staffing problem would probably have hurt both subjects.
+- More new staff arrived in 2024-25, when CET added eight. Grades 3-4 math then closed from 7.5 points behind similar districts in 2024 to 1.2 behind in 2026.
+- The 2023 class largely caught up. It was 27.9 points behind similar districts in 3rd grade, 9.6 behind in 4th and 1.2 behind in 5th.
+
+This points to something specific to 3rd grade math that year, such as what was taught, or to that year’s test. In June 2026 Superintendent Walker said the district [had looked into it at the time](https://www.youtube.com/watch?v=W5r4TvoAzJY&t=1295s) with CET’s principal and assistant principal. He didn’t say what they found.
+
+## Middle school: two 2025-26 changes fit the timing
+
+| Change at Pierre Van Cortlandt (PVC) | When | Does the timing fit? |
+| --- | --- | --- |
+| Assistant principal Lauren Scollins left; Nichole Kelly succeeded her | June 2022 | Weakly. The grades 5-7 lead shrank from 4.5 to 1.0 points that year, but most of the loss came later |
+| Principal Michael Plotkin left; [Kelly became interim principal](https://croton.news/article/321). No vote filling her assistant principal job was found | October 2025 | Yes, for the 2026 drop only |
+| [Grades 5-8 math curriculum reworked](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=3162s) for Algebra for All | Work began 2024-25; launched September 2025 | Yes, for the 2026 drop only |
+| Math teachers hired or leaving | None identified, 2021 to 2026 | No |
+
+- **The slide began earlier.** Grades 5-7 had already gone from 4.5 points ahead to 3.2 behind by 2024, with Plotkin in charge throughout.
+- **Support staff grew.** In March 2025 Plotkin said PVC had [“sparse academic support staff”](https://www.youtube.com/watch?v=awSTEKQyTaU&t=5505s) three or four years before and was now in a much better place. No cut to math support turned up.
+- **Little of the growth went to math.** In October 2026 Walker said [most added support staffing had gone to English](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5955). He also said he wants PVC’s schedule to let students get math help from their own math teacher, which doesn’t always happen across the district now.
+- **Several things changed at once in 2025-26**, including coaches and interdisciplinary humanities, so their effects can’t be separated.
+
+## High school: the math department turned over, mostly too late to matter yet
+
+Five math teachers left between November 2025 and August 2026: one mid-year resignation, [three retirements](https://croton.news/meeting/65) and [one summer resignation](https://croton.news/meeting/252). Four were hired for 2026-27. In September 2026 the interim principal said [most of the department was new to the district](https://croton.news/transcript/boarddocs-DWXP3Z62B9FE#t=2330).
+
+Only the mid-year departure came before the June 2026 Regents. Two colleagues each took on an extra class to cover. The turnover is a reason to watch the 2027 results, not an explanation for earlier ones.
+
+## Croton’s turnover was ordinary
+
+| State measure | 2022 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- |
+| Teacher turnover, Croton | 10% | 6% | 8% | 11% |
+| Teacher turnover, typical similar district | 10% | 9% | 9% | 9% |
+| Inexperienced teachers, CET | 15% | 14% | 14% | 18% |
+| Inexperienced teachers, PVC | 10% | 10% | 8% | 10% |
+| Inexperienced teachers, typical school in similar districts | 11% | 12% | 11% | 11% |
+
+“Typical” is the median. Almost no Croton teachers were teaching outside their certification. Third grade math classes averaged 19 students in 2023, against 18 in similar districts.
+
+## What the record can’t show
+
+- **Who taught math.** Many elementary-certified teachers cover several subjects, and most votes don’t give a grade. Five PVC retirements from 2022 to 2024 were recorded without a subject, so a math departure could be among them.
+- **Reassignments.** Moving a teacher between grades or subjects needs no board vote.
+- **Short absences.** Only leaves that went to the board are counted.
+- **Discussion.** No transcripts exist for 2022-23 meetings.
+- **Turnover by school.** The state publishes it only for the whole district.
+
+## Questions for the district
+
+1. What did the review of the 2023 3rd grade math results find?
+2. Which grades 5-8 math topics moved or were cut back for Algebra for All, and did 2026 scores fall on those topics?
+3. How many staff hours of math support did PVC provide each year since 2021-22?
+4. Who covered the assistant principal’s duties at PVC from October 2025 to June 2026?
+
+## Sources
+
+- [Board of Education agendas](https://go.boarddocs.com/ny/chufsd/Board.nsf/Public): every instructional and administrative personnel item found from June 2020 to August 2026
+- [NYSED data downloads](https://data.nysed.gov/downloads.php): Student and Educator databases 2018-2025, and School Report Card databases 2022-2026
+- [CET budget presentation, April 2026](https://croton.news/document/8519), for the eight new staff
+- [croton.news](https://croton.news) transcripts, which are AI-generated and can contain errors
