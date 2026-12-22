@@ -135,7 +135,7 @@ Not found publicly: the Apr 9, 2026 budget decks, the Jun 11, 2026 math deck and
 
 ## positive-claims/
 
-`positive-claims/catalog.md` lists every positive claim about scores with a verdict. `positive_claims_checks.ipynb` produces its numbers: AP scores vs the worldwide and New York averages, Regents ranks in the region, and cohort growth against the state. Its outputs are `croton_ap.json` (Croton AP score counts from the Fall 2026 report) and `ap_vs_global.csv`.
+`positive-claims/catalog.md` lists every positive claim about scores with a verdict, covering all meetings in `claims_v3.csv`, plus a table of what the district itself acknowledged. `positive_claims_checks.ipynb` produces its numbers: AP scores vs the worldwide and New York averages, Regents ranks in the region, and cohort growth against the state. Its outputs are `croton_ap.json` (Croton AP score counts from the Fall 2026 report) and `ap_vs_global.csv`.
 
 ## v3 all-meetings pass (Dec 2026)
 - `claims_v3.csv` (68 rows) is built by `scripts/claims_v3.py` from `claims_v2.csv`. It fixes the Fall 2026 report date to 2026-10-15 and adds 17 rows.

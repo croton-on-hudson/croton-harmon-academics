@@ -9,7 +9,7 @@ As one part of that, it checks the claims made in the superintendent's reports t
 **[Read the report](build/report.md)**: Croton-Harmon's academic performance under Superintendent Walker, what public data show and how the superintendent's reports compare, with charts.
 
 Also:
-- [Positive claims catalog](claims/positive-claims/catalog.md): every positive claim about scores, each with a verdict.
+- [Positive claims catalog](claims/positive-claims/catalog.md): every positive claim about scores, each with a verdict, and what the district itself acknowledged.
 - [Claims list](claims/claims_v3.csv): every claim checked, with quotes, video links and slide sources.
 
 ## Folders
@@ -83,11 +83,11 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 20 hours after the first message. The message count is exact; the sorting into types is a rough hand count.
+These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 21 hours after the first message. The message count is exact; the sorting into types is a rough hand count.
 
-- **157 messages from the person** directing the AI, across the project chat and its four working threads, plus approval choices such as adding this repository.
-- **About 54 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree.
-- **About 86 were instructions** that set the scope, methods, content and presentation. The person asked for:
+- **159 messages from the person** directing the AI, across the project chat and its four working threads, plus approval choices such as adding this repository.
+- **About 55 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree.
+- **About 87 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;
   - breakdowns by grade and school;
@@ -100,7 +100,8 @@ These figures are counted from the project's conversation log and are updated wi
   - a closer look at the role of the former assistant superintendent in curriculum and Algebra for All;
   - the district's own statements that reading follows the state and that math fell while the state rose, added as proof points, and a caveat that English Regents ranks can hinge on fractions of a point;
   - a section on top scores (Level 4) in grades 3-8;
-  - removing stale reports and files.
+  - removing stale reports and files;
+  - bringing the positive-claims catalog up to date with every meeting, including what the district itself acknowledged.
 - **14 were corrections or reversals** of the AI's work: pointing out that not every meeting's slides had been reviewed, undoing an edit, pointing out a missing high school math decline, removing sentences or claims, fixing a mislabeled comparison group, pointing out that a draft made the 2023 test change sound like the cause of Croton's drop in top math scores when every district took the same tests, correcting how the AI described a former administrator's role, abandoning a restructured third version of the report in favor of the second, and retitling the report twice so the title covers the district's overall performance rather than only the claim checks.
 
 AI can make mistakes. Because every step is in the notebooks, anyone can re-run the work and check it. If you find an error, please open an issue.
