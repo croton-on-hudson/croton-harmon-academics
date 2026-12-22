@@ -1,0 +1,39 @@
+group,measure,estimate,moe90
+all households,average income growth %,28.1,6.8
+all households,"under 5 years: share of households, first period %",32.1,1.6
+all households,"under 5 years: share of households, last period %",32.2,1.8
+all households,"under 5 years: average income, first period",119443.1,8642.1
+all households,"under 5 years: average income, last period",160759.7,12583.7
+all households,under 5 years: income growth %,34.6,13.7
+all households,under 5 years: share of total growth %,33.4,10.9
+all households,"5-9 years: share of households, first period %",15.1,1.4
+all households,"5-9 years: share of households, last period %",18.3,1.8
+all households,"5-9 years: average income, first period",145099.1,17293.3
+all households,"5-9 years: average income, last period",197382.0,18645.2
+all households,5-9 years: income growth %,36.0,19.9
+all households,5-9 years: share of total growth %,22.0,9.1
+all households,"10+ years: share of households, first period %",52.8,1.8
+all households,"10+ years: share of households, last period %",49.4,1.7
+all households,"10+ years: average income, first period",154051.3,8109.2
+all households,"10+ years: average income, last period",188835.7,11106.7
+all households,10+ years: income growth %,22.6,9.2
+all households,10+ years: share of total growth %,44.7,12.4
+households with children,average income growth %,35.1,10.9
+households with children,"under 5 years: share of households, first period %",39.7,3.2
+households with children,"under 5 years: share of households, last period %",39.3,3.3
+households with children,"under 5 years: average income, first period",141337.1,15666.1
+households with children,"under 5 years: average income, last period",214371.5,23279.1
+households with children,under 5 years: income growth %,51.7,22.4
+households with children,under 5 years: share of total growth %,47.6,16.7
+households with children,"5-9 years: share of households, first period %",21.3,2.5
+households with children,"5-9 years: share of households, last period %",27.9,3.8
+households with children,"5-9 years: average income, first period",203897.1,29995.9
+households with children,"5-9 years: average income, last period",248115.7,31021.7
+households with children,5-9 years: income growth %,21.7,22.4
+households with children,5-9 years: share of total growth %,17.9,14.5
+households with children,"10+ years: share of households, first period %",39.0,3.3
+households with children,"10+ years: share of households, last period %",32.9,2.8
+households with children,"10+ years: average income, first period",187647.9,18365.8
+households with children,"10+ years: average income, last period",243524.1,28341.4
+households with children,10+ years: income growth %,29.8,19.8
+households with children,10+ years: share of total growth %,33.1,16.9

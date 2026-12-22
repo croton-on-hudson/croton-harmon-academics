@@ -1,0 +1,55 @@
+measure,acs_end_year,estimate,moe90
+households,2019,3394,169
+owners,2019,2507,188
+renters,2019,887,147
+"moved in during about the last 5 years, owners",2019,256,87
+"moved in during about the last 5 years, renters",2019,350,130
+"median income, owners",2019,155042,13022
+"median income, renters",2019,69931,17637
+households at $200k+,2019,902,122
+  householder 25-44,2019,251,65
+  householder 45-64,2019,537,91
+  householder 65+,2019,114,46
+married couples with own children under 18,2019,1014,104
+  at $200k+,2019,539,95
+married couples without own children under 18,2019,967,124
+  at $200k+,2019,253,68
+children 5-17,2019,1778,212
+  moved within the county last year,2019,233,130
+  moved from outside the county last year,2019,29,33
+households,2022,3274,192
+owners,2022,2600,191
+renters,2022,674,135
+"moved in during about the last 5 years, owners",2022,260,91
+"moved in during about the last 5 years, renters",2022,193,85
+"median income, owners",2022,200417,27371
+"median income, renters",2022,111250,31378
+households at $200k+,2022,1345,192
+  householder 25-44,2022,272,89
+  householder 45-64,2022,841,145
+  householder 65+,2022,232,87
+married couples with own children under 18,2022,976,133
+  at $200k+,2022,541,130
+married couples without own children under 18,2022,1185,182
+  at $200k+,2022,625,180
+children 5-17,2022,1564,250
+  moved within the county last year,2022,240,179
+  moved from outside the county last year,2022,30,37
+households,2024,3352,257
+owners,2024,2621,262
+renters,2024,731,161
+"moved in during about the last 5 years, owners",2024,280,113
+"moved in during about the last 5 years, renters",2024,266,115
+"median income, owners",2024,226782,25997
+"median income, renters",2024,142961,20080
+households at $200k+,2024,1615,244
+  householder 25-44,2024,388,106
+  householder 45-64,2024,968,201
+  householder 65+,2024,259,86
+married couples with own children under 18,2024,944,161
+  at $200k+,2024,659,138
+married couples without own children under 18,2024,1387,211
+  at $200k+,2024,774,195
+children 5-17,2024,1561,259
+  moved within the county last year,2024,133,147
+  moved from outside the county last year,2024,23,35

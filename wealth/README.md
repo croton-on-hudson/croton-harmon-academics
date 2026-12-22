@@ -10,12 +10,19 @@ The report shows only 2022 to 2026, the superintendent's tenure: 0.3 to 1.5 poin
 
 **Is a boost still on its way?** Average income per tax return rose 26% from 2018 to 2023 (21% in similar districts), and most of that came by 2022. Districts whose incomes grew fastest from 2012-13 to 2018-19 did not gain more in math from 2022 to 2026, so there is no sign of a general delayed effect. School spending per pupil rose 20% from 2018-19 to 2024-25, against 26% in similar districts. In grades 5-7 math, economically disadvantaged students went from 0.6 points behind the same group in similar districts to 32.8 behind (49 students tested in 2026), and other students from 4.4 ahead to 2.4 behind. The research behind this is in the [write-up](https://claude.ai/artifact/BwJLM4wN94xDbWcUMwE93i).
 
+**Did richer families move in?** Partly, but the evidence doesn't make newcomers the main cause. In northwest Westchester, households in their homes under five years account for about a third of income growth, matching their share of households, and nearer half among households with children (31% to 64%). They still earn less than long-term residents. In Croton, recent movers did not become more common, and most added $200,000+ households are couples without children at home. Home buyers' typical income was flat at about $170,000 from 2018 to 2021 and $238,000 from 2022 to 2025. No source follows families over time, and lower-income households leaving can't be ruled out as part of the rise.
+
 | File | What it is |
 |---|---|
 | `build_wealth_data.ipynb` | Downloads the public sources and builds `data/`. Needs `mdbtools` and about 12 GB of disk |
 | `wealth_analysis.ipynb` | The analysis, tables and chart. Runs from `data/` in seconds |
 | `census_vs_tax_gap.ipynb` | Tests how much pupil numbers, top earners and capital gains explain the gap between Census and state tax growth |
 | `wealth_timing.ipynb` | When income rose, whether gains arrive with a delay, and which students lost ground |
+| `movers.ipynb` | Tests whether richer newcomers explain the income growth. Downloads about 3 GB |
+| `data/movers_croton_census.csv` | Croton households by move-in date, income, age and children, three Census periods |
+| `data/income_by_time_in_home.csv` | Income by years in the home, northwest Westchester, with margins |
+| `data/home_buyers.csv` | Home buyers' incomes and prices by year, Croton and Westchester |
+| `data/westchester_migration.csv` | IRS incomes of people arriving in, leaving and staying in Westchester |
 | `data/delay_test.csv` | Link between earlier and later income growth and 2022-2026 score changes |
 | `data/gap_by_income_group.csv` | Croton's gap to similar districts by subject, grades and family income |
 | `data/low_need_scores_by_income_group.csv` | Students tested and proficient by family income, low-need districts |
@@ -34,4 +41,4 @@ The report shows only 2022 to 2026, the superintendent's tenure: 0.3 to 1.5 poin
 - IRS zip code data are split between districts by population, a tax return is not a household, and IRS data stop at tax year 2023.
 - New York City is left out. Regents results are not modeled.
 
-**Sources:** Census ACS 5-year summary files; NYSED School District Fiscal Profiles and State Aid data files; IRS zip code income data; NYSED report card, enrollment and 2018-19 grades 3-8 databases. Links are in `build_wealth_data.ipynb`. NYSED's www server leaves out an intermediate certificate; see `fetch` in that notebook if its two files fail to download.
+**Sources:** Census ACS 5-year summary files; NYSED School District Fiscal Profiles and State Aid data files; IRS zip code income data; NYSED report card, enrollment and 2018-19 grades 3-8 databases. `movers.ipynb` adds Census microdata, federal mortgage (HMDA) records and IRS migration files. Links are in the two notebooks. NYSED's www server leaves out an intermediate certificate; see `fetch` in that notebook if its two files fail to download.
