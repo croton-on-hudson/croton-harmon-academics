@@ -4,6 +4,8 @@ Did Croton-Harmon residents get richer between 2019 and 2026, and what should th
 
 **Result.** Croton's typical household income rose 51% between the 2015-19 and 2020-24 Census averages (margin 30% to 74%), against about 24% in similar low-need districts. State tax-return data show almost no extra growth (63% vs 60% per pupil). Across about 610 New York districts, that points to a gain of about 0.5 to 2.3 points in grades 3-8 math and 0.2 to 1.1 in reading, relative to low-need districts. The low end is more likely (see below). Since 2019, math actually fell 6.5 points against them, and reading rose 2.0.
 
+The report shows only 2022 to 2026, the superintendent's tenure: 0.3 to 1.5 points expected in math against an actual drop of 6.1, and 0.2 to 1.1 expected in reading against an actual rise of 0.7. Income growth is still measured from 2015-19 to 2020-24, because the data can't isolate growth since 2022. The 2019 results stay here and in the notebooks.
+
 **Why the two income sources differ.** Census puts Croton's growth 19 points ahead of the low-need median, state tax records 2 ahead, a 17-point gap. Pupil numbers explain 1 to 7 points, depending on the count used. Top earners and capital gains explain none: they push the other way. The remaining 10 to 16 points are unexplained. IRS returns side with the state, so Census survey error is the likeliest reason, though it isn't proven.
 
 | File | What it is |

@@ -10,7 +10,7 @@ As one part of that, it checks the claims made in the superintendent's reports t
 
 Also:
 - [Positive claims catalog](claims/positive-claims/catalog.md): every positive claim about scores, each with a verdict.
-- [Claims list](claims/claims_v2.csv): every claim checked, with quotes, video links and slide sources.
+- [Claims list](claims/claims_v3.csv): every claim checked, with quotes, video links and slide sources.
 
 ## Folders
 
@@ -83,21 +83,23 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 21, 2026, about 17 hours after the first message. The message count is exact; the sorting into types is a rough hand count.
+These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 20 hours after the first message. The message count is exact; the sorting into types is a rough hand count.
 
-- **142 messages from the person** directing the AI, across the project chat and its four working threads, plus approval choices such as adding this repository.
-- **About 49 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree.
-- **About 78 were instructions** that set the scope, methods, content and presentation. The person asked for:
+- **152 messages from the person** directing the AI, across the project chat and its four working threads, plus approval choices such as adding this repository.
+- **About 53 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree.
+- **About 83 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;
   - breakdowns by grade and school;
   - the Algebra I adjustment, kept as a separate attempt;
-  - the check on how much rising local income and wealth should have lifted scores, added to the report, and a test of how much enrollment and top earners explain the gap between income sources;
+  - the check on how much rising local income and wealth should have lifted scores, added to the report, and a test of how much enrollment and top earners explain the gap between income sources, with the report's version limited to 2022-2026;
   - the COVID, national (NAEP) and AP scoring-change sections;
   - plain language, footnotes and a double-check of every number;
   - reproducible notebooks;
   - credit to croton.news and the other sources, and a note on how much of the work the person directed;
-  - a closer look at the role of the former assistant superintendent in curriculum and Algebra for All.
-- **12 were corrections or reversals** of the AI's work: undoing an edit, pointing out a missing high school math decline, removing sentences or claims, fixing a mislabeled comparison group, correcting how the AI described a former administrator's role, abandoning a restructured third version of the report in favor of the second, and retitling the report twice so the title covers the district's overall performance rather than only the claim checks.
+  - a closer look at the role of the former assistant superintendent in curriculum and Algebra for All;
+  - the district's own statements that reading follows the state and that math fell while the state rose, added as proof points, and a caveat that English Regents ranks can hinge on fractions of a point;
+  - removing stale reports and files.
+- **13 were corrections or reversals** of the AI's work: pointing out that not every meeting's slides had been reviewed, undoing an edit, pointing out a missing high school math decline, removing sentences or claims, fixing a mislabeled comparison group, correcting how the AI described a former administrator's role, abandoning a restructured third version of the report in favor of the second, and retitling the report twice so the title covers the district's overall performance rather than only the claim checks.
 
 AI can make mistakes. Because every step is in the notebooks, anyone can re-run the work and check it. If you find an error, please open an issue.

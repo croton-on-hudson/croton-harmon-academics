@@ -1,6 +1,8 @@
-# Superintendent / administrator claims (v1 and v2, 2026-12-21)
+# Superintendent / administrator claims (v1 to v3, 2026-12-22)
 
-**Latest:** claims_v2.csv, with 51 rows (47 original plus 4 added Dec 21 from the positive-claims check). It adds the columns slide_value, transcript_vs_slide and slide_source, plus 9 claims that appear only on the slides.
+**Latest:** claims_v3.csv, with 68 rows, built by `scripts/claims_v3.py` from claims_v2.csv. It keeps v2's row numbers, fixes the Fall 2026 report date to Oct 15, 2026, and adds 17 rows from a review of every board meeting since Jan 2022 (see "v3 all-meetings pass" below).
+
+**Previous:** claims_v2.csv, with 51 rows (47 original plus 4 added Dec 21 from the positive-claims check). It adds the columns slide_value, transcript_vs_slide and slide_source, plus 9 claims that appear only on the slides.
 
 ## Slide decks used (copies in slides/)
 - Jan 8, 2026 CHHS data deck: https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf
@@ -134,3 +136,14 @@ Not found publicly: the Apr 9, 2026 budget decks, the Jun 11, 2026 math deck and
 ## positive-claims/
 
 `positive-claims/catalog.md` lists every positive claim about scores with a verdict. `positive_claims_checks.ipynb` produces its numbers: AP scores vs the worldwide and New York averages, Regents ranks in the region, and cohort growth against the state. Its outputs are `croton_ap.json` (Croton AP score counts from the Fall 2026 report) and `ap_vs_global.csv`.
+
+## v3 all-meetings pass (Dec 2026)
+- `claims_v3.csv` (68 rows) is built by `scripts/claims_v3.py` from `claims_v2.csv`. It fixes the Fall 2026 report date to 2026-10-15 and adds 17 rows.
+- BoardDocs read through the user's linked browser (CloudFront blocks the cloud sandbox). The meeting list came from `BD-GetMeetingsList?open` (committee A9QMJP5B81AB): 134 meetings since Jan 2022. Agendas came from `BD-GetAgenda?open`, files from `BD-GetPublicFiles?open`, and text from pdf.js 4.4.168 in a clean BoardDocs tab. 106 agenda items were read, including every Superintendent's Report deck from Feb 2022 to Oct 2026.
+- croton.news transcripts used: `/transcript/boarddocs-<id>` for DY7L7Q5535C6 (Oct 15, 2026), DZBKJW522927 (Nov 19, 2026), DUQP9H63692D, DUWH7Y472F57, DVLGRF450EBC, DWXP3Z62B9FE, DXYQYY6B37A0, DYTJ4B4B5594 and DZBMJE5B76EA (other 2026 meetings). The `/document/<n>` pages hold OCR text of 2026 decks: 8519 (Apr 9 budget), 7646 (Jun 11 math) and 7113 (Aug 27 Superintendent's report).
+- Finding: the 2022 to Sep 2025 Superintendent's Reports are "Points of Tiger Pride" photo decks. Their text has no test or Regents data. The only academic items are the 2022 National Blue Ribbon (Oct 6, 2022) and the "AP Recognition" slides (Oct 10, 2024 and Jun 12, 2025), which are image-only.
+
+### Gaps after the v3 pass
+- Speech: there are no transcripts for any 2022-2023 meeting or for most 2024-2025 meetings. Anything said aloud then, but not put on a slide, is not captured. Fix: transcribe the YouTube streams (`board_videos_list.txt`).
+- Image-only slides: AP Recognition (Oct 10, 2024 and Jun 12, 2025), the Nov 21, 2024 algebra Regents charts, and the Apr 9, 2026 CET grade 3-4 vs. state chart (the "17%/25%" claim) have not been OCR'd.
+- AI transcripts: croton.news speaker labels can be wrong. Check the quotes against video before publishing.
