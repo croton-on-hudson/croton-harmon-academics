@@ -112,7 +112,7 @@ These figures are counted from the project's conversation log and are updated wi
   - bringing the positive-claims catalog up to date with every meeting, including what the district itself acknowledged;
   - a review of every working file for out-of-date content, and adding files from the project folder that were missing here;
   - a fact-check of every factual sentence in the report against the source data, and applying the corrections it turned up;
-  - a recheck of every claim and verdict in the claims list and the positive-claims catalog, with corrections made in every copy;
+  - a recheck of every claim and verdict in the claims list and the positive-claims catalog, with corrections made in every copy and in the report;
   - committing straight to the main branch, with no pull requests.
 - **14 were corrections or reversals** of the AI's work: pointing out that not every meeting's slides had been reviewed, undoing an edit, pointing out a missing high school math decline, removing sentences or claims, fixing a mislabeled comparison group, pointing out that a draft made the 2023 test change sound like the cause of Croton's drop in top math scores when every district took the same tests, correcting how the AI described a former administrator's role, abandoning a restructured third version of the report in favor of the second, and retitling the report twice so the title covers the district's overall performance rather than only the claim checks.
 
