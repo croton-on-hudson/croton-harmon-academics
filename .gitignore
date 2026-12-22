@@ -11,6 +11,8 @@ venv/
 # Raw downloads and caches the notebooks rebuild from public sources
 nysed_cache/
 nysed_download/
+trend-adjusted/data/full_extracts/
+croton-data/output/
 **/cache/
 *.mdb
 *.accdb

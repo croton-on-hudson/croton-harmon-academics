@@ -363,13 +363,21 @@ def family(exam):
     return None
 reg["family"] = reg.exam.map(family)
 reg["mastery_count"] = reg.pct_mastery / 100 * reg.tested
+# NYSED suppresses the counts of small groups. A suppressed exam has no passing count, so leave its students out of
+# both the numerator and the denominator; otherwise they would count as failing. tested_suppressed says how many.
+reg["tested_known"] = reg.tested.where(reg.prof_count.notna())
+reg["tested_mastery_known"] = reg.tested.where(reg.mastery_count.notna())
+total = lambda x: x.sum(min_count=1)   # all suppressed -> NaN, not 0
 regf = (reg.dropna(subset=["family"])
            .groupby(["year", "ENTITY_CD", "family", "subgroup"], as_index=False)
-           .agg(tested=("tested", "sum"), prof_count=("prof_count", "sum"), mastery_count=("mastery_count", "sum"),
+           .agg(tested=("tested", "sum"), tested_known=("tested_known", total),
+                tested_mastery_known=("tested_mastery_known", total),
+                prof_count=("prof_count", total), mastery_count=("mastery_count", total),
                 exams=("exam", lambda x: " + ".join(sorted(set(x)))), source_file=("source_file", "first"),
                 source_table=("source_table", "first")))
-regf["pct_proficient"] = 100 * regf.prof_count / regf.tested
-regf["pct_mastery"] = 100 * regf.mastery_count / regf.tested   # approximate: published level shares are rounded
+regf["tested_suppressed"] = regf.tested - regf.tested_known.fillna(0)
+regf["pct_proficient"] = 100 * regf.prof_count / regf.tested_known
+regf["pct_mastery"] = 100 * regf.mastery_count / regf.tested_mastery_known   # approximate: published level shares are rounded
 regf = label(regf)
 
 # Total cohort Regents (4 years after entering grade 9)

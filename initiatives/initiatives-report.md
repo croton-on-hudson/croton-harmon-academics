@@ -1,6 +1,6 @@
 # Croton-Harmon academic initiatives, 2022-2026: what changed
 
-Dec 22, 2026 · @Person A
+Dec 22, 2026
 
 Elementary reading is the one area where results improved clearly after a major initiative, though the timing doesn’t prove the initiative caused it. Middle school math and several high school Regents results fell behind similar districts over the same years. The district has not published an evaluation of any of these programs that this search could find.
 

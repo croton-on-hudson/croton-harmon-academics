@@ -4,13 +4,33 @@ This repository looks at how Croton-Harmon UFSD students have performed academic
 
 As one part of that, it checks the claims made in the superintendent's reports to the Board of Education against the same data. Claims made relative to the state or nation are tested with difference-in-differences: Croton's change minus the comparison group's change over the same years.
 
+## What it found
+
+- **Reading has held steady against the state.** Croton stayed about 19-23 points above the state average in grades 3-8 every year from 2022 to 2026.
+- **Math has lost ground.** Croton's grades 3-8 math lead over the state shrank from 26 points in 2022 to 15 in 2026, and it went from slightly ahead of low-need districts to about 4 points behind.
+- **Regents math and science pass and top-score rates fell**, in Algebra I, Geometry and Chemistry, while low-need districts held steady or rose.
+- **The district's slides are generally accurate, but 17 claims made to the board were misleading or false**, mostly by presenting a statewide rise as the district's own gain.
+- **Rising local wealth makes the math decline look worse, not better.**
+
+The [Bottom line](reports/academic-performance-report.md#bottom-line) of the report has the details and sources.
+
+## Terms
+
+- **Low-need districts:** New York's group of districts with low poverty and high resources, the main comparison group.
+- **PNW BOCES districts:** the 18 districts in the Putnam/Northern Westchester BOCES, a regional cooperative that includes Croton-Harmon.
+- **Proficient:** Level 3 or 4 on the grades 3-8 state tests. **Level 4** is the top level.
+- **Regents:** New York's high school subject exams. Passing means a score of 65 or more; **mastery** is the top level.
+- **Gap:** Croton's percentage minus the comparison group's, in points. **Change in gap** (difference-in-differences) is how much that gap moved over the years compared.
+
+More definitions are in the report's [How to read this report](reports/academic-performance-report.md#how-to-read-this-report).
+
 ## Start here
 
 **[Read the report.](reports/academic-performance-report.md)** Croton-Harmon's academic performance under Superintendent Walker, what public data show and how the superintendent's reports compare, with charts.
 
 Also:
 
-- [Positive claims catalog](claims/positive-claims/catalog.md): every positive claim made to the Board about scores, each with a verdict, and what the district itself acknowledged.
+- [Positive claims catalog](claims/positive-claims/catalog.md): every positive claim made to the board about scores, each with a verdict, and what the district itself acknowledged.
 - [District initiatives, 2022-2026](initiatives/initiatives-report.md): what the district did to raise performance, and whether results changed.
 - [Rising wealth and scores](wealth/wealth-effect-report.md): why rising local wealth didn't lift scores. An [earlier estimate](wealth/wealth-estimate-report.md) covers how much wealth grew and the gain to expect.
 - [Staffing changes](staffing/staffing-report.md): whether hirings, departures or other staffing changes explain the math decline.
@@ -19,6 +39,12 @@ Also:
 - [Facts and claims board](https://github.com/orgs/croton-on-hudson/projects/3): every key data point and every district claim as one issue, filterable by school, test, grade, comparison, verdict and check status. It is generated from the CSVs in [`facts/`](facts/README.md).
 
 This repository is the source of truth for the report and every write-up.
+
+## Check a number
+
+1. Find the fact on the [board](https://github.com/orgs/croton-on-hudson/projects/3) or in [`facts/facts.csv`](facts/facts.csv). The report's appendix table "Where each finding comes from" lists the facts behind each Bottom-line finding.
+2. Its `computed_in` column names the notebook that computes it, and `source` names the public file.
+3. The raw NYSED files are listed with their download URLs and SHA-256 checksums in [`croton-data/csv/sources.csv`](croton-data/csv/sources.csv).
 
 The report was edited for a time in a [document on claude.ai](https://claude.ai/artifact/PuHHWad6ouqj1yazi7MQ55). Since Dec 22, 2026 the copy here is the current one again; that document is not kept up to date.
 
@@ -29,12 +55,14 @@ The report was edited for a time in a [document on claude.ai](https://claude.ai/
 | `reports/`        | The report (`academic-performance-report.md`), `charts/`, which draws the charts, and `number_checks.ipynb`, which reproduces figures no other notebook covers                                          |
 | `claims/`         | The claims list, the slide decks, and `positive-claims/` (the catalog and its checks)                                                                                                                   |
 | `croton-data/`    | Croton-Harmon NYSED data, 2016-2026, as a workbook, CSVs and a notebook                                                                                                                                 |
-| `trend-adjusted/` | Data build, trend-adjusted (state-relative) analysis, the Algebra I adjustment and the Algebra I share question                                                                                         |
+| `trend-adjusted/` | The main analysis: the tidy NYSED tables, Croton against the state, low-need districts and the PNW BOCES districts year by year, the claim verdicts, the Algebra I adjustment and `algebra2-question/` (how many 8th graders take Algebra I, and why almost no one earns Advanced Designation) |
 | `initiatives/`    | The district's academic initiatives since 2022 and what changed after each, with the data and scripts behind it                                                                                         |
 | `national/`       | NAEP comparison of New York with other states                                                                                                                                                           |
 | `wealth/`         | How district income and wealth changed, and the test-score change that would be expected from it, with two written reports (`wealth-estimate-report.md`, then `wealth-effect-report.md`)                |
 | `staffing/`       | Whether hirings, departures or other staffing changes could explain the math decline, with a written report (`staffing-report.md`)                                                                      |
 | `facts/`          | Every key fact and the tags for every claim, as CSVs that generate the [project board](https://github.com/orgs/croton-on-hudson/projects/3) (`scripts/sync_board.py`)                                   |
+| `scripts/`, `.github/` | The script and GitHub Action that build the project board from `facts/` |
+| `.claude/`        | Instructions for the AI review and writing agents, and the shared review guide |
 | `reappointment/`  | What each board member praised when extending the superintendent's contract on June 12, 2025, whether academic results came up, and how trustees asked for a yearly performance report that had stopped |
 
 Each folder has its own README with sources and steps to reproduce its results.
@@ -45,12 +73,12 @@ Everything is reproducible from public downloads. Set up the Python environment 
 
 Run the notebooks in this order (each one documents its inputs, outputs and sources):
 
-1. [`croton-data/croton_harmon_academic_data.ipynb`](croton-data/croton_harmon_academic_data.ipynb): downloads NYSED data and builds the Croton data workbook and CSVs.
-2. [`trend-adjusted/build_data.ipynb`](trend-adjusted/build_data.ipynb): builds the tidy NYSED tables for Croton, the state and the PNW BOCES districts.
+1. [`croton-data/croton_harmon_academic_data.ipynb`](croton-data/croton_harmon_academic_data.ipynb): downloads NYSED data (about 4 GB) and builds the Croton data workbook and CSVs in `croton-data/`.
+2. [`trend-adjusted/build_data.ipynb`](trend-adjusted/build_data.ipynb): builds the tidy NYSED tables for Croton, the state and the PNW BOCES districts, and the NAEP table. The region table and step 6 need the full statewide extracts, made only when `RUN_DOWNLOAD = True` (about 2 GB).
 3. [`claims/claims_list.ipynb`](claims/claims_list.ipynb): searches the meeting transcripts and builds the claims list.
-4. [`trend-adjusted/analysis.ipynb`](trend-adjusted/analysis.ipynb): the main trend-adjusted analysis and claim verdicts.
+4. [`trend-adjusted/analysis.ipynb`](trend-adjusted/analysis.ipynb): the main trend-adjusted analysis. The claim verdicts in `claims_verdicts.csv` were then written by hand from its results.
 5. [`trend-adjusted/algebra-attempt/analysis_algebra.ipynb`](trend-adjusted/algebra-attempt/analysis_algebra.ipynb): the Algebra I adjustment.
-6. [`trend-adjusted/algebra2-question/grade8_algebra1_share.ipynb`](trend-adjusted/algebra2-question/grade8_algebra1_share.ipynb): how many 8th graders take Algebra I in each PNW district.
+6. [`trend-adjusted/algebra2-question/grade8_algebra1_share.ipynb`](trend-adjusted/algebra2-question/grade8_algebra1_share.ipynb): how many 8th graders take Algebra I in each PNW district (needs the full extracts from step 2).
 7. [`claims/positive-claims/positive_claims_checks.ipynb`](claims/positive-claims/positive_claims_checks.ipynb): AP, Regents rank and cohort checks.
 8. [`national/naep_comparison.ipynb`](national/naep_comparison.ipynb): New York vs the nation on NAEP.
 9. [`reports/charts/charts.ipynb`](reports/charts/charts.ipynb): draws the report's charts.
@@ -59,14 +87,14 @@ Run the notebooks in this order (each one documents its inputs, outputs and sour
 12. [`wealth/census_vs_tax_gap.ipynb`](wealth/census_vs_tax_gap.ipynb): why Census and state tax records disagree about Croton's income growth.
 13. [`wealth/wealth_timing.ipynb`](wealth/wealth_timing.ipynb): when income rose, whether score gains arrive years later, which students lost ground, and how closely disadvantage tracks scores.
 14. [`wealth/movers.ipynb`](wealth/movers.ipynb): whether richer families moving in explains the income growth.
-15. [`reports/number_checks.ipynb`](reports/number_checks.ipynb): top scores (Level 4), the English Regents near-ties, the rough national comparison, and Croton's yearly gaps with the state and similar districts.
+15. [`reports/number_checks.ipynb`](reports/number_checks.ipynb): top scores (Level 4), the English Regents near-ties, the rough national comparison, the gaps before and after COVID, and Croton's yearly gaps with the state and low-need districts. It reads the district panel built by the `initiatives/` scripts (see below), so run those first.
 16. [`staffing/staffing_checks.ipynb`](staffing/staffing_checks.ipynb): teacher turnover, experience and class sizes against similar districts, and when math fell. The hire and departure counts were made by hand from board votes, so they are the one part that can't be re-run.
 
 After step 3, `python3 claims/scripts/claims_v3.py` turns `claims_v2.csv` into the current list, `claims_v3.csv`.
 
-The `initiatives/` analysis uses scripts rather than a notebook; its [README](initiatives/README.md) lists the steps.
+The `initiatives/` analysis uses scripts rather than a notebook; its [README](initiatives/README.md) lists the steps. Run them before step 15.
 
-Tested with Python 3.13, pandas 3.0, statsmodels 0.15, matplotlib and mdbtools 1.0. `Pipfile.lock` pins the current versions.
+Tested with Python 3.13, pandas 3.1, statsmodels 0.15, matplotlib 3.11 and mdbtools 1.0. `Pipfile.lock` pins the current versions.
 
 ## Sources
 
@@ -77,6 +105,8 @@ Tested with Python 3.13, pandas 3.0, statsmodels 0.15, matplotlib and mdbtools 1
 - [Stanford Education Data Archive (SEDA)](https://edopportunity.org/trends/data/downloads/)
 - [Census American Community Survey](https://www2.census.gov/programs-surveys/acs/summary_file/), [NYSED fiscal profiles](https://www.nysed.gov/fiscal-analysis-research/school-district-fiscal-profiles) and [state aid data](https://www.nysed.gov/fiscal-analysis-research/state-aid-data-files), and [IRS zip code income data](https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-zip-code-data-soi), for district income and wealth
 - District slide decks, from the [district data page](https://www.chufsd.org/about-our-district/district-data): [CET, Nov 6, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/ugj17zszsmhayq4vdgpl/SuperintendentsReport-CETDataPresentationNovember6th2025.pdf), [PVC, Dec 4, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/yhxbb1fqmbrnninoay9g/SuperintendentsReport-PVCDataPresentationDecember4th2025.pdf), [CHHS, Jan 8, 2026](https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf), [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf)
+- [NYSED Student and Educator databases](https://data.nysed.gov/downloads.php), for staffing; [HMDA mortgage data](https://ffiec.cfpb.gov/data-browser/) and [IRS migration data](https://www.irs.gov/statistics/soi-tax-stats-migration-data), for new residents
+- Board agendas, minutes and personnel votes on [BoardDocs](https://go.boarddocs.com/ny/chufsd/Board.nsf/Public)
 - [Board meeting videos](https://www.youtube.com/@streamchs1645/streams) and their [croton.news transcripts](https://croton.news) (AI-generated; speaker names can be wrong)
 
 ## Credits
@@ -100,16 +130,16 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 - **Data:** only public sources, listed above, downloaded from the original publishers (NYSED, NCES/NAEP, College Board, SEDA and the district's own slides and meetings).
 - **Tools:** Python, pandas, statsmodels and matplotlib in Jupyter notebooks, and mdbtools to read NYSED's Access databases.
-- **Methods:** comparing Croton with New York State and with the other Putnam/Northern Westchester BOCES districts, and difference-in-differences (how much Croton's change differed from the state's change over the same years) for any claim made relative to the state. NAEP comparisons use the significance tests published by NCES.
+- **Methods:** comparing Croton with New York State, with low-need districts and with the other PNW BOCES districts, and difference-in-differences (how much Croton's change differed from the state's change over the same years) for any claim made relative to the state. NAEP comparisons use the significance tests published by NCES.
 - **Checking:** each number in the report was checked against the raw data files or the district's slides, and every notebook and script can be re-run from the public downloads to reproduce the tables and charts.
 
 ### How much the person directed the work
 
-These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 41 hours after the first message. The message count may be off by one or two, and the sorting into types is a rough hand count.
+These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 42 hours after the first message. The message count may be off by one or two, and the sorting into types is a rough hand count.
 
-- **About 252 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, using corrected wording on how the middle school's new programs line up with its math decline, tracking facts and claims as issues in this repository, starting with a fact-check of every item on the board, unlocking the report to apply every correction, and the ratings for claims 5 and 7, 18 and 23 and the attribution of claims 52 and 54, and how to fix two items the writer had left open.
+- **About 254 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, using corrected wording on how the middle school's new programs line up with its math decline, tracking facts and claims as issues in this repository, starting with a fact-check of every item on the board, unlocking the report to apply every correction, and the ratings for claims 5 and 7, 18 and 23 and the attribution of claims 52 and 54, and how to fix two items the writer had left open.
 - **About 79 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree, what the source is for worldwide AP averages, and how the errors in the AI's own report happened and were caught, and whether staffing changes or new initiatives might explain the math decline, or whether it is better explained by lower-performing classes, what caused the 2025 statewide reading swing, and how experts say rising wealth affects scores, how long that takes, and why it didn't lift Croton's, and whether richer families moving in, rather than the same families getting richer, explains the rise, and how economic disadvantage is linked to the score gap and which state data show it, and why the board extended the superintendent's contract, and whether the environment's lock file should be shared, and what the two items the writer left open were, and what to do next.
-- **About 149 were instructions** that set the scope, methods, content and presentation. The person asked for:
+- **About 150 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;
   - breakdowns by grade and school;
@@ -139,6 +169,7 @@ These figures are counted from the project's conversation log and are updated wi
   - permissions broad enough that routine commands, pushes and fetches from public sources don't each need approval;
   - a writer agent as the only one that edits the reports and catalog, with researchers and fact-checkers limited to reporting;
   - updating these figures with every commit;
+  - applying the merged review fixes batch by batch without stopping for approval, with suppressed Regents results no longer counted as failing, the national test table rebuilt from its source, and dates rather than a placeholder byline on the write-ups;
   - a pipenv environment for the notebooks and scripts, and a list of files for git to ignore.
 - **16 were corrections or reversals** of the AI's work: pointing out that not every meeting's slides had been reviewed, undoing an edit, pointing out a missing high school math decline, removing sentences or claims, fixing a mislabeled comparison group, pointing out that a draft made the 2023 test change sound like the cause of Croton's drop in top math scores when every district took the same tests, correcting how the AI described a former administrator's role, abandoning a restructured third version of the report in favor of the second, retitling the report twice so the title covers the district's overall performance rather than only the claim checks, pointing out that the board's status values had already been set, and pointing out that a math-rank claim the report rated minor was misleading and should be corrected for the record.
 
