@@ -2,6 +2,8 @@
 
 **No board member cited academic results.** Six trustees spoke before the vote. None mentioned test scores, Regents or AP results, graduation, or any other measure of achievement. They praised his listening, collaboration, vision, openness to new ideas and devotion to all students, and the value of stable leadership.
 
+**Trustees had asked for results in public and, as far as the record shows, never got them.** The district used to give the board a yearly report on student performance. The last one we found was on October 21, 2021, before Walker started. Trustees asked for it at four meetings between September and December 2022, and for score trends in June 2024. No agenda or minutes from January 2022 through the vote show a report being given.
+
 ## What the board voted on
 
 - A new five-year term, June 12, 2025 to June 11, 2030, replacing his earlier appointment, plus an amendment to his July 1, 2023 employment agreement ([minutes, item 5.3][minutes]).
@@ -37,7 +39,7 @@ In their remarks on the vote, trustees did not answer the points about scores. H
 
 ## What the board had been shown before the vote
 
-**From February 2022 until the vote, the text of the superintendent's report slides contained no state test or Regents results.** The decks were mostly photos, titled "Points of Tiger Pride". These are the only academic results found in the board materials and transcripts that could be checked:
+**From February 2022 until the vote, the text of the superintendent's report slides contained no state test or Regents results.** The decks were mostly photos, titled "Points of Tiger Pride". These are the only academic results found in the board materials, minutes and video captions:
 
 | Date | What was presented |
 |---|---|
@@ -46,7 +48,30 @@ In their remarks on the vote, trustees did not answer the points about scores. H
 | Nov 21, 2024 | A middle school teacher's Algebra I Regents results ([1:05:40](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=3940s)) |
 | Jun 12, 2025, the night of the vote | The same AP award, in the [year-in-review slides][review] (slide 7: 88% of graduates took an AP exam, 76% scored 3 or higher on one, 50% took five or more). Walker called it, from an academic perspective, "as good as it gets" ([59:01](https://www.youtube.com/watch?v=P-88M8ja7EA&t=3541s)). His spoken review didn't mention state test results. We rate this misleading by omission, not false, because the award is real and is College Board's top level (claim 69 in the [claims list](../claims/claims_v3.csv)). |
 
-This does not prove results were never discussed. There are no transcripts for 2022 through September 2024 or for the June 5, 2025 work session, and some slides are images that have not been read, including the charts from November 21, 2024. Coverage is listed in [`claims/README.md`](../claims/README.md).
+In the captioned meetings before the vote, no one gave figures for the state tests in grades 3-8. The only comment on them came on November 3, 2022, when an administrator called them "very very favorable" (see below).
+
+## The yearly performance report stopped, and trustees asked for it
+
+BoardDocs agendas list an "Annual Report" on October 17, 2017, January 17, 2019, January 16, 2020 and October 21, 2021. The [2021 report](https://go.boarddocs.com/ny/chufsd/Board.nsf/pfiles/C8BKN752A366/$file/2020-21%20Student%20Performance%20Overview.pdf) covered reading and math assessments, grades, and AP averages against New York and the world. None is listed after Walker started in January 2022.
+
+| Date | What was asked | What the board was told |
+|---|---|---|
+| Sep 1, 2022 ([1:15:07](https://www.youtube.com/watch?v=XOkG1h0ChuI&t=4507s)) | Joshua Diamond asked when the annual report would be discussed. Mary Obermeier asked about assessment results. | It is usually discussed in October, but the October 20 meeting was set aside for facilities. It would be put on the calendar. |
+| Oct 6, 2022 ([2:10:58](https://www.youtube.com/watch?v=MwrbOjFfr_w&t=7858s)) | A trustee said there had been no achievement update "since last October" and asked for data by student group. | The state hadn't released its data yet. |
+| Nov 3, 2022 ([1:51:29](https://www.youtube.com/watch?v=UKXeJTgTzl8&t=6689s)) | A trustee asked when the report would be ready. | State results were out and looked "very very favorable" against nearby districts. No figures and no date. |
+| Dec 1, 2022 ([1:22:05](https://www.youtube.com/watch?v=_6mQ5TOAw0U&t=4925s)) | A trustee asked again. | It "hasn't been on our radar". A follow-up was promised. |
+| Jun 20, 2024 ([2:16:38](https://www.youtube.com/watch?v=P87mPkILFtk&t=8198s)) | Diamond noted the district used to do annual reports, and asked for year-over-year AP results and a date. | Ana Teague called it a good work session topic. |
+| Feb 4, 2025 (minutes only) | Trustees discussed a board goal on assessing student performance. Diamond raised comparisons with state and national norms. | Walker praised the multi-year approach. No results were given. |
+
+The AP award shown in October 2024 is the closest thing we found to an answer to the June 2024 request. It gave one year's figures, not a trend.
+
+**After the vote, a trustee confirmed the gap.** On October 9, 2025, new trustee Allison Samuels asked to bring the report back ([0:45:53](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=2753s)). A longer-serving trustee, not named in the captions, said 2021 was "the last time that annual report was done" and that discussing scores had not been helpful to the administration or the board ([0:51:50](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=3110s)). School-by-school results presentations began on November 6, 2025, five months after the vote.
+
+**What this does and doesn't show.** Trustees, including two who praised Walker before voting (Diamond and Teague), had shown they wanted results. It doesn't show why the report stopped or who decided that. Results may have reached trustees privately.
+
+The favorable remark in November 2022 holds up: Croton ranked 5th of 18 nearby districts in reading and 4th in math that year (claim 70 in the [claims list](../claims/claims_v3.csv)). By 2024 it ranked 7th and 8th. We found no false or misleading spoken claim about results by Walker or staff before the vote beyond those already in the claims list.
+
+Every mention we relied on, with speaker confidence, is in [`score_mentions.csv`](score_mentions.csv).
 
 ## What the data showed at the time
 
@@ -66,6 +91,10 @@ State results by family income, also public by then, showed economically disadva
 
 ## Limits
 
+- **Coverage of earlier meetings:** we read the official minutes of all 95 board meetings from January 6, 2022 to June 12, 2025, and searched YouTube captions for 64 of them. The other 31 have minutes only: 30 have no video in the district's list, and the April 4, 2024 video has no captions. Minutes are summaries and can leave things out, as they did with the October 6, 2022 request.
+- **Search method:** captions were searched for about 40 terms with [`search_captions.py`](search_captions.py), not read in full. Captions often mishear "Regents" and "annual report". The search allows for the common errors, but may have missed some.
+- **Unnamed speakers:** where the minutes don't name a speaker, we say so rather than guess from the voice.
+- **Images:** some slides are pictures we have not read, including the October 10, 2024 AP slide and the November 21, 2024 algebra charts.
 - **Quotes and speakers:** quotes come from YouTube's automatic captions, which contain errors, and were not checked by ear. Speakers were identified by matching the captions to the order and content of the [official minutes][minutes].
 - **Private discussion:** the board met in executive session on "the employment of a particular person or persons" before the public session and again after it. Academic results may have been discussed there. The record can't show that.
 - **Written evaluation:** the board was still completing Walker's 2024-25 evaluation and said it would be posted on the district website. We did not find it. The [2025-26 form](https://resources.finalsite.net/images/v1784816874/chufsdorg/g2gxkucze42tufrpnvum/Supt_Evaluation_Final_SWalker_2025-26.pdf) rates "Instructional Leadership" and lists student performance results as one of several anticipated metrics for judging team teaching.
@@ -75,6 +104,8 @@ State results by family income, also public by then, showed economically disadva
 - [Official minutes, June 12, 2025][minutes] (BoardDocs; open the meeting, then "View Minutes")
 - [Contract amendment, June 12, 2025][amendment]
 - [Meeting video](https://www.youtube.com/watch?v=P-88M8ja7EA). croton.news has no transcript of this meeting, so the video's captions were used.
+- Captions of the other meetings, December 22, 2026. YouTube blocks caption downloads from this project's cloud computer, so each video was opened in a desktop browser with captions on, and the caption file the player loaded was saved. The raw captions are not in the repository. Video ids are in [`board_videos_list.txt`](../claims/board_videos_list.txt).
+- Agendas and minutes of all meetings, from [BoardDocs](https://go.boarddocs.com/ny/chufsd/Board.nsf/Public)
 
 [minutes]: https://go.boarddocs.com/ny/chufsd/Board.nsf/goto?open&id=DH6QUM6B0669
 [amendment]: https://go.boarddocs.com/ny/chufsd/Board.nsf/files/DHKKPK52C683/$file/Stephen%20Walker%20Contract%20Amendment%206.12.25%20FINAL.pdf

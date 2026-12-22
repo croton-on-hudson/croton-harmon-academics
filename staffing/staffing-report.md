@@ -65,7 +65,7 @@ Only the mid-year departure came before the June 2026 Regents. Two colleagues ea
 - **Who taught math.** Many elementary-certified teachers cover several subjects, and most votes don’t give a grade. Five PVC retirements from 2022 to 2024 were recorded without a subject, so a math departure could be among them.
 - **Reassignments.** Moving a teacher between grades or subjects needs no board vote.
 - **Short absences.** Only leaves that went to the board are counted.
-- **Discussion.** No transcripts exist for 2022-23 meetings.
+- **Discussion.** Meetings in 2022-23 have only YouTube automatic captions, which were not searched for staffing decisions.
 - **Turnover by school.** The state publishes it only for the whole district.
 
 ## Questions for the district

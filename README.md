@@ -11,7 +11,7 @@ As one part of that, it checks the claims made in the superintendent's reports t
 Also:
 - [Positive claims catalog](claims/positive-claims/catalog.md): every positive claim about scores, each with a verdict, and what the district itself acknowledged.
 - [District initiatives, 2022-2026](initiatives/initiatives-report.md): what the district did to raise performance, and whether results changed.
-- [Claims list](claims/claims_v3.csv): all 69 claims, with quotes, video links and slide sources. [Verdicts](trend-adjusted/claims_verdicts.csv) for each are in a separate table.
+- [Claims list](claims/claims_v3.csv): all 73 claims, with quotes, video links and slide sources. [Verdicts](trend-adjusted/claims_verdicts.csv) for each are in a separate table.
 
 ## Folders
 
@@ -26,7 +26,7 @@ Also:
 | `national/` | NAEP comparison of New York with other states |
 | `wealth/` | How district income and wealth changed, and the test-score change that would be expected from it, with two written reports (`wealth-estimate-report.md`, then `wealth-effect-report.md`) |
 | `staffing/` | Whether hirings, departures or other staffing changes could explain the math decline, with a written report (`staffing-report.md`) |
-| `reappointment/` | What each board member praised when extending the superintendent's contract on June 12, 2025, and whether academic results came up |
+| `reappointment/` | What each board member praised when extending the superintendent's contract on June 12, 2025, whether academic results came up, and how trustees asked for a yearly performance report that had stopped |
 
 Each folder has its own README with sources and steps to reproduce its results.
 
@@ -66,7 +66,7 @@ Tested with Python 3.13, pandas 3.0, statsmodels 0.15, matplotlib and mdbtools 1
 - [College Board AP score distributions](https://apstudents.collegeboard.org/about-ap-scores/score-distributions) and the [2025 scoring change](https://allaccess.collegeboard.org/2025-ap-exams-scoring-standards-and-security-new-digital-era)
 - [Stanford Education Data Archive (SEDA)](https://edopportunity.org/trends/data/downloads/)
 - [Census American Community Survey](https://www2.census.gov/programs-surveys/acs/summary_file/), [NYSED fiscal profiles](https://www.nysed.gov/fiscal-analysis-research/school-district-fiscal-profiles) and [state aid data](https://www.nysed.gov/fiscal-analysis-research/state-aid-data-files), and [IRS zip code income data](https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-zip-code-data-soi), for district income and wealth
-- District slide decks, from the [district data page](https://www.chufsd.org/about-our-district/district-data): [CET, Nov 5, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/ugj17zszsmhayq4vdgpl/SuperintendentsReport-CETDataPresentationNovember6th2025.pdf), [PVC, Dec 4, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/yhxbb1fqmbrnninoay9g/SuperintendentsReport-PVCDataPresentationDecember4th2025.pdf), [CHHS, Jan 8, 2026](https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf), [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf)
+- District slide decks, from the [district data page](https://www.chufsd.org/about-our-district/district-data): [CET, Nov 6, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/ugj17zszsmhayq4vdgpl/SuperintendentsReport-CETDataPresentationNovember6th2025.pdf), [PVC, Dec 4, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/yhxbb1fqmbrnninoay9g/SuperintendentsReport-PVCDataPresentationDecember4th2025.pdf), [CHHS, Jan 8, 2026](https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf), [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf)
 - [Board meeting videos](https://www.youtube.com/@streamchs1645/streams) and their [croton.news transcripts](https://croton.news) (AI-generated; speaker names can be wrong)
 
 ## Credits

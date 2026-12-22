@@ -89,7 +89,6 @@ def note(n,t):
 fix('47','NY not checkable','above New York in 12 of 18 subjects, from the averages printed on the AP slides')
 fix('49','below state in 2026','below state in 2026 (65% vs 73% on the same exam; 66% if the new chemistry exam is counted too)')
 fix('54','(chart image, unverified). Check vs NYSED data.','(leads of 16 and 25 points, not increases).')
-fix('58','Nov 6, 2025','Nov 5, 2025')
 note('19','Croton 70.5% vs state 54.1%, a lead of 16 points, not an increase.')
 note('20','Croton 78.6% vs state 54.1%, a lead of 25 points, not an increase.')
 note('52','gap vs state 22.6, 19.4, 22.1, 22.7, 21.0 points (2022-2026), so just under 20 in 2023.')
@@ -118,4 +117,28 @@ note('48','grade 6 was still 23 points above the state, so the scores were high 
 fix('49','Algebra I 8th to 13th of 18, Earth Sci 7th to 13th of 15;','Algebra I 8th to 13th of 18; Earth Science 8th of 11 on the new exam, not comparable with 2025;')
 fix('50','Both fell in 2026: Chem 3.70 to 3.37, APUSH 3.94 to 3.51. Moderate: false.','2021 to 2026: Chemistry 2.00 to 3.37 (+1.37 vs +0.69 worldwide, small groups); US History 3.09 to 3.51 (+0.42 vs +0.77 worldwide). Both fell in 2026 (from 3.70 and 3.94). Minor: partly true.')
 byn['55']['exact_quote']=byn['55']['exact_quote'].replace("in '25-'26 you see","in the '25-'26, where you see")
+# From YouTube captions of the 2022-2025 meetings that croton.news has no transcript for (see reappointment/search_captions.py).
+YT='https://www.youtube.com/watch?v='
+add(meeting_date='2022-11-03',meeting='BOE business meeting Nov 3, 2022',speaker='Administrator, not named in the captions',role='Probably John Griffiths, Asst. Supt.; unconfirmed',
+    metric='Spring 2022 state test results, grades 3-8, vs PNW BOCES districts',stated_value='"very very favorable"; no figures given',
+    exact_quote='very very favorable ... especially in the comparative analysis that I viewed against other component districts',comparison_to='PNW BOCES districts',video_link=YT+'UKXeJTgTzl8&t=6732s',
+    notes_and_flags='Answer to a trustee asking when the annual performance report would come. Quote from YouTube automatic captions. CHECKED Dec 22, 2026: 5th of 18 in ELA (69.1%) and 4th of 18 in math (64.5%). Holds. No figures or date for a report were given. Grade 3 ELA was 13th of 18 (52.3%).',slide_source='none (spoken only)')
+add(meeting_date='2025-11-06',meeting='BOE business meeting Nov 6, 2025 (CET data)',speaker='Presenter, not named in the captions',role='Probably Stephen Walker, Superintendent; unconfirmed',
+    metric='Grade 3 to grade 4 ELA cohort growth',stated_value='every third-grade cohort improved by fourth grade',
+    exact_quote='those cohorts proficiency percentages get better between third and fourth grade every year',comparison_to='own cohorts',video_link=YT+'OCB-OCObhIA&t=1218s',
+    notes_and_flags='Presented as "evidence of a system that is improving". Quote from YouTube automatic captions. CHECKED Dec 22, 2026: Croton cohorts rose 8.3, 6.5 and 20.6 points (2022-23, 2023-24, 2024-25). The same cohorts rose 2.5, 2.1 and 11.5 statewide. Holds, and Croton gained more each time. Each grade takes a different test.')
+add(meeting_date='2025-11-06',meeting='BOE business meeting Nov 6, 2025 (CET data)',speaker='Presenter, not named in the captions',role='Probably Stephen Walker, Superintendent; unconfirmed',
+    metric='Grades 3 and 4 ELA regional rank 2024-25',stated_value='6th in grade 4, 7th in grade 3; "better than it\'s been in several years"',
+    exact_quote='better than it\'s been in several years',comparison_to='18 PNW BOCES districts',video_link=YT+'OCB-OCObhIA&t=1261s',
+    notes_and_flags='Quote from YouTube automatic captions. CHECKED Dec 22, 2026: NYSED counts give 6th in grade 4 and 8th in grade 3, both better than 2023 (9th, 9th) and 2024 (9th, 10th). Grade 4 was 5th in 2022. Mostly holds.')
+add(meeting_date='2025-11-20',meeting='BOE work session Nov 20, 2025',speaker='Special education presenter, not named in the captions',role='Administrator; unconfirmed',
+    metric='Students with disabilities, ELA grades 3-8',stated_value='19% to 33% proficient, 2023-24 to 2024-25; 6th in the region',
+    exact_quote='a pretty remarkable increase from 19%',comparison_to='own history; PNW BOCES districts',video_link=YT+'gAnoJissRaQ&t=5730s',
+    notes_and_flags='Quote from YouTube automatic captions. On Dec 4, 2025 the group was described as fifth in the region (eUDigHQncn8, 6232s). CHECKED Dec 22, 2026: NYSED counts give 20.9% (18 of 86) to 32.5% (27 of 83); the state rose 17.3 to 22.6%. The rise holds when said. It fell back to 21.2% (18 of 85) in 2026. Regional rank not checked: the project has no subgroup data for the other districts.')
+# The CET data deck was presented Nov 6, 2025 (BoardDocs meeting list and the opening of the video), not Nov 5.
+for r in rows:
+    if r['meeting_date']=='2025-11-05': r['meeting_date']='2025-11-06'
+# Rows 39-42 were logged from slides. The captions show the same claims were also said aloud.
+for n,v,t in (('39','OCB-OCObhIA',1325),('40','OCB-OCObhIA',1303),('41','eUDigHQncn8',5591),('42','eUDigHQncn8',5695)):
+    assert not byn[n]['video_link']; byn[n]['video_link']=YT+f'{v}&t={t}s'
 w=csv.DictWriter(open(OUT,'w',newline=''),fieldnames=F); w.writeheader(); w.writerows(rows); print(len(rows))
