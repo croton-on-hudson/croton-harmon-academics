@@ -6,7 +6,7 @@ As one part of that, it checks the claims made in the superintendent's reports t
 
 ## Start here
 
-**[Read the report](reports/academic-performance-report.md)**: Croton-Harmon's academic performance under Superintendent Walker, what public data show and how the superintendent's reports compare, with charts.
+**[Read the report.](reports/academic-performance-report.md)** Croton-Harmon's academic performance under Superintendent Walker, what public data show and how the superintendent's reports compare, with charts.
 
 Also:
 - [Positive claims catalog](claims/positive-claims/catalog.md): every positive claim about scores, each with a verdict, and what the district itself acknowledged.
@@ -18,7 +18,7 @@ Also:
 
 This repository is the source of truth for the report and every write-up.
 
-**The report is being edited elsewhere right now.** Since Dec 22, 2026 it is being edited in a [private document on claude.ai](https://claude.ai/artifact/PuHHWad6ouqj1yazi7MQ55), made from this repository's version. Until those edits are copied back here, don't change `reports/academic-performance-report.md`. Every other file can be edited here directly.
+**The report is being edited elsewhere right now.** Since Dec 22, 2026 it is being edited in a [document on claude.ai](https://claude.ai/artifact/PuHHWad6ouqj1yazi7MQ55), made from this repository's version. Until those edits are copied back here, don't change `reports/academic-performance-report.md`. Every other file can be edited here directly.
 
 ## Folders
 
@@ -102,9 +102,9 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 39 hours after the first message. The message count may be off by one or two, and the sorting into types is a rough hand count.
 
-- **About 217 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, and using corrected wording on how the middle school's new programs line up with its math decline.
+- **About 218 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, and using corrected wording on how the middle school's new programs line up with its math decline.
 - **About 76 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree, what the source is for worldwide AP averages, and how the errors in the AI's own report happened and were caught, and whether staffing changes or new initiatives might explain the math decline, or whether it is better explained by lower-performing classes, what caused the 2025 statewide reading swing, and how experts say rising wealth affects scores, how long that takes, and why it didn't lift Croton's, and whether richer families moving in, rather than the same families getting richer, explains the rise, and how economic disadvantage is linked to the score gap and which state data show it, and why the board extended the superintendent's contract.
-- **About 122 were instructions** that set the scope, methods, content and presentation. The person asked for:
+- **About 123 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;
   - breakdowns by grade and school;
