@@ -1,0 +1,65 @@
+# Why the board extended Superintendent Walker's contract, June 12, 2025
+
+**No board member cited academic results.** Six trustees spoke before the vote. None mentioned test scores, Regents or AP results, graduation, or any other measure of achievement. They praised his listening, collaboration, vision, openness to new ideas and devotion to all students, and the value of stable leadership.
+
+## What the board voted on
+
+- A new five-year term, June 12, 2025 to June 11, 2030, replacing his earlier appointment, plus an amendment to his July 1, 2023 employment agreement ([minutes, item 5.3][minutes]).
+- The [amendment][amendment] sets his 2025-26 salary at $282,000. Later raises depend on "a qualitative evaluation of his performance". The amendment names no academic measure. The underlying 2023 agreement was not reviewed.
+- It passed 6-0. Trustee Omar Mayyasi was absent.
+
+## What each trustee praised
+
+In speaking order. Times link to the video.
+
+| Trustee | What they praised | Anything about academics? |
+|---|---|---|
+| Neal Haber ([1:32:15](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5535s)) | Full confidence in what has been accomplished. Also defended the raise: his pay was among the lowest in the region, and a small administrative team means more work for each administrator. | **Closest to a claim.** He expected the district to continue its "upward trajectory to improvement", but didn't say what was improving or give a measure. |
+| Joshua Diamond ([1:34:19](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5659s)) | Devotion to students; leaning in on progressive education; engaging all students, not only conventional high performers; trying new ideas and changing course when needed; the right leader for a different era. | About teaching approach, not results. |
+| Anamika Bhatnagar ([1:36:24](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5784s)) | Receptive, and listens even when he disagrees; rethinking communication with families; more ways for families to take part than 11 years ago; a productive relationship with the board; sets the vision. | Said the relationship benefits students, with no measure. |
+| Sarah Carrier ([1:39:54](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5994s)) | The change maker and visionary the board set out to hire; collaborative and thoughtful; willing to sit down with anyone. | No |
+| Ana Teague, president ([1:41:18](https://www.youtube.com/watch?v=P-88M8ja7EA&t=6078s)) | Appreciated his work, while noting they had not always seen eye to eye. Said the board should explain its evaluation of him more publicly. | No |
+| Theo Oshiro ([1:42:11](https://www.youtube.com/watch?v=P-88M8ja7EA&t=6131s)) | Handles a hard job with many voices to hear; makes a difference each year while building for the long term; stable leadership matters. | No |
+
+## Academics did come up, from the public
+
+Before the vote, several residents raised academics or asked the board to wait:
+
+- James Curran asked for performance metrics and evaluation criteria to be published first ([26:10](https://www.youtube.com/watch?v=P-88M8ja7EA&t=1570s)).
+- Nicole Curran criticized the elementary literacy curriculum and academic rigor ([26:43](https://www.youtube.com/watch?v=P-88M8ja7EA&t=1603s)).
+- Erica Laudon said test scores were down and questioned whether he was meeting any benchmarks ([30:20](https://www.youtube.com/watch?v=P-88M8ja7EA&t=1820s)).
+- Carol Traeger was troubled by an apparent decline in the focus on academics ([38:48](https://www.youtube.com/watch?v=P-88M8ja7EA&t=2328s)).
+- Don Laird said 3rd grade reading proficiency had fallen from about 70% in 2018 to 58% ([47:20](https://www.youtube.com/watch?v=P-88M8ja7EA&t=2840s)). State data match: 69% in 2018 and 58% in 2024. The state changed its tests in 2023, so the two years are not strictly comparable.
+
+Gwen Glaser spoke for the renewal, and Allie Fraise defended the district's schools.
+
+In their remarks on the vote, trustees did not answer the points about scores. Haber addressed the salary question and Teague the call for transparency. After the vote, Susan Skrelja objected that only one of the six had acknowledged the speakers' concerns ([2:26:30](https://www.youtube.com/watch?v=P-88M8ja7EA&t=8790s)).
+
+## What the data showed at the time
+
+The spring 2025 results were not part of the discussion. The spring 2024 results were the latest full year the board could have used. Percent proficient, grades 3-8, from [`croton-data/csv/summary.csv`](../croton-data/csv/summary.csv):
+
+| | 2022 | 2023 | 2024 |
+|---|---|---|---|
+| Reading: Croton | 69.1 | 67.3 | 68.4 |
+| Reading: lead over the state (points) | 22.6 | 19.4 | 22.1 |
+| Math: Croton | 64.5 | 69.8 | 70.8 |
+| Math: lead over the state (points) | 26.0 | 19.5 | 18.6 |
+| Math: vs similar low-need districts (points) | +1.4 | -3.9 | -2.8 |
+
+So if "upward trajectory" meant test scores, these results don't support it once state trends are considered. Reading was flat against the state, and the math lead had shrunk by about 7 points. Croton's raw math rate rose, but the state's rose more, and new tests in 2023 make 2022 and later raw rates not comparable. Haber may have meant something else.
+
+## Limits
+
+- **Quotes and speakers:** quotes come from YouTube's automatic captions, which contain errors, and were not checked by ear. Speakers were identified by matching the captions to the order and content of the [official minutes][minutes].
+- **Private discussion:** the board met in executive session on "the employment of a particular person or persons" before the public session and again after it. Academic results may have been discussed there. The record can't show that.
+- **Written evaluation:** the board was still completing Walker's 2024-25 evaluation and said it would be posted on the district website. We did not find it. The [2025-26 form](https://resources.finalsite.net/images/v1784816874/chufsdorg/g2gxkucze42tufrpnvum/Supt_Evaluation_Final_SWalker_2025-26.pdf) rates "Instructional Leadership" and lists student performance results as one of several anticipated metrics for judging team teaching.
+
+## Sources
+
+- [Official minutes, June 12, 2025][minutes] (BoardDocs; open the meeting, then "View Minutes")
+- [Contract amendment, June 12, 2025][amendment]
+- [Meeting video](https://www.youtube.com/watch?v=P-88M8ja7EA). croton.news has no transcript of this meeting, so the video's captions were used.
+
+[minutes]: https://go.boarddocs.com/ny/chufsd/Board.nsf/goto?open&id=DH6QUM6B0669
+[amendment]: https://go.boarddocs.com/ny/chufsd/Board.nsf/files/DHKKPK52C683/$file/Stephen%20Walker%20Contract%20Amendment%206.12.25%20FINAL.pdf

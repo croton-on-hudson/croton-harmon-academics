@@ -26,6 +26,7 @@ Also:
 | `national/` | NAEP comparison of New York with other states |
 | `wealth/` | How district income and wealth changed, and the test-score change that would be expected from it, with two written reports (`wealth-estimate-report.md`, then `wealth-effect-report.md`) |
 | `staffing/` | Whether hirings, departures or other staffing changes could explain the math decline, with a written report (`staffing-report.md`) |
+| `reappointment/` | What each board member praised when extending the superintendent's contract on June 12, 2025, and whether academic results came up |
 
 Each folder has its own README with sources and steps to reproduce its results.
 
