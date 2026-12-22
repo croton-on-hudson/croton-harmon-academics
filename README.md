@@ -90,11 +90,11 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 23 hours after the first message. The message count is exact; the sorting into types is a rough hand count.
+These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 33 hours after the first message. The message count is exact; the sorting into types is a rough hand count.
 
-- **171 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, and using corrected wording on how the middle school's new programs line up with its math decline.
-- **About 59 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree, what the source is for worldwide AP averages, and how the errors in the AI's own report happened and were caught, and whether staffing changes or new initiatives might explain the math decline, or whether it is better explained by lower-performing classes.
-- **About 95 were instructions** that set the scope, methods, content and presentation. The person asked for:
+- **177 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, and using corrected wording on how the middle school's new programs line up with its math decline.
+- **About 60 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree, what the source is for worldwide AP averages, and how the errors in the AI's own report happened and were caught, and whether staffing changes or new initiatives might explain the math decline, or whether it is better explained by lower-performing classes.
+- **About 99 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;
   - breakdowns by grade and school;
@@ -108,10 +108,12 @@ These figures are counted from the project's conversation log and are updated wi
   - the district's own statements that reading follows the state and that math fell while the state rose, added as proof points, and a caveat that English Regents ranks can hinge on fractions of a point;
   - a section on top scores (Level 4) in grades 3-8;
   - a search for the district's initiatives to improve performance and whether anything changed, with a markdown copy in this repository;
-  - removing stale reports and files;
+  - removing stale reports, branches and files;
   - bringing the positive-claims catalog up to date with every meeting, including what the district itself acknowledged;
   - a review of every working file for out-of-date content, and adding files from the project folder that were missing here;
-  - a fact-check of every factual sentence in the report against the source data, and applying the corrections it turned up.
+  - a fact-check of every factual sentence in the report against the source data, and applying the corrections it turned up;
+  - a recheck of every claim and verdict in the claims list and the positive-claims catalog, with corrections made in every copy;
+  - committing straight to the main branch, with no pull requests.
 - **14 were corrections or reversals** of the AI's work: pointing out that not every meeting's slides had been reviewed, undoing an edit, pointing out a missing high school math decline, removing sentences or claims, fixing a mislabeled comparison group, pointing out that a draft made the 2023 test change sound like the cause of Croton's drop in top math scores when every district took the same tests, correcting how the AI described a former administrator's role, abandoning a restructured third version of the report in favor of the second, and retitling the report twice so the title covers the district's overall performance rather than only the claim checks.
 
 AI can make mistakes. Because every step is in the notebooks and scripts, anyone can re-run the work and check it. If you find an error, please open an issue.
