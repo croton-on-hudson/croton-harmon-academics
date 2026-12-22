@@ -64,6 +64,8 @@ Against low-need districts, the pattern is the same. CET reading moved from 7.6 
 
   The district-wide figures hide two patterns. In grades 3-4, math fell sharply against similar districts in 2023 and has since mostly recovered. In grades 5-8, most of the loss came later: Croton went from 4.5 points ahead in 2022 to 2.5 ahead in 2023 and 5.8 behind in 2026. Most of the middle school’s new programs began in 2023-24 or later. They can’t explain how the decline began, but most of it happened while they were being introduced. That timing doesn’t show they caused it. In October 2026, Superintendent Walker said less of the added support staffing had gone to math than to English. See the [initiatives write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/initiatives/initiatives-report.md).
 
+  Part of the grades 5-8 decline may reflect which classes are enrolled. The three classes in grades 5-7 in spring 2026 were already about 7 points behind low-need districts in math in 4th grade, on average, and are about 7 points behind now. That doesn’t explain grade 7, where each of the last four classes lost ground from the year before.
+
 **Chart 3. Every grade, every year: Croton vs low-need districts vs the state.**
 
 ![Every grade, ELA and math, Croton vs other BOCES districts, low-need districts and the state](images/f3_grade_by_grade.png)

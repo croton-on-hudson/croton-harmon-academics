@@ -54,6 +54,7 @@ Pierre Van Cortlandt added passion periods in 2023-24, extra literacy and specia
 - **Math, grades 5-7:** proficiency was 66.5% in 2022 and 68.0% in 2026. Similar districts went from 62.0% to 74.8%. Only 3% of 111 low-need districts had a smaller gain.
 - **Reading, grades 5-8:** proficiency slipped from 73.4% to 70.8%, while similar districts rose from 66.0% to 66.8%. That drop is within the normal range for a district.
 - **Timing:** the math lead had already shrunk from 4.5 points to 1.0 by 2023, before most of these programs began. They did not cause the start of the decline. But most of the loss, from 1.0 point ahead to 6.8 behind, came while they were being introduced. That timing does not show they caused it.
+- **Which classes are enrolled:** the three classes in grades 5-7 in spring 2026 were already about 7 points behind similar districts in math in 4th grade, on average, and are about 7 points behind now. So part of the decline may come from these classes replacing stronger ones. That doesn’t explain grade 7, where each of the last four classes lost ground from the year before.
 
 In October 2026 the superintendent said [fewer of the added staff had gone to math](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5955) and that the district would look at this in the next budget.
 
