@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw downloads and caches the notebooks rebuild from public sources
+nysed_cache/
+nysed_download/
+**/cache/
+*.mdb
+*.accdb
+
+# Secrets and local settings
+.env
+.env.*
+.claude/settings.local.json
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/
+*.swp

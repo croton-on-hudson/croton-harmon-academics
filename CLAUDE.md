@@ -1,0 +1,21 @@
+# Working in this repository
+
+See `README.md` for what the project is, and `.claude/review-guide.md` for house style, data definitions and which copies of a fact must agree.
+
+## Rules
+
+- **The main report is locked** while it is edited on claude.ai (see the README). Don't change `reports/academic-performance-report.md`.
+- **Commit straight to main.** No branches or pull requests.
+- **Facts and claims stay in sync with the project board.** Any change to a fact or claim (its number, wording, source, verdict or tags) goes into `facts/facts.csv`, `facts/claim_tags.csv`, `claims/claims_v3.csv` or `trend-adjusted/claims_verdicts.csv`, never onto the board. Run `python3 scripts/sync_board.py validate` before committing. The Action syncs on push; if it can't run, sync by hand (`sync --dry-run`, then `sync`). A new fact in a write-up gets a new row in `facts/facts.csv`. After checking a fact, record it with `stamp` (see `facts/README.md`).
+- **Teachers are never named**, in write-ups, CSVs that feed the board, or issues.
+- **Python:** use the pipenv environment (`pipenv sync`, then `pipenv run ...`). It lives in `.venv/`.
+
+## Before every commit: update the AI usage stats
+
+The README's "How much the person directed the work" section must be current in every commit. A hook blocks `git commit` unless `README.md` is staged.
+
+1. Count the person's messages since the last update from this project's Claude Code conversation logs (`~/.claude/projects/<this project>/*.jsonl`), and add them to the totals. A message is either an entry of type `user` that the person typed (not a tool result or system text) or an `attachment` of type `queued_command` (a message sent while Claude was working). Answers to Claude's multiple-choice questions arrive as tool results; count them as approval choices, not messages.
+2. Sort each new message into one type: **probing question**, **instruction** (scope, methods, content, presentation, workflow) or **correction or reversal**. Approvals and short replies ("I've written it") count toward the total but no type, as the section already does.
+3. Update the "Last updated" date and the hours since the first message, the three counts, and the total.
+4. Add each new instruction to the "The person asked for" list as a short clause, and each new question or correction to its sentence, in the section's existing style.
+5. Stage `README.md` with the rest of the commit.

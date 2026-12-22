@@ -1,0 +1,24 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+# Everything the notebooks and scripts import, plus Jupyter to run them.
+# Also needed, outside Python: mdbtools (`brew install mdbtools`) to read NYSED's
+# Access databases, and curl for the download steps.
+
+[packages]
+pandas = ">=3.0"
+numpy = "*"
+scipy = "*"
+statsmodels = ">=0.15"
+matplotlib = "*"
+openpyxl = "*"
+jupyterlab = "*"
+nbconvert = "*"
+ipykernel = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
