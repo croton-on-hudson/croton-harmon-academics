@@ -14,7 +14,7 @@ Every key data point in the write-ups, and every district claim, is tracked as o
 
 1. Edit the CSV, never the board or the issue text. The next sync overwrites both. Comments on issues are kept.
 2. Run `python3 scripts/sync_board.py validate` to check your values.
-3. Commit and push to main. A [GitHub Action](../.github/workflows/sync-board.yml) syncs the board. To sync by hand: `python3 scripts/sync_board.py sync --dry-run`, then without `--dry-run`.
+3. Commit and push to main. A [GitHub Action](../.github/workflows/sync-board.yml) syncs the board, using the repository secret `PROJECT_TOKEN` (a token with the `repo` and `project` scopes). To sync by hand: `python3 scripts/sync_board.py sync --dry-run`, then without `--dry-run`.
 
 When a fact is checked against its source, record it with `python3 scripts/sync_board.py stamp ID --status Verified` (or `"Needs correction"`, `"Cannot verify"`, `Disputed`, with `--note`). The stamp stores a fingerprint of what was checked. If the statement, value or source changes later, the board shows **Needs recheck** until it's checked again.
 
