@@ -478,6 +478,17 @@ Source: NYSED test and staffing data, Census data and the district’s board vot
 
 Before the vote, residents had raised falling scores and academic rigor, and some asked for the board’s performance criteria. Trustees’ remarks on the vote didn’t respond to the points about scores.
 
+### What the board had been shown before the vote
+
+**From February 2022 until the vote, the text of the superintendent’s report slides contained no state test or Regents results.** The decks were mostly photos, titled “Points of Tiger Pride”. We found only these academic results in the board materials and transcripts we could check:
+
+- **October 6, 2022:** the high school’s National Blue Ribbon award.
+- **October 10, 2024:** College Board’s AP honor roll award, with [participation and score figures](https://www.youtube.com/watch?v=lxE06e6IiXQ&t=2286s). The superintendent introduced it by saying the story of a great school “doesn’t begin or end with standardized test scores”.
+- **November 21, 2024:** a middle school teacher’s [Algebra I Regents results](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=3940s).
+- **June 12, 2025, the night of the vote:** the same AP award, in the superintendent’s [year-in-review slides](https://go.boarddocs.com/ny/chufsd/Board.nsf/files/DHKVEL806662/$file/2024-25%20Year%20in%20Review%20-%20Superintendent's%20Report%20-%20June%2012%2C%202025%20.pdf) (slide 7). He called it, from an academic perspective, [“as good as it gets”](https://www.youtube.com/watch?v=P-88M8ja7EA&t=3541s). The review didn’t mention state test results, which showed Croton’s math lead shrinking.
+
+This record has gaps. No transcripts exist for 2022 through September 2024 or for the June 5, 2025 work session, so results may have been discussed aloud then. Some slides are images whose contents we haven’t read.
+
 ### What went unmentioned: losses among disadvantaged students
 
 **Diamond praised the superintendent for engaging “all students, not just those that fit the standardized bill of a high-performing student”.** That describes an approach, and Diamond made no claim about results. But state results already public showed economically disadvantaged students falling far behind in middle school math.

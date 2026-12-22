@@ -35,6 +35,19 @@ Gwen Glaser spoke for the renewal, and Allie Fraise defended the district's scho
 
 In their remarks on the vote, trustees did not answer the points about scores. Haber addressed the salary question and Teague the call for transparency. After the vote, Susan Skrelja objected that only one of the six had acknowledged the speakers' concerns ([2:26:30](https://www.youtube.com/watch?v=P-88M8ja7EA&t=8790s)).
 
+## What the board had been shown before the vote
+
+**From February 2022 until the vote, the text of the superintendent's report slides contained no state test or Regents results.** The decks were mostly photos, titled "Points of Tiger Pride". These are the only academic results found in the board materials and transcripts that could be checked:
+
+| Date | What was presented |
+|---|---|
+| Oct 6, 2022 | The high school's National Blue Ribbon award |
+| Oct 10, 2024 | College Board's AP honor roll award, with participation and score figures ([38:06](https://www.youtube.com/watch?v=lxE06e6IiXQ&t=2286s)). Walker introduced it by saying the story of a great school "doesn't begin or end with standardized test scores". |
+| Nov 21, 2024 | A middle school teacher's Algebra I Regents results ([1:05:40](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=3940s)) |
+| Jun 12, 2025, the night of the vote | The same AP award, in the [year-in-review slides][review] (slide 7: 88% of graduates took an AP exam, 76% scored 3 or higher on one, 50% took five or more). Walker called it, from an academic perspective, "as good as it gets" ([59:01](https://www.youtube.com/watch?v=P-88M8ja7EA&t=3541s)). His spoken review didn't mention state test results. |
+
+This does not prove results were never discussed. There are no transcripts for 2022 through September 2024 or for the June 5, 2025 work session, and some slides are images that have not been read, including the charts from November 21, 2024. Coverage is listed in [`claims/README.md`](../claims/README.md).
+
 ## What the data showed at the time
 
 The spring 2025 results were not part of the discussion. The spring 2024 results were the latest full year the board could have used. Percent proficient, grades 3-8, from [`croton-data/csv/summary.csv`](../croton-data/csv/summary.csv):
@@ -65,3 +78,4 @@ State results by family income, also public by then, showed economically disadva
 
 [minutes]: https://go.boarddocs.com/ny/chufsd/Board.nsf/goto?open&id=DH6QUM6B0669
 [amendment]: https://go.boarddocs.com/ny/chufsd/Board.nsf/files/DHKKPK52C683/$file/Stephen%20Walker%20Contract%20Amendment%206.12.25%20FINAL.pdf
+[review]: https://go.boarddocs.com/ny/chufsd/Board.nsf/files/DHKVEL806662/$file/2024-25%20Year%20in%20Review%20-%20Superintendent's%20Report%20-%20June%2012%2C%202025%20.pdf

@@ -146,5 +146,6 @@ croton.news files some 2026 meetings under a BoardDocs id instead of the YouTube
 
 ## Known gaps
 - Speech: there are no transcripts for any 2022-2023 meeting or for most 2024-2025 meetings, including the Nov 5, 2025 (CET) and Dec 4, 2025 (PVC) data presentations. Anything said aloud then, but not put on a slide, is not captured. The Dec 17, 2026 meeting has no transcript yet. Fix: transcribe the YouTube streams (`board_videos_list.txt`).
-- Image-only slides: AP Recognition (Oct 10, 2024 and Jun 12, 2025), the Nov 21, 2024 algebra Regents charts, and the Apr 9, 2026 CET grade 3-4 vs. state chart have not been OCR'd. The "17%/25%" claim on that chart was checked against NYSED data instead: Croton led the state by 16 and 25 points.
+- Read since: the Jun 12, 2025 AP Recognition slide (slide 7) shows the 2024 AP School Honor Roll figures in claims 2-4: 88% (105/120), 76% (91/120) and 50% (60/120), all Platinum. The captions of that meeting's video were also read; see [`reappointment/`](../reappointment/README.md).
+- Image-only slides: AP Recognition (Oct 10, 2024), the Nov 21, 2024 algebra Regents charts, and the Apr 9, 2026 CET grade 3-4 vs. state chart have not been OCR'd. The "17%/25%" claim on that chart was checked against NYSED data instead: Croton led the state by 16 and 25 points.
 - AI transcripts: croton.news speaker labels can be wrong. Check the quotes against video before publishing.
