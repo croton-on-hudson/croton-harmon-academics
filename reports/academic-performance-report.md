@@ -631,10 +631,10 @@ We tested five ways of grouping the 2022-2026 results (by school, by grade band,
 
 [^15]: Claim: [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf), Regents and AP takeaways. Data: [NYSED report card data](https://data.nysed.gov/downloadreportcard.php), Annual Regents Exams 2025 and 2026, PNW BOCES districts with at least 10 test-takers.
 
-[^18]: Claim: [Dr. Dubak, Jan 8, 2026 board meeting](https://www.youtube.com/watch?v=TzciddgWZcE&t=3289s). Data: AP Chemistry slide of the [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf).
-
 [^16]: Claims: [CHHS deck, Jan 8, 2026, p.4](https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf) and [Dr. Dubak, Apr 9, 2026 work session](https://www.youtube.com/watch?v=Y_KIyzHCnbs&t=8630s). Data: [NYSED report card data](https://data.nysed.gov/downloadreportcard.php), Annual Regents Exams 2025: Katonah-Lewisboro 215 of 223, Briarcliff Manor 94 of 99, Croton-Harmon 229 of 242 proficient.
 
 [^17]: Claim: [PVC deck, Dec 4, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/yhxbb1fqmbrnninoay9g/SuperintendentsReport-PVCDataPresentationDecember4th2025.pdf), takeaways slide. Data: the deck’s own grade-level table and ranking slides.
+
+[^18]: Claim: [Dr. Dubak, Jan 8, 2026 board meeting](https://www.youtube.com/watch?v=TzciddgWZcE&t=3289s). Data: AP Chemistry slide of the [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf).
 
 [^19]: Claim: [Dr. Dubak, Jan 8, 2026 board meeting](https://www.youtube.com/watch?v=TzciddgWZcE&t=3289s). Data: Croton score counts from the AP Environmental Science slide of the [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf); worldwide averages from College Board score distributions for [2024](https://apstudents.collegeboard.org/about-ap-scores/score-distributions/2024) and [2025](https://apcentral.collegeboard.org/media/pdf/ap-score-distributions-by-subject-2025.pdf); scoring change from [College Board, 2025](https://allaccess.collegeboard.org/2025-ap-exams-scoring-standards-and-security-new-digital-era).

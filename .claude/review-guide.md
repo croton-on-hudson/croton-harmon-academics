@@ -84,6 +84,29 @@ These rules come from the existing reports. Where a file already follows a diffe
 - Footnote numbers out of order, or defined but never used, or used but never defined.
 - Relative links that don't resolve, and anchors (`#section`) that don't match a heading.
 
+## Chart style
+
+Charts are part of the argument, not decoration. A reader who looks only at the charts and their captions should see the same story as a reader of the bold sentences. `reports/charts/charts.ipynb` sets the palette; charts drawn elsewhere (wealth, initiatives, trend-adjusted) should match it.
+
+**Substance**
+- Each chart shows one comparison that the nearby text makes, and its title or caption states the takeaway ("Croton's math lead over the state shrank from 26 to 15 points"), not just the topic.
+- Plotted values match the data and the numbers quoted in the text.
+- Gaps (Croton minus a comparison group) are shown as gaps when the text is about gaps; levels when it's about levels. Don't make the reader subtract two lines.
+- Test changes (2018, 2023) are marked with dashed vertical lines, and lines are not joined across them or across 2020-21 (no tests). Regents results with fewer than 20 takers are hidden.
+- Axes: y-axes start at a value that doesn't exaggerate small changes. If a percentage axis doesn't start at 0, the chart is a line chart and the range is stated. Small multiples that are compared share a y-axis.
+
+**Look**
+- Consistent colors everywhere: Croton-Harmon orange `#f47230`, New York State near-black `#191919`, low-need districts green `#00b894`, other PNW BOCES districts purple `#6a4ce2`, CET blue `#257de0`, PVC pink `#ee7fac`. Croton is the emphasized series; comparison groups are lighter or thinner.
+- Each series is told apart by more than color (marker or line style), so it reads in grayscale and for color-blind readers.
+- Text is legible at the width the image is shown: about 9 pt or larger at display size for legends and tick labels. Prefer direct labels at line ends over a legend when there are 4 or fewer series. A legend never covers data, and dashed or dotted styles are visible in it.
+- Minimal ink: light or no gridlines, no chart borders or 3-D, no more than one decimal on labels, plain-language axis labels with units ("% proficient", "points above the state").
+- Images render on GitHub's light and dark themes (a white background, not transparent), and at the page width without horizontal scrolling.
+
+**Integration with the document**
+- A chart sits right after the paragraph that makes its point, with an image link that has descriptive alt text and a one-line caption or lead-in that states the source and years.
+- Chart titles, series names and terms match the report's terms (for example "low-need districts", "PNW BOCES districts").
+- Every committed image is embedded somewhere or listed in a README; every embedded image is drawn by a notebook named in its folder README.
+
 ## How every reviewer reports findings
 
 Use this format so `/review-all` can merge the results:

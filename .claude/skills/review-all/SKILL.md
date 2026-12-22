@@ -1,6 +1,6 @@
 ---
 name: review-all
-description: Run the full review of this repository, or of one write-up and the analysis behind it, with all four reviewers in parallel (style, facts, notebooks, structure) and merge their findings into one prioritized list. Use when the user asks for a full review, a pre-publication check, or "review everything".
+description: Run the full review of this repository, or of one write-up and the analysis behind it, with all five reviewers in parallel (style, facts, notebooks, charts, structure) and merge their findings into one prioritized list. Use when the user asks for a full review, a pre-publication check, or "review everything".
 argument-hint: "[optional: a write-up to focus on, e.g. wealth/wealth-effect-report.md]"
 ---
 
@@ -9,9 +9,9 @@ Full review. Focus: $ARGUMENTS
 This launches several agents and takes a while. Tell the user how many before starting.
 
 1. **Set the scope.**
-   - **A write-up was named:** style and facts for that file; the notebooks its numbers come from (find them through its footnotes and its folder README); structure for its folder plus the root README.
-   - **Nothing named:** the main report plus every other write-up listed in the root README's "Start here"; every notebook in the "Notebooks" list; structure for the whole repo. That is a large job (about 15-25 agents). Confirm with the user before starting, and offer a narrower first pass (the main report and the notebooks behind its Bottom line).
-2. **Launch the reviewers in one message**, so they run in parallel: `style-reviewer` per write-up, `fact-checker` per write-up (split long ones by section, as the `fact-check` skill describes), `notebook-reviewer` per notebook, and one `repo-structure-reviewer`.
+   - **A write-up was named:** style and facts for that file; the notebooks its numbers come from (find them through its footnotes and its folder README); the charts embedded in it; structure for its folder plus the root README.
+   - **Nothing named:** the main report plus every other write-up listed in the root README's "Start here"; every notebook in the "Notebooks" list; every committed chart; structure for the whole repo. That is a large job (about 15-25 agents). Confirm with the user before starting, and offer a narrower first pass (the main report and the notebooks behind its Bottom line).
+2. **Launch the reviewers in one message**, so they run in parallel: `style-reviewer` per write-up, `fact-checker` per write-up (split long ones by section, as the `fact-check` skill describes), `notebook-reviewer` per notebook, one or two `visual-style-reviewer` agents for the charts (split by folder past about 8 charts), and one `repo-structure-reviewer`.
 3. **Merge.** When all have finished:
    - Remove duplicates. When two reviewers found the same problem from different sides (a write-up misstates a number and the notebook reviewer found the same mismatch), keep one finding and note both sources.
    - Order by severity, then by how prominent the text is (Bottom line and bold sentences first).
