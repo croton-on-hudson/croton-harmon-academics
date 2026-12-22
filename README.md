@@ -6,7 +6,7 @@ As one part of that, it checks the claims made in the superintendent's reports t
 
 ## Start here
 
-**[Read the report](build/report.md)**: Croton-Harmon's academic performance under Superintendent Walker, what public data show and how the superintendent's reports compare, with charts.
+**[Read the report](reports/academic-performance-report.md)**: Croton-Harmon's academic performance under Superintendent Walker, what public data show and how the superintendent's reports compare, with charts.
 
 Also:
 - [Positive claims catalog](claims/positive-claims/catalog.md): every positive claim about scores, each with a verdict, and what the district itself acknowledged.
@@ -17,14 +17,13 @@ Also:
 - [Fact-check](reports/fact-check.md): a dated record of the check of every sentence in the report. The report was corrected afterward.
 - [Claims list](claims/claims_v3.csv): all 73 claims, with quotes, video links and slide sources. [Verdicts](trend-adjusted/claims_verdicts.csv) for each are in a separate table.
 
-The main report is written and edited as a [live document](https://claude.ai/artifact/VHCGVDjekk3MHCtLpwx3nz), and the copy here is built from it. For everything else, this repository is the only copy: edit those files here.
+This repository is the only home of the report and every write-up. Edit the files here directly.
 
 ## Folders
 
 | Folder | What it holds |
 |---|---|
-| `build/` | The built report (`report.md`) and its chart images. Generated; don't edit by hand. |
-| `reports/` | The report's source (`academic-performance-report.md`, exported from the live document), `build_report.ipynb`, which builds `build/`, `charts/`, which draws the charts, and `number_checks.ipynb`, which reproduces figures no other notebook covers, and `fact-check.md`, a dated record of the sentence-by-sentence check |
+| `reports/` | The report (`academic-performance-report.md`), `charts/`, which draws the charts, and `number_checks.ipynb`, which reproduces figures no other notebook covers, and `fact-check.md`, a dated record of the sentence-by-sentence check |
 | `claims/` | The claims list, the slide decks, and `positive-claims/` (the catalog and its checks) |
 | `croton-data/` | Croton-Harmon NYSED data, 2016-2026, as a workbook, CSVs and a notebook |
 | `trend-adjusted/` | Data build, trend-adjusted (state-relative) analysis, the Algebra I adjustment and the Algebra I share question |
@@ -49,14 +48,13 @@ Everything is reproducible from public downloads. Run the notebooks in this orde
 7. [`claims/positive-claims/positive_claims_checks.ipynb`](claims/positive-claims/positive_claims_checks.ipynb): AP, Regents rank and cohort checks.
 8. [`national/naep_comparison.ipynb`](national/naep_comparison.ipynb): New York vs the nation on NAEP.
 9. [`reports/charts/charts.ipynb`](reports/charts/charts.ipynb): draws the report's charts.
-10. [`reports/build_report.ipynb`](reports/build_report.ipynb): builds `build/report.md`.
-11. [`wealth/build_wealth_data.ipynb`](wealth/build_wealth_data.ipynb): builds the income and test-score tables for New York districts.
-12. [`wealth/wealth_analysis.ipynb`](wealth/wealth_analysis.ipynb): expected effect of rising income on test scores.
-13. [`wealth/census_vs_tax_gap.ipynb`](wealth/census_vs_tax_gap.ipynb): why Census and state tax records disagree about Croton's income growth.
-14. [`wealth/wealth_timing.ipynb`](wealth/wealth_timing.ipynb): when income rose, whether score gains arrive years later, which students lost ground, and how closely disadvantage tracks scores.
-15. [`wealth/movers.ipynb`](wealth/movers.ipynb): whether richer families moving in explains the income growth.
-16. [`reports/number_checks.ipynb`](reports/number_checks.ipynb): top scores (Level 4), the English Regents near-ties, the rough national comparison, and Croton's yearly gaps with the state and similar districts.
-17. [`staffing/staffing_checks.ipynb`](staffing/staffing_checks.ipynb): teacher turnover, experience and class sizes against similar districts, and when math fell. The hire and departure counts were made by hand from board votes, so they are the one part that can't be re-run.
+10. [`wealth/build_wealth_data.ipynb`](wealth/build_wealth_data.ipynb): builds the income and test-score tables for New York districts.
+11. [`wealth/wealth_analysis.ipynb`](wealth/wealth_analysis.ipynb): expected effect of rising income on test scores.
+12. [`wealth/census_vs_tax_gap.ipynb`](wealth/census_vs_tax_gap.ipynb): why Census and state tax records disagree about Croton's income growth.
+13. [`wealth/wealth_timing.ipynb`](wealth/wealth_timing.ipynb): when income rose, whether score gains arrive years later, which students lost ground, and how closely disadvantage tracks scores.
+14. [`wealth/movers.ipynb`](wealth/movers.ipynb): whether richer families moving in explains the income growth.
+15. [`reports/number_checks.ipynb`](reports/number_checks.ipynb): top scores (Level 4), the English Regents near-ties, the rough national comparison, and Croton's yearly gaps with the state and similar districts.
+16. [`staffing/staffing_checks.ipynb`](staffing/staffing_checks.ipynb): teacher turnover, experience and class sizes against similar districts, and when math fell. The hire and departure counts were made by hand from board votes, so they are the one part that can't be re-run.
 
 After step 3, `python3 claims/scripts/claims_v3.py` turns `claims_v2.csv` into the current list, `claims_v3.csv`.
 
@@ -103,9 +101,9 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 38 hours after the first message. The message count may be off by one or two, and the sorting into types is a rough hand count.
 
-- **About 208 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, and using corrected wording on how the middle school's new programs line up with its math decline.
-- **About 74 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree, what the source is for worldwide AP averages, and how the errors in the AI's own report happened and were caught, and whether staffing changes or new initiatives might explain the math decline, or whether it is better explained by lower-performing classes, what caused the 2025 statewide reading swing, and how experts say rising wealth affects scores, how long that takes, and why it didn't lift Croton's, and whether richer families moving in, rather than the same families getting richer, explains the rise, and how economic disadvantage is linked to the score gap and which state data show it, and why the board extended the superintendent's contract.
-- **About 115 were instructions** that set the scope, methods, content and presentation. The person asked for:
+- **About 210 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, and using corrected wording on how the middle school's new programs line up with its math decline.
+- **About 75 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree, what the source is for worldwide AP averages, and how the errors in the AI's own report happened and were caught, and whether staffing changes or new initiatives might explain the math decline, or whether it is better explained by lower-performing classes, what caused the 2025 statewide reading swing, and how experts say rising wealth affects scores, how long that takes, and why it didn't lift Croton's, and whether richer families moving in, rather than the same families getting richer, explains the rise, and how economic disadvantage is linked to the score gap and which state data show it, and why the board extended the superintendent's contract.
+- **About 116 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;
   - breakdowns by grade and school;
@@ -119,7 +117,7 @@ These figures are counted from the project's conversation log and are updated wi
   - the district's own statements that reading follows the state and that math fell while the state rose, added as proof points, and a caveat that English Regents ranks can hinge on fractions of a point;
   - a section on top scores (Level 4) in grades 3-8;
   - a search for the district's initiatives to improve performance and whether anything changed, with a markdown copy in this repository;
-  - removing stale reports, branches and files, and keeping only the main report as a live document;
+  - removing stale reports, branches and files, and making this repository the only copy of every document;
   - bringing the positive-claims catalog up to date with every meeting, including what the district itself acknowledged;
   - a review of every working file for out-of-date content, and adding files from the project folder that were missing here;
   - a fact-check of every factual sentence in the report against the source data, and applying the corrections it turned up;

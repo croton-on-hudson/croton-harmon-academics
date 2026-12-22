@@ -1,6 +1,6 @@
 # Croton-Harmon UFSD academic data (2016-2026)
 
-*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../build/report.md).*
+*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../reports/academic-performance-report.md).*
 
 **Main file:** `croton_harmon_academic_data.xlsx`. Start with the `summary` sheet: one row per metric and year, showing Croton, NYS, Low Need peers and Westchester, with each school (CET, PVC, CHHS), year-over-year changes, the gap to NYS and how that gap changed (`gap_change`, the state-adjusted change). `break_flag` marks changes that cross a test-format break.
 

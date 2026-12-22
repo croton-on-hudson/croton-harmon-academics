@@ -1,6 +1,6 @@
 # Fact-check of the main report: what to fix
 
-December 22, 2026. This is a record of the check as written. The [main report](../build/report.md) was corrected afterward, so its current wording differs from what is quoted here.
+December 22, 2026. This is a record of the check as written. The [main report](academic-performance-report.md) was corrected afterward, so its current wording differs from what is quoted here.
 
 **The report’s main finding stands: math has fallen against the state and against similar districts since 2022. But 15 statements don’t hold up as written, and about 20 smaller figures or quotes need fixing.** Several overstate the case against the district, so they are the ones a critic would find first. Nothing in the report has been changed.
 

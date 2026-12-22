@@ -1,6 +1,6 @@
 # Staffing changes and the math decline
 
-*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../build/report.md).*
+*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../reports/academic-performance-report.md).*
 
 Could hirings, departures or position changes explain why Croton-Harmon fell behind similar (low-need) districts in math?
 

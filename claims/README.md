@@ -1,6 +1,6 @@
 # Superintendent / administrator claims (updated 2026-12-22)
 
-*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../build/report.md).*
+*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../reports/academic-performance-report.md).*
 
 **Current list: `claims_v3.csv`**, 73 rows, built by `scripts/claims_v3.py` from `claims_v2.csv`. It covers every board meeting since Jan 2022. Verdicts are in [`../trend-adjusted/claims_verdicts.csv`](../trend-adjusted/claims_verdicts.csv) and, for positive claims, in [`positive-claims/catalog.md`](positive-claims/catalog.md).
 

@@ -83,4 +83,4 @@ Most of the math drop appears in 2023, the year New York introduced new tests an
 - [Consumer price index](https://ir.mit.edu/projects/cpi-u/), 2019 and 2024
 - Notebooks and data: the `wealth` folder of the [project repository](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/wealth)
 
-**Related:** [the later report on why rising wealth didn’t lift scores](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-effect-report.md), with the research on timing and causes · [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/build/report.md)
+**Related:** [the later report on why rising wealth didn’t lift scores](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-effect-report.md), with the research on timing and causes · [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md)

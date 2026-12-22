@@ -1,6 +1,6 @@
 # National comparison: New York vs other states, and Croton-Harmon nationally
 
-*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../build/report.md).*
+*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../reports/academic-performance-report.md).*
 
 Prepared 2026-12-21, updated 2026-12-22. Public sources only.
 

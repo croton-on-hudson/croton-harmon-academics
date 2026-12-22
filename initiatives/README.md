@@ -1,6 +1,6 @@
 # District initiatives and what changed, 2022-2026
 
-*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../build/report.md).*
+*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../reports/academic-performance-report.md).*
 
 What the district did to raise academic performance, and whether results moved afterward compared with the state and similar low-need districts.
 

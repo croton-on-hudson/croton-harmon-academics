@@ -1,6 +1,6 @@
 # Why the board extended Superintendent Walker's contract, June 12, 2025
 
-*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../build/report.md).*
+*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../reports/academic-performance-report.md).*
 
 **No board member cited academic results.** Six trustees spoke before the vote. None mentioned test scores, Regents or AP results, graduation, or any other measure of achievement. They praised his listening, collaboration, vision, openness to new ideas and devotion to all students, and the value of stable leadership.
 
@@ -89,7 +89,7 @@ The spring 2025 results were not part of the discussion. The spring 2024 results
 
 So if "upward trajectory" meant test scores, these results don't support it once state trends are considered. Reading was flat against the state, and the math lead had shrunk by about 7 points. Croton's raw math rate rose, but the state's rose more, and new tests in 2023 make 2022 and later raw rates not comparable. Haber may have meant something else.
 
-State results by family income, also public by then, showed economically disadvantaged students in grades 5-7 falling from 0.6 to 27.9 points behind their peers in similar districts in math between 2022 and 2024 ([data](../wealth/data/gap_by_income_group.csv)). The state released the 2024 results on [November 14, 2024](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson). No trustee mentioned this. The [main report](../build/report.md#the-superintendents-2025-reappointment) sets it beside Diamond's remarks about engaging all students, with the elementary gains and small group sizes.
+State results by family income, also public by then, showed economically disadvantaged students in grades 5-7 falling from 0.6 to 27.9 points behind their peers in similar districts in math between 2022 and 2024 ([data](../wealth/data/gap_by_income_group.csv)). The state released the 2024 results on [November 14, 2024](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson). No trustee mentioned this. The [main report](../reports/academic-performance-report.md#the-superintendents-2025-reappointment) sets it beside Diamond's remarks about engaging all students, with the elementary gains and small group sizes.
 
 ## Limits
 

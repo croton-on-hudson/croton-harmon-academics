@@ -1,6 +1,6 @@
 # Income, wealth and expected test scores
 
-*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../build/report.md).*
+*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../reports/academic-performance-report.md).*
 
 Did Croton-Harmon residents get richer between 2019 and 2026, and what should that have done to test scores?
 

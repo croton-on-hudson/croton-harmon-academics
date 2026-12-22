@@ -66,7 +66,7 @@ One other explanation remains open: lower-income households leaving would also r
 | Math, grades 3-4 | −3.3 | −1.2 | +2.1 |
 | Math, grades 5-7 | +4.2 | −7.1 | −11.3 |
 
-Grade 8 math is left out because many districts’ strongest students skip that test. Gaps here can differ by up to 0.3 points from the main report and the initiatives and staffing write-ups, because a few low-need districts with no matching income data are left out. At the high school, Geometry, Chemistry and top English scores also lost ground, as the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/build/report.md) shows.
+Grade 8 math is left out because many districts’ strongest students skip that test. Gaps here can differ by up to 0.3 points from the main report and the initiatives and staffing write-ups, because a few low-need districts with no matching income data are left out. At the high school, Geometry, Chemistry and top English scores also lost ground, as the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md) shows.
 
 ## Students from poorer families lost the most in middle school math
 
@@ -114,4 +114,4 @@ Fast income growth didn’t hold other districts back. In the 24 similar distric
 
 The local figures come from NYSED, Census and IRS data, and are worked out in the [wealth folder](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/wealth) of the project repository.
 
-**Related:** [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/build/report.md) · [earlier estimate of the wealth effect](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-estimate-report.md) · [staffing changes](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing-report.md) · [district initiatives](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/initiatives/initiatives-report.md)
+**Related:** [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md) · [earlier estimate of the wealth effect](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-estimate-report.md) · [staffing changes](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing-report.md) · [district initiatives](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/initiatives/initiatives-report.md)
