@@ -18,13 +18,13 @@ Also:
 | Folder | What it holds |
 |---|---|
 | `build/` | The built report (`report.md`) and its chart images. Generated; don't edit by hand. |
-| `reports/` | The report's source (`academic-performance-report.md`, exported from the live doc), `build_report.ipynb`, which builds `build/`, `charts/`, which draws the charts, and `number_checks.ipynb`, which reproduces figures no other notebook covers |
+| `reports/` | The report's source (`academic-performance-report.md`, exported from the live doc), `build_report.ipynb`, which builds `build/`, `charts/`, which draws the charts, and `number_checks.ipynb`, which reproduces figures no other notebook covers, and `fact-check.md`, a dated record of the sentence-by-sentence check |
 | `claims/` | The claims list, the slide decks, and `positive-claims/` (the catalog and its checks) |
 | `croton-data/` | Croton-Harmon NYSED data, 2016-2026, as a workbook, CSVs and a notebook |
 | `trend-adjusted/` | Data build, trend-adjusted (state-relative) analysis, the Algebra I adjustment and the Algebra I share question |
 | `initiatives/` | The district's academic initiatives since 2022 and what changed after each, with the data and scripts behind it |
 | `national/` | NAEP comparison of New York with other states |
-| `wealth/` | How district income and wealth changed, and the test-score change that would be expected from it, with a written report (`wealth-effect-report.md`) |
+| `wealth/` | How district income and wealth changed, and the test-score change that would be expected from it, with two written reports (`wealth-estimate-report.md`, then `wealth-effect-report.md`) |
 
 Each folder has its own README with sources and steps to reproduce its results.
 
@@ -94,9 +94,9 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 35 hours after the first message. The message count is exact; the sorting into types is a rough hand count.
 
-- **184 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, and using corrected wording on how the middle school's new programs line up with its math decline.
+- **185 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, and using corrected wording on how the middle school's new programs line up with its math decline.
 - **About 66 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree, what the source is for worldwide AP averages, and how the errors in the AI's own report happened and were caught, and whether staffing changes or new initiatives might explain the math decline, or whether it is better explained by lower-performing classes, and how experts say rising wealth affects scores, how long that takes, and why it didn't lift Croton's, and whether richer families moving in, rather than the same families getting richer, explains the rise, and how economic disadvantage is linked to the score gap and which state data show it.
-- **About 100 were instructions** that set the scope, methods, content and presentation. The person asked for:
+- **About 101 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;
   - breakdowns by grade and school;
