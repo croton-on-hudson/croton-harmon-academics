@@ -66,7 +66,7 @@ One other explanation remains open: lower-income households leaving would also r
 | Math, grades 3-4 | −3.3 | −1.2 | +2.1 |
 | Math, grades 5-7 | +4.2 | −7.1 | −11.3 |
 
-Grade 8 math is left out because many districts’ strongest students skip that test. At the high school, Geometry, Chemistry and top English scores also lost ground, as the [main report](https://claude.ai/artifact/VHCGVDjekk3MHCtLpwx3nz) shows.
+Grade 8 math is left out because many districts’ strongest students skip that test. Gaps here can differ by up to 0.3 points from the main report and the initiatives and staffing write-ups, because a few low-need districts with no matching income data are left out. At the high school, Geometry, Chemistry and top English scores also lost ground, as the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/build/report.md) shows.
 
 ## Students from poorer families lost the most in middle school math
 
@@ -92,7 +92,7 @@ Rising wealth in town probably does little for disadvantaged students, because t
 | Weaker classes moving up | Partial. The classes now in grades 5-7 were already about 7 points behind in 4th grade. That doesn’t explain grade 7, where recent classes lost ground from the year before |
 | Too little math support for struggling students | Plausible, not tested. The superintendent said [most added support staff went to English](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5955) |
 | Middle school program changes | Possible for the later losses. The slide began before most of them |
-| Teacher turnover | No support in the [staffing review](https://claude.ai/artifact/7N9T2MHJjDcVJeGQJGmtAt) |
+| Teacher turnover | No support in the [staffing review](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing-report.md) |
 | A delayed wealth effect still to come | Weak for current middle schoolers, possible for the youngest children |
 
 Fast income growth didn’t hold other districts back. In the 24 similar districts with the fastest Census income growth, the typical gain in grades 3-7 math was 16 points. Croton gained 5. Scores rose almost everywhere partly because the state changed its tests in 2023.
@@ -113,3 +113,5 @@ Fast income growth didn’t hold other districts back. In the 24 similar distric
 - Croton’s Census samples are small. The wider area’s income grew more slowly than Croton’s, so its split between newcomers and existing residents may not match Croton’s exactly. Mortgage records leave out cash buyers and renters.
 
 The local figures come from NYSED, Census and IRS data, and are worked out in the [wealth folder](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/wealth) of the project repository.
+
+**Related:** [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/build/report.md) · [earlier estimate of the wealth effect](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-estimate-report.md) · [staffing changes](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing-report.md) · [district initiatives](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/initiatives/initiatives-report.md)

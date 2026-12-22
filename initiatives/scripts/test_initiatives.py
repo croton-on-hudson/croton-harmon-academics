@@ -59,7 +59,7 @@ for f, pat in FAM.items():
     for v, l in (('pf', 'pass (65+)'), ('ms', 'top level (5, or 85+ on old exams)')):
         g['p'] = 100 * g[v] / g.n; rank(g.pivot(index='cd', columns='year', values='p'), f'{f} Regents {l}', m)
     lev.append(dict(outcome=f'{f} Regents number tested', group='Croton', **{str(int(y)): n for y, n in g[g.cd == CRO][['year', 'n']].values}))
-R, L = pd.DataFrame(rows).round(1), pd.DataFrame(lev).round(1)
+R, L = pd.DataFrame(rows).round(1), pd.DataFrame(lev).round(2)  # levels keep 2 decimals so gaps can be rounded once
 R.to_csv(f'{O}/changes_vs_low_need_districts.csv', index=False); L.to_csv(f'{O}/levels_by_year.csv', index=False)
 pd.set_option('display.width', 250, 'display.max_rows', 500, 'display.max_colwidth', 60)
 print(L.to_string()); print(R[R.window.isin(list(WIN)[:4])].to_string())

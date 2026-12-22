@@ -6,7 +6,7 @@ Elementary reading is the one area where results improved clearly after a major 
 
 ## Results compared with similar districts
 
-![Croton's gap to similar districts, 2022 to 2026: grades 3-4 reading rose from 4.7 points below to 4.9 above, grades 3-4 math ended 1.3 below, and grades 5-7 math fell from 4.5 above to 6.8 below](images/gap_to_similar_districts.png)
+![Croton's gap to similar districts, 2022 to 2026: grades 3-4 reading rose from 4.7 points below to 4.9 above, grades 3-4 math ended 1.2 below, and grades 5-7 math fell from 4.5 above to 6.8 below](images/gap_to_similar_districts.png)
 
 *NYSED School Report Card databases, 2022-2026. Similar districts are the state’s “low-need” group. Grade 8 math is left out because many districts’ strongest 8th graders skip that test for the Algebra I Regents while Croton’s take it, so the scores aren’t comparable.*
 
@@ -19,7 +19,7 @@ Of nine initiatives or groups of initiatives, one was followed by a clear improv
 | Initiative | Began | What it should move | What happened | Verdict |
 | --- | --- | --- | --- | --- |
 | Elementary literacy: teacher training, phonics, more reading intervention | 2022-23 | Grades 3-4 reading | Went from 4.7 points below similar districts (2022) to 4.9 above (2026) | Improved |
-| Elementary coaching and intervention, math side | 2023-24 | Grades 3-4 math | Recovered from a very low 2023, ending 1.3 points below similar districts (3.3 below in 2022) | No visible gain |
+| Elementary coaching and intervention, math side | 2023-24 | Grades 3-4 math | Recovered from a very low 2023, ending 1.2 points below similar districts (3.3 below in 2022) | No visible gain |
 | Middle school redesign: passion periods, interdisciplinary humanities, extra support staff | 2023-24 | Grades 5-8 reading, grades 5-7 math | Reading lead shrank from 7.4 to 4.0 points; math went from 4.5 above to 6.8 below | Fell behind |
 | Algebra for All in 8th grade | 2025-26 | Algebra I access and passing | 102 of 122 8th graders passed; the district-wide pass rate fell from 88% to 77% | Mixed |
 | High school instructional coaching | 2022-23 | Regents results | No subject gained clearly on similar districts; geometry and chemistry fell behind | No visible gain |
@@ -58,7 +58,7 @@ Pierre Van Cortlandt added passion periods in 2023-24, extra literacy and specia
 
 In October 2026 the superintendent said [fewer of the added staff had gone to math](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5955) and that the district would look at this in the next budget.
 
-**Algebra for All** did widen access: every 8th grader now takes Algebra I, and 102 of 122 passed the Regents in 2026. The district-wide pass rate, which includes high school students, fell from 88% to 77%, while similar districts held at about 87%. The [main report](../build/report.md) covers this in detail.
+**Algebra for All** did widen access: every 8th grader now takes Algebra I, and 102 of 122 passed the Regents in 2026. The district-wide pass rate, which includes high school students, fell from 88% to 77%, while similar districts held at about 87%. The [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/build/report.md) covers this in detail.
 
 ## High school results show no clear gain from coaching
 
@@ -77,7 +77,7 @@ More students took some of these exams, which can lower the rate while helping m
 
 **AP Environmental Science** switched to a project-based course in 2024-25. The share scoring 3 or higher went from 54% to 89% in the first year, against 69% worldwide, which is too large a gap to be chance. In 2026 it was 79%, against 71% worldwide, a difference that could be chance with 39 students.
 
-**AP results overall** kept pace with similar districts and did not gain on them. From 2022 to 2025 the share of exams scoring 3 or higher rose from 72% to 85% in Croton and from 73% to 86% in similar districts.
+**AP results overall** kept pace with similar districts and did not gain on them. From 2022 to 2025 the share of exams scoring 3 or higher rose from 72% to 84% in Croton and from 73% to 85% in similar districts.
 
 **The missing 2026 Biology results have an explanation.** Eighth graders stopped taking the Living Environment Regents in 2025-26 and took the state’s grade 8 science test instead. Biology becomes a 9th grade course for everyone in 2026-27 ([November 2024 board meeting](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=1712s)).
 
@@ -94,7 +94,7 @@ More students took some of these exams, which can lower the rate while helping m
 - **Cause:** every student in a school got the same programs, often several at once. A change that follows a program may come from something else.
 - **Similar districts changed too:** they were running initiatives of their own in these years, which this search did not track.
 - **Goals other than test scores:** many of these programs aimed at engagement, belonging or wellbeing, which are not measured here.
-- **Gaps in the record:** no meeting transcripts were available for 2022-23 or for most 2024 meetings. Some initiatives or evaluations may be missing.
+- **Gaps in the record:** meetings in 2022-23 and most of 2024 have only YouTube automatic captions, which were not searched for initiatives. Some initiatives or evaluations may be missing.
 
 ## Questions for the district
 
@@ -106,6 +106,8 @@ More students took some of these exams, which can lower the rate while helping m
 
 ## Sources and method
 
-Results come from the [NYSED School Report Card databases](https://data.nysed.gov/downloads.php) for 2022-2026. Each change in Croton was compared with the change in every low-need district that tested at least 30 students a year. The 2019 comparison and AP figures come from the data behind the [main report](../build/report.md).
+Results come from the [NYSED School Report Card databases](https://data.nysed.gov/downloads.php) for 2022-2026. Each change in Croton was compared with the change in every low-need district that tested at least 30 students a year. The 2019 comparison and AP figures come from the data behind the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/build/report.md).
 
 Initiatives come from 33 board meeting transcripts and the district’s published budget documents, including the [2023-24](https://resources.finalsite.net/images/v1689578677/chufsdorg/mpwp2pxzbakmann7cjkw/_OfficialBudgetStatement-24.pdf) and [2026-27](https://resources.finalsite.net/images/v1778611108/chufsdorg/vat2icnugtc8ja5ymbmu/_ProposedBudgetStatement2026-27.pdf) budget statements, the [2025-26 newsletter](https://resources.finalsite.net/images/v1747058399/chufsdorg/crvefzpp6e3or1etc5va/CHUFSD_Budget_NL_2025-v5pdf.pdf) and the [March 2024](https://resources.finalsite.net/images/v1712771507/chufsdorg/hngnlwjbiovn2939obkr/21_March_2024_CET_PVC_CHHS_Pupil_Personnel_Services_2024-2025_Budget.pdf) and [March 2025](https://resources.finalsite.net/images/v1743185668/chufsdorg/zuezpi1qqs5gh0asgcys/PPSandBuildingLevelBudgetPresentation27_March_2025.pdf) budget presentations.
+
+**Related:** [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/build/report.md) · [staffing changes](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing-report.md) · [rising wealth and scores](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-effect-report.md) · [positive claims catalog](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/claims/positive-claims/catalog.md)

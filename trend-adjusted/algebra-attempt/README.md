@@ -1,5 +1,7 @@
 # Separate attempt: Algebra I adjustment for grade 7-8 math
 
+*Part of [Croton-Harmon academic performance](../../README.md). The findings are in the [main report](../../build/report.md).*
+
 Kept apart from `../analysis.ipynb` on purpose. The main report uses its results in the "Regents Algebra I and the grade 8 math mix" section and Chart 4; the headline math figures elsewhere in the report are unadjusted.
 
 analysis_algebra.ipynb = the v1 notebook plus section 8. Run it from the trend-adjusted folder (it reads `data/`, so copy it up one level or symlink `data/` here).

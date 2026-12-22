@@ -1,5 +1,7 @@
 # Trend-adjusted check of Croton-Harmon board claims (December 2026)
 
+*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../build/report.md).*
+
 The notebook here was the project's first analysis (v1). Its tables are still current and feed the [main report](../build/report.md), which is the place to read the findings.
 
 ## Files

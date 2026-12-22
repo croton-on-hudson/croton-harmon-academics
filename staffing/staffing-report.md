@@ -81,3 +81,5 @@ Only the mid-year departure came before the June 2026 Regents. Two colleagues ea
 - [NYSED data downloads](https://data.nysed.gov/downloads.php): Student and Educator databases 2018-2025, and School Report Card databases 2022-2026
 - [CET budget presentation, April 2026](https://croton.news/document/8519), for the eight new staff
 - [croton.news](https://croton.news) transcripts, which are AI-generated and can contain errors
+
+**Related:** [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/build/report.md) · [district initiatives](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/initiatives/initiatives-report.md) · [rising wealth and scores](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-effect-report.md) · [data and checks](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/staffing)

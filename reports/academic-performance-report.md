@@ -1,6 +1,6 @@
 # Croton-Harmon academic performance under Superintendent Walker: what public data show, and how the superintendent’s reports compare
 
-Draft v2 · Dec 21, 2026 · @Person A
+Draft v2 · Dec 22, 2026 · @Person A
 
 ## Bottom line
 
@@ -296,7 +296,7 @@ Average AP score (1-5). Croton’s score counts come from the district’s [Fall
 
 ## Superintendent’s report claims checked against the data
 
-**The numbers on the slides are accurate, but the story often isn’t. Seventeen claims were misleading or false. The most serious ones present a rise that happened statewide as the district’s own achievement.** Claims come from board meetings and decks since January 2022. Numbers in brackets match the project’s claims list.
+**The numbers on the slides are accurate, but the story often isn’t. Seventeen claims were misleading or false. The most serious ones present a rise that happened statewide as the district’s own achievement.** Claims come from board meetings and decks since January 2022. Numbers in brackets match the [project’s claims list](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/claims/claims_v3.csv).
 
 ### Misleading or false claims
 
@@ -332,7 +332,7 @@ Average AP score (1-5). Croton’s score counts come from the district’s [Fall
 - **\[46\]** The Fall 2026 report says grades 5-8 math is “declining when compared to the region”. Correct and candid.
 - **\[38\]** “Our math scores district wide have some fluctuations and gaps” (Sep 2026). Correct, and if anything an understatement.
 
-AP claims are checked in [AP exams and College Board’s new scoring](#mj2x58dsszr.48275). Claims about the AP Honor Roll, college applications and US News rankings are checked in the separate [Positive claims catalog](https://claude.ai/artifact/JTNNmDGtWHiM19ARB8fnvP).
+AP claims are checked in [AP exams and College Board’s new scoring](#mj2x58dsszr.48275). Claims about the AP Honor Roll, college applications and US News rankings are checked in the separate [Positive claims catalog](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/claims/positive-claims/catalog.md).
 
 ## What changed in the state tests, and why
 
@@ -408,7 +408,7 @@ The first column uses New York’s state tests and the second uses NAEP, which h
 | Grade 4 math | 37% | 37% | 50% | 58% |
 | Grade 8 math | 34% | 26% | 33% | 41% |
 
-NAEP’s “proficient” is a higher bar than New York’s, so compare the direction of change, not the levels. Grade 8 state-test math also leaves out students who took only the Algebra I Regents. Source: [NAEP Data Service](https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx), including its significance tests; NYSED. Data and code: /mnt/project-files/national/.
+NAEP’s “proficient” is a higher bar than New York’s, so compare the direction of change, not the levels. Grade 8 state-test math also leaves out students who took only the Algebra I Regents. Source: [NAEP Data Service](https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx), including its significance tests; NYSED. Data and code: [national folder](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/national).
 
 ## Rising wealth and expected scores
 
@@ -460,7 +460,7 @@ Source: Census American Community Survey, IRS income data, NYSED fiscal and test
 - **Two middle school changes fit the timing of the 2026 drop only:** the principal left in October 2025, and a reworked grades 5-8 math curriculum began that September. That isn’t evidence that either caused it, and the slide began years earlier.
 - **Limits:** board votes don’t show who taught math, teachers moved between grades, or short absences. Some retirements were recorded without a subject. We didn’t read some items from July and September 2026, or any meeting’s staffing votes from September 17, 2026 on.
 
-Source: NYSED test and staffing data, Census data and the district’s board votes. Details are in the [wealth write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-effect-report.md) and the [staffing write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing-report.md).
+Source: NYSED test and staffing data, Census data and the district’s board votes. The grades 5-7 gaps here are about 0.3 points lower than in the initiatives and staffing write-ups, because they leave out a few low-need districts with no matching income data. The change is the same. Details are in the [wealth write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-effect-report.md) and the [staffing write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing-report.md).
 
 ## The superintendent’s 2025 reappointment
 
@@ -563,7 +563,7 @@ We tested five ways of grouping the 2022-2026 results (by school, by grade band,
 
 ### Method, caveats and sources
 
-**Every number comes from public files and can be rebuilt from the project folder.**
+**Every number comes from public files and can be rebuilt from the [project repository](https://github.com/croton-on-hudson/croton-harmon-academics).**
 
 **Caveats**
 
@@ -583,14 +583,19 @@ We tested five ways of grouping the 2022-2026 results (by school, by grade band,
 - Test-change history: NYSED releases for 2016 and 2018 results; NYSED’s 2023 technical report and “Key facts about the 2026 state assessment results”; Education Week (Aug 7, 2013); Syracuse.com (March 2023); Times Union via Yahoo News (Aug 16, 2025); EdTrust-New York.
 - Advanced Designation and Algebra II: [NYSED graduation database 2024-25](https://data.nysed.gov/files/gradrate/24-25/gradrate.zip), [CHHS 2011-12 report card](https://data.nysed.gov/files/reportcards/archive/2011-12/RC-2012-660202030003.pdf), [NYSED math diploma rules](https://nysed.gov/curriculum-instruction/regents-diploma-requirements-mathematics), and the [Nov 21, 2024 board work session](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=4777s).
 
-**Files in the project folder**
+**Files in the repository**
 
-- *trend-adjusted/*: the v1 analysis notebook, claim-by-claim verdicts and rebuild scripts.
-- *trend-adjusted/algebra-attempt/*: the Algebra I adjustment.
-- *croton-data/*: the full data table for every subject and school, 2016-2026.
-- *reports/charts/*: this report’s charts and the script that draws them.
-- trend-adjusted/algebra2-question/: Advanced Designation by district, 8th-grade Algebra I shares, and the sources README.
-- *wealth/*: how district income and wealth changed, and the score change expected from it.
+- [claims/](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/claims): the claims list with quotes and video links, the slide decks, and the [positive claims catalog](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/claims/positive-claims/catalog.md).
+- [trend-adjusted/](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/trend-adjusted): the trend-adjusted analysis, [claim-by-claim verdicts](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/trend-adjusted/claims_verdicts.csv) and rebuild notebooks.
+- [trend-adjusted/algebra-attempt/](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/trend-adjusted/algebra-attempt): the Algebra I adjustment.
+- [trend-adjusted/algebra2-question/](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/trend-adjusted/algebra2-question): Advanced Designation by district, 8th-grade Algebra I shares, and their sources.
+- [croton-data/](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/croton-data): the full data table for every subject and school, 2016-2026.
+- [national/](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/national): New York compared with other states on NAEP.
+- [initiatives/](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/initiatives): what the district did to raise performance, and [what changed](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/initiatives/initiatives-report.md).
+- [wealth/](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/wealth): how district income and wealth changed, the [score change expected from it](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-estimate-report.md), and [why scores didn’t follow](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-effect-report.md).
+- [staffing/](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/staffing): whether staffing changes could [explain the math decline](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing-report.md).
+- [reappointment/](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/reappointment): what trustees said when they gave the superintendent a new term in 2025.
+- [reports/](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/reports): this report’s source, charts and number checks, and the [sentence-by-sentence fact-check](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/fact-check.md).
 
 [^1]: Claims: [CET deck, Nov 6, 2025, p.10](https://resources.finalsite.net/images/v1768418291/chufsdorg/ugj17zszsmhayq4vdgpl/SuperintendentsReport-CETDataPresentationNovember6th2025.pdf); [PVC deck, Dec 4, 2025, pp.4 and 12](https://resources.finalsite.net/images/v1768418291/chufsdorg/yhxbb1fqmbrnninoay9g/SuperintendentsReport-PVCDataPresentationDecember4th2025.pdf); [CHHS deck, Jan 8, 2026, p.18](https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf); [Supt. Walker, Jun 11, 2026 board meeting](https://www.youtube.com/watch?v=W5r4TvoAzJY&t=1295s). Test changes: see the section on state test changes and its NYSED sources.
 

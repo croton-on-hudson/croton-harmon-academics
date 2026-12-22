@@ -1,5 +1,7 @@
 # Why the board extended Superintendent Walker's contract, June 12, 2025
 
+*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../build/report.md).*
+
 **No board member cited academic results.** Six trustees spoke before the vote. None mentioned test scores, Regents or AP results, graduation, or any other measure of achievement. They praised his listening, collaboration, vision, openness to new ideas and devotion to all students, and the value of stable leadership.
 
 **Trustees had asked for results in public and, as far as the record shows, never got them.** The district used to give the board a yearly report on student performance. The last one we found was on October 21, 2021, before Walker started. Trustees asked for it at four meetings between September and December 2022, and for score trends in June 2024. No agenda or minutes from January 2022 through the vote show a report being given.

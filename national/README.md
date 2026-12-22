@@ -1,5 +1,7 @@
 # National comparison: New York vs other states, and Croton-Harmon nationally
 
+*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../build/report.md).*
+
 Prepared 2026-12-21, updated 2026-12-22. Public sources only.
 
 ## 1. New York vs the nation (NAEP, the "Nation's Report Card")
