@@ -14,7 +14,6 @@ Also:
 - [Rising wealth and scores](wealth/wealth-effect-report.md): why rising local wealth didn't lift scores. An [earlier estimate](wealth/wealth-estimate-report.md) covers how much wealth grew and the gain to expect.
 - [Staffing changes](staffing/staffing-report.md): whether hirings, departures or other staffing changes explain the math decline.
 - [2025 reappointment](reappointment/README.md): what trustees praised when they extended the superintendent's contract, and whether results came up.
-- [Fact-check](reports/fact-check.md): a dated record of the check of every sentence in the report. The report was corrected afterward.
 - [Claims list](claims/claims_v3.csv): all 73 claims, with quotes, video links and slide sources. [Verdicts](trend-adjusted/claims_verdicts.csv) for each are in a separate table.
 
 This repository is the only home of the report and every write-up. Edit the files here directly.
@@ -23,7 +22,7 @@ This repository is the only home of the report and every write-up. Edit the file
 
 | Folder | What it holds |
 |---|---|
-| `reports/` | The report (`academic-performance-report.md`), `charts/`, which draws the charts, and `number_checks.ipynb`, which reproduces figures no other notebook covers, and `fact-check.md`, a dated record of the sentence-by-sentence check |
+| `reports/` | The report (`academic-performance-report.md`), `charts/`, which draws the charts, and `number_checks.ipynb`, which reproduces figures no other notebook covers |
 | `claims/` | The claims list, the slide decks, and `positive-claims/` (the catalog and its checks) |
 | `croton-data/` | Croton-Harmon NYSED data, 2016-2026, as a workbook, CSVs and a notebook |
 | `trend-adjusted/` | Data build, trend-adjusted (state-relative) analysis, the Algebra I adjustment and the Algebra I share question |
@@ -101,9 +100,9 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 38 hours after the first message. The message count may be off by one or two, and the sorting into types is a rough hand count.
 
-- **About 210 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, and using corrected wording on how the middle school's new programs line up with its math decline.
-- **About 75 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree, what the source is for worldwide AP averages, and how the errors in the AI's own report happened and were caught, and whether staffing changes or new initiatives might explain the math decline, or whether it is better explained by lower-performing classes, what caused the 2025 statewide reading swing, and how experts say rising wealth affects scores, how long that takes, and why it didn't lift Croton's, and whether richer families moving in, rather than the same families getting richer, explains the rise, and how economic disadvantage is linked to the score gap and which state data show it, and why the board extended the superintendent's contract.
-- **About 116 were instructions** that set the scope, methods, content and presentation. The person asked for:
+- **About 215 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, and using corrected wording on how the middle school's new programs line up with its math decline.
+- **About 76 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree, what the source is for worldwide AP averages, and how the errors in the AI's own report happened and were caught, and whether staffing changes or new initiatives might explain the math decline, or whether it is better explained by lower-performing classes, what caused the 2025 statewide reading swing, and how experts say rising wealth affects scores, how long that takes, and why it didn't lift Croton's, and whether richer families moving in, rather than the same families getting richer, explains the rise, and how economic disadvantage is linked to the score gap and which state data show it, and why the board extended the superintendent's contract.
+- **About 120 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;
   - breakdowns by grade and school;
@@ -117,7 +116,7 @@ These figures are counted from the project's conversation log and are updated wi
   - the district's own statements that reading follows the state and that math fell while the state rose, added as proof points, and a caveat that English Regents ranks can hinge on fractions of a point;
   - a section on top scores (Level 4) in grades 3-8;
   - a search for the district's initiatives to improve performance and whether anything changed, with a markdown copy in this repository;
-  - removing stale reports, branches and files, and making this repository the only copy of every document;
+  - removing stale reports, branches and files while keeping everything needed to reproduce the findings, and making this repository the only copy of every document;
   - bringing the positive-claims catalog up to date with every meeting, including what the district itself acknowledged;
   - a review of every working file for out-of-date content, and adding files from the project folder that were missing here;
   - a fact-check of every factual sentence in the report against the source data, and applying the corrections it turned up;

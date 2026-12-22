@@ -10,7 +10,7 @@ The notebook here was the project's first analysis (v1). Its tables are still cu
 - `did_windows.csv`, `gaps_by_group.csv`, `grouping_levels.csv`, `grouping_trends.csv` - output tables.
 - `gap_vs_state.png` - chart of district minus state, by school.
 - `build_data.ipynb` - rebuilds every data table from NYSED's public downloads (download step optional).
-- `data/` - tidy tables and the small Croton/state CSV extracts; `sources/` - a second, 19-page version of the CHHS deck (January 2026). The other district decks are in `../claims/slides/`.
+- `data/` - tidy tables and the small Croton/state CSV extracts. The district decks are in `../claims/slides/`.
 
 - `algebra-attempt/` - the separate Algebra I adjustment; `algebra2-question/` - Advanced Designation and 8th-grade Algebra I shares.
 
