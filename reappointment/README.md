@@ -49,6 +49,8 @@ The spring 2025 results were not part of the discussion. The spring 2024 results
 
 So if "upward trajectory" meant test scores, these results don't support it once state trends are considered. Reading was flat against the state, and the math lead had shrunk by about 7 points. Croton's raw math rate rose, but the state's rose more, and new tests in 2023 make 2022 and later raw rates not comparable. Haber may have meant something else.
 
+State results by family income, also public by then, showed economically disadvantaged students in grades 5-7 falling from 0.6 to 27.9 points behind their peers in similar districts in math between 2022 and 2024 ([data](../wealth/data/gap_by_income_group.csv)). The state released the 2024 results on [November 14, 2024](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson). No trustee mentioned this. The [main report](../build/report.md#the-superintendents-2025-reappointment) sets it beside Diamond's remarks about engaging all students, with the elementary gains and small group sizes.
+
 ## Limits
 
 - **Quotes and speakers:** quotes come from YouTube's automatic captions, which contain errors, and were not checked by ear. Speakers were identified by matching the captions to the order and content of the [official minutes][minutes].

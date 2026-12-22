@@ -27,13 +27,13 @@ Draft v2 · Dec 21, 2026 · @Person A
 
 **Chart 1. Percent proficient, grades 3-8, 2016-2026.** Croton overall, CET, PVC, low-need districts and the state.
 
-&#91;image: Grades 3-8 percent proficient by school, with other BOCES districts, low-need districts and the state, 2016-2026\]
+*Image: Grades 3-8 percent proficient by school, with other BOCES districts, low-need districts and the state, 2016-2026*
 
 In most years, both schools score well above the state and near the low-need average. The main exception is CET math in 2023, which was 5 points above the state and 16 behind low-need districts. The big 2025 jump and 2026 drop in reading show up in every line, including the state’s. So they are not unique to Croton. That shared swing is why raw year-to-year changes say little.
 
 **Chart 2. How far Croton is ahead of (or behind) the state and low-need districts, by school.**
 
-&#91;image: Croton minus the state, low-need districts and other BOCES districts, by school\]
+*Image: Croton minus the state, low-need districts and other BOCES districts, by school*
 
 | Croton minus state (points) | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -66,7 +66,7 @@ Against low-need districts, the pattern is the same. CET reading moved from 7.6 
 
 **Chart 3. Every grade, every year: Croton vs low-need districts vs the state.**
 
-&#91;image: Every grade, ELA and math, Croton vs other BOCES districts, low-need districts and the state\]
+*Image: Every grade, ELA and math, Croton vs other BOCES districts, low-need districts and the state*
 
 Grade by grade, since the new tests began in 2023:
 
@@ -131,7 +131,7 @@ The first fix has a weakness: the Regents passing bar is easier to clear than th
 
 **Chart 4. Croton’s math lead, as reported vs with Algebra students counted.**
 
-&#91;image: Math lead as reported vs with Algebra I students counted\]
+*Image: Math lead as reported vs with Algebra I students counted*
 
 | Croton minus comparison group, 2026 (points) | As reported | Algebra students counted | Grades 3-7 only |
 | --- | --- | --- | --- |
@@ -212,7 +212,7 @@ Source: NYSED School Report Card data, Pierre Van Cortlandt School, “All Stude
 
 **Chart 5. Regents exams: percent scoring 65+, Croton vs low-need districts vs the state.**
 
-&#91;image: Regents pass rates by exam, with other BOCES districts\]
+*Image: Regents pass rates by exam, with other BOCES districts*
 
 - **English and Global History:** 88-98% pass every year, close to low-need districts and 13-19 points above the state. The district rose in 2024-25 while the state fell slightly. That gain is real in direction, but within what chance could produce.
 - **US History:** low in 2023-24 (50-61%, with few test-takers), recovering to 85% in 2026. Low-need districts stay around 93-95%.
@@ -223,7 +223,7 @@ Source: NYSED School Report Card data, Pierre Van Cortlandt School, “All Stude
 
 **Chart 6. Regents exams: percent reaching the top level (mastery).** This chart shows how many students score at the highest level, not just pass.
 
-&#91;image: Regents mastery rates by exam\]
+*Image: Regents mastery rates by exam*
 
 At the top level, Croton trails low-need districts on most exams, and the gap has widened since 2022:
 
@@ -236,14 +236,14 @@ Geometry is the exception, roughly level (38% vs 37%). So Croton gets most stude
 
 **Chart 7. Elementary and grade 8 science.**
 
-&#91;image: Elementary and grade 8 science\]
+*Image: Elementary and grade 8 science*
 
 - On the new grade 5 science test (from 2024), Croton went 48% → 68% → 60%, close to low-need districts (55-66%).
 - In grade 8 science, 79% of Croton students were proficient in 2026, just below low-need districts (83%, which includes their 8th graders who took a Regents exam instead). Earlier years can’t be compared: through 2025, Croton’s 8th graders took the Living Environment Regents instead of the state grade 8 test.
 
 **Chart 8. Other outcomes.**
 
-&#91;image: Graduation, Advanced Designation (with other BOCES districts), college, AP, absenteeism, opt-outs\]
+*Image: Graduation, Advanced Designation (with other BOCES districts), college, AP, absenteeism, opt-outs*
 
 - **Graduation:** 91-98% on time, at or above low-need districts except for the class of 2023 (91% vs 95%).
 - **Advanced Designation diplomas:** 36% of the class of 2016, then 0-1.5% for every class since 2017. Low-need districts statewide are at 55-62%, but most of Croton’s neighbors are near zero too. See [Why almost no one earns Advanced Designation](#mj2x58dsszr.27355) below.
@@ -460,6 +460,43 @@ Source: Census American Community Survey, IRS income data, NYSED fiscal and test
 - **Limits:** board votes don’t show who taught math, teachers moved between grades, or short absences. Some retirements were recorded without a subject. We didn’t read some items from July and September 2026, or any meeting’s staffing votes from September 17, 2026 on.
 
 Source: NYSED test and staffing data, Census data and the district’s board votes. Details are in the [wealth write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-effect-report.md) and the [staffing write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing-report.md).
+
+## The superintendent’s 2025 reappointment
+
+**On June 12, 2025, the board gave Superintendent Walker a new five-year term, through June 11, 2030. None of the six trustees who spoke before the vote cited academic results.** The vote was 6-0, with Trustee Omar Mayyasi absent ([minutes](https://go.boarddocs.com/ny/chufsd/Board.nsf/goto?open&id=DH6QUM6B0669), item 5.3). No one mentioned test scores, Regents or AP results, graduation, or gaps between groups of students.
+
+### What trustees praised
+
+| Trustee | Reasons for supporting the new term |
+| --- | --- |
+| [Neal Haber](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5535s) | Full confidence in what has been accomplished, and in a continued “upward trajectory to improvement”. He didn’t say what was improving. He also said the superintendent’s pay had been among the lowest in the region. |
+| [Joshua Diamond](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5659s) | Devotion to students, progressive education that engages all students, and willingness to try new ideas and change course |
+| [Anamika Bhatnagar](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5784s) | Listening even when he disagrees, better communication with families, and setting the vision. She said this benefits students, without giving a measure. |
+| [Sarah Carrier](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5994s) | Being the change maker and visionary the board set out to hire; collaborative and thoughtful |
+| [Ana Teague](https://www.youtube.com/watch?v=P-88M8ja7EA&t=6078s), president | His work overall, though they hadn’t always seen eye to eye. She said the board should explain its evaluation of him more publicly. |
+| [Theo Oshiro](https://www.youtube.com/watch?v=P-88M8ja7EA&t=6131s) | Handling a difficult job, building for the long term, and stable leadership |
+
+Before the vote, residents had raised falling scores and academic rigor, and some asked for the board’s performance criteria. Trustees’ remarks on the vote didn’t respond to the points about scores.
+
+### What went unmentioned: losses among disadvantaged students
+
+**Diamond praised the superintendent for engaging “all students, not just those that fit the standardized bill of a high-performing student”.** That describes an approach, and Diamond made no claim about results. But state results already public showed economically disadvantaged students falling far behind in middle school math.
+
+| Economically disadvantaged students: Croton’s gap to the same group in low-need districts (points) | 2022 | 2024, latest results at the vote | 2026 |
+| --- | --- | --- | --- |
+| Math, grades 5-7 | −0.6 | −27.9 | −32.8 |
+| Reading, grades 5-8 | −4.0 | −5.0 | −18.7 |
+| Math, grades 3-4 | −23.5 | −25.2 | −8.3 |
+| Reading, grades 3-4 | −30.5 | −18.4 | −2.2 |
+
+- **What was public at the vote:** the state [released the 2024 results](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson) on November 14, 2024, seven months earlier. In grades 5-7 math, 12 of Croton’s 49 disadvantaged students were proficient, against 16 of 42 in 2022. The gaps are this report’s calculations from state data. We found no record of these gaps being presented to the board, though not every meeting from those years has a transcript.
+- **The loss was lopsided.** From 2022 to 2026, disadvantaged students in grades 5-7 lost about 32 points in math against their peers in similar districts. Other Croton students lost about 7, so the loss was nearly five times as large.
+- **Elementary students went the other way.** Reading in grades 3-4 was already improving for disadvantaged students by 2024, and math caught up later.
+- **The groups are small,** from 20 to 66 students, so the exact gaps are uncertain. These figures show a decline during the superintendent’s tenure, not what caused it.
+
+**Did trustees not know, or did they know and not say so?** The public record doesn’t show whether they were unaware of these losses or knew of them and left them out. A third possibility is that they discussed them privately: the board met in closed session on an employment matter that night, both before and after the public business. Either way, the public heard six explanations for a five-year commitment, and none addressed how the district’s economically disadvantaged students were doing in math.
+
+Source: official minutes, the [meeting video](https://www.youtube.com/watch?v=P-88M8ja7EA) and NYSED test data. Quotes are from the video’s automatic captions, with speakers matched to the minutes. Details are in the [reappointment write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reappointment/README.md) and the [data table](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/data/gap_by_income_group.csv).
 
 ## Appendix
 
