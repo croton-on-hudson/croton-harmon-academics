@@ -1,0 +1,110 @@
+# Croton-Harmon academic initiatives, 2022-2026: what changed
+
+Dec 22, 2026 · @Person A
+
+Elementary reading is the one area where results improved clearly after a major initiative, though the timing doesn’t prove the initiative caused it. Middle school math and several high school Regents results fell behind similar districts over the same years. The district has not published an evaluation of any of these programs that this search could find.
+
+## Results compared with similar districts
+
+![Croton's gap to similar districts, 2022 to 2026: grades 3-4 reading rose from 4.7 points below to 4.9 above, grades 3-4 math ended 1.3 below, and grades 5-7 math fell from 4.5 above to 6.8 below](images/gap_to_similar_districts.png)
+
+*NYSED School Report Card databases, 2022-2026. Similar districts are the state’s “low-need” group. Grade 8 math is left out because many districts’ strongest 8th graders skip that test for the Algebra I Regents while Croton’s take it, so the scores aren’t comparable.*
+
+Comparing with similar districts removes changes that happened everywhere, such as pandemic recovery and new test cut scores.
+
+## Scorecard
+
+Of nine initiatives or groups of initiatives, one was followed by a clear improvement. “Similar districts” means the state’s low-need group.
+
+| Initiative | Began | What it should move | What happened | Verdict |
+| --- | --- | --- | --- | --- |
+| Elementary literacy: teacher training, phonics, more reading intervention | 2022-23 | Grades 3-4 reading | Went from 4.7 points below similar districts (2022) to 4.9 above (2026) | Improved |
+| Elementary coaching and intervention, math side | 2023-24 | Grades 3-4 math | Recovered from a very low 2023, ending 1.3 points below similar districts (3.3 below in 2022) | No visible gain |
+| Middle school redesign: passion periods, interdisciplinary humanities, extra support staff | 2023-24 | Grades 5-8 reading, grades 5-7 math | Reading lead shrank from 7.4 to 4.0 points; math went from 4.5 above to 6.8 below | Fell behind |
+| Algebra for All in 8th grade | 2025-26 | Algebra I access and passing | 102 of 122 8th graders passed; the district-wide pass rate fell from 88% to 77% | Mixed |
+| High school instructional coaching | 2022-23 | Regents results | No subject gained clearly on similar districts; geometry and chemistry fell behind | No visible gain |
+| Project-based AP Environmental Science | 2024-25 | AP scores | Share scoring 3+ went from 54% to 89%, then 79% | Mixed |
+| High school interdisciplinary courses, Connections for all 9th graders | 2024-25 | Not stated | No published outcome found | No measure |
+| Middle school coaching, team teaching, new high school schedule, Biology for all 9th graders, new reading and math curriculum | 2025-26 to 2027 | Various | One year of results or none | Too new |
+| Vision Map, the district’s strategic plan | 2022-23 | Not stated | Written without metrics or timelines | No measure |
+
+## Elementary reading improved after the literacy program
+
+Carrie E. Tompkins trained all K-2, intervention and English-language teachers in structured, phonics-based reading over two years. It then added daily phonics lessons, a literacy coach and full-time reading and math intervention teachers ([2022-23 budget](https://resources.finalsite.net/images/v1691488484/chufsdorg/kehctrtytp2hvjrfgmty/2022-23OfficialApprovedBudgetStatement.pdf), [2024-25 newsletter](https://resources.finalsite.net/images/v1715889253/chufsdorg/sxsef8z8wtbjimw2gnyi/Croton_Budget_NL_2024-2025.pdf), [March 2025 board meeting](https://www.youtube.com/watch?v=awSTEKQyTaU&t=3752s)).
+
+**Evidence that it helped**
+
+- Grades 3-4 reading proficiency rose from 59.9% to 65.2% between 2022 and 2026, while similar districts fell from 64.6% to 60.3%.
+- Measured from 2022, Croton’s gain beat 85% of 117 low-need districts. Measured from 2023, a weaker year, it beat 95%.
+- The principal’s stated goal was [fewer 3rd and 4th graders needing extra help](https://www.youtube.com/watch?v=awSTEKQyTaU&t=3893s). The share scoring at the lowest level fell from 17.4% in 2023 to 10.7% in 2026, while it rose from 10.8% to 12.2% in similar districts.
+- The lead over the state is now 20 points. It was 15 in 2019, so this is more than pandemic recovery.
+
+**Reasons for caution**
+
+- Much of the 3rd grade gain came early. Croton went from 14.9 points below similar districts in 2022 to 1.7 below in 2024, when that class had been taught by newly trained teachers for only one year, in 2nd grade.
+- From 2023 to 2026, math rose even more than reading, although [most of the added staff worked on reading](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5955). Math had an unusually low 2023, so part of that was a rebound.
+- About 110 children are tested in each grade, so one class can move a year’s result by several points.
+
+The best test is still to come. Children who had the daily phonics lessons from kindergarten reach the 3rd grade test in spring 2027.
+
+## Middle school math fell behind during the redesign
+
+Pierre Van Cortlandt added passion periods in 2023-24, extra literacy and special education staff in 2024-25, and coaches and interdisciplinary humanities in 2025-26. Results did not improve relative to similar districts.
+
+- **Math, grades 5-7:** proficiency was 66.5% in 2022 and 68.0% in 2026. Similar districts went from 62.0% to 74.8%. Only 3% of 111 low-need districts had a smaller gain.
+- **Reading, grades 5-8:** proficiency slipped from 73.4% to 70.8%, while similar districts rose from 66.0% to 66.8%. That drop is within the normal range for a district.
+- **Timing:** the math lead had already shrunk from 4.5 points to 1.0 by 2023, before most of these programs began. They did not cause the start of the decline, but they did not reverse it either.
+
+In October 2026 the superintendent said [fewer of the added staff had gone to math](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5955) and that the district would look at this in the next budget.
+
+**Algebra for All** did widen access: every 8th grader now takes Algebra I, and 102 of 122 passed the Regents in 2026. The district-wide pass rate, which includes high school students, fell from 88% to 77%, while similar districts held at about 87%. The [main report](../build/report.md) covers this in detail.
+
+## High school results show no clear gain from coaching
+
+Croton-Harmon High School has had two part-time instructional coaches since 2022-23. It added interdisciplinary courses from 2024-25 and expanded them in 2025-26.
+
+| Regents exam | Croton 2022 | Croton 2026 | Similar districts 2022 | Similar districts 2026 |
+| --- | --- | --- | --- | --- |
+| Geometry, passed | 97% | 90% | 78% | 83% |
+| Geometry, top level | 59% | 38% | 28% | 37% |
+| Chemistry, passed | 80% | 65% | 80% | 85% |
+| Global History, passed | 93% | 91% | 93% | 92% |
+| Global History, top level | 31% | 35% | 43% | 50% |
+| English, top level | 65% | 50% | 65% | 60% |
+
+More students took some of these exams, which can lower the rate while helping more students. Chemistry takers doubled from 50 to 100, and the number passing rose from 40 to 65. Geometry takers rose from 75 to 101, and the number passing rose from 73 to 91.
+
+**AP Environmental Science** switched to a project-based course in 2024-25. The share scoring 3 or higher went from 54% to 89% in the first year, against 69% worldwide, which is too large a gap to be chance. In 2026 it was 79%, against 71% worldwide, a difference that could be chance with 39 students.
+
+**AP results overall** kept pace with similar districts and did not gain on them. From 2022 to 2025 the share of exams scoring 3 or higher rose from 72% to 85% in Croton and from 73% to 86% in similar districts.
+
+**The missing 2026 Biology results have an explanation.** Eighth graders stopped taking the Living Environment Regents in 2025-26 and took the state’s grade 8 science test instead. Biology becomes a 9th grade course for everyone in 2026-27 ([November 2024 board meeting](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=1712s)).
+
+## The district rarely set a measure of success
+
+- **Vision Map:** an outside review in 2024 by the [Tri-State Consortium](https://resources.finalsite.net/images/v1717603356/chufsdorg/wwnhoclxnq8vonu55g0e/Croton-Harmon_Tri-State_Report_06-5-2024.pdf) found it was deliberately written without metrics or timelines. The reviewers recommended finding ways to measure its effect on students and the effectiveness of coaching.
+- **Superintendent’s goals:** the [2025-26 goals](https://resources.finalsite.net/images/v1784816874/chufsdorg/g2gxkucze42tufrpnvum/Supt_Evaluation_Final_SWalker_2025-26.pdf) included working out how to evaluate new programs such as team teaching. No such evaluation turned up in this search.
+- **Board questions:** in October 2026 a board member asked whether coaching and team teaching were [making a difference to results](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=4925).
+- **District credit:** the superintendent has credited added staffing for [high school results](https://www.youtube.com/watch?v=TzciddgWZcE&t=3750s) and expressed hope of seeing the investment pay off in elementary reading.
+- **District caution:** in November 2026 Laura Dubak said grades 3-4 reading had [generally followed the state’s pattern](https://croton.news/transcript/boarddocs-DZBKJW522927#t=1534). It does rise and fall with the state, but Croton’s lead has also grown since 2023.
+
+## What this cannot show
+
+- **Cause:** every student in a school got the same programs, often several at once. A change that follows a program may come from something else.
+- **Similar districts changed too:** they were running initiatives of their own in these years, which this search did not track.
+- **Goals other than test scores:** many of these programs aimed at engagement, belonging or wellbeing, which are not measured here.
+- **Gaps in the record:** no meeting transcripts were available for 2022-23 or for most 2024 meetings. Some initiatives or evaluations may be missing.
+
+## Questions for the district
+
+1. How many children in grades K-4 received extra reading and math help each year since 2021-22, and how many moved out of it?
+2. What do the STAR screening results show for the classes that had phonics lessons from kindergarten?
+3. What result would show that coaching, team teaching and interdisciplinary courses are working, and when will it be reported?
+4. How do students in the interdisciplinary courses do on Regents exams compared with similar students in standard courses?
+5. What explains the loss of ground in grades 5-7 math since 2022?
+
+## Sources and method
+
+Results come from the [NYSED School Report Card databases](https://data.nysed.gov/downloads.php) for 2022-2026. Each change in Croton was compared with the change in every low-need district that tested at least 30 students a year. The 2019 comparison and AP figures come from the data behind the [main report](../build/report.md).
+
+Initiatives come from 33 board meeting transcripts and the district’s published budget documents, including the [2023-24](https://resources.finalsite.net/images/v1689578677/chufsdorg/mpwp2pxzbakmann7cjkw/_OfficialBudgetStatement-24.pdf) and [2026-27](https://resources.finalsite.net/images/v1778611108/chufsdorg/vat2icnugtc8ja5ymbmu/_ProposedBudgetStatement2026-27.pdf) budget statements, the [2025-26 newsletter](https://resources.finalsite.net/images/v1747058399/chufsdorg/crvefzpp6e3or1etc5va/CHUFSD_Budget_NL_2025-v5pdf.pdf) and the [March 2024](https://resources.finalsite.net/images/v1712771507/chufsdorg/hngnlwjbiovn2939obkr/21_March_2024_CET_PVC_CHHS_Pupil_Personnel_Services_2024-2025_Budget.pdf) and [March 2025](https://resources.finalsite.net/images/v1743185668/chufsdorg/zuezpi1qqs5gh0asgcys/PPSandBuildingLevelBudgetPresentation27_March_2025.pdf) budget presentations.

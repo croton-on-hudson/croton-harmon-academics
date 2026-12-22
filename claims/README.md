@@ -1,8 +1,15 @@
-# Superintendent / administrator claims (v1 to v3, 2026-12-22)
+# Superintendent / administrator claims (updated 2026-12-22)
 
-**Latest:** claims_v3.csv, with 68 rows, built by `scripts/claims_v3.py` from claims_v2.csv. It keeps v2's row numbers, fixes the Fall 2026 report date to Oct 15, 2026, and adds 17 rows from a review of every board meeting since Jan 2022 (see "v3 all-meetings pass" below).
+**Current list: `claims_v3.csv`**, 68 rows, built by `scripts/claims_v3.py` from `claims_v2.csv`. It covers every board meeting since Jan 2022. Verdicts are in [`../trend-adjusted/claims_verdicts.csv`](../trend-adjusted/claims_verdicts.csv) and, for positive claims, in [`positive-claims/catalog.md`](positive-claims/catalog.md).
 
-**Previous:** claims_v2.csv, with 51 rows (47 original plus 4 added Dec 21 from the positive-claims check). It adds the columns slide_value, transcript_vs_slide and slide_source, plus 9 claims that appear only on the slides.
+**Earlier steps, kept as a record. Don't cite them:**
+
+| File | Rows | What it was |
+|---|---|---|
+| `claims_v1.csv` | 38 | Claims spoken at meetings, before any slides were read |
+| `claims_v2.csv` | 51 | Adds what the slides showed (`slide_value`, `transcript_vs_slide`, `slide_source`), 9 slide-only claims and 4 from the positive-claims check. It is the input to v3. It dates the Fall 2026 report "2026-11"; the report was presented Oct 15, 2026, and v3 has the right date |
+
+Claim numbers are the same in all three files. v2 adds 39 to 51 and v3 adds 52 to 68.
 
 ## Slide decks used (copies in slides/)
 - Jan 8, 2026 CHHS data deck: https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf
@@ -12,10 +19,7 @@
 
 These were found through https://www.chufsd.org/about-our-district/district-data. Each chufsd.org/fs/resource-manager/view/<id> link redirects to resources.finalsite.net, which the sandbox can download directly. The routine 2026 superintendent's reports (Feb 12, Sep 3, Sep 17, Oct 1, Nov 5, Nov 19, Dec 3), listed at https://www.chufsd.org/about-our-district/office-of-the-superintendent/superintendents-report, contain no academic metrics. Slide values were read from the PDF text layer, and charts were read visually from rendered pages.
 
-Not found publicly: the Apr 9, 2026 budget decks, the Jun 11, 2026 math deck and the Aug 27, 2026 US News deck. These are probably only on BoardDocs. The Fall 2026 report covers the same math data that was presented on Jun 11.
-
-
-**File:** claims_v1.csv, with 38 claims. Each row has the speaker, the exact quote, a timestamped YouTube link and a croton.news transcript link.
+Three more 2026 decks are not on the district site but were read later from BoardDocs or croton.news copies: Apr 9 budget (`croton.news/document/8519`), Jun 11 math (`/document/7646`) and Aug 27 US News (`/document/7113`).
 
 ## Scope
 - Superintendent Stephen Walker's tenure began Jan 4, 2022 (Patch, Nov 8, 2021: https://patch.com/new-york/ossining/croton-harmon-names-new-schools-superintendent).
@@ -24,22 +28,25 @@ Not found publicly: the Apr 9, 2026 budget decks, the Jun 11, 2026 math deck and
 ## Data sources and how they were retrieved
 1. Video list: yt-dlp 2026.x, `yt-dlp --flat-playlist --print "%(id)s|%(title)s|%(duration)s" https://www.youtube.com/@streamchs1645/streams`
 2. Transcripts: https://croton.news/transcript/yt-<VIDEO_ID>. This is a third-party, AI-generated transcript site with speaker labels. **Speaker names can be wrong**, and the generic "Speaker N" labels are unidentified. Retrieved 2026-12-21 with `claims_list.ipynb` (section 1). Quotes are as transcribed, not checked against the audio.
-3. Sources that were blocked from the cloud sandbox: BoardDocs (go.boarddocs.com, a CloudFront 403), chufsd.org (a Cloudflare challenge) and YouTube captions (a bot check). Most numbers were shown on slides and not spoken; the slides were later read from the copies in `slides/` (see claims v2).
+3. BoardDocs (go.boarddocs.com), chufsd.org and YouTube captions block the cloud sandbox. BoardDocs was later read through the user's own browser (see "v3 all-meetings pass"), and the main decks were downloaded from resources.finalsite.net into `slides/`.
 
 ## Notebook
-`claims_list.ipynb` rebuilds everything here: it downloads and searches the transcripts (optional), builds `claims_v1.csv` and `claims_v2.csv`, and applies the December 21 additions.
+`claims_list.ipynb` rebuilds everything here: it downloads and searches the transcripts (optional), builds `claims_v1.csv` and `claims_v2.csv`, and applies the December 21 additions. Then run `python3 scripts/claims_v3.py` to build `claims_v3.csv`.
 
 ## Transcript coverage since Jan 2022
+
+croton.news files some 2026 meetings under a BoardDocs id instead of the YouTube id. The table gives the working address where there is one. Checked Dec 22, 2026. Three more meetings have transcripts but no video in this list: [Jun 29, 2026](https://croton.news/transcript/boarddocs-DUWH7Y472F57), [Jul 16, 2026](https://croton.news/transcript/boarddocs-DUQP9H63692D) and [Aug 6, 2026](https://croton.news/transcript/boarddocs-DVLGRF450EBC).
+
 | Video title | ID | Transcript |
 |---|---|---|
 | CHUFSD Board of Education Work Session 12/17/26 | Ti1UprE_RYI | no (404 on croton.news) |
-| CHUFSD Board of Education Regular Meeting 12/3/26 | yC0HurvBcrg | no (404 on croton.news) |
-| CHUFSD Board of Education Work Session 11/19/26 | waIUn3Mm3YM | no (404 on croton.news) |
-| CHUFSD Board of Education Regular Meeting 11/5/26 | 2-4Ns3qUSeA | no (404 on croton.news) |
-| CHUFSD Board of Education Work Session 10/15/26 | KowD7MxfTaw | no (404 on croton.news) |
-| CHUFSD Board of Education Work Session 10/15/26 | g9B5iqcyFUE | no (404 on croton.news) |
-| CHUFSD Board of Education Regular Meeting 10/1/26 | 0vvFtw4Pyuk | no (404 on croton.news) |
-| CHUFSD Board of Education Work Session 9/17/26 | BilOVtaFHaw | no (404 on croton.news) |
+| CHUFSD Board of Education Regular Meeting 12/3/26 | yC0HurvBcrg | yes ([boarddocs-DZBMJE5B76EA](https://croton.news/transcript/boarddocs-DZBMJE5B76EA)) |
+| CHUFSD Board of Education Work Session 11/19/26 | waIUn3Mm3YM | yes ([boarddocs-DZBKJW522927](https://croton.news/transcript/boarddocs-DZBKJW522927)) |
+| CHUFSD Board of Education Regular Meeting 11/5/26 | 2-4Ns3qUSeA | yes ([boarddocs-DYTJ4B4B5594](https://croton.news/transcript/boarddocs-DYTJ4B4B5594)) |
+| CHUFSD Board of Education Work Session 10/15/26 | KowD7MxfTaw | yes ([boarddocs-DY7L7Q5535C6](https://croton.news/transcript/boarddocs-DY7L7Q5535C6)) |
+| CHUFSD Board of Education Work Session 10/15/26 | g9B5iqcyFUE | yes ([boarddocs-DY7L7Q5535C6](https://croton.news/transcript/boarddocs-DY7L7Q5535C6)) |
+| CHUFSD Board of Education Regular Meeting 10/1/26 | 0vvFtw4Pyuk | yes ([boarddocs-DXYQYY6B37A0](https://croton.news/transcript/boarddocs-DXYQYY6B37A0)) |
+| CHUFSD Board of Education Work Session 9/17/26 | BilOVtaFHaw | yes ([boarddocs-DWXP3Z62B9FE](https://croton.news/transcript/boarddocs-DWXP3Z62B9FE)) |
 | CHUFSD Board of Education Regular Meeting 9/3/26 | _zp0ZXQwIt8 | yes |
 | CHUFSD Board of Education Work Session 8/27/26 | EEjvJ3ScJ-s | yes |
 | CHUFSD Board of Education Regular Meeting 6/11/26 | W5r4TvoAzJY | yes |
@@ -127,12 +134,6 @@ Not found publicly: the Apr 9, 2026 budget decks, the Jun 11, 2026 math deck and
 | Board of Education Work Session - January 24, 2022 | e1dMc1P7zss | no (404 on croton.news) |
 | Board of Education Business Meeting - January 6, 2022 | ViGebwcmanE | no (404 on croton.news) |
 
-## Known gaps
-- Jan 2022 to Sep 2024: no transcripts.
-- Mid 2025 to Dec 2025: no transcripts. This includes the Nov 2025 (CET) and Dec 2025 (PVC) ELA achievement presentations that Walker referenced on Jan 8, 2026.
-- Sep 17, 2026 onward: no transcripts.
-- BoardDocs slide decks have not been read.
-
 ## positive-claims/
 
 `positive-claims/catalog.md` lists every positive claim about scores with a verdict, covering all meetings in `claims_v3.csv`, plus a table of what the district itself acknowledged. `positive_claims_checks.ipynb` produces its numbers: AP scores vs the worldwide and New York averages, Regents ranks in the region, and cohort growth against the state. Its outputs are `croton_ap.json` (Croton AP score counts from the Fall 2026 report) and `ap_vs_global.csv`.
@@ -143,7 +144,7 @@ Not found publicly: the Apr 9, 2026 budget decks, the Jun 11, 2026 math deck and
 - croton.news transcripts used: `/transcript/boarddocs-<id>` for DY7L7Q5535C6 (Oct 15, 2026), DZBKJW522927 (Nov 19, 2026), DUQP9H63692D, DUWH7Y472F57, DVLGRF450EBC, DWXP3Z62B9FE, DXYQYY6B37A0, DYTJ4B4B5594 and DZBMJE5B76EA (other 2026 meetings). The `/document/<n>` pages hold OCR text of 2026 decks: 8519 (Apr 9 budget), 7646 (Jun 11 math) and 7113 (Aug 27 Superintendent's report).
 - Finding: the 2022 to Sep 2025 Superintendent's Reports are "Points of Tiger Pride" photo decks. Their text has no test or Regents data. The only academic items are the 2022 National Blue Ribbon (Oct 6, 2022) and the "AP Recognition" slides (Oct 10, 2024 and Jun 12, 2025), which are image-only.
 
-### Gaps after the v3 pass
-- Speech: there are no transcripts for any 2022-2023 meeting or for most 2024-2025 meetings. Anything said aloud then, but not put on a slide, is not captured. Fix: transcribe the YouTube streams (`board_videos_list.txt`).
-- Image-only slides: AP Recognition (Oct 10, 2024 and Jun 12, 2025), the Nov 21, 2024 algebra Regents charts, and the Apr 9, 2026 CET grade 3-4 vs. state chart (the "17%/25%" claim) have not been OCR'd.
+## Known gaps
+- Speech: there are no transcripts for any 2022-2023 meeting or for most 2024-2025 meetings, including the Nov 5, 2025 (CET) and Dec 4, 2025 (PVC) data presentations. Anything said aloud then, but not put on a slide, is not captured. The Dec 17, 2026 meeting has no transcript yet. Fix: transcribe the YouTube streams (`board_videos_list.txt`).
+- Image-only slides: AP Recognition (Oct 10, 2024 and Jun 12, 2025), the Nov 21, 2024 algebra Regents charts, and the Apr 9, 2026 CET grade 3-4 vs. state chart have not been OCR'd. The "17%/25%" claim on that chart was checked against NYSED data instead: Croton led the state by 16 and 25 points.
 - AI transcripts: croton.news speaker labels can be wrong. Check the quotes against video before publishing.
