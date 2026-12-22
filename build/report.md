@@ -463,6 +463,43 @@ Source: Census American Community Survey, IRS income data, NYSED fiscal and test
 
 Source: NYSED test and staffing data, Census data and the district’s board votes. Details are in the [wealth write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-effect-report.md) and the [staffing write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing-report.md).
 
+## The superintendent’s 2025 reappointment
+
+**On June 12, 2025, the board gave Superintendent Walker a new five-year term, through June 11, 2030. None of the six trustees who spoke before the vote cited academic results.** The vote was 6-0, with Trustee Omar Mayyasi absent ([minutes](https://go.boarddocs.com/ny/chufsd/Board.nsf/goto?open&id=DH6QUM6B0669), item 5.3). No one mentioned test scores, Regents or AP results, graduation, or gaps between groups of students.
+
+### What trustees praised
+
+| Trustee | Reasons for supporting the new term |
+| --- | --- |
+| [Neal Haber](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5535s) | Full confidence in what has been accomplished, and in a continued “upward trajectory to improvement”. He didn’t say what was improving. He also said the superintendent’s pay had been among the lowest in the region. |
+| [Joshua Diamond](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5659s) | Devotion to students, progressive education that engages all students, and willingness to try new ideas and change course |
+| [Anamika Bhatnagar](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5784s) | Listening even when he disagrees, better communication with families, and setting the vision. She said this benefits students, without giving a measure. |
+| [Sarah Carrier](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5994s) | Being the change maker and visionary the board set out to hire; collaborative and thoughtful |
+| [Ana Teague](https://www.youtube.com/watch?v=P-88M8ja7EA&t=6078s), president | His work overall, though they hadn’t always seen eye to eye. She said the board should explain its evaluation of him more publicly. |
+| [Theo Oshiro](https://www.youtube.com/watch?v=P-88M8ja7EA&t=6131s) | Handling a difficult job, building for the long term, and stable leadership |
+
+Before the vote, residents had raised falling scores and academic rigor, and some asked for the board’s performance criteria. Trustees’ remarks on the vote didn’t respond to the points about scores.
+
+### What went unmentioned: losses among disadvantaged students
+
+**Diamond praised the superintendent for engaging “all students, not just those that fit the standardized bill of a high-performing student”.** That describes an approach, and Diamond made no claim about results. But state results already public showed economically disadvantaged students falling far behind in middle school math.
+
+| Economically disadvantaged students: Croton’s gap to the same group in low-need districts (points) | 2022 | 2024, latest results at the vote | 2026 |
+| --- | --- | --- | --- |
+| Math, grades 5-7 | −0.6 | −27.9 | −32.8 |
+| Reading, grades 5-8 | −4.0 | −5.0 | −18.7 |
+| Math, grades 3-4 | −23.5 | −25.2 | −8.3 |
+| Reading, grades 3-4 | −30.5 | −18.4 | −2.2 |
+
+- **What was public at the vote:** the state [released the 2024 results](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson) on November 14, 2024, seven months earlier. In grades 5-7 math, 12 of Croton’s 49 disadvantaged students were proficient, against 16 of 42 in 2022. The gaps are this report’s calculations from state data. We found no record of these gaps being presented to the board, though not every meeting from those years has a transcript.
+- **The loss was lopsided.** From 2022 to 2026, disadvantaged students in grades 5-7 lost about 32 points in math against their peers in similar districts. Other Croton students lost about 7, so the loss was nearly five times as large.
+- **Elementary students went the other way.** Reading in grades 3-4 was already improving for disadvantaged students by 2024, and math caught up later.
+- **The groups are small,** from 20 to 66 students, so the exact gaps are uncertain. These figures show a decline during the superintendent’s tenure, not what caused it.
+
+**Did trustees not know, or did they know and not say so?** The public record doesn’t show whether they were unaware of these losses or knew of them and left them out. A third possibility is that they discussed them privately: the board met in closed session on an employment matter that night, both before and after the public business. Either way, the public heard six explanations for a five-year commitment, and none addressed how the district’s economically disadvantaged students were doing in math.
+
+Source: official minutes, the [meeting video](https://www.youtube.com/watch?v=P-88M8ja7EA) and NYSED test data. Quotes are from the video’s automatic captions, with speakers matched to the minutes. Details are in the [reappointment write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reappointment/README.md) and the [data table](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/data/gap_by_income_group.csv).
+
 ## Appendix
 
 ### How to read this report
