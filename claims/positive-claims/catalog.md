@@ -4,7 +4,7 @@ Every time a superintendent’s report, school data presentation or board-meetin
 
 ## Summary
 
-- **41 catalog entries, including 8 claims that weren’t in our list before, mostly from the Fall 2026 report, and 3 found when we went back through every meeting**.
+- **42 catalog entries, including 8 claims that weren’t in our list before, mostly from the Fall 2026 report, and 4 found when we went back through every meeting**.
 - **Added after reviewing every meeting, all holding up (3):** the 2022 National Blue Ribbon \[67\], the 2024-25 regional math ranks \[62-64\] (one off by a place) and the widening grades 3-4 reading lead over the state \[54\].
 - **Newly found misleading or false (4):** Regents ranks “steady” (Fall 2026), AP Environmental Science “significant growth” (\[15\] and Fall 2026), English Regents “2nd in region” \[7, 18, 23\], and PVC “consistently strong across all grades” (Dec 2025). One more is partly true: “excellent growth” in AP Chemistry and AP US History (Fall 2026).
 - **Newly checked and holding up (9):** reading cohort growth, grades 3-4 math increase \[22\] and Fall 2026, AP Calculus \[12\], AP English \[13\], “consistently strong AP English, math and art”, AP scores above the global average \[47\] (with a caveat), AP enrollment growth \[11\] and the AP Chemistry increase \[14\] (both accurate when said), and the US News explanation \[35\].
@@ -25,6 +25,7 @@ Every time a superintendent’s report, school data presentation or board-meetin
 | Oct 10, 2024, Walker \[1\] | CHHS earned the AP Platinum Honor Roll for 2023-24 | Can’t verify | College Board has taken down the 2024 list. The 2025 Platinum award is confirmed. |
 | Oct 10, 2024, Walker \[2-4\] | 88% of graduates took an AP, 76% scored 3+, 50% took 5+ APs | Can’t verify | School-level data isn’t published. The numbers fit the Platinum award. The targets are College Board’s, not the state’s. |
 | Nov 21, 2024, PVC teacher \[5\] | Algebra I “85% with mastery” | Misleading (in report) | Mastery was 37-43%; 83-87% is proficient plus mastery. |
+| Jun 12, 2025, Walker \[69\] **NEW** | The 2024 AP award is, among academic recognitions, [“as good as it gets”](https://www.youtube.com/watch?v=P-88M8ja7EA&t=3541s) and “represents the quality of the system” | **NEW: moderate, misleading by omission** (in report) | Platinum is College Board’s top level, so it isn’t false about the award. But it covers high school AP only. Weaker results already public went unmentioned: the grades 3-8 math lead over the state fell from 26.0 points (2022) to 18.6 (2024), and Chemistry Regents passing was 66% against 85% in low-need districts. Said less than an hour before the board voted on his new term. |
 | Nov 5, 2025, CET deck \[39\] | Reading “highest in well over a decade” | Misleading (in report) | Compares tests the state says can’t be compared. |
 | Nov 5, 2025, CET deck \[40\] | Grades 3-4 reading gain 2nd highest in region | Holds (in report) | About 64% of the gain was statewide. |
 | Nov 5, 2025, CET deck \[21\] | “Trend of increased proficiency” in grades 3-4 | Holds (in report) | Grades 3-4 together rose from 58% to 60% to 74% (2023-2025), and the lead over the state grew from 11 to 20 points. The spoken version on Apr 9, 2026, a “steady increase” in both grades, is only partly right: grade 4 went 67%, 61%, 62%, 79% from 2022 to 2025. |

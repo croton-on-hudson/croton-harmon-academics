@@ -1,6 +1,6 @@
 # Superintendent / administrator claims (updated 2026-12-22)
 
-**Current list: `claims_v3.csv`**, 68 rows, built by `scripts/claims_v3.py` from `claims_v2.csv`. It covers every board meeting since Jan 2022. Verdicts are in [`../trend-adjusted/claims_verdicts.csv`](../trend-adjusted/claims_verdicts.csv) and, for positive claims, in [`positive-claims/catalog.md`](positive-claims/catalog.md).
+**Current list: `claims_v3.csv`**, 69 rows, built by `scripts/claims_v3.py` from `claims_v2.csv`. It covers every board meeting since Jan 2022. Verdicts are in [`../trend-adjusted/claims_verdicts.csv`](../trend-adjusted/claims_verdicts.csv) and, for positive claims, in [`positive-claims/catalog.md`](positive-claims/catalog.md).
 
 **Earlier steps, kept as a record. Don't cite them:**
 
@@ -9,7 +9,7 @@
 | `claims_v1.csv` | 38 | Claims spoken at meetings, before any slides were read |
 | `claims_v2.csv` | 51 | Adds what the slides showed (`slide_value`, `transcript_vs_slide`, `slide_source`), 9 slide-only claims and 4 from the positive-claims check. It is the input to v3. It dates the Fall 2026 report "2026-11"; the report was presented Oct 15, 2026, and v3 has the right date |
 
-Claim numbers are the same in all three files. v2 adds 39 to 51 and v3 adds 52 to 68.
+Claim numbers are the same in all three files. v2 adds 39 to 51 and v3 adds 52 to 69.
 
 ## Slide decks used (copies in slides/)
 - Jan 8, 2026 CHHS data deck: https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf
@@ -139,7 +139,7 @@ croton.news files some 2026 meetings under a BoardDocs id instead of the YouTube
 `positive-claims/catalog.md` lists every positive claim about scores with a verdict, covering all meetings in `claims_v3.csv`, plus a table of what the district itself acknowledged. `positive_claims_checks.ipynb` produces its numbers: AP scores vs the worldwide and New York averages, Regents ranks in the region, and cohort growth against the state. Its outputs are `croton_ap.json` (Croton AP score counts from the Fall 2026 report) and `ap_vs_global.csv`.
 
 ## v3 all-meetings pass (Dec 2026)
-- `claims_v3.csv` (68 rows) is built by `scripts/claims_v3.py` from `claims_v2.csv`. It fixes the Fall 2026 report date to 2026-10-15 and adds 17 rows.
+- `claims_v3.csv` (69 rows) is built by `scripts/claims_v3.py` from `claims_v2.csv`. It fixes the Fall 2026 report date to 2026-10-15 and adds 18 rows, the last (69) from the June 12, 2025 video captions.
 - BoardDocs read through the user's linked browser (CloudFront blocks the cloud sandbox). The meeting list came from `BD-GetMeetingsList?open` (committee A9QMJP5B81AB): 134 meetings since Jan 2022. Agendas came from `BD-GetAgenda?open`, files from `BD-GetPublicFiles?open`, and text from pdf.js 4.4.168 in a clean BoardDocs tab. 106 agenda items were read, including every Superintendent's Report deck from Feb 2022 to Oct 2026.
 - croton.news transcripts used: `/transcript/boarddocs-<id>` for DY7L7Q5535C6 (Oct 15, 2026), DZBKJW522927 (Nov 19, 2026), DUQP9H63692D, DUWH7Y472F57, DVLGRF450EBC, DWXP3Z62B9FE, DXYQYY6B37A0, DYTJ4B4B5594 and DZBMJE5B76EA (other 2026 meetings). The `/document/<n>` pages hold OCR text of 2026 decks: 8519 (Apr 9 budget), 7646 (Jun 11 math) and 7113 (Aug 27 Superintendent's report).
 - Finding: the 2022 to Sep 2025 Superintendent's Reports are "Points of Tiger Pride" photo decks. Their text has no test or Regents data. The only academic items are the 2022 National Blue Ribbon (Oct 6, 2022) and the "AP Recognition" slides (Oct 10, 2024 and Jun 12, 2025), which are image-only.

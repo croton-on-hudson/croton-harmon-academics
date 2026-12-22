@@ -11,7 +11,7 @@ As one part of that, it checks the claims made in the superintendent's reports t
 Also:
 - [Positive claims catalog](claims/positive-claims/catalog.md): every positive claim about scores, each with a verdict, and what the district itself acknowledged.
 - [District initiatives, 2022-2026](initiatives/initiatives-report.md): what the district did to raise performance, and whether results changed.
-- [Claims list](claims/claims_v3.csv): all 68 claims, with quotes, video links and slide sources. [Verdicts](trend-adjusted/claims_verdicts.csv) for each are in a separate table.
+- [Claims list](claims/claims_v3.csv): all 69 claims, with quotes, video links and slide sources. [Verdicts](trend-adjusted/claims_verdicts.csv) for each are in a separate table.
 
 ## Folders
 

@@ -69,9 +69,16 @@ add(meeting_date='2022-10-06',meeting="BOE meeting Oct 6, 2022 (Superintendent's
     slide_source="BoardDocs: Superintendent's Report - October 6, 2022 BOE Meeting.pdf, p3",
     notes_and_flags='Only academic-recognition item found in 2022-2023 superintendent report text. NBR "Exemplary High Performing" is based on state test data (verify category).')
 add(meeting_date='2024-10-10 / 2025-06-12',meeting="Superintendent's reports",speaker='Stephen Walker',role='Superintendent',
-    metric='AP Recognition at CHHS',stated_value='(slide title only; content is an image)',slide_value='AP Recognition at CHHS',
+    metric='AP Recognition at CHHS',stated_value='AP School Honor Roll 2024 figures, same as claims 2-4 (Jun 2025 slide)',slide_value='AP Recognition at CHHS',
     slide_source="BoardDocs: Superintendent's Report - October 10, 2024.pdf p9; 2024-25 Year in Review Jun 12, 2025 p7",
-    notes_and_flags='Image-only slide; values not read (needs OCR or visual check).')
+    notes_and_flags='Jun 12, 2025 slide read by eye: 88% (105/120), 76% (91/120), 50% (60/120), Platinum. The Oct 10, 2024 slide is image-only and not read. See claim 69 for what was said on Jun 12, 2025.')
+add(meeting_date='2025-06-12',meeting='BOE business meeting Jun 12, 2025 (year in review)',speaker='Stephen Walker',role='Superintendent',
+    metric='AP School Honor Roll as a sign of academic quality',stated_value='2024 Platinum award: "as good as it gets"',
+    exact_quote="among the numerous recognitions that our students receive from an academic perspective, that's as good as it gets. It really is. Uh and I think represents the quality of the system in a number of different ways, not only from an academic perspective, but from an equity perspective",
+    video_link='https://www.youtube.com/watch?v=P-88M8ja7EA&t=3541s',
+    slide_value='AP School Honor Roll 2024: 88% (105/120), 76% (91/120), 50% (60/120), Platinum',
+    slide_source='BoardDocs: 2024-25 Year in Review Jun 12, 2025 p7',
+    notes_and_flags="Quote from YouTube automatic captions (croton.news has no transcript). Said about 44 minutes before the board voted on his new term. MISLEADING BY OMISSION, NOT FALSE: Platinum is College Board's top level, but AP covers the high school only, and weaker 2024 results already public were not mentioned.")
 # Results of checks against NYSED and College Board data, done after the claims were logged (Dec 22, 2026).
 # Verdicts for every claim: trend-adjusted/claims_verdicts.csv
 byn={r['#']:r for r in rows}
