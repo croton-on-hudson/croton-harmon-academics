@@ -1,0 +1,115 @@
+# Why rising wealth didn’t lift Croton-Harmon’s scores
+
+December 22, 2026. Exported from the [live document](https://claude.ai/artifact/BwJLM4wN94xDbWcUMwE93i).
+
+**Rising wealth should have added only a point or so to Croton’s math scores, and there is little sign that a larger gain is still on its way. What needs explaining is a loss at the middle school: grades 5-7 math fell 11 points against similar districts between 2022 and 2026.** Students from poorer families lost the most ground, but better-off students lost ground too. The data show where the loss happened. They don’t show why.
+
+“Similar districts” means the state’s low-need group. Points are percentage points of students scoring proficient.
+
+## Experts find small effects for families who are already well off
+
+| Study | What it found |
+| --- | --- |
+| [Swedish lottery winners](https://www.ifn.se/media/n14kekao/reprint2016-28.pdf), 2016 | Large wins had no measurable effect on children’s grades or math test scores at age 15 |
+| [Norwegian families](https://www.aeaweb.org/articles?id=10.1257/app.4.2.1), 2012 | Extra income helps most at low incomes, and the benefit shrinks as income rises |
+| [US tax credit study](https://www.economics.uwo.ca/people/lochner_docs/correction_theimpact_mar16.pdf), corrected 2016 | $1,000 more a year raised scores by 0.04 standard deviations in lower-income families. Effects were unclear for several better-off groups |
+| [Review of 34 studies](https://www.jrf.org.uk/care/does-money-affect-childrens-outcomes) | Money does improve achievement, with much more effect in low-income homes |
+| [US house prices](https://www.asc.ohio-state.edu/blau.12/docs/JRER.pdf), 2017 | Higher local prices slightly lowered math scores and had no consistent effect on reading |
+| [Stanford district trends](https://edopportunity.org/papers/seda%20district%20trends%20paper.pdf) | Changes in who lives in a district explained less than 1% of differences in score trends |
+
+Rich districts do score higher. But [Stanford research](https://edopportunity.org/papers/wp17-12-v201712.pdf) ties affluence much more closely to scores in 3rd grade (0.68) than to how much students learn from 3rd to 8th grade (0.32). Wealth mostly gives children a head start. Growth after that depends more on schools, though families still matter.
+
+## Is there a delay? It depends on how the money works
+
+No study we found gives a single waiting time for a town like Croton. The research points to different timing for each route.
+
+| How wealth could help | How long it takes | When Croton should have seen it |
+| --- | --- | --- |
+| Parents buy more help, with less stress at home | [Mostly the same year](https://econweb.ucsd.edu/~gdahl/papers/children-and-EITC-wp.pdf), with little added from earlier years | By 2022 to 2024 |
+| Better-funded schools | Usually measured after [four years of higher spending](https://www.ipr.northwestern.edu/documents/working-papers/2021/wp-21-15-rev.pdf) | Only if school spending rose faster than elsewhere. It didn’t |
+| Richer families move in, bringing well-prepared children | As soon as the children enroll | Already, though few new students arrive each year |
+| A better start before age 5 | Until those children reach the tests | 3rd grade from about 2026, 5th grade from about 2028 |
+
+We also tested for a delay across about 630 New York districts. Those whose incomes grew fastest from 2012-13 to 2018-19 did not gain more in math from 2022 to 2026. They gained slightly less. That argues against a general delayed boost, but doesn’t rule one out for the youngest children.
+
+## Croton’s wealth was already rising by 2022
+
+- **Most of the rise in tax-return income came before or during 2022.** Average income per return went from $144,000 in 2018 to $176,000 in 2022 and $181,000 in 2023. The biggest jump was in 2021.
+- **It rose nearly everywhere.** That was a 26% rise from 2018 to 2023, against 21% in similar districts. State tax records show Croton with roughly 1.3 to 1.5 times the income per pupil of the typical similar district in most years since 1993. Census data show Croton pulling ahead by more, but with a wide margin of error.
+- **Some families with children did gain.** Their typical income rose about 42% between 2015-19 and 2020-24, against 24% in similar districts. That figure is also imprecise.
+- **More students were also poor.** The share of students counted as economically disadvantaged rose from 10% in 2019 to 16% in 2026. It rose in similar districts too, from 15% to 19%.
+- **Schools didn’t get an unusual boost.** Spending per pupil rose 20% from 2018-19 to 2024-25, against 26% in similar districts.
+
+Putting this together, wealth predicted a gain of 0.3 to 1.5 points in grades 3-8 math from 2022 to 2026, probably near the low end.
+
+## Did richer families move in? Partly, but they don’t look like the main cause
+
+No public data follow individual families, so this rests on four partial views. Together they suggest that newcomers added to the rise, and that much of it came from people already living here.
+
+- **Newcomers account for about a third of income growth in the wider area.** In northwest Westchester, which includes Croton, households in their homes for under five years made up 32% of households and about 33% of the growth. Among households with children, it was nearer half (31% to 64%, allowing for chance).
+- **Newcomers still earn less than long-term residents there.** They averaged $161,000 in 2020-24, against $189,000 for households there ten years or more. Newcomers’ incomes grew 35% and long-term residents’ grew 23%.
+- **Turnover in Croton didn’t speed up.** About 550 households had moved in during the latest five-year period, against about 600 in the one before.
+- **Most of Croton’s added high-income households have no children at home.** Households earning $200,000 or more rose by about 700. Roughly 520 of those were couples with no children under 18 at home, and most were headed by someone 45 or older. The Census doesn’t say when these households moved in.
+- **Home buyers became richer only from 2022.** Their typical income was about $170,000 from 2018 to 2021 and $238,000 from 2022 to 2025. Fewer people bought in those later years.
+- **Across Westchester, people moving in earned less than those who stayed.** That was true in every year from 2015-16 to 2022-23, including the pandemic move out of New York City.
+
+One other explanation remains open: lower-income households leaving would also raise the average for those who stayed.
+
+**This doesn’t change the expected effect on scores.** The 0.3 to 1.5 point estimate compares whole districts, so it covers both routes. It does make a long delay less likely, because children who move in bring their earlier schooling with them. It may also help explain the small effect, since much of the new income went to homes without school-age children.
+
+## “Flatlining and decline” fits some results, not all
+
+| Croton compared with similar districts | 2022 | 2026 | Change |
+| --- | --- | --- | --- |
+| Reading, grades 3-4 | −4.7 | +5.0 | +9.7 |
+| Reading, grades 5-8 | +7.2 | +3.9 | −3.3 |
+| Math, grades 3-4 | −3.3 | −1.2 | +2.1 |
+| Math, grades 5-7 | +4.2 | −7.1 | −11.3 |
+
+Grade 8 math is left out because many districts’ strongest students skip that test. At the high school, Geometry, Chemistry and top English scores also lost ground, as the [main report](https://claude.ai/artifact/VHCGVDjekk3MHCtLpwx3nz) shows.
+
+## Students from poorer families lost the most in middle school math
+
+| Grades 5-7 math, Croton against the same group in similar districts | Students tested, 2026 | 2022 | 2026 | Change |
+| --- | --- | --- | --- | --- |
+| Economically disadvantaged | 49 | −0.6 | −32.8 | −32 |
+| Not disadvantaged | 270 | +4.4 | −2.4 | −7 |
+
+- **The poorer group is small, but the pattern has lasted three years.** The gap has been 28 points or more each year since 2024. Allowing for chance, the loss is between 14 and 51 points. None of 72 similar districts did worse.
+- **Each group accounts for a little under half of the total loss.** Disadvantaged students are only 15% of those tested, but their loss was about five times as large.
+- **More poor students is not the main reason.** The change in the mix explains about 1 of the 11 points.
+- **In grades 3-4 the reverse happened.** Disadvantaged students closed most of their gap in both reading and math.
+
+Rising wealth in town probably does little for disadvantaged students, because their families are mostly not the ones who became wealthier. Better-off students had more to gain from it, and they also slipped.
+
+## What best explains the gap between expected and actual
+
+| Explanation | How well the evidence supports it |
+| --- | --- |
+| The expected boost was small to begin with | Strong |
+| Croton’s wealth grew only a little faster than its peers’ | Fairly strong. Tax records agree; Census disagrees |
+| Something specific to middle school math | Strong on where, unknown on why. Reading and the elementary school did better |
+| Weaker classes moving up | Partial. The classes now in grades 5-7 were already about 7 points behind in 4th grade. That doesn’t explain grade 7, where recent classes lost ground from the year before |
+| Too little math support for struggling students | Plausible, not tested. The superintendent said [most added support staff went to English](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5955) |
+| Middle school program changes | Possible for the later losses. The slide began before most of them |
+| Teacher turnover | No support in the [staffing review](https://claude.ai/artifact/7N9T2MHJjDcVJeGQJGmtAt) |
+| A delayed wealth effect still to come | Weak for current middle schoolers, possible for the youngest children |
+
+Fast income growth didn’t hold other districts back. In the 24 similar districts with the fastest Census income growth, the typical gain in grades 3-7 math was 16 points. Croton gained 5. Scores rose almost everywhere partly because the state changed its tests in 2023.
+
+## Questions for the district
+
+1. Why did disadvantaged students in grades 5-7 fall so far behind in math from 2024 on?
+2. How many of them received extra math help each year since 2021-22?
+3. What did the elementary school do for disadvantaged students that the middle school could copy?
+
+## Limits
+
+- These are patterns across districts and groups, not proof of cause.
+- The student groups overlap with others, such as students with disabilities, who also lost ground in grades 5-7 math. The data can’t separate them.
+- Who counts as disadvantaged depends on enrollment in aid programs, which can change over time.
+- Most studies here cover low-income families or other countries. None looked specifically at well-off districts like Croton.
+- IRS figures come by zip code and are split between districts by an estimate. They stop at 2023.
+- Croton’s Census samples are small. The wider area’s income grew more slowly than Croton’s, so its split between newcomers and existing residents may not match Croton’s exactly. Mortgage records leave out cash buyers and renters.
+
+The local figures come from NYSED, Census and IRS data, and are worked out in the [wealth folder](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/wealth) of the project repository.
