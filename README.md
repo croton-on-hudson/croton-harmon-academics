@@ -45,6 +45,7 @@ Everything is reproducible from public downloads. Run the notebooks in this orde
 11. [`wealth/build_wealth_data.ipynb`](wealth/build_wealth_data.ipynb): builds the income and test-score tables for New York districts.
 12. [`wealth/wealth_analysis.ipynb`](wealth/wealth_analysis.ipynb): expected effect of rising income on test scores.
 13. [`wealth/census_vs_tax_gap.ipynb`](wealth/census_vs_tax_gap.ipynb): why Census and state tax records disagree about Croton's income growth.
+14. [`wealth/wealth_timing.ipynb`](wealth/wealth_timing.ipynb): when income rose, whether score gains arrive years later, and which students lost ground.
 14. [`reports/number_checks.ipynb`](reports/number_checks.ipynb): top scores (Level 4), the English Regents near-ties, the rough national comparison, and Croton's yearly gaps with the state and similar districts.
 
 After step 3, `python3 claims/scripts/claims_v3.py` turns `claims_v2.csv` into the current list, `claims_v3.csv`.
@@ -92,8 +93,8 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 33 hours after the first message. The message count is exact; the sorting into types is a rough hand count.
 
-- **177 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, and using corrected wording on how the middle school's new programs line up with its math decline.
-- **About 60 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree, what the source is for worldwide AP averages, and how the errors in the AI's own report happened and were caught, and whether staffing changes or new initiatives might explain the math decline, or whether it is better explained by lower-performing classes.
+- **178 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, and using corrected wording on how the middle school's new programs line up with its math decline.
+- **About 61 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree, what the source is for worldwide AP averages, and how the errors in the AI's own report happened and were caught, and whether staffing changes or new initiatives might explain the math decline, or whether it is better explained by lower-performing classes, and how experts say rising wealth affects scores, how long that takes, and why it didn't lift Croton's.
 - **About 99 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;

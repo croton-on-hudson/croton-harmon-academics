@@ -8,16 +8,22 @@ The report shows only 2022 to 2026, the superintendent's tenure: 0.3 to 1.5 poin
 
 **Why the two income sources differ.** Census puts Croton's growth 19 points ahead of the low-need median, state tax records 2 ahead, a 17-point gap. Pupil numbers explain 1 to 7 points, depending on the count used. Top earners and capital gains explain none: they push the other way. The remaining 10 to 16 points are unexplained. IRS returns side with the state, so Census survey error is the likeliest reason, though it isn't proven.
 
+**Is a boost still on its way?** Average income per tax return rose 26% from 2018 to 2023 (21% in similar districts), and most of that came by 2022. Districts whose incomes grew fastest from 2012-13 to 2018-19 did not gain more in math from 2022 to 2026, so there is no sign of a general delayed effect. School spending per pupil rose 20% from 2018-19 to 2024-25, against 26% in similar districts. In grades 5-7 math, economically disadvantaged students went from 0.6 points behind the same group in similar districts to 32.8 behind (49 students tested in 2026), and other students from 4.4 ahead to 2.4 behind. The research behind this is in the [write-up](https://claude.ai/artifact/BwJLM4wN94xDbWcUMwE93i).
+
 | File | What it is |
 |---|---|
 | `build_wealth_data.ipynb` | Downloads the public sources and builds `data/`. Needs `mdbtools` and about 12 GB of disk |
 | `wealth_analysis.ipynb` | The analysis, tables and chart. Runs from `data/` in seconds |
 | `census_vs_tax_gap.ipynb` | Tests how much pupil numbers, top earners and capital gains explain the gap between Census and state tax growth |
+| `wealth_timing.ipynb` | When income rose, whether gains arrive with a delay, and which students lost ground |
+| `data/delay_test.csv` | Link between earlier and later income growth and 2022-2026 score changes |
+| `data/gap_by_income_group.csv` | Croton's gap to similar districts by subject, grades and family income |
+| `data/low_need_scores_by_income_group.csv` | Students tested and proficient by family income, low-need districts |
 | `data/census_vs_tax_gap.csv` | Growth by each measure, Croton vs low-need districts |
 | `data/income_change.csv` | Growth in income, home values and education: Croton, low-need districts, BOCES districts, all districts |
 | `data/score_given_income.csv` | Croton's score compared with districts of the same income, by year |
 | `data/expected_effect.csv` | Expected change from rising income vs actual change |
-| `data/district_*.csv`, `data/acs_reference_places.csv`, `data/irs_agi.csv` | Inputs, one row per district or place and period |
+| `data/district_*.csv`, including income and spending per pupil since 1993-94 (`district_history.csv`), `data/acs_reference_places.csv`, `data/irs_agi.csv` | Inputs, one row per district or place and period |
 
 **Limits**
 - These are associations across districts, not proof of cause.
