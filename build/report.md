@@ -8,7 +8,7 @@ Draft v2 · Dec 21, 2026 · @Person A
 
 **Like most similar districts, Croton-Harmon scores well above the New York average.** **But after adjusting for statewide ups and downs, reading has stayed flat since 2022. Math has slipped every year. Pass rates on Regents math and science exams (state high school subject exams) have fallen. And fewer students  reach the top “mastery” level (a score of about 85 or above) in nearly every subject. And New York is a falling benchmark: on the national NAEP tests the state scores about the same as the national average, but its 2024 scores in 4th-grade reading and 8th-grade math were significantly lower than in 2019. Holding level with, or slipping against, a state whose own results have fallen compared to national averages means Croton-Harmon’s achievement has declined in real terms, not just compared with New York.**
 
-- **Reading (ELA, English Language Arts), state tests in grades 3-8:** The share of Croton students at grade level (“proficient”) stayed about 21-23 percentage points above the state average every year, 2022 to 2026. The 2024-25 results, touted by the Superintendent as “best in a decade”, actually reflected a statewide rise that then reversed in 2026, nothing attributable to Croton.
+- **Reading (ELA, English Language Arts), state tests in grades 3-8:** The share of Croton students at grade level (“proficient”) stayed about 19-23 percentage points above the state average every year, 2022 to 2026. The 2024-25 results, touted by the Superintendent as “best in a decade”, actually reflected a statewide rise that then reversed in 2026, nothing attributable to Croton.
 - **Math, grades 3-8:** Croton’s lead over the state average shrank from 26 points in 2022 to 15 in 2026. It went from slightly ahead of similar “low-need” districts (those with low poverty rates) to about 4 points behind them. Its rank in its  BOCES (a cooperative of 18 Putnam and Northern Westchester districts) fell from 4th to 7th. Croton’s lead in top math scores (Level 4) also shrank, from 20 points above the state in 2022 to 8 in 2026.
 - **The math slide is largest at the middle school and continues in high school.** At Pierre Van Cortlandt Middle School (PVC, grades 5-8), the math lead over the state fell from 27 to 14 points between 2023 and 2026. The slide continues at the high school. The district’s Geometry Regents pass rate fell from 97% in 2022 to 90% in 2026 while the state’s rose from 53% to 61%, so Croton’s lead over the state shrank from 44 to 29 points. The share reaching the top level fell from 59% to 38%, and Croton’s 31-point lead over low-need districts on that measure is now about 1 point.
 - **Grade 8 math results are inflated.** Most districts move their strongest 8th graders to the Algebra I Regents (a high school algebra exam) instead of the grade 8 test. Croton doesn’t, so its grade 8 math comparisons look much better than they really are (see the [Algebra I section](#regents-algebra-i-and-the-grade-8-math-mix)).
@@ -58,9 +58,9 @@ Against low-need districts, the pattern is the same. CET reading moved from 7.6 
 | Reading vs low-need districts | 2.4 | 3.6 | 4.4 |
 
 - **During the pandemic (2019 to 2022, same test both years):** Croton’s math fell from 71% to 65% proficient, but the state fell further (47% to 39%). Similar low-need districts fell by about the same amount (69% to 63%). Reading held steady (67% to 69%). Relative to other districts, Croton held its ground.
-- **Since then (2023 to 2026):** Croton’s math lead over the state and similar districts shrank every year. Reading stayed level with the state. The spring 2022 tests came only a few months after Superintendent Walker started in January 2022, so the decline lines up with his first full school year (2022-23) and after.
+- **Since then (2023 to 2026):** Croton’s math lead over the state shrank every year. Against similar low-need districts, almost all of the loss came between 2022 and 2023, when Croton went from 1 point ahead to 4 behind. It was still 4 behind in 2026. Reading stayed level with the state. The spring 2022 tests came only a few months after Superintendent Walker started in January 2022, so the decline lines up with his first full school year (2022-23) and after.
 - **COVID doesn’t explain the gap with other districts.** Every district’s students went through the same school closures, and this report compares Croton with other students in the same grade and year. A statewide “COVID class” dip cancels out. Tracking each Croton class year by year finds one class that does look weaker than its peers: the class of 2031 (in 1st grade when schools closed, now in 7th grade at PVC). It has trailed low-need districts in math by 4 to 11 points every year, which is modest and near the normal year-to-year noise. The classes now at the high school were at or above low-need districts through middle school, so they don’t explain the high school declines.
-- **Timing, not proof of cause:** This shows when the slide started, not what caused it. 2023 is also when the new tests and passing scores began, but every district took the same tests, so the change doesn’t explain why Croton fell further than others that year. The decline from 2023 to 2026 happened on the same test, so it is real.
+- **Timing, not proof of cause:** This shows when the slide started, not what caused it. 2023 is also when the new tests and passing scores began, but every district took the same tests, so the change doesn’t explain why Croton fell further than others that year. The decline against the state from 2023 to 2026 happened on the same test, so it is real.
 
 **Chart 3. Every grade, every year: Croton vs low-need districts vs the state.**
 
@@ -218,7 +218,7 @@ Source: NYSED School Report Card data, Pierre Van Cortlandt School, “All Stude
 - **Geometry:** above low-need districts every year (85-98%).
 - **Algebra I:** pass rate fell from 88% (2025) to 77% (2026) as nearly every 8th grader took it under “Algebra for All”. That drop is expected when weaker students are added.
 - **Chemistry:** fell from 80% (2022-23) to 65-70%, now about level with the state and well below low-need districts (83-85%).
-- **Science Regents in 2026:** results fell under the new Earth and Space Sciences exam (41%, against 50% statewide). Croton has no published results for the new Biology exam, even though about 120 students a year used to take Living Environment. This needs a question to the district.
+- **Science Regents in 2026:** results fell under the new Earth and Space Sciences exam (41%, against 50% statewide). Croton has no published results for the new Biology exam because its 8th graders, about 120 a year, stopped taking the Biology (formerly Living Environment) Regents in 2025-26. They took the state grade 8 science test instead, and Biology becomes a 9th grade course in 2026-27 ([Nov 21, 2024 board meeting](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=1712s)).
 
 **Chart 6. Regents exams: percent reaching the top level (mastery).** This chart shows how many students score at the highest level, not just pass.
 
@@ -229,16 +229,16 @@ At the top level, Croton trails low-need districts on most exams, and the gap ha
 - Global History: 35% vs 50% (2026)
 - US History: 12% vs 42%
 - Algebra I: 19% vs 37%
-- Chemistry: 14% vs 35%
+- Chemistry: 14% vs 35%; English: 50% vs 60%
 
-Geometry and English are the exceptions, roughly level. So Croton gets most students over the passing line, but fewer to the top level than comparable districts.
+Geometry is the exception, roughly level (38% vs 37%). So Croton gets most students over the passing line, but fewer to the top level than comparable districts.
 
 **Chart 7. Elementary and grade 8 science.**
 
 ![Elementary and grade 8 science](images/f4_science.png)
 
 - On the new grade 5 science test (from 2024), Croton went 48% → 68% → 60%, close to low-need districts (55-66%).
-- In grade 8 science, Croton slipped from 88% (2024) to 79% (2026), now just below low-need districts (83%).
+- In grade 8 science, 79% of Croton students were proficient in 2026, just below low-need districts (83%, which includes their 8th graders who took a Regents exam instead). Earlier years can’t be compared: through 2025, Croton’s 8th graders took the Living Environment Regents instead of the state grade 8 test.
 
 **Chart 8. Other outcomes.**
 
@@ -359,9 +359,9 @@ Think of the passing score as the height of a high-jump bar. Each time the state
 
 ## National context: New York vs other states
 
-This report measures Croton-Harmon against the New York average. But New York’s own standing against the rest of the country also moves. So Croton-Harmon’s position nationally is roughly two gaps added together: its lead over New York, plus New York’s gap with the national average. Factoring in both, Croton-Harmon lost ground against the nation from 2022 to 2024 in both reading and math. Its lead in the share of students proficient fell by about 8 points in grade 4 reading and 2 points in grade 8 reading, and by about 7 points in grade 4 math and 2 points in grade 8 math. Croton-Harmon’s lead over New York shrank in every grade and subject. In grade 8, New York also slipped against the nation, which adds to the decline. In grade 4, New York gained on the nation, which offsets part of it but not all.
+This report measures Croton-Harmon against the New York average. But New York’s own standing against the rest of the country also moves. So Croton-Harmon’s position nationally is roughly two gaps added together: its lead over New York, plus New York’s gap with the national average. Factoring in both, Croton-Harmon lost ground against the nation from 2022 to 2024 in both reading and math. Its lead in the share of students proficient fell by about 8 points in grade 4 reading and 2 points in grade 8 reading, and by about 7 points in grade 4 math and 2 points in grade 8 math. Croton-Harmon’s lead over New York shrank in three of the four, all but grade 8 math, where it grew by about 1 point. In grade 8, New York slipped against the nation, which adds to the decline in reading and explains all of it in math. In grade 4, New York gained on the nation, which offsets part of it but not all.
 
-From 2022, when Superintendent Walker arrived, to 2024, the latest national data, Croton-Harmon’s lead over New York shrank in every grade and subject. In grade 8, New York also slipped against the nation, which adds to the decline. In grade 4, New York gained on the nation, which offsets part of it but not all.
+From 2022, when Superintendent Walker arrived, to 2024, the latest national data, Croton-Harmon’s lead over New York shrank in grade 4 reading and math and in grade 8 reading, but not in grade 8 math. In grade 8, New York slipped against the nation, which adds to the decline in reading and explains all of it in math. In grade 4, New York gained on the nation, which offsets part of it but not all.
 
 | Percent proficient, gap in points | Croton minus NY, 2022 → 2024 | NY minus nation, 2022 → 2024 | Croton minus nation (rough), 2022 → 2024 | Change |
 | --- | --- | --- | --- | --- |
