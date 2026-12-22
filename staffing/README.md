@@ -2,7 +2,7 @@
 
 Could hirings, departures or position changes explain why Croton-Harmon fell behind similar (low-need) districts in math?
 
-**Answer:** no staffing change found in the public record explains it. The elementary drop in spring 2023 was in 3rd grade math only and had largely recovered a year later. At the middle school, the October 2025 principal change and the reworked grades 5-8 math curriculum fit the timing of the 2026 drop, which is not evidence that either caused it. Teacher turnover was ordinary. None of this is in the main report.
+**Answer:** no staffing change found in the public record explains it. The elementary drop in spring 2023 was in 3rd grade math only and had largely recovered a year later. At the middle school, the October 2025 principal change and the reworked grades 5-8 math curriculum fit the timing of the 2026 drop, which is not evidence that either caused it. Teacher turnover was ordinary. The main report has a short summary, in "Poorer students, new residents and staffing".
 
 | File | What it is |
 |---|---|

@@ -93,4 +93,4 @@ The district also said things that cut against its positive claims. Several came
 
 ## Files
 
-The claims list is `claims/claims_v3.csv`. Data and code for the checks are in this folder: `positive_claims_checks.ipynb` reproduces the AP, Regents rank and cohort checks; `croton_ap.json` holds Croton’s AP score counts from the Fall 2026 report; `ap_vs_global.csv` compares Croton with worldwide AP averages. The math ranks and grades 3-4 reading gaps added after the all-meetings review come from `trend-adjusted/data/region_tidy.csv`.
+The claims list is `claims/claims_v3.csv` in the repository. Data and code for the checks are in the folder `claims/positive-claims/`: `positive_claims_checks.ipynb` reproduces the AP, Regents rank and cohort checks; `croton_ap.json` holds Croton’s AP score counts from the Fall 2026 report; `ap_vs_global.csv` compares Croton with worldwide AP averages. The math ranks and grades 3-4 reading gaps added after the all-meetings review come from `trend-adjusted/data/region_tidy.csv`.

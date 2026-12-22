@@ -414,6 +414,39 @@ NAEP’s “proficient” is a higher bar than New York’s, so compare the dire
 
 Source: Census American Community Survey, IRS income data, NYSED fiscal and test data. Full tables, a chart and links to every source are in the [wealth analysis notebook](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_analysis.ipynb), the [Census and tax comparison](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/census_vs_tax_gap.ipynb) and the [data notebook](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/build_wealth_data.ipynb).
 
+## Poorer students, new residents and staffing
+
+**We looked for explanations in three places. Students from poorer families lost the most ground in middle school math. Newcomers account for only about a third of the area’s income growth. No staffing change we found explains the math decline.** These are patterns, not proof of cause.
+
+### Poorer students fell furthest in grades 5-7 math
+
+| Grades 5-7 math, Croton’s gap to the same group in low-need districts (points) | Students tested, 2026 | 2022 | 2026 | Change |
+| --- | --- | --- | --- | --- |
+| Economically disadvantaged | 49 | −0.6 | −32.8 | −32 |
+| Not disadvantaged | 270 | +4.4 | −2.4 | −7 |
+| All students | 319 | +4.2 | −7.1 | −11 |
+
+- **The poorer group is small, so the size of its loss is uncertain.** Allowing for chance, it is between 14 and 51 points. But the gap has been about 28 points or more every year since 2024, and none of the 72 low-need districts with enough students to compare did worse.
+- **Better-off students slipped too.** Each group accounts for a little under half of the total loss. A growing share of poorer students explains only about 1 of the 11 points.
+- **Grades 3-4 went the other way.** Disadvantaged students there closed most of their gap in both reading and math.
+- **What we can’t tell:** why this happened. The group overlaps with others, such as students with disabilities, who also lost ground. Grade 8 is left out because many districts’ strongest students skip that test.
+
+### Newcomers explain only about a third of the income growth
+
+- **In northwest Westchester, the smallest area with this data, households in their homes for under five years account for about 33% of income growth.** That matches their share of households (32%). Among households with children it was nearer half, though it could be anywhere from 31% to 64%.
+- **Turnover in Croton didn’t speed up.** About 550 households had moved in during the latest five-year period, against about 600 in the one before.
+- **This doesn’t change the expected effect on scores** in the section above, which compares whole districts and so covers both newcomers and existing residents.
+- **Limits:** the area is larger than Croton and its income grew more slowly, so Croton’s own split may differ.
+
+### No staffing change we found explains the math decline
+
+- **Turnover was ordinary.** Between 6% and 11% of Croton’s teachers left each year from 2022 to 2025, against 9% to 10% in the typical low-need district.
+- **The elementary drop in 2023 was in 3rd grade math alone,** and scores were back to their earlier level a year later. A general staffing problem would probably have hurt reading too, but 3rd grade reading rose that year.
+- **Two middle school changes fit the timing of the 2026 drop only:** the principal left in October 2025, and a reworked grades 5-8 math curriculum began that September. That isn’t evidence that either caused it, and the slide began years earlier.
+- **Limits:** board votes don’t show who taught math, teachers moved between grades, or short absences. Some retirements were recorded without a subject. We didn’t read some items from July and September 2026, or any meeting’s staffing votes from September 17, 2026 on.
+
+Source: NYSED test and staffing data, Census data and the district’s board votes. Details are in the [wealth write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-effect-report.md) and the [staffing write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing-report.md).
+
 ## Appendix
 
 ### How to read this report
