@@ -1,5 +1,7 @@
 # Why so few Croton students take the Algebra II Regents (Dec 21, 2026)
 
+**Answer so far.** Croton stopped giving the state Algebra II exam when the old Algebra 2/Trigonometry Regents ended in 2016, and still teaches the course without it. Most neighboring districts do the same: 11 of the 17 with a high school had 0-1% Advanced Designation in the class of 2025. Nobody has said publicly why. Details are in the main report under "Why almost no one earns Advanced Designation".
+
 Sources (all public):
 - NYSED graduation researcher file 2024-25: https://data.nysed.gov/files/gradrate/24-25/gradrate.zip
   (table GRAD_RATE_AND_OUTCOMES_2025, 2021 Total Cohort - 4 Year Outcome, BOCES_CODE 4890) -> pnw_advanced_designation_class2025.csv

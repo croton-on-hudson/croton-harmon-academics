@@ -72,4 +72,26 @@ add(meeting_date='2024-10-10 / 2025-06-12',meeting="Superintendent's reports",sp
     metric='AP Recognition at CHHS',stated_value='(slide title only; content is an image)',slide_value='AP Recognition at CHHS',
     slide_source="BoardDocs: Superintendent's Report - October 10, 2024.pdf p9; 2024-25 Year in Review Jun 12, 2025 p7",
     notes_and_flags='Image-only slide; values not read (needs OCR or visual check).')
+# Results of checks against NYSED and College Board data, done after the claims were logged (Dec 22, 2026).
+# Verdicts for every claim: trend-adjusted/claims_verdicts.csv
+byn={r['#']:r for r in rows}
+def fix(n,old,new):
+    f=byn[n]['notes_and_flags']; assert old in f,(n,old); byn[n]['notes_and_flags']=f.replace(old,new)
+def note(n,t):
+    byn[n]['notes_and_flags']=(byn[n]['notes_and_flags']+' | CHECKED Dec 22, 2026: '+t).strip(' |')
+fix('47','NY not checkable','above New York in 12 of 18 subjects, from the averages printed on the AP slides')
+fix('49','below state in 2026','below state in 2026 (65% vs 73% on the same exam; 66% if the new chemistry exam is counted too)')
+fix('54','(chart image, unverified). Check vs NYSED data.','(leads of 16 and 25 points, not increases).')
+fix('58','Nov 6, 2025','Nov 5, 2025')
+note('19','Croton 70.5% vs state 54.1%, a lead of 16 points, not an increase.')
+note('20','Croton 78.6% vs state 54.1%, a lead of 25 points, not an increase.')
+note('52','gap vs state 22.6, 19.4, 22.1, 22.7, 21.0 points (2022-2026), so just under 20 in 2023.')
+note('53','ELA not proficient 30.9, 32.7, 31.6, 24.1, 31.1% (2022-2026): above 30% in every year but 2025.')
+note('54','grades 3-4 ELA lead 16.0, 11.2, 15.3, 20.3, 20.2 points (2022-2026). Holds.')
+note('55','math 2025 to 2026: state 55.1 to 55.8%, Croton 72.7 to 70.6%. Holds.')
+note('58','direction holds, but the lead over the state grew 9 points from 2023 to 2026.')
+note('62','9th, 70.75%. Holds.')
+note('63','5th, 73.62%. Holds.')
+note('64','7th when grades are summed (72.69%). 6th only on NYSED combined figure, which is blank for Katonah-Lewisboro.')
+note('67','on the NYSED list of 20 New York schools for 2022. Holds.')
 w=csv.DictWriter(open(OUT,'w',newline=''),fieldnames=F); w.writeheader(); w.writerows(rows); print(len(rows))

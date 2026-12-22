@@ -1,19 +1,26 @@
-# Trend-adjusted check of Croton-Harmon board claims (v1, December 2026)
+# Trend-adjusted check of Croton-Harmon board claims (December 2026)
+
+The notebook here was the project's first analysis (v1). Its tables are still current and feed the [main report](../build/report.md), which is the place to read the findings.
 
 ## Files
 - `analysis.ipynb` - the analysis, executed, with all tables and the chart.
-- `claims_verdicts.csv` - verdict for each test-score claim (claim numbers match ../claims/claims_v2.csv).
+- `claims_verdicts.csv` - verdict for every checkable claim, 47 rows. Claim numbers match `../claims/claims_v3.csv`; claims 25, 28, 36, 59 and 68 have no row because they make no performance claim or give no value to check. Written by hand from the results here, the report and the positive claims catalog.
 - `did_windows.csv`, `gaps_by_group.csv`, `grouping_levels.csv`, `grouping_trends.csv` - output tables.
 - `gap_vs_state.png` - chart of district minus state, by school.
 - `build_data.ipynb` - rebuilds every data table from NYSED's public downloads (download step optional).
 - `data/` - tidy tables and the small Croton/state CSV extracts; `sources/` - the district decks (PDF).
+
+- `algebra-attempt/` - the separate Algebra I adjustment; `algebra2-question/` - Advanced Designation and 8th-grade Algebra I shares.
+
+## Reading the math results
+Against the state, Croton's grades 3-8 math lead shrank every year from 2022 to 2026. Against low-need districts, nearly all of the loss came between 2022 (+1.4) and 2023 (-3.9), the year the tests changed for everyone. Since 2023 that gap has been -3.9, -2.8, -2.6 and -4.3, so it is about level overall: grades 3-4 gained 15 points on low-need districts while grades 5-8 lost 8.
 
 ## Sources (all public)
 - NYSED School Report Card databases, 2021-22 to 2025-26: https://data.nysed.gov/downloads.php (SRC2022.zip ... SRC2026.zip). Tables: Annual EM ELA, Annual EM MATH, Annual Regents Exams, BOCES and N/RC.
 - NYSED 2018-19 grades 3-8 researcher file: https://data.nysed.gov/files/assessment/18-19/3-8-2018-19.zip
 - NAEP Data Service (NY and national public, 2019, 2022, 2024): https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx (query strings in the notebook's data folder file names)
 - District decks: CET (Nov 5, 2025), PVC (Dec 4, 2025), CHHS (Jan 8, 2026), Fall 2026 Student Achievement Data Report, linked from https://www.chufsd.org/about-our-district/district-data
-- Claims list: ../claims/claims_v2.csv (board reports thread)
+- Claims list: ../claims/claims_v3.csv
 - Context: NYSED "Key facts about the 2026 state assessment results"; Times Union analysis of 2025 cut scores (via Yahoo News, Aug 16, 2025).
 
 ## Rebuild

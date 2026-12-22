@@ -11,4 +11,4 @@
 2. Run `croton_harmon_academic_data.ipynb` top to bottom (or `python croton_harmon_academic_data.py`, the same code as a script). It downloads about 4 GB from data.nysed.gov into `NYSED_CACHE` (default `./nysed_cache`, needs about 15 GB unzipped) and writes every table to `CROTON_OUT` (default `./output`).
 3. If NYSED revises a file, the notebook prints a note when the SHA-256 differs from `download_manifest.csv`.
 
-Built Dec 21, 2026 from files downloaded that day.
+Built Dec 21, 2026 from files downloaded that day. The `data_notes` sheet was updated Dec 22, 2026 (Biology Regents and Advanced Designation); no data changed.
