@@ -1,6 +1,6 @@
 # Why rising wealth didn’t lift Croton-Harmon’s scores
 
-December 22, 2026. Exported from the [live document](https://claude.ai/artifact/BwJLM4wN94xDbWcUMwE93i).
+December 22, 2026.
 
 **Rising wealth should have added only a point or so to Croton’s math scores, and there is little sign that a larger gain is still on its way. What needs explaining is a loss at the middle school: grades 5-7 math fell 11 points against similar districts between 2022 and 2026.** Students from poorer families lost the most ground, but better-off students lost ground too. The data show where the loss happened. They don’t show why.
 

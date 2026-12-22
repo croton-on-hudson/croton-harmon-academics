@@ -8,7 +8,7 @@ Could hirings, departures or position changes explain why Croton-Harmon fell beh
 
 | File | What it is |
 |---|---|
-| `staffing-report.md` | The written report. Exported from the [live document](https://claude.ai/artifact/7N9T2MHJjDcVJeGQJGmtAt) |
+| `staffing-report.md` | The written report. |
 | `staffing_checks.ipynb` | Reproduces the report's test-score, turnover, teacher-experience and class-size figures. Downloads several GB; needs `mdbtools` |
 | `data/appointments_and_departures_by_school.csv` | New permanent teachers by school and year, June 2020 to August 2026, counted by hand from board votes. No teachers' names, by design. Leaves out leave replacements, part-time renewals, counselors and administrators |
 | `data/changes_by_grade.csv` | Croton's year-to-year change against every low-need district |

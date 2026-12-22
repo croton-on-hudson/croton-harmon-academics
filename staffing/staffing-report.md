@@ -1,6 +1,6 @@
 # Staffing changes and Croton-Harmon’s math decline
 
-December 22, 2026. Exported from the [live document](https://claude.ai/artifact/7N9T2MHJjDcVJeGQJGmtAt).
+December 22, 2026.
 
 No hiring or departure found in the public record explains the math decline. Teacher turnover and the share of new teachers were ordinary for a low-need district. Two changes at the middle school in 2025-26 fit the timing of its largest drop, but that is not evidence that either caused it.
 

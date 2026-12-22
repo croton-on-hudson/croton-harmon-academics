@@ -1,6 +1,6 @@
 # Croton-Harmon: did rising wealth lift test scores?
 
-December 21, 2026. Exported from the [live document](https://claude.ai/artifact/Fo9s2FFAMacsGRbYDHigyA). [wealth-effect-report.md](wealth-effect-report.md) is the later report, with the research on timing and causes.
+December 21, 2026. [wealth-effect-report.md](wealth-effect-report.md) is the later report, with the research on timing and causes.
 
 **Rising wealth should have lifted Croton-Harmon’s scores a little against similar districts: by about 0.5 to 2.3 points in math and 0.2 to 1.1 points in reading since 2019.** Math instead fell 6.5 points against them, so allowing for wealth makes the math decline look larger, not smaller. Reading rose 2.0 points, slightly more than wealth alone would predict.
 

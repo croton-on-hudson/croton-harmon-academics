@@ -4,7 +4,7 @@
 
 What the district did to raise academic performance, and whether results moved afterward compared with the state and similar low-need districts.
 
-**[Read the write-up](initiatives-report.md)**, exported from the [live doc](https://claude.ai/artifact/AKYZJhmU9EF3wJNi4e5VGX).
+**[Read the write-up](initiatives-report.md)**
 
 | File | What it is |
 |---|---|
