@@ -354,6 +354,20 @@ Think of the passing score as the height of a high-jump bar. Each time the state
 | 2024-2026 | New Regents exams: Algebra I (2024), Geometry (2025), Earth and Space Sciences and Life Science: Biology (2025), Algebra II, English and Global History (2026). | Next Generation standards in high school. | Not exactly; old and new versions overlap for a year or two |
 | 2025-2026 | Same tests, but statewide reading proficiency jumped 7 points in 2025 and fell 5 in 2026. A Times Union analysis found that the number of correct answers needed to pass was lowered in 2025 for grades 3, 4 and 6 reading. The state says year-to-year adjustments like this keep the difficulty steady. EdTrust-New York has called for an independent audit. In November 2026 the state said its review “found no errors” behind the swings in grades 3-5 reading, and it identified no cause ([Chalkbeat](https://www.chalkbeat.org/newyork/2026/11/20/ny-education-department-reading-test-scores-investigation/)). | Routine adjustment for harder or easier questions, according to the state. | Officially yes, but treat the 2025 bump with caution |
 
+### The 2025 reading jump was in grades 3 to 6
+
+| Statewide reading, % proficient | 2024 | 2025 | 2026 |
+| --- | --- | --- | --- |
+| Grade 3 | 43 | 54 | 42 |
+| Grade 4 | 47 | 54 | 48 |
+| Grade 5 | 44 | 57 | 43 |
+| Grade 6 | 44 | 51 | 50 |
+| Grades 7-8 | 51 | 52 | 52 |
+
+- **Grades 3, 4 and 5 jumped in 2025 and gave back all or nearly all of it in 2026.** Grade 6 rose too but kept its gain. Grades 7 and 8 barely moved.
+- **Easier passing marks can’t be the whole story.** Students needed fewer correct answers to pass in grades 3, 4 and 6, but [not in grade 5](https://www.yahoo.com/news/articles/york-state-lowered-bar-students-132943612.html), which rose the most.
+- **No cause has been established.** [Experts disagree](https://www.chalkbeat.org/newyork/2026/08/13/new-york-reading-test-score-swings-raise-questions-with-experts/): some suspect a problem in how one year’s test was matched to the next, while Harvard’s Andrew Ho thinks the shifts probably reflect some real change in learning. The state’s review found no errors.
+
 **What this means for Croton’s claims:**
 
 - Any “highest in a decade” or “highest ever” claim compares across at least one of these resets, so it’s a comparison the state itself says not to make.
