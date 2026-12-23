@@ -25,13 +25,13 @@ python3 scripts/test_initiatives.py data data
 python3 scripts/chart.py data images/gap_to_similar_districts.png
 ```
 
-To rebuild those district files from NYSED's databases (large downloads, also needs `mdbtools` and `unzip`):
+To rebuild those district files from NYSED's databases (large downloads, also needs `mdbtools` and `unzip`; `nysed_download/` is ignored by git, and the full extracts made by `../trend-adjusted/build_data.ipynb` in `../trend-adjusted/data/full_extracts` work too). Copy the two `.csv.gz` files from `nysed_download/panel` into `data/` to update them:
 
 ```
-for y in 2023 2025 2026; do scripts/download_nysed.sh $y /tmp/sed; done
-mkdir -p /tmp/panel
-python3 scripts/build_panel.py /tmp/sed/full /tmp/panel
-python3 scripts/test_initiatives.py /tmp/panel data
+for y in 2023 2025 2026; do scripts/download_nysed.sh $y nysed_download; done
+mkdir -p nysed_download/panel
+python3 scripts/build_panel.py nysed_download/full nysed_download/panel
+python3 scripts/test_initiatives.py nysed_download/panel data
 python3 scripts/chart.py data images/gap_to_similar_districts.png
 ```
 

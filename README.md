@@ -44,7 +44,7 @@ This repository is the source of truth for the report and every write-up.
 
 1. Find the fact on the [board](https://github.com/orgs/croton-on-hudson/projects/3) or in [`facts/facts.csv`](facts/facts.csv). The report's appendix table "Where each finding comes from" lists the facts behind each Bottom-line finding.
 2. Its `computed_in` column names the notebook that computes it, and `source` names the public file.
-3. The raw NYSED files are listed with their download URLs and SHA-256 checksums in [`croton-data/csv/sources.csv`](croton-data/csv/sources.csv).
+3. The raw NYSED files are listed with their download URLs and SHA-256 checksums in [`croton-data/csv/sources.csv`](croton-data/csv/sources.csv). Other sources (NAEP, Census, IRS, HMDA, College Board, district slides and meetings) are listed in [`sources_other.csv`](sources_other.csv), with the notebook that uses each.
 
 The report was edited for a time in a [document on claude.ai](https://claude.ai/artifact/PuHHWad6ouqj1yazi7MQ55). Since Dec 22, 2026 the copy here is the current one again; that document is not kept up to date.
 
@@ -135,11 +135,11 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 42 hours after the first message. The message count may be off by one or two, and the sorting into types is a rough hand count.
+These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 43 hours after the first message. The message count may be off by one or two, and the sorting into types is a rough hand count.
 
-- **About 254 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, using corrected wording on how the middle school's new programs line up with its math decline, tracking facts and claims as issues in this repository, starting with a fact-check of every item on the board, unlocking the report to apply every correction, and the ratings for claims 5 and 7, 18 and 23 and the attribution of claims 52 and 54, and how to fix two items the writer had left open.
+- **About 255 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, using corrected wording on how the middle school's new programs line up with its math decline, tracking facts and claims as issues in this repository, starting with a fact-check of every item on the board, unlocking the report to apply every correction, and the ratings for claims 5 and 7, 18 and 23 and the attribution of claims 52 and 54, and how to fix two items the writer had left open.
 - **About 79 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree, what the source is for worldwide AP averages, and how the errors in the AI's own report happened and were caught, and whether staffing changes or new initiatives might explain the math decline, or whether it is better explained by lower-performing classes, what caused the 2025 statewide reading swing, and how experts say rising wealth affects scores, how long that takes, and why it didn't lift Croton's, and whether richer families moving in, rather than the same families getting richer, explains the rise, and how economic disadvantage is linked to the score gap and which state data show it, and why the board extended the superintendent's contract, and whether the environment's lock file should be shared, and what the two items the writer left open were, and what to do next.
-- **About 150 were instructions** that set the scope, methods, content and presentation. The person asked for:
+- **About 151 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;
   - breakdowns by grade and school;
@@ -166,7 +166,7 @@ These figures are counted from the project's conversation log and are updated wi
   - AI reviewers for the writing style, the facts against their sources, the notebook analysis and the repository's structure, run in turn after the fact-check;
   - a review of every chart for accuracy, clear trends and legible legends, and a visual style reviewer that keeps charts clear, consistent and well fitted to the documents;
   - a project board tracking every key fact and district claim, with fields and labels by school, test, grade and comparison, status values suited to reviewing data rather than building a product, and IDs that show what each item is about, kept in sync with every change to a fact or claim and linked from this README, with step-by-step setup of the token that syncs it and a test push;
-  - permissions broad enough that routine commands, pushes and fetches from public sources don't each need approval;
+  - permissions broad enough that routine commands, pushes and fetches from public sources don't each need approval, later widened to every command except destructive ones;
   - a writer agent as the only one that edits the reports and catalog, with researchers and fact-checkers limited to reporting;
   - updating these figures with every commit;
   - applying the merged review fixes batch by batch without stopping for approval, with suppressed Regents results no longer counted as failing, the national test table rebuilt from its source, and dates rather than a placeholder byline on the write-ups;

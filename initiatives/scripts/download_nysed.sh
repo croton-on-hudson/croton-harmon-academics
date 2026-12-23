@@ -10,5 +10,5 @@ db=$(ls "$w/$y"/*.mdb | head -1)
 mdb-export "$db" "Annual EM ELA" > "$w/full/${y}_Annual_EM_ELA.csv"
 mdb-export "$db" "Annual EM MATH" > "$w/full/${y}_Annual_EM_MATH.csv"
 mdb-export "$db" "BOCES and N/RC" > "$w/full/${y}_BOCES_and_N_RC.csv"
-mdb-export "$db" "Annual Regents Exams" > "$w/full/${y}_Regents.csv"
+mdb-export "$db" "Annual Regents Exams" > "$w/full/${y}_Annual_Regents_Exams.csv"
 rm "$db"

@@ -1,10 +1,10 @@
-# Why the board extended Superintendent Walker's contract, June 12, 2025
+# What trustees said when they gave Superintendent Walker a new term, June 12, 2025
 
 *Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../reports/academic-performance-report.md).*
 
 **No board member cited academic results.** Six trustees spoke before the vote. None mentioned test scores, Regents or AP results, graduation, or any other measure of achievement. They praised his listening, collaboration, vision, openness to new ideas and devotion to all students, and the value of stable leadership.
 
-**Trustees had asked for results in public and, as far as the record shows, never got them.** The district used to give the board a yearly report on student performance. The last one we found was on October 21, 2021, before Walker started. Trustees asked for it at four meetings between September and December 2022, and for score trends in June 2024. No agenda or minutes from January 2022 through the vote show a report being given.
+**Trustees asked for results in public, and no yearly report followed before the vote.** The district used to give the board a yearly report on student performance. The last one we found was on October 21, 2021, before Walker started. Trustees asked for it at four meetings between September and December 2022, and for score trends in June 2024. No agenda or minutes from January 2022 through the vote show a report being given.
 
 ## What the board voted on
 
@@ -35,7 +35,7 @@ Before the vote, several residents raised academics or asked the board to wait:
 - Carol Traeger was troubled by an apparent decline in the focus on academics ([38:48](https://www.youtube.com/watch?v=P-88M8ja7EA&t=2328s)).
 - Don Laird said 3rd grade reading proficiency had fallen from about 70% in 2018 to 58% ([47:20](https://www.youtube.com/watch?v=P-88M8ja7EA&t=2840s)). State data match: 69% in 2018 and 58% in 2024. The state changed its tests in 2023, so the two years are not strictly comparable.
 
-Gwen Glaser spoke for the renewal, and Allie Fraise defended the district's schools.
+Gwen Glaser spoke for the new term, and Allie Fraise defended the district's schools.
 
 In their remarks on the vote, trustees did not answer the points about scores. Haber addressed the salary question and Teague the call for transparency. After the vote, Susan Skrelja objected that only one of the six had acknowledged the speakers' concerns ([2:26:30](https://www.youtube.com/watch?v=P-88M8ja7EA&t=8790s)).
 
@@ -60,18 +60,18 @@ BoardDocs agendas list an "Annual Report" on October 17, 2017, January 17, 2019,
 |---|---|---|
 | Sep 1, 2022 ([1:15:07](https://www.youtube.com/watch?v=XOkG1h0ChuI&t=4507s)) | Joshua Diamond asked when the annual report would be discussed. Mary Obermeier asked about assessment results. | It is usually discussed in October, but the October 20 meeting was set aside for facilities. It would be put on the calendar. |
 | Oct 6, 2022 ([2:10:58](https://www.youtube.com/watch?v=MwrbOjFfr_w&t=7858s)) | A trustee said there had been no achievement update "since last October" and asked for data by student group. | The state hadn't released its data yet. |
-| Nov 3, 2022 ([1:51:29](https://www.youtube.com/watch?v=UKXeJTgTzl8&t=6689s)) | A trustee asked when the report would be ready. | State results were out and looked "very very favorable" against nearby districts. No figures and no date. |
+| Nov 3, 2022 ([1:51:29](https://www.youtube.com/watch?v=UKXeJTgTzl8&t=6689s)) | A trustee asked when the report would be ready. | State results were out and looked "very very favorable" against other PNW BOCES districts (the cooperative of 18 Putnam and Northern Westchester districts). No figures and no date. |
 | Dec 1, 2022 ([1:22:05](https://www.youtube.com/watch?v=_6mQ5TOAw0U&t=4925s)) | A trustee asked again. | It "hasn't been on our radar". A follow-up was promised. |
 | Jun 20, 2024 ([2:16:38](https://www.youtube.com/watch?v=P87mPkILFtk&t=8198s)) | Diamond noted the district used to do annual reports, and asked for year-over-year AP results and a date. | Ana Teague called it a good work session topic. |
 | Feb 4, 2025 (minutes only) | Trustees discussed a board goal on assessing student performance. Diamond raised comparisons with state and national norms. | Walker praised the multi-year approach. No results were given. |
 
 The AP award shown in October 2024 is the closest thing we found to an answer to the June 2024 request. It gave one year's figures, not a trend.
 
-**After the vote, a trustee confirmed the gap.** On October 9, 2025, new trustee Allison Samuels asked to bring the report back ([0:45:53](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=2753s)). A longer-serving trustee, not named in the captions, said 2021 was "the last time that annual report was done" and that discussing scores had not been helpful to the administration or the board ([0:51:50](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=3110s)). School-by-school results presentations began on November 6, 2025, five months after the vote.
+**After the vote, a trustee confirmed the yearly report had stopped.** On October 9, 2025, new trustee Allison Samuels asked to bring the report back ([0:45:53](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=2753s)). A longer-serving trustee, not named in the captions, said 2021 was "the last time that annual report was done" and that discussing scores had not been helpful to the administration or the board ([0:51:50](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=3110s)). School-by-school results presentations began on November 6, 2025, five months after the vote.
 
 **What this does and doesn't show.** Trustees, including two who praised Walker before voting (Diamond and Teague), had shown they wanted results. It doesn't show why the report stopped or who decided that. Results may have reached trustees privately.
 
-The favorable remark in November 2022 holds up: Croton ranked 5th of 18 nearby districts in reading and 4th in math that year (claim 70 in the [claims list](../claims/claims_v3.csv)). By 2024 it ranked 7th and 8th. We found no false or misleading spoken claim about results by Walker or staff before the vote beyond those already in the claims list.
+The favorable remark in November 2022 holds up: Croton ranked 5th of the 18 PNW BOCES districts in reading and 4th in math that year (claim 70 in the [claims list](../claims/claims_v3.csv)). By 2024 it ranked 7th and 8th. We found no false or misleading spoken claim about results by Walker or staff before the vote beyond those already in the claims list.
 
 Every mention we relied on, with speaker confidence, is in [`score_mentions.csv`](score_mentions.csv).
 
@@ -85,11 +85,13 @@ The spring 2025 results were not part of the discussion. The spring 2024 results
 | Reading: lead over the state (points) | 22.6 | 19.4 | 22.1 |
 | Math: Croton | 64.5 | 69.8 | 70.8 |
 | Math: lead over the state (points) | 26.0 | 19.5 | 18.6 |
-| Math: vs similar low-need districts (points) | +1.4 | -3.9 | -2.8 |
+| Math: vs low-need districts (points) | +1.4 | −3.9 | −2.8 |
+
+Low-need districts are the state's group of districts with few students in poverty, which includes Croton.
 
 So if "upward trajectory" meant test scores, these results don't support it once state trends are considered. Reading was flat against the state, and the math lead had shrunk by about 7 points. Croton's raw math rate rose, but the state's rose more, and new tests in 2023 make 2022 and later raw rates not comparable. Haber may have meant something else.
 
-State results by family income, also public by then, showed economically disadvantaged students in grades 5-7 falling from 0.6 to 27.9 points behind their peers in similar districts in math between 2022 and 2024 ([data](../wealth/data/gap_by_income_group.csv)). The state released the 2024 results on [November 14, 2024](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson). No trustee mentioned this. The [main report](../reports/academic-performance-report.md#the-superintendents-2025-reappointment) sets it beside Diamond's remarks about engaging all students, with the elementary gains and small group sizes.
+State results by family income, also public by then, showed economically disadvantaged students in grades 5-7 falling from 0.6 to 27.9 points behind the same group in low-need districts in math between 2022 and 2024 ([data](../wealth/data/gap_by_income_group.csv)). The state released the 2024 results on [November 14, 2024](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson). No trustee mentioned this. The [main report](../reports/academic-performance-report.md#the-superintendents-2025-reappointment) sets it beside Diamond's remarks about engaging all students, with the elementary gains and small group sizes.
 
 ## Limits
 

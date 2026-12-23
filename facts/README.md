@@ -45,6 +45,8 @@ An ID never changes once given, even if a tag is later corrected. The fields and
 | `appears_in` | `in:` labels | report, catalog, initiatives, wealth, staffing, reappointment |
 | `related_claims` (facts) | links in the issue | claim numbers, separated by `;` |
 
+The catalog and report use a shorter verdict scale: *Holds* = Accurate or Accurate but missing context; *Partly true* = Partly true; *Misleading* = Overstated or Misleading; *False* = Understated or False; *Can't verify* = Not supported or Cannot verify.
+
 `grades` takes one value, or several separated by `;` for a fact about grades reported separately ("3;4"). Labels such as `grade:3` and `school:PVC` are worked out from these columns.
 
 Teachers are never named. A teacher's claim shows "Teacher" as the speaker.

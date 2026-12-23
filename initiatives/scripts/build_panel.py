@@ -24,7 +24,8 @@ def em(a):
 
 def reg(y):
     out = []
-    with open(f'{FULL}/{y}_Regents.csv', newline='') as f:
+    # same file names as ../trend-adjusted/build_data.ipynb writes, so either step's extracts can be used
+    with open(f'{FULL}/{y}_Annual_Regents_Exams.csv', newline='') as f:
         for r in csv.DictReader(f):
             cd = r['ENTITY_CD']
             if int(r['YEAR']) not in KEEP[y] or r['SUBGROUP_NAME'] != 'All Students': continue

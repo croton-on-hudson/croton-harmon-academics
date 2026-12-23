@@ -14,10 +14,15 @@
 Claim numbers are the same in all three files. v2 adds 39 to 51 and v3 adds 52 to 73.
 
 ## Slide decks used (copies in slides/)
-- Jan 8, 2026 CHHS data deck: https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf
-- Nov 6, 2025 CET data deck: https://resources.finalsite.net/images/v1768418291/chufsdorg/ugj17zszsmhayq4vdgpl/SuperintendentsReport-CETDataPresentationNovember6th2025.pdf
-- Dec 4, 2025 PVC data deck: https://resources.finalsite.net/images/v1768418291/chufsdorg/yhxbb1fqmbrnninoay9g/SuperintendentsReport-PVCDataPresentationDecember4th2025.pdf
-- Fall 2026 district data report: https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf
+
+| File | Deck | Presented | Published copy | SHA-256 |
+|---|---|---|---|---|
+| `slides/cet_nov6.pdf` | CET data deck | Nov 6, 2025 | [finalsite](https://resources.finalsite.net/images/v1768418291/chufsdorg/ugj17zszsmhayq4vdgpl/SuperintendentsReport-CETDataPresentationNovember6th2025.pdf) | `7d38c7cdef01279a9def72da9250b2b9a05bd78dffdbe59db1a4ecfe35c761dd` |
+| `slides/pvc_dec4.pdf` | PVC data deck | Dec 4, 2025 | [finalsite](https://resources.finalsite.net/images/v1768418291/chufsdorg/yhxbb1fqmbrnninoay9g/SuperintendentsReport-PVCDataPresentationDecember4th2025.pdf) | `90846637f45dcf2c5cedc3a23680abe97cc0835f781cdc47b2c284fdc06c21de` |
+| `slides/jan8b.pdf` | CHHS data deck (superintendent's report) | Jan 8, 2026 | [finalsite](https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf) | `cd7c8c37dee91bf097943cfbb7a9fe8689e07163e9324c5b576f4267ba0db49a` |
+| `slides/fall2026.pdf` | Fall 2026 district data report | Oct 15, 2026 | [finalsite](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf) | `322cb69f9c2922a332182cc00c0d1765d44110c04f713c2dfb34837bfc381f4e` |
+
+Each copy was checked against the published file on Dec 22, 2026: the checksums match.
 
 These were found through https://www.chufsd.org/about-our-district/district-data. Each chufsd.org/fs/resource-manager/view/<id> link redirects to resources.finalsite.net, which the sandbox can download directly. The routine 2026 superintendent's reports (Feb 12, Sep 3, Sep 17, Oct 1, Nov 5, Nov 19, Dec 3), listed at https://www.chufsd.org/about-our-district/office-of-the-superintendent/superintendents-report, contain no academic metrics. Slide values were read from the PDF text layer, and charts were read visually from rendered pages.
 

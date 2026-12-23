@@ -6,20 +6,22 @@ Dec 22, 2026
 
 ## Bottom line
 
-**Like most similar districts, Croton-Harmon scores well above the New York average. But after adjusting for statewide ups and downs, reading has stayed flat since 2022. Math has lost ground against the state every year since 2022, and fell from slightly ahead of low-need districts to about 4 points behind. Pass rates on Regents math and science exams (state high school subject exams) have fallen. And far fewer students reach the top “mastery” level (a score of about 85 or above) in English, Algebra I and Geometry. New York isn’t pulling ahead of the nation either: it scores about the national average on the national NAEP tests, and its 2024 results were at or below its 2019 level. So Croton-Harmon’s shrinking math lead can’t be explained by a stronger New York.**
+**Like most low-need districts (those with few students in poverty), Croton-Harmon scores well above the New York average. But after adjusting for statewide ups and downs, reading has stayed flat since 2022. Math has lost ground against the state every year since 2022, and fell from slightly ahead of low-need districts to about 4 points behind. Pass rates on Regents math and science exams (state high school subject exams) have fallen. And far fewer students reach the top “mastery” level (a score of about 85 or above) in English, Algebra I and Geometry. New York isn’t pulling ahead of the nation either: it scores about the national average on the national NAEP tests, and its 2024 results were at or below its 2019 level. So Croton-Harmon’s shrinking math lead can’t be explained by a stronger New York.**
 
-- **Reading (ELA, English Language Arts), state tests in grades 3-8:** The share of Croton students at grade level (“proficient”) stayed about 19-23 percentage points above the state average every year, 2022 to 2026. District presentations called the 2024-25 results the “highest in well over a decade”. Across grades 3-8 they mostly reflected a statewide rise that reversed in 2026, though grades 3-4 did gain on the state and kept that gain.
-- **Math, grades 3-8:** Croton’s lead over the state average shrank from 26 points in 2022 to 15 in 2026. It went from slightly ahead of similar “low-need” districts (those with low poverty rates) to about 4 points behind them. Its rank in its BOCES (a cooperative of 18 Putnam and Northern Westchester districts) fell from 4th to 7th. Leaving out grade 8, where other districts’ Algebra I students skip the grade 8 test but Croton’s take both, it fell from 6th to 7th (see the [Algebra I section](#regents-algebra-i-and-the-grade-8-math-mix)). Croton’s lead in top math scores (Level 4) also shrank, from 20 points above the state in 2022 to 8 in 2026.
-- **The math slide is largest at the middle school and continues in high school.** At Pierre Van Cortlandt Middle School (PVC, grades 5-8), the math lead over the state fell from 27 to 14 points between 2023 and 2026. The slide continues at the high school. The district’s Geometry Regents pass rate fell from 97% in 2022 to 90% in 2026 while the state’s rose from 53% to 61%, so Croton’s lead over the state shrank from 44 to 29 points. The share reaching the top level fell from 59% to 38%, and Croton’s 31-point lead over low-need districts on that measure is now about 1 point.
+- **Reading in grades 3-8 stayed about 19-23 points above the state every year from 2022 to 2026.** That is the share of Croton students at grade level (“proficient”) on the state’s reading (ELA, English Language Arts) tests. District presentations called the 2024-25 results the “highest in well over a decade”. Across grades 3-8 they mostly reflected a statewide rise that reversed in 2026, though grades 3-4 did gain on the state and kept that gain.
+- **Math in grades 3-8 lost ground: Croton’s lead over the state shrank from 26 points in 2022 to 15 in 2026.** It went from slightly ahead of low-need districts to about 4 points behind them. Its rank against the other districts in its BOCES region (PNW BOCES, a cooperative of 18 Putnam and Northern Westchester districts) fell from 4th to 7th of 18. Leaving out grade 8, where other districts’ Algebra I students skip the grade 8 test but Croton’s take both, it fell from 6th to 7th (see the [Algebra I section](#regents-algebra-i-and-the-grade-8-math-mix)). Croton’s lead in Level 4 math scores (the top of four levels) also shrank, from 20 points above the state in 2022 to 8 in 2026.
+- **The math slide is largest at the middle school and continues in high school.** At Pierre Van Cortlandt Middle School (PVC, grades 5-8), the math lead over the state fell from 27 to 14 points between 2023 and 2026. The district’s Geometry Regents pass rate fell from 97% in 2022 to 90% in 2026, while the state’s rose from 53% to 61%. So Croton’s lead over the state shrank from 44 to 29 points. Geometry is still above low-need districts (83% passing in 2026), but that lead narrowed from 20 points in 2022 to 7.5 in 2026. The share reaching mastery fell from 59% to 38%, and Croton’s 31-point mastery lead over low-need districts is now about 1 point.
 - **Grade 8 math comparisons flatter Croton.** In most districts, students who take the Algebra I Regents (a high school algebra exam) skip the grade 8 test, so their strongest math students drop out of the grade 8 results. Croton’s Algebra students take both tests and stay in. That makes Croton’s grade 8 math comparisons look much better than they really are (see the [Algebra I section](#regents-algebra-i-and-the-grade-8-math-mix)).
 - **The elementary school is the clearest bright spot.** At Carrie E. Tompkins Elementary (CET, grades K-4), grades 3-4 gained about 9 points on the state in reading and 10 in math between 2023 and 2026. Its math lead over the state is still below 2022 (20 points then, 16 now).
-- **Top scores fell sharply in English, Algebra I and Geometry between 2022 and 2026.** Croton trails low-need districts on mastery in every subject except Geometry, where its 31-point 2022 lead has shrunk to about 1 point today. Mastery dropped in English (65% to 50%, low-need: 65% to 60%), Algebra I (30% to 19%) and Geometry (59% to 38%). It rose slightly in Global History (31% to 35%).
-- **Pass rates fell in math and science, and much less in English and Global History.** Algebra I pass rates fell from 94% to 77% (low-need districts: 90% to 88%), and Chemistry from 80% to 65%, while low-need districts rose from 80% to 85%. Geometry slipped from 97% to 90% passing; it is still above low-need districts (83%), but its lead has narrowed from about 20 points to about 8. English and Global History pass rates stayed between 88% and 98%, close to low-need districts and 13 to 19 points above the state. Part of the math and science drop reflects more students taking these exams. Nearly all 8th graders (98%) now take Algebra I, and Chemistry takers doubled from about 50 in 2022 to about 100 in 2026. That explains some of the decline, not all.
+- **Economically disadvantaged students lost the most.** In grades 5-7 math, Croton’s disadvantaged students went from 0.6 points behind the same group in low-need districts in 2022 to 32.8 behind in 2026. Other Croton students lost about 7 points over the same years. The group is small (49 students tested in 2026), so the size of its loss is uncertain (see [Poorer students fell furthest in grades 5-7 math](#poorer-students-fell-furthest-in-grades-5-7-math)).
+- **Regents mastery rates fell in English, Algebra I and Geometry from 2022 to 2026.** Mastery dropped in English (65% to 50%; low-need districts: 65% to 60%) and Algebra I (30% to 19%), and in Geometry as described above. It rose slightly in Global History (31% to 35%). Croton now trails low-need districts on mastery in every subject except Geometry.
+- **Pass rates fell in math and science, and much less in English and Global History.** Algebra I pass rates, counting all takers including high school students, fell from 94% to 77%, against 90% to 88% in low-need districts. Chemistry fell from 80% to 65%, while low-need districts rose from 80% to 85%. English and Global History pass rates stayed between 88% and 98%, close to low-need districts and 13 to 19 points above the state. Part of the math and science drop reflects more students taking these exams. Nearly all 8th graders (98%) now take Algebra I, and Chemistry takers doubled from about 50 in 2022 to about 100 in 2026. That explains some of the decline, not all.
 - **The numbers on the district’s slides are generally accurate, but 17 claims made to the board were misleading or false.** The most serious present a statewide rise as the district’s own gain (see [Superintendent’s report claims checked against the data](#superintendents-report-claims-checked-against-the-data)).
-- **Croton held steady through COVID.** From 2019 to 2022, math fell from 71% to 65% proficient, about the same as low-need districts (69% to 63%). The state fell more (47% to 39%). Reading held at 67-69%. The slide against other districts began after 2022 and can’t be explained away as an after-effect of the COVID pandemic, since other districts in the state faced those same challenges (see [Aside: the pandemic vs the years since](#aside-the-pandemic-vs-the-years-since)).
-- **Test changes:** New York changed its grades 3-8 tests in 2013, 2016, 2018 and 2023. So “highest ever” or “highest in well over a decade” comparisons across those years mean little. The fair test is Croton against the state and similar districts in the same year.
+- **Trustees cited no academic results when they gave the superintendent a new term in June 2025.** None of the six trustees who spoke before the 6-0 vote on Jun 12, 2025 mentioned test scores, Regents or AP results. The last yearly report on student performance we found was in October 2021, though trustees had asked for it (see [The superintendent’s 2025 reappointment](#the-superintendents-2025-reappointment)).
+- **Croton held steady through COVID.** From 2019 to 2022, math fell from 71% to 65% proficient, about the same as low-need districts (69% to 63%). The state fell more (47% to 39%). Reading held at 67-69%. The slide against other districts began after 2022. It isn’t an after-effect of the pandemic, since every district in the state went through the same closures (see [Aside: the pandemic vs the years since](#aside-the-pandemic-vs-the-years-since)).
+- **“Highest ever” comparisons mean little, because New York changed its grades 3-8 tests in 2013, 2016, 2018 and 2023.** The fair test is Croton against the state and low-need districts in the same year.
 - **National trends don’t soften the decline.** On NAEP, the one test given the same way in every state, New York scores at about the national average, and its students in 2024 were at or below their 2019 level. So Croton-Harmon’s shrinking lead over New York isn’t made up for by New York pulling ahead of other states. Adding both gaps, Croton-Harmon lost about 7-8 points against the nation in grade 4 reading and math from 2022 to 2024, and about 2 points in grade 8. Grade 8 math overstates Croton-Harmon’s lead, because most districts’ strongest 8th graders take Algebra I instead of the grade 8 test, but grade 8 reading alone shows about the same 2-point loss (see [National context](#national-context-new-york-vs-other-states)).
-- **Rising local wealth makes the math decline look worse, not better.** Typical household income rose about 51% between the 2015-19 and 2020-24 averages. That should have lifted Croton’s math by roughly 0.3 to 1.5 points against similar districts since 2022, probably nearer the low end, but it fell about 6 (see [Rising wealth and expected scores](#rising-wealth-and-expected-scores)).
+- **Rising local wealth makes the math decline look worse, not better.** Typical household income rose about 51% between the 2015-19 and 2020-24 averages. That should have lifted Croton’s math by roughly 0.3 to 1.5 points against low-need districts since 2022, probably nearer the low end, but it fell about 6 (see [Rising wealth and expected scores](#rising-wealth-and-expected-scores)).
 
 (See [How to read this report](#how-to-read-this-report) in the appendix for fuller definitions.)
 
@@ -31,13 +33,13 @@ Source: the notebook, data file and public source behind each bullet are listed 
 
 **Chart 1. Percent proficient, grades 3-8, 2016-2026.** Croton overall, CET, PVC, the other PNW BOCES districts, low-need districts and the state. The comparison lines are grades 3-8, so for gaps by school see Chart 2.
 
-![Grades 3-8 percent proficient by school, with other BOCES districts, low-need districts and the state, 2016-2026](charts/images/f1_grades38_by_school.png)
+![Grades 3-8 percent proficient by school, with other PNW BOCES districts, low-need districts and the state, 2016-2026](charts/images/f1_grades38_by_school.png)
 
 In most years, both schools score well above the state and near the low-need average. The main exception is CET math in 2023, which was 5 points above the state and 16 behind low-need districts (on the same grades, as in Chart 2). The big 2025 jump and 2026 drop in reading show up in every line, including the state’s. So they are not unique to Croton. That shared swing is why raw year-to-year changes say little.
 
 **Chart 2. How far Croton is ahead of (or behind) the state, low-need districts and the other PNW BOCES districts, by school, comparing the same grades.**
 
-![Croton minus the state, low-need districts and other BOCES districts, by school](charts/images/f2_gap_by_school.png)
+![Croton minus the state, low-need districts and other PNW BOCES districts, by school](charts/images/f2_gap_by_school.png)
 
 | Croton minus state (points) | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -55,37 +57,43 @@ Against low-need districts, the pattern is the same. CET reading moved from 7.6 
 | Croton minus comparison group (points) | 2019 (before COVID) | 2022 (after COVID) | 2026 |
 | --- | --- | --- | --- |
 | Math vs state | 24.4 | 26.0 | 14.8 |
-| Math vs low-need districts | 1.8 | 1.4 | -4.3 |
+| Math vs low-need districts | 1.8 | 1.4 | −4.3 |
 | Reading vs state | 21.8 | 22.6 | 21.0 |
 | Reading vs low-need districts | 2.4 | 3.6 | 4.4 |
 
-- **During the pandemic (2019 to 2022, same test both years):** Croton’s math fell from 71% to 65% proficient, but the state fell further (47% to 39%). Similar low-need districts fell by about the same amount (69% to 63%). Reading held steady (67% to 69%). Relative to other districts, Croton held its ground.
-- **Since then (2023 to 2026):** Croton’s math lead over the state shrank every year. Against similar low-need districts, almost all of the loss came between 2022 and 2023, when Croton went from 1 point ahead to 4 behind. It was still 4 behind in 2026. Reading stayed level with the state. The spring 2022 tests came only a few months after Superintendent Walker started in January 2022, so the decline lines up with his first full school year (2022-23) and after.
+- **During the pandemic (2019 to 2022, same test both years):** Croton’s math fell from 71% to 65% proficient, but the state fell further (47% to 39%). Low-need districts fell by about the same amount (69% to 63%). Reading held steady (67% to 69%). Relative to other districts, Croton held its ground.
+- **Since then (2022 to 2026):** Croton’s math lead over the state shrank every year. Against low-need districts, almost all of the loss came between 2022 and 2023, when Croton went from 1 point ahead to 4 behind. It was still 4 behind in 2026. Reading stayed level with the state. The spring 2022 tests came only a few months after Superintendent Walker started in January 2022, so the decline lines up with his first full school year (2022-23) and after.
 - **COVID doesn’t explain the gap with other districts.** Every district’s students went through the same school closures, and this report compares Croton with other students in the same grade and year. A statewide “COVID class” dip cancels out. Among classes tested more than once, three have trailed low-need districts in math every year: the classes of 2031, 2032 and 2033 (grades 7, 6 and 5 in spring 2026). The class of 2031, in 1st grade when schools closed and in grade 7 in spring 2026, was behind by between 0.3 and 11.2 points. The classes now at the high school were about level with or above low-need districts on average in the middle grades, so they are unlikely to explain the high school declines.
 - **Timing, not proof of cause:** This shows when the slide started, not what caused it. 2023 is also when the new tests and passing scores began, but every district took the same tests, so the change doesn’t explain why Croton fell further than others that year. The decline against the state from 2023 to 2026 happened on the same test, so it is real.
 
-  The district-wide figures hide two patterns. In grades 3-4, math fell sharply against similar districts in 2023 and has since mostly recovered. In grades 5-8, most of the loss came later: Croton went from 4.5 points ahead in 2022 to 2.5 ahead in 2023 and 5.8 behind in 2026. Most of the middle school’s new programs began in 2023-24 or later. They can’t explain how the decline began, but most of it happened while they were being introduced. That timing doesn’t show they caused it. In October 2026, Superintendent Walker said less of the added support staffing had gone to math than to English. See the [initiatives write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/initiatives/initiatives-report.md).
+#### By school: the middle school lost most of its ground after 2023
 
-  Part of the grades 5-8 decline may reflect which classes are enrolled. The three classes in grades 5-7 in spring 2026 were already about 7 points behind low-need districts in math in 4th grade, on average, and are about 7 points behind now. That doesn’t explain grade 7, where each of the last four classes lost ground from the year before.
+**Against low-need districts, grades 3-4 math dropped in 2023 and has since mostly recovered, while most of the grades 5-8 math loss came after 2023.**
+
+The district-wide figures hide these two patterns. In grades 3-4, math fell sharply against low-need districts in 2023 and has since mostly recovered. In grades 5-8, Croton went from 4.5 points ahead in 2022 to 2.5 ahead in 2023 and 5.8 behind in 2026. The initiatives and staffing write-ups use grades 5-7, which leave out the grade 8 Algebra I problem. On that measure Croton was 4.5 points ahead in 2022, 1.0 ahead in 2023 and 6.8 behind in 2026. Most of the middle school’s new programs began in 2023-24 or later. They can’t explain how the decline began, but most of it happened while they were being introduced. That timing doesn’t show they caused it. In October 2026, Superintendent Walker said less of the added support staffing had gone to math than to English. See the [initiatives write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/initiatives/initiatives-report.md).
+
+Part of the middle school decline may reflect which classes are enrolled. The three classes in grades 5-7 in spring 2026 were already about 7 points behind low-need districts in math in 4th grade, on average, and are about 7 points behind now. That doesn’t explain grade 7, where each of the last four classes lost ground from the year before.
 
 Source: [NYSED School Report Card databases](https://data.nysed.gov/downloads.php) for 2018-19, 2021-22 and 2025-26 (SRC2019, SRC2022, SRC2026), grades 3-8 ELA and math. The table’s gaps are computed in section 5 of [`number_checks.ipynb`](number_checks.ipynb), the proficiency rates in [`croton_harmon_academic_data.ipynb`](../croton-data/croton_harmon_academic_data.ipynb), and the gaps by school and by class in [`trend-adjusted/analysis.ipynb`](../trend-adjusted/analysis.ipynb).
 
 **Chart 3. Every grade, every year: Croton vs low-need districts vs the state.**
 
-![Every grade, ELA and math, Croton vs other BOCES districts, low-need districts and the state](charts/images/f3_grade_by_grade.png)
+![Every grade, reading and math, Croton vs other PNW BOCES districts, low-need districts and the state](charts/images/f3_grade_by_grade.png)
 
 Grade by grade, since the new tests began in 2023:
 
-- **Grade 3:** Clear gains against the state in reading (gap 11 → 16 points) and math (2023 was an unusually weak year). Grade 3 math has still trailed low-need districts every year since 2023, by 28 points in 2023 and 2 to 6 points since.
+- **Grade 3:** Gains against the state in reading (gap 11 → 16 points) and math (2023 was an unusually weak year). Grade 3 math has still trailed low-need districts every year since 2023, by 28 points in 2023 and 2 to 6 points since.
 - **Grade 4:** Reading lead up from 12 to 24 points; math roughly steady.
 - **Grade 5:** Steady in reading; the math lead over the state fell from 26 to 13 points between 2023 and 2026.
-- **Grade 6:** Math lead down every year (31 → 18 points). Reading still strong but below its 2023-24 level.
+- **Grade 6:** Math lead down every year (31 → 18 points). Reading still strong but below its 2023 and 2024 levels.
 - **Grade 7:** Reading peaked in 2025 (83%), then fell to 66%. Math lead dropped sharply in 2026 (18 → 7 points). Against low-need districts, grade 7 math has been behind every year from 2023 to 2026 (by 5, 4, 2 and 11 points), whichever class was in 7th grade. That points to something in grade 7 at PVC, not to one weak class.
 - **Grade 8:** Looks strongest of all, but the comparison is skewed (see the [Algebra I section](#regents-algebra-i-and-the-grade-8-math-mix)).
 
 Source: [NYSED School Report Card databases](https://data.nysed.gov/downloads.php), 2021-22 to 2025-26 (SRC2022-SRC2026), grades 3-8 ELA and math; Chart 1’s earlier years also use the 2015-16 and 2016-17 assessment research files and the 2017-18 to 2020-21 databases. The district gaps by year are computed in section 1 of [`number_checks.ipynb`](number_checks.ipynb), the gaps by school and by grade in [`trend-adjusted/analysis.ipynb`](../trend-adjusted/analysis.ipynb), and the charts in [`charts/charts.ipynb`](charts/charts.ipynb).
 
-### Top scores (Level 4) in grades 3-8
+### Level 4 (top) scores in grades 3-8
+
+**Croton’s Level 4 math lead over the state fell from 20 points in 2022 to 8 in 2026, and it now trails low-need districts. Its Level 4 reading lead dipped in 2023 and mostly recovered.**
 
 The state tests have four levels. Level 3 or 4 counts as proficient, and Level 4 means a student exceeds the standards.
 
@@ -96,10 +104,10 @@ The state tests have four levels. Level 3 or 4 counts as proficient, and Level 4
 | Reading vs state | 14.8 | 10.9 | 13.8 | 12.9 | 13.4 |
 | Reading vs low-need districts | 4.7 | 1.2 | 4.4 | 2.3 | 3.8 |
 
-- **Math:** Croton’s lead in top scores shrank sharply, mostly in 2023. New York introduced new tests that year, but every district took them, so that doesn’t explain why Croton fell so much further: its Level 4 share dropped 11 points (37% to 26%), against 3 in low-need districts and 1 statewide. The lead over the state narrowed further by 2026.
+- **Math:** Croton’s Level 4 lead shrank sharply, mostly in 2023. New York introduced new tests that year, but every district took them, so that doesn’t explain why Croton fell so much further: its Level 4 share dropped 11 points (37% to 26%), against 3 in low-need districts and 1 statewide. The lead over the state narrowed further by 2026.
 - **By school:** PVC’s math lead over the state fell from 13 points in 2023 to 8 in 2026, while CET’s rose from 3 to 9 (each school compared with the same grades statewide).
 - **Reading:** Croton’s lead dipped in 2023, then mostly recovered.
-- **Baseline:** 2022 was a high point. In 2019, Croton’s math lead in top scores was 12 points over the state, and it trailed low-need districts by 3.
+- **Baseline:** 2022 was a high point. In 2019, Croton’s Level 4 math lead was 12 points over the state, and it trailed low-need districts by 3.
 
 Figures pool grades 3-8 for all students who took the grade-level tests (8th graders who took only the Algebra I Regents are not included).
 
@@ -116,11 +124,11 @@ Many New York districts let advanced 8th graders take the Algebra I Regents exam
 | Share of 8th graders counted only on a Regents math exam | 2022 | 2024 | 2026 |
 | --- | --- | --- | --- |
 | Croton-Harmon | 6% | 2% | 7% |
-| Nearby BOCES districts | 28% | 21% | 24% |
+| Other PNW BOCES districts | 28% | 21% | 24% |
 | New York State | 39% | 38% | 38% |
 | Low-need districts | 59% | 60% | 60% |
 
-Croton’s Algebra students sit both exams, so they stay in Croton’s grade 8 results. By the district’s own count, that was 55% of 8th graders in 2024, 75% in 2025 and 98% in 2026. In most other districts, the top math students are removed from the grade 8 results. So the usual comparison sets Croton’s whole class against other districts’ classes minus their best math students.
+Croton’s Algebra students sit both exams, so they stay in Croton’s grade 8 results. By the district’s own count, that was 55% of 8th graders in 2024, 75% in 2025 and 98% in 2026 (district count; state counts in the table below differ slightly). In most other districts, the top math students are removed from the grade 8 results. So the usual comparison sets Croton’s whole class against other districts’ classes minus their best math students.
 
 ### Why counting everyone makes Croton look worse
 
@@ -146,26 +154,26 @@ The first fix has a weakness: the Regents passing bar is easier to clear than th
 | Croton minus comparison group, 2026 (points) | As reported | Algebra students counted | Grades 3-7 only |
 | --- | --- | --- | --- |
 | Grade 8 vs state | +21.5 | +7.9 | n/a |
-| Grade 8 vs low-need districts | +1.6 | -17.7 | n/a |
+| Grade 8 vs low-need districts | +1.6 | −17.7 | n/a |
 | Grades 3-8 vs state | +14.8 | +13.1 | +14.2 |
-| Grades 3-8 vs low-need districts | -4.3 | -6.8 | -4.4 |
+| Grades 3-8 vs low-need districts | −4.3 | −6.8 | −4.4 |
 
 ### What this means
 
-- **Grade 8 math is not Croton’s strongest grade.** Against similar low-need districts, it is its weakest, about 18 points behind once everyone is counted.
-- **The overall grades 3-8 math lead is overstated by about 1.5-2.5 points against the state and 2-3 against low-need districts.** The decline since 2022 shows up under every version, so the main finding stands.
-- **The district’s Algebra I results are strong in their own right.** In 2026, 98% of 8th graders took Algebra I. NYSED shows 84% of PVC test-takers passing (state 60%), and 84% of the whole 8th grade passed (102 of 121). The district deck says 87% passing, which we could not reproduce. The share scoring in the top level fell from 46% (2025) to 26% (2026) as nearly the whole grade took the exam.
-- **Croton’s 2023-24 combined figures are estimates.** The state hid 2-3 students for privacy, so the error is at most about 2.5 points in grade 8.
+- **Grade 8 math is not Croton’s strongest grade.** Against low-need districts, it is its weakest, about 18 points behind once everyone is counted.
+- **Counting every student once, the overall grades 3-8 math lead is overstated by about 1.5-2.5 points against the state and 2-3 against low-need districts in each year from 2022 to 2026.** In 2026, the table above shows 1.7 and 2.5 points. The decline since 2022 shows up under every version, so the main finding stands.
+- **The district’s Algebra I results are strong in their own right.** In 2026, 98% of 8th graders took Algebra I. NYSED shows 84% of PVC test-takers passing (state 60%), and 84% of the whole 8th grade passed (102 of 121). The district deck says 87% passing, which we could not reproduce.
+- **Croton’s 2023-24 combined figures are estimates.** The state withholds counts this small for privacy, so 2-3 students are missing and the error is at most about 2.5 points in grade 8.
 
 ### Algebra for All: nearly all 8th graders (98%) now take Algebra I
 
-**In 2026 Croton put essentially its whole 8th grade into Algebra I, up from about 60-70% in earlier years. Among its 17 regional neighbors, only Chappaqua clearly did this already; most enroll a quarter to a half of their 8th graders.**
+**In 2026 Croton put essentially its whole 8th grade into Algebra I, up from about 60-70% in earlier years. Among the 17 other PNW BOCES districts, only Chappaqua clearly did this already; most enroll a quarter to a half of their 8th graders.**
 
-**Who led it.** John Griffiths, assistant superintendent from 2018 until he retired in June 2026 ([Highlands Current](https://highlandscurrent.org/2018/05/23/garrison-principal-leaving/)), headed curriculum and instruction; the district sends curriculum and instruction questions to his office ([2024-25 family guide](https://resources.finalsite.net/images/v1727453239/chufsdorg/at48054hjb4jw9aborru/Croton-Harmon_Schools_General_Information_and_Family_Guide_2024-2025.pdf)). He was Algebra for All’s main promoter. At the Nov 21, 2024 work session he made the case to the board: research shows that algebra for every 8th grader leads more students into advanced math, and the old choice made at age 12 kept students out of calculus and advanced physics ([video, 49:04](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=2944s)). Asked how success would be judged, he pointed first to Algebra I results (“we know what the numbers are now: kids that find success in Algebra I”), then to local tests and family exit surveys, and said he wanted to “stay away from another big traditional test” ([video, 71:14](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=4274s)). That makes the Algebra I results below the main public measure of the program he championed.
+**Who led it.** John Griffiths, assistant superintendent from 2018 until he retired in June 2026 ([Highlands Current](https://highlandscurrent.org/2018/05/23/garrison-principal-leaving/)), headed curriculum and instruction. The district sends curriculum and instruction questions to his office ([2024-25 family guide](https://resources.finalsite.net/images/v1727453239/chufsdorg/at48054hjb4jw9aborru/Croton-Harmon_Schools_General_Information_and_Family_Guide_2024-2025.pdf)). He was Algebra for All’s main promoter. At the Nov 21, 2024 work session he made the case to the board ([video, 49:04](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=2944s)). Research shows, he said, that algebra for every 8th grader leads more students into advanced math. The old choice, made at age 12, kept students out of calculus and advanced physics. Asked how success would be judged, he pointed first to Algebra I results (“we know what the numbers are now: kids that find success in Algebra I”), then to local tests and family exit surveys. He said he wanted to “stay away from another big traditional test” ([video, 71:14](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=4274s)). So the Algebra I results shown below are the main public measure of the program he championed.
 
-**The handover, and a plainer description of the decline.** In February 2026 the board appointed Dr. Laura Dubak to succeed Griffiths, starting July 1, 2026, after he retired in June ([Feb 12, 2026 meeting](https://www.youtube.com/watch?v=RRwsK3F-BEQ)). Other remarks that year were softer. In June, the regional rank in grades 3-4 math was “a little ... lower ... than we typically are” (June 11, 2026, [video](https://www.youtube.com/watch?v=W5r4TvoAzJY&t=1295s)), and in September math had “some fluctuations and gaps” ([Sep 3, 2026](https://www.youtube.com/watch?v=_zp0ZXQwIt8&t=4680s)). The district’s Fall 2026 data report, the first after Griffiths left, was the first we found to say it outright: “Overall Math 5-8 proficiency is declining when compared to the region” ([Fall 2026 report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf)). Presenting the data on October 15, Dr. Dubak said the measure was “declining slightly” and that it was “not necessarily a significant decline” ([transcript](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5122)). The records show only this timing; they do not say whether the change in leadership caused the change in wording.
+**The district described the math decline more plainly in 2026.** In June, Croton’s PNW BOCES rank in grades 3-4 math was “a little ... lower ... than we typically are” (Jun 11, 2026, [video](https://www.youtube.com/watch?v=W5r4TvoAzJY&t=1295s)). In September, math had “some fluctuations and gaps” ([Sep 3, 2026](https://www.youtube.com/watch?v=_zp0ZXQwIt8&t=4680s)). The district’s Fall 2026 data report was the first we found to say it outright: “Overall Math 5-8 proficiency is declining when compared to the region” ([Fall 2026 report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf)). Presenting the data on Oct 15, 2026, Dr. Laura Dubak said the measure was “declining slightly” and that it was “not necessarily a significant decline” ([transcript](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5122)). It was the first report after Dr. Dubak, the former high school principal, succeeded Griffiths on Jul 1, 2026 ([Feb 12, 2026 meeting](https://www.youtube.com/watch?v=RRwsK3F-BEQ)), but the records show only the timing, not whether the new leadership caused the plainer wording.
 
-The table estimates the share of each district’s 8th graders who took the Algebra I Regents in a middle school. North Salem is left out because its middle and high school report as one building, so its count includes high school students.
+The table estimates the share of each district’s 8th graders tested on the grade 8 math test who took the Algebra I Regents in a middle school. North Salem is left out because its middle and high school report as one building, so its count includes high school students.
 
 | District | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- |
@@ -190,7 +198,7 @@ The table estimates the share of each district’s 8th graders who took the Alge
 - **Statewide, 37% of 8th graders took Algebra I in 2024-25**, according to an [EdTrust-New York report](https://www.chalkbeat.org/newyork/2026/04/23/ny-schools-algebra-1-access-in-eighth-grade-reveals-equity-gap/) that urges automatic enrollment for students who are ready. Croton is now well ahead of that.
 - **Chappaqua is the closest model.** It runs three levels of 8th-grade algebra; one of them stretches Algebra I over two years, with the Regents taken in 9th grade. All its 8th graders also sit the state grade 8 math test ([Chappaqua Algebra 8 page](https://www.chappaquaschools.org/departments/ci/academics/math/algebra-8)).
 - **The board was told “about 80%” already took Algebra I in 8th grade** ([Nov 21, 2024 work session](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=4777s)). State counts show 71% that school year (2024-25) and 59% the year before, so the jump to nearly all students was bigger than the board heard.
-- **The cost shows up in the scores.** As the whole grade took the exam, Croton’s top-level (mastery) share fell from 46% to 26%, and the high school teachers flagged “the lower students” as the main worry ([same session](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=4938s)).
+- **The pass rate fell as weaker students were added.** Among PVC test-takers it fell from 99% in 2025 to 84% in 2026, and the high school teachers flagged “the lower students” as the main worry ([same session](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=4938s)).
 
 **Strong students are still strong; the lower percentages come from who is counted.** Counting students instead of percentages shows that the number of PVC 8th graders reaching mastery barely changed when the whole grade started taking Algebra I. What changed is that about 40 more students took the exam. Most of them passed at the lower levels, and about 20 did not pass. That pulls down the pass and mastery percentages the state reports, even though the top students did as well as before.
 
@@ -202,9 +210,9 @@ The table estimates the share of each district’s 8th graders who took the Alge
 | 2025 | 115 | 82 | 81 | 38 | 1 |
 | 2026 | 121 | 122[^1] | 102 | 32 | 20 |
 
-- **Mastery held steady:** 25-38 students reached the top level every year, 32 of them in 2026. As a share of the whole 8th grade, that is 22-33% each year, and 26% in 2026.
+- **Mastery held steady:** 25-38 students reached mastery every year, 32 of them in 2026. As a share of the whole 8th grade, that is 22-33% each year, and 26% in 2026.
 - **More students finished Algebra I in 8th grade:** 102 passed in 2026, or 84% of the grade, up from 50-70% before.
-- **The state’s percentages fell because of dilution:** the mastery rate among test-takers dropped from 46% to 26%, mainly because the added students are counted, not because stronger students did worse.
+- **The state’s percentages fell because more students were counted:** the mastery rate among test-takers dropped from 46% in 2025 to 26% in 2026 as nearly the whole grade took the exam, not because stronger students did worse.
 - **The cost is real but limited:** 20 students did not pass in 2026, compared with almost none before. A district administrator acknowledged that the roughly 15% newly placed in Algebra “are probably struggling” ([Apr 9, 2026](https://www.youtube.com/watch?v=Y_KIyzHCnbs&t=7368s)). The district added an extra algebra lab period every six school days and small-group pull-out help. The same administrator said the students were “in pretty good shape” and that the extra help was being phased back.
 
 Source: NYSED School Report Card data, Pierre Van Cortlandt School, “All Students”; 8th graders = students counted in the state’s combined grade 8 math results. The Algebra I exam changed to a new version in 2024, so years before and after are not perfectly comparable.
@@ -213,38 +221,38 @@ Source: NYSED School Report Card data, Pierre Van Cortlandt School, “All Stude
 
 - **The worry:** in a mixed class, teachers may slow the pace for students who are struggling, which could hold back stronger students. Struggling students may also fall further behind.
 - **What students said:** a student trustee told the board that even strong math students “struggled a lot” in 8th-grade Algebra, and asked what support exists for others ([Sep 3, 2026](https://www.youtube.com/watch?v=_zp0ZXQwIt8&t=1221s)).
-- **What the first year shows:** the number of top scorers held steady in 2026 (table above), so there is no sign yet that stronger students were held back. One year is too little to rule it out.
+- **What the first year shows:** the number reaching mastery held steady in 2026 (table above), so there is no sign yet that stronger students were held back. One year is too little to rule it out.
 - **Question for the district:** are 8th-grade Algebra I sections grouped by level, and how is the pace set for students at the top and the bottom?
 
 Source: [NYSED School Report Card databases](https://data.nysed.gov/downloads.php), 2021-22 to 2025-26 (SRC2022-SRC2026), grade 8 math results (including the combined grade 8 math figures) and Annual Regents Exams. The Regents-only shares and the adjusted gaps (Chart 4 and its table) are computed in [`analysis_algebra.ipynb`](../trend-adjusted/algebra-attempt/analysis_algebra.ipynb), and the district-by-district Algebra I shares in [`grade8_algebra1_share.ipynb`](../trend-adjusted/algebra2-question/grade8_algebra1_share.ipynb).
 
 ## High school (CHHS) and science
 
-**On most Regents exams, Croton’s pass rates are high but no better than other low-need districts. Almost no Croton students take the Algebra II Regents, so almost none earn the Advanced Designation diploma, but most neighboring districts look the same.**
+**On most Regents exams, Croton’s pass rates are high but no better than other low-need districts. Almost no Croton students take the Algebra II Regents, so almost none earn the Advanced Designation diploma (which requires passing the Algebra I, Geometry and Algebra II Regents), but most other PNW BOCES districts look the same.**
 
 **Chart 5. Regents exams: percent scoring 65+, Croton vs low-need districts vs the state.**
 
-![Regents pass rates by exam, with other BOCES districts](charts/images/f5_regents_pass.png)
+![Regents pass rates by exam, with other PNW BOCES districts](charts/images/f5_regents_pass.png)
 
-- **English and Global History:** 88-98% pass every year, close to low-need districts and 13-19 points above the state. The district rose in 2024-25 while the state fell slightly. That gain is real in direction, but within what chance could produce.
+- **English and Global History:** 88-98% pass every year, close to low-need districts and 13-19 points above the state. The district rose in 2024-25 while the state fell slightly. The direction of that gain is real. Its size is within what chance could produce.
 - **US History:** low in 2023 and 2024: 50% in 2023 with only 14 test-takers (too few to show in the chart) and 61% in 2024, recovering to 85% in 2026. Low-need districts stay around 93-95%.
 - **Geometry:** above low-need districts every year (87-98%).
 - **Algebra I:** pass rate fell from 88% (2025) to 77% (2026) as nearly every 8th grader took it under “Algebra for All”. That drop is expected when weaker students are added.
-- **Chemistry:** fell from 80% (2022-23) to 65-70%, now about level with the state and well below low-need districts (83-85%).
+- **Chemistry:** fell from 80% (2022 and 2023) to 65-70%, now about level with the state and well below low-need districts (83-85%).
 - **Science Regents in 2026:** results fell under the new Earth and Space Sciences exam (44%, 14 of 32 students, against 50% statewide). Croton has no published results for the new Biology exam because its 8th graders, about 120 a year, stopped taking the Biology (formerly Living Environment) Regents in 2025-26. They took the state grade 8 science test instead, and Biology becomes a 9th grade course in 2026-27 ([Nov 21, 2024 board meeting](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=1712s)).
 
 **Chart 6. Regents exams: percent reaching the top level (mastery).** This chart shows how many students score at the highest level, not just pass.
 
 ![Regents mastery rates by exam](charts/images/f6_regents_mastery.png)
 
-At the top level, Croton trails low-need districts on every exam except Geometry, and the gap has widened since 2022:
+On mastery, Croton trails low-need districts on every exam except Geometry, and the gap has widened since 2022:
 
 - Global History: 35% vs 50% (2026)
 - US History: 12% vs 42%
 - Algebra I: 19% vs 37%
 - Chemistry: 14% vs 35%; English: 50% vs 60%
 
-Geometry is the exception, roughly level (38% vs 37%). So Croton gets most students over the passing line, but fewer to the top level than comparable districts.
+Geometry is the exception, roughly level (38% vs 37%). So Croton gets most students over the passing line, but fewer to mastery than low-need districts.
 
 **Chart 7. Elementary and grade 8 science.**
 
@@ -255,10 +263,10 @@ Geometry is the exception, roughly level (38% vs 37%). So Croton gets most stude
 
 **Chart 8. Other outcomes.**
 
-![Graduation, Advanced Designation (with other BOCES districts), college, AP, absenteeism, opt-outs](charts/images/f8_other_outcomes.png)
+![Graduation, Advanced Designation (with other PNW BOCES districts), college, AP, absenteeism, opt-outs](charts/images/f8_other_outcomes.png)
 
 - **Graduation:** 91-98% on time, at or above low-need districts except for the class of 2023 (91% vs 95%).
-- **Advanced Designation diplomas:** 36% of the class of 2016, then 0-1.5% for every class since 2017. Low-need districts statewide are at 55-62%, but most of Croton’s neighbors are near zero too: for the class of 2025, 10 of the 16 other PNW BOCES districts with a high school were at 0-1%. The pooled line in the chart is 10% because a few districts are far higher (Briarcliff Manor 70%, Yorktown 46%, Putnam Valley 34%, Mahopac 22%) ([district table](../trend-adjusted/algebra2-question/pnw_advanced_designation_class2025.csv), from the [NYSED graduation database 2024-25](https://data.nysed.gov/files/gradrate/24-25/gradrate.zip)). See [Why almost no one earns Advanced Designation](#why-almost-no-one-earns-advanced-designation) below.
+- **Advanced Designation diplomas:** 36% of the class of 2016, then 0-1.5% for every class since 2017. Low-need districts statewide are at 55-62%, but most other PNW BOCES districts are near zero too: for the class of 2025, 10 of the 16 with a high school were at 0-1%. The pooled line in the chart is 10% because a few districts are far higher (Briarcliff Manor 70%, Yorktown 46%, Putnam Valley 34%, Mahopac 22%) ([district table](../trend-adjusted/algebra2-question/pnw_advanced_designation_class2025.csv), from the [NYSED graduation database 2024-25](https://data.nysed.gov/files/gradrate/24-25/gradrate.zip)). See [Why almost no one earns Advanced Designation](#why-almost-no-one-earns-advanced-designation) below.
 - **College enrollment:** 85-88% of graduates, the same as low-need districts.
 - **AP exams scored 3 or higher:** 67-84%, about the same as low-need districts except in 2024, when it was 10 points lower.
 - **Opt-outs and absenteeism:** Croton’s reading test opt-out rate (4-7% since 2019, except 13% in 2021) is far below the state’s (15-20%). In math it was 5-10%, except 13% in 2021, against 20-24% statewide. So Croton’s results reflect nearly all students. Chronic absenteeism in high school (2-11%, and 0.4% in 2021) is far below the state’s.
@@ -267,7 +275,7 @@ Source: [NYSED School Report Card databases](https://data.nysed.gov/downloads.ph
 
 ### Why almost no one earns Advanced Designation
 
-**Croton’s Advanced Designation rate fell from 36% to under 1% in a single year, when the state retired the old Algebra 2/Trigonometry Regents in 2016. The high school has almost never given the new Algebra II Regents (two takers in 2018, one in 2019, one in 2023), and most of its neighbors made the same choice.**
+**Croton’s Advanced Designation rate fell from 36% to under 1% in a single year, when the state retired the old Algebra 2/Trigonometry Regents in 2016. The high school has almost never given the new Algebra II Regents (two takers in 2018, one in 2019, one in 2023), and most other PNW BOCES districts made the same choice.**
 
 The Advanced Designation diploma requires passing three math Regents: Algebra I, Geometry and Algebra II ([NYSED](https://nysed.gov/curriculum-instruction/regents-diploma-requirements-mathematics)). Without the Algebra II exam, a student can’t earn it.
 
@@ -275,7 +283,7 @@ The Advanced Designation diploma requires passing three math Regents: Algebra I,
 - **The course still exists without the state exam.** A CHHS math teacher told the board “we’re probably one of the only schools that still offer Algebra 2 Trigonometry” ([Nov 21, 2024](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=5503s)). That suggests a local course built on the old curriculum. This is our reading; nobody said why the exam was dropped.
 - **No board meeting or district deck we reviewed discusses the Algebra II Regents or Advanced Designation.**
 
-**Advanced Designation, class of 2025, region (BOCES) districts**
+**Advanced Designation, class of 2025, PNW BOCES districts**
 
 | Rate | Districts |
 | --- | --- |
@@ -283,9 +291,9 @@ The Advanced Designation diploma requires passing three math Regents: Algebra I,
 | 9-22% | Peekskill (9%), Brewster (14%), Mahopac (22%) |
 | 34-70% | Putnam Valley (34%), Yorktown (46%), Briarcliff Manor (70%) |
 
-Source: [NYSED graduation database 2024-25](https://data.nysed.gov/files/gradrate/24-25/gradrate.zip), 4-year outcome. Westchester as a whole was at 15%. Pooled, the 16 other BOCES districts with a high school fell steadily from 39% (class of 2016) to 10% (class of 2025), as more of them dropped the exam. Croton made the drop all at once, with the class of 2017 (Chart 8).
+Source: [NYSED graduation database 2024-25](https://data.nysed.gov/files/gradrate/24-25/gradrate.zip), 4-year outcome. Westchester as a whole was at 15%. Pooled, the 16 other PNW BOCES districts with a high school fell steadily from 39% (class of 2016) to 10% (class of 2025), as more of them dropped the exam. Croton made the drop all at once, with the class of 2017 (Chart 8).
 
-**What this means:** comparing Croton with the 55-62% statewide low-need average makes it look like an outlier, but it is in line with most of its neighbors. The choice was made in 2016, under earlier leadership. Why it was made, and whether it still serves students, is an open question for the board.
+**What this means:** comparing Croton with the 55-62% statewide low-need average makes it look like an outlier, but it is in line with most other PNW BOCES districts. The choice was made in 2016, under earlier leadership. Why it was made, and whether it still serves students, is an open question for the board.
 
 ### AP exams and College Board’s new scoring
 
@@ -306,47 +314,48 @@ Source: [NYSED graduation database 2024-25](https://data.nysed.gov/files/gradrat
 | Calculus AB | 4.75 vs 3.22 | 4.20 vs 3.21 | 4.40 vs 3.25 |
 | Macroeconomics | 2.31 vs 3.13 | 2.67 vs 3.20 | 2.15 vs 3.22 |
 
-Average AP score (1-5). Croton’s score counts come from the district’s [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf). Worldwide averages come from College Board’s score distributions for [2024](https://apstudents.collegeboard.org/about-ap-scores/score-distributions/2024), [2025](https://apcentral.collegeboard.org/media/pdf/ap-score-distributions-by-subject-2025.pdf) and [2026](https://apstudents.collegeboard.org/about-ap-scores/score-distributions). Caveats: many Croton AP classes have fewer than 30 test-takers, so one year’s change can be chance. The worldwide average includes schools of every kind. The district’s own slides also show 2026 New York averages. Croton was above New York in 12 of 18 subjects and below it in Biology, Chemistry, Physics 1, French, Spanish and Macroeconomics, so the district’s “above NY and Global for most courses” claim holds for 2026. The slides’ worldwide averages match College Board’s, which confirms the figures in this table.
+Average AP score (1-5). Croton’s score counts come from the district’s [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf). Worldwide averages come from College Board’s score distributions for [2024](https://apstudents.collegeboard.org/about-ap-scores/score-distributions/2024), [2025](https://apcentral.collegeboard.org/media/pdf/ap-score-distributions-by-subject-2025.pdf) and [2026](https://apstudents.collegeboard.org/about-ap-scores/score-distributions). Caveats: many Croton AP classes have fewer than 20 test-takers (8 of 18 subjects in 2026), so one year’s change can be chance. The worldwide average includes schools of every kind. The district’s own slides also show 2026 New York averages. Croton was above New York in 12 of 18 subjects and below it in Biology, Chemistry, Physics 1, French, Spanish and Macroeconomics, so the district’s “above NY and Global for most courses” claim holds for 2026. The slides’ worldwide averages match College Board’s, which confirms the figures in this table.
 
 ## Superintendent’s report claims checked against the data
 
-**The numbers on the slides are accurate, but the story often isn’t. Seventeen claims were misleading or false. The most serious ones present a rise that happened statewide as the district’s own achievement.** Claims come from board meetings and decks since January 2022. Numbers in brackets match the [project’s claims list](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/claims/claims_v3.csv).
+**The numbers on the slides are accurate, but the story often isn’t. 17 claims (in 15 rows of the table below) were misleading or false, and 2 more were only partly true. The most serious ones present a rise that happened statewide as the district’s own achievement.** Claims come from board meetings and decks since January 2022.
 
-### Misleading or false claims
+### Misleading, false or only partly true claims
+
+Four claims from November 2025 to June 2026 called results “highest ever” or the highest in years: reading “highest in well over a decade” (CET and PVC decks), “highest ever” (CHHS deck) and “the highest it’s been in recent history” (Supt. Walker) \[31, 39, 41, 43\].[^2] These comparisons can’t be made. The state changed the grades 3-8 tests in 2013, 2016, 2018 and 2023, and each time NYSED said the new results can’t be compared with earlier years. Scores are comparable only from 2023 onward, so a “decade” or “ever” comparison mixes different tests. Even within 2023-2026, the 2025 high was a statewide rise that reversed in 2026 (see [What changed in the state tests, and why](#what-changed-in-the-state-tests-and-why)). Each of the four has its own row below. The table lists Major claims first, then Moderate, then Minor.
 
 | Claim | What the data show | How serious |
 | --- | --- | --- |
-| \[31, 39, 41, 43\] All “highest ever” and “highest in a decade” claims, Nov 2025 to Jun 2026: reading “highest in well over a decade” (CET and PVC decks), “highest ever” (CHHS deck), “the highest it’s been in recent history” (Supt. Walker)[^2] | These comparisons can’t be made. The state changed the grades 3-8 tests in 2013, 2016, 2018 and 2023, and each time NYSED said the new results can’t be compared with earlier years. Since 2023 brought new standards, new passing scores and a new scoring scale, scores are comparable only from 2023 onward, so a “decade” or “ever” comparison mixes different tests. Even within 2023-2026, the 2025 high was a statewide rise that reversed in 2026 (see [What changed in the state tests, and why](#what-changed-in-the-state-tests-and-why)). | Major: compares results the state says can’t be compared |
 | \[31\] Jun 11, 2026, Supt. Walker: average reading and math in 2024-25 “the highest it’s been in recent history”[^3] | True in raw numbers. But Croton’s reading lead over the state that year (22.7 points) was the same as in 2022 (22.6): the whole state rose. Its math lead was near its lowest. | Major: a statewide rise presented as district success |
 | \[30\] Jun 11, 2026, Supt. Walker: grades 3-8 math “generally up” since 2018-19[^4] | Croton rose 1.5 points from 2019 to 2025; the state rose 8.4. Adjusted for the state, that’s a 6.8-point fall. Croton’s lead has shrunk every year since 2022. On Oct 15, 2026 the district said it too: in 2025-26 the state went “up slightly while we’re going down slightly” ([transcript](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5043)). | Major: an increase that is really a decrease |
-| \[34\] Jun 11, 2026, Supt. Walker: “some increase over the past few years ... the resources are working”[^5] | Reading is flat against the state, low-need districts and nearby districts. Math is falling about 2.6 points a year against the state. The district’s own Oct 15, 2026 data presentation agrees: grades 3-8 reading “mirrors that of the statewide data” ([transcript](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=3689)). | Major: credit taken for gains that aren’t there |
+| \[34\] Jun 11, 2026, Supt. Walker: “some increase over the past few years ... the resources are working”[^5] | Reading is flat against the state, low-need districts and PNW BOCES districts. Math is falling about 2.6 points a year against the state. The district’s own Oct 15, 2026 data presentation agrees: grades 3-8 reading “mirrors that of the statewide data” ([transcript](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=3689)). | Major: credit taken for gains that aren’t there |
 | \[39\] Nov 6, 2025, CET deck: reading “highest in well over a decade” (grades 3-4 and 3-8)[^6] | Compares scores across the 2023 test change, which the state says can’t be compared. For grades 3-8, the lead over the state in 2025 was typical. The grades 3-4 part is partly true: CET did gain on the state. | Moderate |
 | \[41\] Dec 4, 2025, PVC deck: grades 5-8 reading “highest in well over a decade” (76%)[^7] | PVC’s lead over the state was smaller in 2025 (23.9) than in 2022 (25.5), and fell again in 2026 (21.4). | Moderate: a statewide rise |
-| \[43\] Jan 8, 2026, CHHS deck: reading grades 3-12 “highest ever”, district average 78.51%[^8] | 78.51% is a simple average of six grade-level rates plus the English Regents rate, mixing different tests. 2025 was a high year statewide too. | Moderate: a made-up composite |
-| \[69\] Jun 12, 2025, Supt. Walker, less than an hour before the board voted on his new term: the 2024 AP award is, “from an academic perspective”, “as good as it gets” and “represents the quality of the system” ([video, 59:01](https://www.youtube.com/watch?v=P-88M8ja7EA&t=3541s)) | The award is College Board’s top level, so the statement isn’t false about the award. But it covers AP participation and scores at the high school only, and he offered it as a sign of the whole system’s academic quality without mentioning weaker results already public. In 2024, Croton’s grades 3-8 math lead over the state was down to 18.6 points from 26.0 in 2022. Its Chemistry Regents pass rate was 66%, against 85% in low-need districts. Disadvantaged students in grades 5-7 were 27.9 points behind their peers in similar districts in math. | Moderate: misleading by omission, not false |
-| \[29\] Jun 11, 2026, Supt. Walker: grades 3-4 math “generally consistent” since before COVID[^9] | Croton’s own rate was roughly steady, but its lead over the state fell from 22 to 12 points. | Minor |
-| \[9\] Jan 8, 2026, Supt. Walker: Global History Regents “really solidly positioned within the top third of the region”[^10] | Tied for 7th of 17 districts. The top third is 1st to 6th. | Minor: false |
-| \[32\] Jun 11, 2026, Supt. Walker: grades 3-4 math rank in 2024-25 was “a little lower” than usual[^11] | 9th of 18 was Croton’s usual rank, not a dip: it was also 9th in 2022 and 2024, and 13th in 2023. Grades 3-4 math was not in the region’s top six in any year from 2022 to 2025 (it rose to 7th in 2026). Calling 9th “a little lower” implies a higher normal that the data don’t show. | Moderate: a usual result presented as an exception |
-| \[33\] Jun 11, 2026, Supt. Walker: math “typically” ranks “in the top six or so ... going back years and years”[^11] | True only for grades 5-8 (4th, 4th, 6th and 5th from 2022 to 2025, then 7th in 2026). For grades 3-8 together, Croton was 4th in 2022, then 9th, 8th, 7th and 7th. Grade 8 doesn’t explain this (see the [Algebra I section](#regents-algebra-i-and-the-grade-8-math-mix)): leaving it out, grades 3-7 ranked 6th, 9th, 8th, 7th and 7th, and grades 5-7 4th, 3rd, 6th, 5th and 8th. Ranks pool students across grades among the 18 PNW BOCES districts; regional data start in 2022. | Minor: true for grades 5-8 only |
+| \[43\] Jan 8, 2026, CHHS deck: reading grades 3-12 “highest ever”, district average 78.51%[^8] | 78.51% is a simple average of six grade-level rates plus the English Regents rate, mixing different tests. 2025 was a high year statewide too. | Moderate: a composite that mixes different tests |
+| \[69\] Jun 12, 2025, Supt. Walker, less than an hour before the board voted on his new term: the 2024 AP award is, “from an academic perspective”, “as good as it gets” and “represents the quality of the system” ([video, 59:01](https://www.youtube.com/watch?v=P-88M8ja7EA&t=3541s)) | The award is College Board’s top level, so the statement isn’t false about the award. But it covers AP participation and scores at the high school only, and he offered it as a sign of the whole system’s academic quality without mentioning weaker results already public. In 2024, Croton’s grades 3-8 math lead over the state was down to 18.6 points from 26.0 in 2022. Its Chemistry Regents pass rate was 66%, against 85% in low-need districts. Disadvantaged students in grades 5-7 were 27.9 points behind the same group in low-need districts in math. | Moderate: misleading by omission, not false |
+| \[32\] Jun 11, 2026, Supt. Walker: grades 3-4 math rank in 2024-25 was “a little lower” than usual[^9] | 9th of 18 was Croton’s usual rank, not a dip: it was also 9th in 2022 and 2024, and 13th in 2023. Grades 3-4 math was not in the region’s top six in any year from 2022 to 2025 (it rose to 7th in 2026). Calling 9th “a little lower” implies a higher normal that the data don’t show. | Moderate: a usual result presented as an exception |
 | Algebra-related | Grade 8 math comparisons in district reports overstate Croton’s standing, because other districts’ top students are left out (see the [Algebra I section](#regents-algebra-i-and-the-grade-8-math-mix)). | Moderate: incorrectly inflates math standings |
-| \[5\] Nov 21, 2024, PVC teacher: Algebra I was “85% with mastery”[^12] | The state’s mastery level was 37-43% at PVC; 83-87% represents the combined proficient and mastery levels. | Minor: overstates top scores |
-| \[51\] Fall 2026 report: “Significant growth in AP Environmental Science with project-based curriculum”[^13] | The score gain doesn’t hold up. College Board’s new scoring raised the worldwide average 0.26 points in 2025, almost half of Croton’s 0.58-point rise. Croton then fell in 2026. From 2024 to 2026 Croton gained 0.38 points and the world 0.33 (see [AP exams and College Board’s new scoring](#ap-exams-and-college-boards-new-scoring)). | Moderate: a scoring change presented as a curriculum result |
-| \[50\] Fall 2026 report: “Excellent growth in AP Chemistry, AP US History”[^14] | Partly true. From 2021 to 2026, Chemistry rose from 2.00 to 3.37, about twice the worldwide rise (1.37 points vs 0.69), though with small groups. US History rose from 3.09 to 3.51, less than the worldwide rise (0.42 vs 0.77). Both fell in 2026: Chemistry from 3.70, to about the worldwide average and below New York’s (3.45), and US History from 3.94. | Minor: partly true |
-| \[49\] Fall 2026 report: “Regents proficiency ranks steadily” in the region[^15] | From 2025 to 2026 Croton fell from 3rd to 9th of 17 districts in English and 8th to 13th of 18 in Algebra I. It was 8th of 11 on the new Earth Science exam, which can’t be compared with 2025. Global History and Geometry held steady. Chemistry was 10th of 11 in both years, counting the old and new Chemistry exams together, and below the state average in 2026 on the old exam (65% vs 73%). Caveat: near the top, English Regents ranks turn on tiny gaps. In 2026, 3rd through 9th place spanned 3.5 points: Somers 96.59%, Haldane 96.36%, Chappaqua 96.07%, Yorktown 95.31%, North Salem 93.42%, Mahopac 93.41%, Croton 93.06% (134 of 144 students). One more Croton student passing would have made it 7th. Croton’s English rank went 2, 12, 10, 3, 9 from 2022 to 2026. Dr. Dubak made the same point, that a rank can come down to “a 97.1 proficiency and 97.2” ([transcript](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=6171)). The rank alone says little; the pass rate fell from 94.6% to 93.1%. | Moderate: false for 2026 |
-| \[7, 18, 23\] Jan 8 and Apr 9, 2026: English Regents “2nd highest in the region”[^16] | Croton was 3rd of 17 in 2024-25: Katonah-Lewisboro 96.4%, Briarcliff Manor 94.9%, Croton 94.6%. Rounding to whole numbers created a tie that the deck counted as 2nd. Caveat: 2nd and 3rd were 0.3 points apart, so this rank says little either way (see the caveat on Regents ranks above). | Minor: false by a hair |
-| \[48\] Dec 4, 2025, PVC deck: “consistently strong proficiency across all grade levels in 2024-25”[^17] | Grade 6 fell from 79% to 73% that year, and grade 5 ranked 8th of 18 districts. | Minor |
+| \[51\] Fall 2026 report: “Significant growth in AP Environmental Science with project-based curriculum”[^10] | The score gain doesn’t hold up. College Board’s new scoring raised the worldwide average 0.26 points in 2025, about half of Croton’s 0.58-point rise. Croton then fell in 2026. From 2024 to 2026 Croton gained 0.38 points and the world 0.33 (see [AP exams and College Board’s new scoring](#ap-exams-and-college-boards-new-scoring)). | Moderate: a scoring change presented as a curriculum result |
+| \[49\] Fall 2026 report: “Regents proficiency ranks steadily” in the region[^11] | From 2025 to 2026 Croton fell from 3rd to 9th of 17 districts in English and 8th to 13th of 18 in Algebra I. It was 8th of 11 on the new Earth Science exam, which can’t be compared with 2025. Global History and Geometry held steady. Chemistry was 10th of 11 in both years, counting the old and new Chemistry exams together, and below the state average in 2026 on the old exam (65% vs 73%). Caveat: near the top, English Regents ranks turn on tiny gaps. In 2026, 3rd through 9th place spanned 3.5 points.[^12] One more Croton student passing would have made it 7th. Croton’s English rank went 2, 12, 10, 3, 9 from 2022 to 2026. Dr. Dubak made the same point, that a rank can come down to “a 97.1 proficiency and 97.2” ([transcript](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=6171)). The rank alone says little; the pass rate fell from 94.6% to 93.1%. | Moderate: false for 2026 |
+| \[29\] Jun 11, 2026, Supt. Walker: grades 3-4 math “generally consistent” since before COVID[^13] | Croton’s own rate was roughly steady, but its lead over the state fell from 22 to 12 points. | Minor |
+| \[9\] Jan 8, 2026, Supt. Walker: Global History Regents “really solidly positioned within the top third of the region”[^14] | Tied for 7th of 17 districts. The top third is 1st to 6th. | Minor: false |
+| \[33\] Jun 11, 2026, Supt. Walker: math “typically” ranks “in the top six or so ... going back years and years”[^9] | True only for grades 5-8 (4th, 4th, 6th and 5th from 2022 to 2025, then 7th in 2026). For grades 3-8 together, Croton was 4th in 2022, then 9th, 8th, 7th and 7th. Grade 8 doesn’t explain this (see the [Algebra I section](#regents-algebra-i-and-the-grade-8-math-mix)): leaving it out, grades 3-7 ranked 6th, 9th, 8th, 7th and 7th, and grades 5-7 4th, 3rd, 6th, 5th and 8th. Ranks pool students across grades among the 18 PNW BOCES districts; regional data start in 2022. | Minor: true for grades 5-8 only |
+| \[5\] Nov 21, 2024, PVC teacher: Algebra I was “85% with mastery”[^15] | The state’s mastery level was 37-43% at PVC; 83-87% represents the combined proficient and mastery levels. | Minor: overstates mastery |
+| \[50\] Fall 2026 report: “Excellent growth in AP Chemistry, AP US History”[^16] | Partly true. From 2021 to 2026, Chemistry rose from 2.00 to 3.37, about twice the worldwide rise (1.37 points vs 0.69), though with small groups. US History rose from 3.09 to 3.51, less than the worldwide rise (0.42 vs 0.77). Both fell in 2026: Chemistry from 3.70, to about the worldwide average and below New York’s (3.45), and US History from 3.94. | Minor: partly true |
+| \[7, 18, 23\] Jan 8 and Apr 9, 2026: English Regents “2nd highest in the region”[^17] | Croton was 3rd of 17 in 2024-25: Katonah-Lewisboro 96.4%, Briarcliff Manor 94.9%, Croton 94.6%. Rounding to whole numbers created a tie that the deck counted as 2nd. Caveat: 2nd and 3rd were 0.3 points apart, so this rank says little either way (see the caveat on Regents ranks above). | Minor: false by a hair |
+| \[48\] Dec 4, 2025, PVC deck: “consistently strong proficiency across all grade levels in 2024-25”[^18] | Grade 5 ranked 8th of 18 districts, below the top third the deck’s takeaway cited. Grade 6 fell from 78.8% to 73.5% that year, a drop within chance for one grade. | Minor |
 
 ### Claims that hold up
 
-- **\[40\]** Grades 3-4 reading gain in 2024-25 was 2nd biggest of the 18 nearby districts. Verified, although about 64% of that gain was the statewide rise.
-- **\[21\]** Grades 3-4 reading “steady increase”. Mostly supported: the two grades together gained about 9 points on the state from 2023 to 2025. Grade 3 rose every year, but grade 4 did not (67%, 61%, 62%, 79% from 2022 to 2025).
-- **\[14\]** AP Chemistry “a steady increase over time” (Jan 2026). Accurate when said, though the 2025 rise rested on 10 students and the average fell in 2026.[^18]
-- **\[15\]** AP Environmental Science scores rose “pretty significantly” with the project-based pilot (Jan 2026). Accurate when said, but missing context: about half of Croton’s 0.58-point rise in 2025 matched the worldwide rise (0.26 points) from College Board’s new scoring.[^19] The Fall 2026 report’s version of this claim \[51\] is in the table above.
+- **\[40\]** Grades 3-4 reading gain in 2024-25 was 2nd biggest of the 18 PNW BOCES districts. Verified, although about 64% of that gain was the statewide rise.
+- **\[21\]** Grades 3-4 reading “steady increase”. Partly true: mostly supported after adjustment. The two grades together gained about 9 points on the state from 2023 to 2025. Grade 3 rose every year, but grade 4 did not (67%, 61%, 62%, 79% from 2022 to 2025).
+- **\[14\]** AP Chemistry “a steady increase over time” (January 2026). Accurate when said, though the 2025 rise rested on 10 students and the average fell in 2026.[^19]
+- **\[15\]** AP Environmental Science scores rose “pretty significantly” with the project-based pilot (January 2026). Accurate when said, but missing context: about half of Croton’s 0.58-point rise in 2025 matched the worldwide rise (0.26 points) from College Board’s new scoring.[^20] The Fall 2026 report’s version of this claim \[51\] is in the table above.
 - **\[42\]** Grades 6-8 reading in the region’s top third, grade 7 third. Verified.
 - **\[6, 8\]** English and Global History Regents rose in 2024-25 while the state fell. Correct direction, though the size is within chance.
 - **\[44\]** The Fall 2026 report says reading “mirrors statewide patterns”. Correct and candid.
 - **\[46\]** The Fall 2026 report says grades 5-8 math is “declining when compared to the region”. Correct and candid.
-- **\[38\]** “Our math scores district wide have some fluctuations and gaps” (Sep 2026). Correct, and if anything an understatement.
+- **\[38\]** “Our math scores district wide have some fluctuations and gaps” (September 2026). Correct, and if anything an understatement.
 
 AP claims are checked in [AP exams and College Board’s new scoring](#ap-exams-and-college-boards-new-scoring). Claims about the AP Honor Roll, college applications and US News rankings are checked in the separate [Positive claims catalog](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/claims/positive-claims/catalog.md).
 
@@ -386,10 +395,12 @@ Think of the passing score as the height of a high-jump bar. Each time the state
 **What this means for Croton’s claims:**
 
 - Any “highest in a decade” or “highest ever” claim compares across at least one of these resets, so it’s a comparison the state itself says not to make.
-- Within 2023-2026 the tests are officially comparable. But the 2025 statewide reading swing shows why Croton should still be judged against the state and similar districts in the same year.
-- Comparisons with the state or similar districts in the same year are still fair across any of these changes, because everyone took the same test.
+- Within 2023-2026 the tests are officially comparable. But the 2025 statewide reading swing shows why Croton should still be judged against the state and low-need districts in the same year.
+- Comparisons with the state or low-need districts in the same year are still fair across any of these changes, because everyone took the same test.
 
 ## National context: New York vs other states
+
+**Counting New York’s own standing against the nation, Croton-Harmon lost about 7-8 points against the nation in grade 4 reading and math from 2022 to 2024, and about 2 points in grade 8.**
 
 This report measures Croton-Harmon against the New York average. But New York’s own standing against the rest of the country also moves. So Croton-Harmon’s position nationally is roughly two gaps added together: its lead over New York, plus New York’s gap with the national average. Factoring in both, Croton-Harmon lost ground against the nation from 2022 to 2024 in both reading and math. Its lead in the share of students proficient fell by about 8 points in grade 4 reading and 2 points in grade 8 reading, and by about 7 points in grade 4 math and 2 points in grade 8 math. Croton-Harmon’s lead over New York shrank in three of the four, all but grade 8 math, where it grew by about 1 point. In grade 8, New York slipped against the nation, which adds to the decline in reading and explains all of it in math. In grade 4, New York gained on the nation, which offsets part of it but not all.
 
@@ -400,7 +411,7 @@ This report measures Croton-Harmon against the New York average. But New York’
 | Grade 4 math | +21 → +11 | −7 → −3 | +15 → +8 | −7 |
 | Grade 8 math | +34 → +35 | +3 → −1 | +37 → +35 | −2 |
 
-The first column uses New York’s state tests and the second uses NAEP, which has a higher bar for “proficient”. So the third column is a rough guide, not an exact measurement. Grade 8 math overstates Croton-Harmon’s lead (see the [Algebra I section](#regents-algebra-i-and-the-grade-8-math-mix)). By 2026, Croton-Harmon’s lead over New York was +24 (grade 4 reading), +25 (grade 8 reading), +18 (grade 4 math) and +22 (grade 8 math). National results for 2026 aren’t out yet.
+The first column uses New York’s state tests and the second uses NAEP, which has a higher bar for “proficient”. So the third column is a rough guide, not an exact measurement. Grade 8 math overstates Croton-Harmon’s lead (see the [Algebra I section](#regents-algebra-i-and-the-grade-8-math-mix)). By 2026, Croton-Harmon’s lead over New York was +24 (grade 4 reading), +25 (grade 8 reading), +18 (grade 4 math) and +22 (grade 8 math). 2026 NAEP results are not out yet.
 
 **How the table is calculated**
 
@@ -408,14 +419,14 @@ The first column uses New York’s state tests and the second uses NAEP, which h
 - **NY minus nation:** New York’s percent at or above “proficient” on NAEP, minus the national public-school percent, for 2022 and 2024. For example, grade 4 reading was 29.6% vs 32.1% in 2022 (−2) and 30.9% vs 30.5% in 2024 (0). Source: NAEP Data Service.
 - **Croton minus nation (rough):** the two gaps added together. It treats the gap between New York and the nation as the same on both tests, which is an assumption.
 - **Change:** the rough national gap in 2024 minus the gap in 2022.
-- **Why grades 4 and 8 only:** NAEP tests only those grades, and only every two years (2022, 2024; 2026 results are pending).
+- **Why grades 4 and 8 only:** NAEP tests only those grades, and only every two years (2022 and 2024 are the latest).
 - **Uncertainty:** NAEP state results carry a margin of error of about 1 to 2 points. On NAEP’s own significance tests, New York’s gap with the nation in 2024 isn’t statistically different from zero in any grade or subject.
 
-**New York scores at about the national average, and on the national test its 2024 results were at or below 2019 in every grade and subject.** The only test given the same way in every state is NAEP, the “Nation’s Report Card” (reading and math, grades 4 and 8, every two years; 2026 results are not out yet).
+**New York scores at about the national average, and on the national test its 2024 results were at or below 2019 in every grade and subject.** The only test given the same way in every state is NAEP, the “Nation’s Report Card” (reading and math, grades 4 and 8, every two years).
 
 - **New York matches the nation.** In 2019, 2022 and 2024, New York’s average scores were statistically the same as the national public-school average in every grade and subject, except grade 4 math, where New York trailed in 2019 and 2022 and caught up in 2024. In 2024, New York ranked roughly 25th to 38th of the 50 states plus DC.
 - **NAEP doesn’t show the gains the state tests show.** On NAEP, New York students in 2024 were at or below their 2019 level in every grade and subject. On the state tests, which were reset in 2023, New York proficiency in 2024 was above 2019 in three of the four, by about 7.5 points in grade 4 and grade 8 math. That fits the 2023 reset making “proficient” easier to reach, and it is another reason “highest in a decade” claims don’t hold.
-- **No national comparison for Croton-Harmon itself.** Stanford’s Education Opportunity Project, which puts districts in different states on one scale, leaves New York out after 2014. A rough guess: since New York scores at about the national average, Croton-Harmon’s lead over New York is roughly its lead over a typical state.
+- **No national comparison for Croton-Harmon itself.** Stanford’s Educational Opportunity Project, which puts districts in different states on one scale, leaves New York out after 2014. A rough guess: since New York scores at about the national average, Croton-Harmon’s lead over New York is roughly its lead over a typical state.
 
 | Percent proficient | NAEP, NY 2019 | NAEP, NY 2024 | NY state test 2019 | NY state test 2024 |
 | --- | --- | --- | --- | --- |
@@ -428,10 +439,10 @@ NAEP’s “proficient” is a higher bar than New York’s, so compare the dire
 
 ## Rising wealth and expected scores
 
-**Croton-Harmon residents have become wealthier, which should have lifted scores slightly against similar districts. Reading kept up with that expectation. Math fell well short of it.**
+**Croton-Harmon residents have become wealthier, which should have lifted scores slightly against low-need districts. Reading kept up with that expectation. Math fell well short of it.**
 
 - **Income rose sharply.** Typical household income went from about $129,000 (2015-19 average) to $195,000 (2020-24 average), up 51%, or about 23% after inflation.
-- **Sources disagree on whether Croton outpaced its peers.** Census data say it did: 51% against about 24% in low-need districts, though Croton’s true figure could be anywhere from 30% to 74%. State tax records say it roughly kept pace: income per pupil rose 63% against 60%. The table shows the expected effect as a range covering both.
+- **Sources disagree on whether Croton outpaced other low-need districts.** Census data say it did: 51% against about 24% in low-need districts, though Croton’s true figure could be anywhere from 30% to 74%. State tax records say it roughly kept pace: income per pupil rose 63% against 60%. The table shows the expected effect as a range covering both.
 - **The low end of the range is more likely.** Federal tax returns side with the state: Croton’s middle and average incomes grew about as fast as those in low-need districts. Top earners don’t explain the gap between Census and state figures, and pupil numbers explain less than half of it. The rest is unexplained, and Census survey error is the likeliest reason.
 
 | Grades 3-8, points against low-need districts | Expected from wealth | Actual |
@@ -473,14 +484,14 @@ Source: Census American Community Survey, IRS income data, NYSED fiscal and test
 
 - **Turnover was ordinary.** Between 6% and 11% of Croton’s teachers left each year from 2022 to 2025, against 9% to 10% in the typical low-need district.
 - **The elementary drop in 2023 was in 3rd grade math alone,** and scores were back to their earlier level a year later. A general staffing problem would probably have hurt reading too, but 3rd grade reading rose that year.
-- **Two middle school changes fit the timing of the 2026 drop only:** the principal left in October 2025, and a reworked grades 5-8 math curriculum began that September. That isn’t evidence that either caused it, and the slide began years earlier.
-- **Limits:** board votes don’t show who taught math, teachers moved between grades, or short absences. Some retirements were recorded without a subject. We didn’t read some items from July and September 2026, or any meeting’s staffing votes from September 17, 2026 on.
+- **Two middle school changes fit the timing of the 2026 drop only:** a reworked grades 5-8 math curriculum began in September 2025, and the principal left that October. That isn’t evidence that either caused it, and the slide began years earlier.
+- **Limits:** board votes don’t show who taught math, teachers moved between grades, or short absences. Some retirements were recorded without a subject. We didn’t read some items from July and September 2026, or any meeting’s staffing votes from Sep 17, 2026 on.
 
 Source: NYSED test and staffing data, Census data and the district’s board votes. The grades 5-7 gaps here are about 0.3 points lower than in the initiatives and staffing write-ups, because they leave out a few low-need districts with no matching income data. The change is the same. Details are in the [wealth write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-effect-report.md) and the [staffing write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing-report.md).
 
 ## The superintendent’s 2025 reappointment
 
-**On June 12, 2025, the board gave Superintendent Walker a new five-year term, through June 11, 2030. None of the six trustees who spoke before the vote cited academic results.** The vote was 6-0, with Trustee Omar Mayyasi absent ([minutes](https://go.boarddocs.com/ny/chufsd/Board.nsf/goto?open&id=DH6QUM6B0669), item 5.3). No one mentioned test scores, Regents or AP results, graduation, or gaps between groups of students.
+**On Jun 12, 2025, the board gave Superintendent Walker a new five-year term, through Jun 11, 2030. None of the six trustees who spoke before the vote cited academic results.** The vote was 6-0, with Trustee Omar Mayyasi absent ([minutes](https://go.boarddocs.com/ny/chufsd/Board.nsf/goto?open&id=DH6QUM6B0669), item 5.3). No one mentioned test scores, Regents or AP results, graduation, or gaps between groups of students.
 
 ### What trustees praised
 
@@ -499,20 +510,20 @@ Before the vote, residents had raised falling scores and academic rigor, and som
 
 **From February 2022 until the vote, the text of the superintendent’s report slides contained no state test or Regents results.** The decks were mostly photos, titled “Points of Tiger Pride”. We found only these academic results in the board materials and transcripts we could check:
 
-- **October 6, 2022:** the high school’s National Blue Ribbon award.
-- **October 10, 2024:** College Board’s AP honor roll award, with [participation and score figures](https://www.youtube.com/watch?v=lxE06e6IiXQ&t=2286s). The superintendent introduced it by saying the story of a great school “doesn’t begin or end with standardized test scores”.
-- **November 21, 2024:** a middle school teacher’s [Algebra I Regents results](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=3940s).
-- **June 12, 2025, the night of the vote:** the same AP award, in the superintendent’s [year-in-review slides](https://go.boarddocs.com/ny/chufsd/Board.nsf/files/DHKVEL806662/$file/2024-25%20Year%20in%20Review%20-%20Superintendent's%20Report%20-%20June%2012%2C%202025%20.pdf) (slide 7). He called it, from an academic perspective, [“as good as it gets”](https://www.youtube.com/watch?v=P-88M8ja7EA&t=3541s). The review didn’t mention state test results, which showed Croton’s math lead shrinking. We rate the statement misleading, not false, because the award is real (claim \[69\] in the claims table).
+- **Oct 6, 2022:** the high school’s National Blue Ribbon award.
+- **Oct 10, 2024:** College Board’s AP honor roll award, with [participation and score figures](https://www.youtube.com/watch?v=lxE06e6IiXQ&t=2286s). The superintendent introduced it by saying the story of a great school “doesn’t begin or end with standardized test scores”.
+- **Nov 21, 2024:** a middle school teacher’s [Algebra I Regents results](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=3940s).
+- **Jun 12, 2025, the night of the vote:** the same AP award, in the superintendent’s [year-in-review slides](https://go.boarddocs.com/ny/chufsd/Board.nsf/files/DHKVEL806662/$file/2024-25%20Year%20in%20Review%20-%20Superintendent's%20Report%20-%20June%2012%2C%202025%20.pdf) (slide 7). He called it, from an academic perspective, [“as good as it gets”](https://www.youtube.com/watch?v=P-88M8ja7EA&t=3541s). His spoken review didn’t mention state test results, which showed Croton’s math lead shrinking. We rate the statement misleading, not false, because the award is real (claim \[69\] in the claims table).
 
-In the meetings we could search, no one gave figures for the grades 3-8 state tests before the vote. We read the official minutes of all 95 board meetings from January 2022 to the vote and searched YouTube’s automatic captions for 64 of them. The other 31 have no captions, minutes are only summaries, and some slides are images we haven’t read.
+In the meetings we could search, no one gave figures for the grades 3-8 state tests before the vote. We read the official minutes of all 95 board meetings from January 2022 to the vote and searched YouTube’s automatic captions for 64 of them. The other 31 have minutes only: 30 have no video in the district’s list, and the Apr 4, 2024 video has no captions. Minutes are only summaries, and some slides are images we haven’t read.
 
 ### Trustees had asked for results, and the yearly report had stopped
 
-**The district used to give the board a yearly report on student performance. The last one we found was on October 21, 2021, before the superintendent started.** No agenda or minutes from January 2022 through the vote show another. Trustees asked for it in public:
+**The district used to give the board a yearly report on student performance. The last one we found was on Oct 21, 2021, before the superintendent started.** No agenda or minutes from January 2022 through the vote show another. Trustees asked for it in public:
 
-- **September to December 2022:** trustees asked at four meetings ([Sep 1](https://www.youtube.com/watch?v=XOkG1h0ChuI&t=4507s), [Oct 6](https://www.youtube.com/watch?v=MwrbOjFfr_w&t=7858s), [Nov 3](https://www.youtube.com/watch?v=UKXeJTgTzl8&t=6689s), [Dec 1](https://www.youtube.com/watch?v=_6mQ5TOAw0U&t=4925s)). Diamond was the first. In November an administrator said state results looked “very very favorable” against nearby districts, but gave no figures and no date. That was accurate: Croton ranked 5th of 18 in reading and 4th in math in 2022. By 2024 it was 7th and 8th.
-- **June 20, 2024:** Diamond asked for [year-over-year AP results](https://www.youtube.com/watch?v=P87mPkILFtk&t=8198s), and Teague called it a good work session topic. The AP award shown that October gave one year’s figures, not a trend.
-- **October 9, 2025, after the vote:** a new trustee, Allison Samuels, [asked for the report to return](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=2753s). A longer-serving trustee said 2021 was [“the last time that annual report was done”](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=3110s). School-by-school results presentations began on November 6, 2025.
+- **September to December 2022:** trustees asked at four meetings ([Sep 1](https://www.youtube.com/watch?v=XOkG1h0ChuI&t=4507s), [Oct 6](https://www.youtube.com/watch?v=MwrbOjFfr_w&t=7858s), [Nov 3](https://www.youtube.com/watch?v=UKXeJTgTzl8&t=6689s), [Dec 1](https://www.youtube.com/watch?v=_6mQ5TOAw0U&t=4925s)). Diamond was the first. In November an administrator said state results looked “very very favorable” against other PNW BOCES districts, but gave no figures and no date. That was accurate: Croton ranked 5th of 18 in reading and 4th in math in 2022. By 2024 it was 7th and 8th.
+- **Jun 20, 2024:** Diamond asked for [year-over-year AP results](https://www.youtube.com/watch?v=P87mPkILFtk&t=8198s), and Teague called it a good work session topic. The AP award shown that October gave one year’s figures, not a trend.
+- **Oct 9, 2025, after the vote:** a new trustee, Allison Samuels, [asked for the report to return](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=2753s). A longer-serving trustee said 2021 was [“the last time that annual report was done”](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=3110s). School-by-school results presentations began on Nov 6, 2025.
 
 The record doesn’t show why the report stopped or who decided that.
 
@@ -527,8 +538,8 @@ The record doesn’t show why the report stopped or who decided that.
 | Math, grades 3-4 | −23.5 | −25.2 | −8.3 |
 | Reading, grades 3-4 | −30.5 | −18.4 | −2.2 |
 
-- **What was public at the vote:** the state [released the 2024 results](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson) on November 14, 2024, seven months earlier. In grades 5-7 math, 12 of Croton’s 49 disadvantaged students were proficient, against 16 of 42 in 2022. The gaps are this report’s calculations from state data. We found no record of these gaps being presented to the board in the minutes of any meeting from 2022 to the vote, or in the captions we searched.
-- **The loss was lopsided.** From 2022 to 2026, disadvantaged students in grades 5-7 lost about 32 points in math against their peers in similar districts. Other Croton students lost about 7, so the loss was nearly five times as large.
+- **What was public at the vote:** the state [released the 2024 results](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson) on Nov 14, 2024, seven months earlier. In grades 5-7 math, 12 of Croton’s 49 disadvantaged students were proficient, against 16 of 42 in 2022. The gaps are this report’s calculations from state data. We found no record of these gaps being presented to the board in the minutes of any meeting from 2022 to the vote, or in the captions we searched.
+- **The loss was lopsided.** From 2022 to 2026, disadvantaged students in grades 5-7 lost about 32 points in math against the same group in low-need districts. Other Croton students lost about 7, so the loss was nearly five times as large.
 - **Elementary students went the other way.** Reading in grades 3-4 was already improving for disadvantaged students by 2024, and math caught up later.
 - **The groups are small,** from 20 to 66 students, so the exact gaps are uncertain. These figures show a decline during the superintendent’s tenure, not what caused it.
 
@@ -547,10 +558,10 @@ Source: official minutes, the [meeting video](https://www.youtube.com/watch?v=P-
 - **“Change in the gap”** is how much the gap grew or shrank between two years. It equals Croton’s change minus the comparison group’s change over the same years. If Croton rose 8 points while the state rose 7, Croton’s own progress is about 1 point. The rest came from whatever lifted every school that year: an easier test, a scoring change, or a statewide recovery.
 - **Three comparison groups:**
   - New York State as a whole.
-  - The state’s “low-need” districts. These are the state’s group of districts with few students in poverty, which includes Croton. They are the closest match to Croton. Within this group, Croton’s poverty level is about average: 14.7% of its tested students in grades 3-8 were economically disadvantaged in 2026, against a typical 17%, ranking it about 48th least poor of 129. Croton is also about average for poverty among the BOCES districts.
-  - The other 17 districts in the Putnam-Northern Westchester BOCES region. The district’s own slides use this group for its rankings.
+  - The state’s “low-need” districts. These are the state’s group of districts with few students in poverty, which includes Croton. They are the closest match to Croton. Within this group, Croton’s poverty level is about average. In 2026, 14.7% of its tested students in grades 3-8 were economically disadvantaged, against a typical 17%. That ranks it about 48th least poor of 129. Croton is also about average for poverty among the PNW BOCES districts.
+  - The other 17 PNW BOCES districts. The district’s own slides use this group for its rankings.
 - **Small numbers:** each grade has about 100-130 students, so one student is about 1 point. A one-year change of under about 6 points in a single grade could easily be chance.
-- **Charts show Croton in orange and New York State in black.** Other colors are comparison groups or Croton’s own schools. “Other BOCES districts” (purple) pools the 17 other Putnam/Northern Westchester BOCES districts, from Briarcliff to Peekskill, for 2022-2026. That group is less affluent on average than the statewide low-need group, so Croton looks stronger against it: in 2026 Croton led it by about 15 points in ELA and 6 in math (grades 3-8).
+- **Charts show Croton in orange and New York State in black.** Other colors are comparison groups or Croton’s own schools. Other PNW BOCES districts (purple) pools the other 17 districts in PNW BOCES, from Briarcliff to Peekskill, for 2022-2026. That group is less affluent on average than the statewide low-need group, so Croton looks stronger against it: in 2026 Croton led it by about 15 points in reading and 6 in math (grades 3-8).
 
 ### Which way of grouping grades matters most?
 
@@ -573,9 +584,9 @@ We tested five ways of grouping the 2022-2026 results (by school, by grade band,
 
 **What to watch for:**
 
-- **Global History Regents, June 2027:** the first class in which every student took Connections instead of Global 9. Watch both the pass rate and the mastery rate against low-need and regional districts.
+- **Global History Regents, June 2027:** the first class in which every student took Connections instead of Global 9. Watch both the pass rate and the mastery rate against low-need and PNW BOCES districts.
 - **English Regents, from June 2027:** usually taken in 11th grade, so it will show whether the humanities course affected reading and writing.
-- **The district’s promised evaluation:** whether it compares results with similar districts rather than with Croton’s own past years, and whether it reports mastery rates, not just pass rates.
+- **The district’s promised evaluation:** whether it compares results with low-need districts rather than with Croton’s own past years, and whether it reports mastery rates, not just pass rates.
 
 ### Method, caveats and sources
 
@@ -586,8 +597,8 @@ We tested five ways of grouping the 2022-2026 results (by school, by grade band,
 - Each grade has about 100-130 students, so single-grade, single-year changes are weak evidence either way.
 - Regents results count every test taken that year, including 8th graders and retakes. They are not pass rates for a graduating class.
 - English Regents takers jumped from 139 (2024) to 242 (2025). This was probably two grades testing in one year, but that’s a guess not yet confirmed.
-- Regional rankings pool each district’s grades. A few districts have some grades hidden for privacy.
-- NAEP (the national test) samples whole states, not districts, so Croton has no NAEP score. From 2022 to 2024, New York’s NAEP grade 4 math rose (28% to 37% proficient). Grade 8 math and reading slipped, though not by a statistically significant amount, so NAEP doesn’t confirm New York’s middle-grade gains on its own tests. 2026 NAEP results aren’t out yet.
+- PNW BOCES rankings pool each district’s grades. A few districts have some grades hidden for privacy.
+- NAEP (the national test) samples whole states, not districts, so Croton has no NAEP score. From 2022 to 2024, New York’s NAEP grade 4 math rose (28% to 37% proficient). Grade 8 math and reading slipped, though not by a statistically significant amount, so NAEP doesn’t confirm New York’s middle-grade gains on its own tests.
 - The ratio of 8th graders taking only the Algebra I Regents differs a lot between districts (see the [Algebra I section](#regents-algebra-i-and-the-grade-8-math-mix)). Grade 8 math comparisons should be read with that in mind.
 
 **Sources**
@@ -648,24 +659,26 @@ We tested five ways of grouping the 2022-2026 results (by school, by grade band,
 
 [^8]: Claim: [CHHS deck, Jan 8, 2026, p.18](https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf) (the deck’s own grade-level table shows how 78.51% was built).
 
-[^9]: Claim: [Supt. Walker, Jun 11, 2026 board meeting](https://www.youtube.com/watch?v=W5r4TvoAzJY&t=1295s). Data: [NYSED report card data](https://data.nysed.gov/downloadreportcard.php), grades 3-4 math, 2019 and 2022-2025.
+[^9]: Claim: [Supt. Walker, Jun 11, 2026 board meeting](https://www.youtube.com/watch?v=W5r4TvoAzJY&t=1295s). Data: [NYSED report card data](https://data.nysed.gov/downloadreportcard.php), ranks among the 18 PNW BOCES districts, 2022-2026.
 
-[^10]: Claim: [Supt. Walker, Jan 8, 2026 board meeting](https://www.youtube.com/watch?v=TzciddgWZcE&t=2572s) and [CHHS deck](https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf) (Global ranking slide). Data: [NYSED report card data](https://data.nysed.gov/downloadreportcard.php), Annual Regents Exams 2024-25, 17 PNW BOCES districts.
+[^10]: Claim: [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf) (Regents and AP takeaways), presented Oct 15, 2026. Data: Croton score counts from the Fall 2026 report’s AP slides; worldwide averages from [College Board score distributions](https://apstudents.collegeboard.org/about-ap-scores/score-distributions); scoring change from [College Board, 2025](https://allaccess.collegeboard.org/2025-ap-exams-scoring-standards-and-security-new-digital-era).
 
-[^11]: Claim: [Supt. Walker, Jun 11, 2026 board meeting](https://www.youtube.com/watch?v=W5r4TvoAzJY&t=1295s). Data: [NYSED report card data](https://data.nysed.gov/downloadreportcard.php), ranks among the 18 PNW BOCES districts, 2022-2026.
+[^11]: Claim: [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf), Regents and AP takeaways. Data: [NYSED report card data](https://data.nysed.gov/downloadreportcard.php), Annual Regents Exams 2025 and 2026, PNW BOCES districts with at least 10 test-takers.
 
-[^12]: Claim: [PVC math teacher, Nov 21, 2024 board work session](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=3940s). Data: [NYSED report card data](https://data.nysed.gov/downloadreportcard.php), Regents Algebra I results for PVC test-takers.
+[^12]: Data: [NYSED report card data](https://data.nysed.gov/downloadreportcard.php), Annual Regents Exams 2026, English (old and new exams combined), PNW BOCES districts with at least 10 test-takers. 3rd to 9th place: Somers 96.59%, Haldane 96.36%, Chappaqua 96.07%, Yorktown 95.31%, North Salem 93.42%, Mahopac 93.41%, Croton-Harmon 93.06% (134 of 144 students).
 
-[^13]: Claim: [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf) (Regents and AP takeaways), presented Oct 15, 2026. Data: Croton score counts from the Fall 2026 report’s AP slides; worldwide averages from [College Board score distributions](https://apstudents.collegeboard.org/about-ap-scores/score-distributions); scoring change from [College Board, 2025](https://allaccess.collegeboard.org/2025-ap-exams-scoring-standards-and-security-new-digital-era).
+[^13]: Claim: [Supt. Walker, Jun 11, 2026 board meeting](https://www.youtube.com/watch?v=W5r4TvoAzJY&t=1295s). Data: [NYSED report card data](https://data.nysed.gov/downloadreportcard.php), grades 3-4 math, 2019 and 2022-2025.
 
-[^14]: Claim: [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf), Regents and AP takeaways. Data: the same report’s AP Chemistry and AP US History slides, which also show the 2026 New York and worldwide averages.
+[^14]: Claim: [Supt. Walker, Jan 8, 2026 board meeting](https://www.youtube.com/watch?v=TzciddgWZcE&t=2572s) and [CHHS deck](https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf) (Global ranking slide). Data: [NYSED report card data](https://data.nysed.gov/downloadreportcard.php), Annual Regents Exams 2024-25, 17 PNW BOCES districts.
 
-[^15]: Claim: [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf), Regents and AP takeaways. Data: [NYSED report card data](https://data.nysed.gov/downloadreportcard.php), Annual Regents Exams 2025 and 2026, PNW BOCES districts with at least 10 test-takers.
+[^15]: Claim: [PVC math teacher, Nov 21, 2024 board work session](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=3940s). Data: [NYSED report card data](https://data.nysed.gov/downloadreportcard.php), Regents Algebra I results for PVC test-takers.
 
-[^16]: Claims: [CHHS deck, Jan 8, 2026, p.4](https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf) and [Dr. Dubak, Apr 9, 2026 work session](https://www.youtube.com/watch?v=Y_KIyzHCnbs&t=8630s). Data: [NYSED report card data](https://data.nysed.gov/downloadreportcard.php), Annual Regents Exams 2025: Katonah-Lewisboro 215 of 223, Briarcliff Manor 94 of 99, Croton-Harmon 229 of 242 proficient.
+[^16]: Claim: [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf), Regents and AP takeaways. Data: the same report’s AP Chemistry and AP US History slides, which also show the 2026 New York and worldwide averages.
 
-[^17]: Claim: [PVC deck, Dec 4, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/yhxbb1fqmbrnninoay9g/SuperintendentsReport-PVCDataPresentationDecember4th2025.pdf), takeaways slide. Data: the deck’s own grade-level table and ranking slides.
+[^17]: Claims: [CHHS deck, Jan 8, 2026, p.4](https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf) and [Dr. Dubak, Apr 9, 2026 work session](https://www.youtube.com/watch?v=Y_KIyzHCnbs&t=8630s). Data: [NYSED report card data](https://data.nysed.gov/downloadreportcard.php), Annual Regents Exams 2025: Katonah-Lewisboro 215 of 223, Briarcliff Manor 94 of 99, Croton-Harmon 229 of 242 proficient.
 
-[^18]: Claim: [Dr. Dubak, Jan 8, 2026 board meeting](https://www.youtube.com/watch?v=TzciddgWZcE&t=3289s). Data: AP Chemistry slide of the [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf).
+[^18]: Claim: [PVC deck, Dec 4, 2025](https://resources.finalsite.net/images/v1768418291/chufsdorg/yhxbb1fqmbrnninoay9g/SuperintendentsReport-PVCDataPresentationDecember4th2025.pdf), takeaways slide. Data: the deck’s own grade-level table and ranking slides.
 
-[^19]: Claim: [Dr. Dubak, Jan 8, 2026 board meeting](https://www.youtube.com/watch?v=TzciddgWZcE&t=3289s). Data: Croton score counts from the AP Environmental Science slide of the [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf); worldwide averages from College Board score distributions for [2024](https://apstudents.collegeboard.org/about-ap-scores/score-distributions/2024) and [2025](https://apcentral.collegeboard.org/media/pdf/ap-score-distributions-by-subject-2025.pdf); scoring change from [College Board, 2025](https://allaccess.collegeboard.org/2025-ap-exams-scoring-standards-and-security-new-digital-era).
+[^19]: Claim: [Dr. Dubak, Jan 8, 2026 board meeting](https://www.youtube.com/watch?v=TzciddgWZcE&t=3289s). Data: AP Chemistry slide of the [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf).
+
+[^20]: Claim: [Dr. Dubak, Jan 8, 2026 board meeting](https://www.youtube.com/watch?v=TzciddgWZcE&t=3289s). Data: Croton score counts from the AP Environmental Science slide of the [Fall 2026 data report](https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf); worldwide averages from College Board score distributions for [2024](https://apstudents.collegeboard.org/about-ap-scores/score-distributions/2024) and [2025](https://apcentral.collegeboard.org/media/pdf/ap-score-distributions-by-subject-2025.pdf); scoring change from [College Board, 2025](https://allaccess.collegeboard.org/2025-ap-exams-scoring-standards-and-security-new-digital-era).
