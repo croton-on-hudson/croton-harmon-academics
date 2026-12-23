@@ -10,6 +10,7 @@
 - `did_windows.csv`, `gaps_by_group.csv`, `grouping_levels.csv`, `grouping_trends.csv` - output tables.
 - `gap_vs_state.png` - chart of district minus state, by school.
 - `build_data.ipynb` - rebuilds every data table from NYSED's public downloads (download step optional).
+- `high_school_by_income.ipynb` - Regents, graduation and AP results for economically disadvantaged and other students against the same groups in low-need districts. Reads `data/raw_extracts/`, `data/full_extracts/`, the croton-data cache and the low-need list in `../initiatives/data/district_grades_2022_2026.csv.gz`.
 - `data/` - tidy tables and the small Croton/state CSV extracts. The district decks are in `../claims/slides/`.
 - `data/source_checksums.txt` - SHA-256 checksums of the extracted NYSED databases (2019 and 2022-2026), so a rebuild can confirm it used the same files.
 

@@ -486,12 +486,17 @@ for k in [k for k in SOURCES if k.startswith("APIB")]:
     df = df[(df.SUBGROUP_NAME == "All Students") & (df.APIB_IND == "AP")]
     if "GRADE_LEVEL" in df.columns and (df.GRADE_LEVEL == "All Grades").any():
         df = df[df.GRADE_LEVEL == "All Grades"]          # 2021+ files also split rows by grade; keep the total
-    allrow = df[df.ITEM_DESC.str.contains("All AP", na=False)]
-    use = allrow if not allrow.empty else df[~df.ITEM_DESC.str.contains("All ", na=False)]
+    # Use each entity's "All AP Assessments" total row where it has one (2019-2022), else sum the course rows.
+    # Chosen per entity, so an entity without a total row is not dropped.
+    has_all = df.ITEM_DESC.str.contains("All AP", na=False)
+    ent_all = set(df.loc[has_all, "ENTITY_CD"])
+    use = df[(df.ENTITY_CD.isin(ent_all) & has_all) | (~df.ENTITY_CD.isin(ent_all) & ~df.ITEM_DESC.str.contains("All ", na=False))]
+    summed = ~use.ENTITY_CD.isin(ent_all)
     L = {i: num(use.get(f"LEVEL{i}_CNT", pd.Series([0] * len(use)))).fillna(0).values for i in range(1, 6)}
     t = pd.DataFrame({"ENTITY_CD": use.ENTITY_CD.values, **{f"L{i}": L[i] for i in L}})
     stu = next((c for c in ("TESTED_STUDENT_CNT", "STUDENT_CNT") if c in use.columns), None)
     t["students"] = num(use[stu]).values if stu else np.nan
+    t.loc[summed.values, "students"] = np.nan   # course rows count a student once per exam, so no student count without a total row
     s = t.groupby("ENTITY_CD", as_index=False).sum(min_count=1)
     s["year"], s["source_file"], s["source_table"] = year, k, df.source_table.iloc[0]
     ap.append(s)
@@ -659,6 +664,9 @@ NOTES = pd.DataFrame([
     ("Mastery rates", "Regents mastery shares for exam families combine rounded published level percentages, so they can be off by about 1 point.", "summary"),
     ("Low Need comparison", "NYSED's Low Need/Resource group is the closest published peer group for Croton (which NYSED classifies as Low Need). Westchester County totals are only published in the newer report card files.", "summary"),
     ("2021 results", "2021 tests were optional; Croton tested 87-89% of students vs 42% statewide, so the state average that year reflects a self-selected group.", "summary"),
+    ("AP student counts", "The ap_exams 'students' column is filled only where NYSED publishes an 'All AP Assessments' total row (2019-2022 files). From 2023 the files give course rows only, which count a student once per exam, so no student count is given; 'exams' and 'pct_exams_3plus' are right in every year.", "ap_exams"),
+    ("AP hidden small groups", "In the 2024-2025 AP files NYSED hides course-by-grade cells for small groups. For Croton that hides about 23 exams in 2024 and 41 in 2025, so its share scoring 3+ could differ by a few points (2024: 67.5-71.7% vs 70.4% shown; 2025: 78.1-85.7% vs 84.5%). Low-need and state figures are barely affected.", "ap_exams"),
+    ("Regents transition years", "When old and new versions of a Regents exam run in the same year, exam families add both versions' counts. A student who sat both is counted twice; NYSED publishes no unduplicated count. Statewide this adds up to about 12-14% to English (2026) and Biology/Living Environment (2025) takers; in low-need districts about 2-3%; no overlap is visible for Croton.", "regents_by_family, summary"),
     ("Small groups", "Each Croton grade has about 100-130 test takers, so one student is about 1 point. School-level and subgroup figures are noisier still.", "all"),
     ("NAEP", "NAEP samples states, not districts. Croton has no NAEP score; NY and national figures are context for the statewide trend. 2026 NAEP results are not yet released.", "naep"),
     ("Not yet released", "2025-26 graduation, college enrollment, chronic absenteeism and AP data are not yet in NYSED's downloads (as of Dec 21, 2026).", "all"),
