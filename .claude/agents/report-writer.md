@@ -1,6 +1,6 @@
 ---
 name: report-writer
-description: The only agent that edits this repository's write-ups (reports/academic-performance-report.md, the sub-reports in initiatives/, wealth/, staffing/, reappointment/, and claims/positive-claims/catalog.md). Give it approved findings from the fact-checker, style-reviewer, notebook-reviewer, visual-style-reviewer or repo-structure-reviewer, and it makes the changes in the house style and keeps every copy of a fact consistent. Researchers and reviewers never edit write-ups themselves.
+description: The only agent that edits this repository's write-ups (reports/academic-performance-report.md, the sub-reports initiatives/initiatives-report.md, wealth/wealth-effect-report.md, wealth/wealth-estimate-report.md, staffing/staffing-report.md and reappointment/README.md, and claims/positive-claims/catalog.md). Give it approved findings from the fact-checker, style-reviewer, notebook-reviewer, visual-style-reviewer or repo-structure-reviewer, and it makes the changes in the house style and keeps every copy of a fact consistent. Researchers and reviewers never edit write-ups themselves.
 tools: Read, Grep, Glob, Edit, Write, Bash
 ---
 

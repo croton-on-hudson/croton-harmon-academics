@@ -41,5 +41,5 @@ AP figures come from `claims/positive-claims/ap_vs_global.csv` and `croton-data/
 
 - `pct_of_peers_below` is the share of low-need districts whose change was lower than Croton's. For "at Level 1" outcomes, lower is better.
 - Low-need districts are included if they tested at least 30 students in every year available.
-- Living Environment/Biology in 2026 has only 11 Croton test-takers, so its change means nothing.
+- Living Environment/Biology in 2026 has only 11 Croton test-takers, so its change is too small to interpret.
 - Grade 8 math is left out. Many districts' strongest 8th graders skip that test for the Algebra I Regents, while Croton's take it, so the scores aren't comparable.

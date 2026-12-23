@@ -30,7 +30,7 @@ Comparing with low-need districts removes changes that happened everywhere, such
 | Middle school coaching, team teaching, new high school schedule, Biology for all 9th graders, new reading and math curriculum | 2025-26 to 2027 | Various | One year of results or none | Too new |
 | Vision Map, the district’s strategic plan | 2022-23 | Not stated | Written without metrics or timelines | No measure |
 
-Connections is a team-taught 9th-grade course that replaced 9th-grade Global History (see the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md)).
+Passion periods are one period in PVC’s six-day cycle set aside for students to pursue a project on a topic of their choice, with teachers assigned to help ([Tri-State Consortium report, June 2024](https://resources.finalsite.net/images/v1717603356/chufsdorg/wwnhoclxnq8vonu55g0e/Croton-Harmon_Tri-State_Report_06-5-2024.pdf)). Connections is a team-taught 9th-grade course that replaced 9th-grade Global History (see the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md)).
 
 ## Elementary reading improved after the literacy program
 
@@ -115,14 +115,14 @@ More students took some of these exams, which can lower the rate while helping m
 ## Questions for the district
 
 1. How many children in grades K-4 received extra reading and math help each year since 2021-22, and how many moved out of it?
-2. What do the STAR screening results show for the classes that had phonics lessons from kindergarten?
+2. What do the STAR screening results show for the classes that had phonics lessons from kindergarten? STAR is Renaissance Star, short computer-adaptive reading and math screening tests the district gives several times a year ([description](https://en.wikipedia.org/wiki/STAR_%28software%29)). Its results are not public; a trustee asked for the winter STAR results in [May 2022](https://www.youtube.com/watch?v=CNdXQbF0ono&t=8040s).
 3. What result would show that coaching, team teaching and interdisciplinary courses are working, and when will it be reported?
 4. How do students in the interdisciplinary courses do on Regents exams compared with similar students in standard courses?
 5. What explains the loss of ground in grades 5-7 math since 2022?
 
 ## Sources and method
 
-Results come from the [NYSED School Report Card databases](https://data.nysed.gov/downloads.php) for 2022-2026. Each change in Croton was compared with the change in every low-need district that tested at least 30 students a year. The comparisons are computed in [`scripts/test_initiatives.py`](scripts/test_initiatives.py), which writes the yearly rates in [`data/levels_by_year.csv`](data/levels_by_year.csv). The 2019 comparison and AP figures come from the data behind the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md).
+Results come from the [NYSED School Report Card databases](https://data.nysed.gov/downloadreportcard.php) for 2022-2026 (SRC2022-SRC2026). Each change in Croton was compared with the change in every low-need district that tested at least 30 students a year. The comparisons are computed in [`scripts/test_initiatives.py`](scripts/test_initiatives.py), which writes the yearly rates in [`data/levels_by_year.csv`](data/levels_by_year.csv). The 2019 comparison and AP figures come from the data behind the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md).
 
 Initiatives come from 33 board meeting transcripts and the district’s published budget documents, including the [2023-24](https://resources.finalsite.net/images/v1689578677/chufsdorg/mpwp2pxzbakmann7cjkw/_OfficialBudgetStatement-24.pdf) and [2026-27](https://resources.finalsite.net/images/v1778611108/chufsdorg/vat2icnugtc8ja5ymbmu/_ProposedBudgetStatement2026-27.pdf) budget statements, the [2025-26 newsletter](https://resources.finalsite.net/images/v1747058399/chufsdorg/crvefzpp6e3or1etc5va/CHUFSD_Budget_NL_2025-v5pdf.pdf) and the [March 2024](https://resources.finalsite.net/images/v1712771507/chufsdorg/hngnlwjbiovn2939obkr/21_March_2024_CET_PVC_CHHS_Pupil_Personnel_Services_2024-2025_Budget.pdf) and [March 2025](https://resources.finalsite.net/images/v1743185668/chufsdorg/zuezpi1qqs5gh0asgcys/PPSandBuildingLevelBudgetPresentation27_March_2025.pdf) budget presentations.
 
