@@ -1,0 +1,26 @@
+# reports
+
+The main write-up and the two notebooks that check its numbers and draw its charts.
+
+**[Read the report](academic-performance-report.md)**
+
+## Files
+
+| File | What it is |
+|---|---|
+| [`academic-performance-report.md`](academic-performance-report.md) | The main report: grades 3-8, Regents, AP, national (NAEP) results, district claims, income and wealth, and the superintendent's reappointment |
+| [`number_checks.ipynb`](number_checks.ipynb) | Recomputes the report's grades 3-8 gaps, Level 4 rates, PNW BOCES ranks (with the margin in students for near-ties), national comparisons and poverty share |
+| [`charts/charts.ipynb`](charts/charts.ipynb) | Draws Charts 1-8 in the report from the tidy NYSED tables |
+| `charts/f*.png` | The chart images, written by `charts.ipynb` |
+| `charts/data/boces_peers.csv` | Pooled results for the other PNW BOCES districts, written by `charts.ipynb`. Its Advanced Designation rows need NYSED's graduation files; when those aren't present, the notebook keeps the saved rows |
+
+## Reproduce
+
+From the repository root, after `pipenv sync`:
+
+```
+pipenv run jupyter nbconvert --to notebook --execute --inplace reports/number_checks.ipynb
+pipenv run jupyter nbconvert --to notebook --execute --inplace reports/charts/charts.ipynb
+```
+
+Both read the tables built by [`trend-adjusted/build_data.ipynb`](../trend-adjusted/build_data.ipynb) and [`croton-data`](../croton-data/). The sources behind each finding are listed in the report's appendix, "Where each finding comes from".

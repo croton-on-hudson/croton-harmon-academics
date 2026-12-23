@@ -42,10 +42,10 @@ An ID never changes once given, even if a tag is later corrected. The fields and
 | `first_year`, `last_year` | First year, Last year | school years by their spring (2026 = 2025-26) |
 | `source`, `computed_in` | Source, Computed in | public source; repo file that computes it |
 | `topics` | `topic:` labels | several allowed, separated by `;`: covid, statewide-rise, test-changes, algebra-for-all, ap-scoring-change, wealth, staffing, ... |
-| `appears_in` | `in:` labels | report, catalog, initiatives, wealth, staffing, reappointment |
+| `appears_in` | `in:` labels | report, catalog, initiatives, wealth, wealth-estimate, staffing, reappointment |
 | `related_claims` (facts) | links in the issue | claim numbers, separated by `;` |
 
-The catalog and report use a shorter verdict scale: *Holds* = Accurate or Accurate but missing context; *Partly true* = Partly true; *Misleading* = Overstated or Misleading; *False* = Understated or False; *Can't verify* = Not supported or Cannot verify.
+The catalog and report use a shorter verdict scale: *Holds* = Accurate, Accurate but missing context or Understated (true, and if anything too modest); *Partly true* = Partly true; *Misleading* = Overstated or Misleading; *False* = False; *Can't verify* = Not supported or Cannot verify. The report's count of claims that were "misleading or false" is the number of claims it discusses whose `verdict_category` is Misleading, Overstated or False (fact F-COMM-CLAIM-01).
 
 `grades` takes one value, or several separated by `;` for a fact about grades reported separately ("3;4"). Labels such as `grade:3` and `school:PVC` are worked out from these columns.
 

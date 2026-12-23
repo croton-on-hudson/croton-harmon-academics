@@ -2,14 +2,14 @@
 
 *Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../reports/academic-performance-report.md).*
 
-**No board member cited academic results.** Six trustees spoke before the vote. None mentioned test scores, Regents or AP results, graduation, or any other measure of achievement. They praised his listening, collaboration, vision, openness to new ideas and devotion to all students, and the value of stable leadership.
+**No trustee cited academic results.** Six trustees spoke before the vote. None mentioned test scores, Regents or AP results, graduation, or any other measure of achievement. They praised his listening, collaboration, vision, openness to new ideas and devotion to all students, and the value of stable leadership.
 
-**Trustees asked for results in public, and no yearly report followed before the vote.** The district used to give the board a yearly report on student performance. The last one we found was on October 21, 2021, before Walker started. Trustees asked for it at four meetings between September and December 2022, and for score trends in June 2024. No agenda or minutes from January 2022 through the vote show a report being given.
+**Trustees asked for results in public, and no yearly report followed before the vote.** The district used to give the board a yearly report on student performance. The last one we found was on October 21, 2021, before Walker started. Trustees asked for it at four meetings between September and December 2022, and for year-over-year AP results in June 2024. No agenda or minutes from January 2022 through the vote show a report being given.
 
 ## What the board voted on
 
 - A new five-year term, June 12, 2025 to June 11, 2030, replacing his earlier appointment, plus an amendment to his July 1, 2023 employment agreement ([minutes, item 5.3][minutes]).
-- The [amendment][amendment] sets his 2025-26 salary at $282,000. Later raises depend on "a qualitative evaluation of his performance". The amendment names no academic measure. The underlying 2023 agreement was not reviewed.
+- The [amendment][amendment] sets his 2025-26 salary at $282,000. Later raises depend on "a qualitative evaluation of his performance". The amendment names no academic measure. We did not review the underlying 2023 agreement.
 - It passed 6-0. Trustee Omar Mayyasi was absent.
 
 ## What each trustee praised
@@ -18,7 +18,7 @@ In speaking order. Times link to the video.
 
 | Trustee | What they praised | Anything about academics? |
 |---|---|---|
-| Neal Haber ([1:32:15](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5535s)) | Full confidence in what has been accomplished. Also defended the raise: his pay was among the lowest in the region, and a small administrative team means more work for each administrator. | **Closest to a claim.** He expected the district to continue its "upward trajectory to improvement", but didn't say what was improving or give a measure. |
+| Neal Haber ([1:32:15](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5535s)) | Full confidence in what has been accomplished. Also defended the new salary: his pay was among the lowest in the region, and a small administrative team means more work for each administrator. | **Closest to a claim.** He expected the district to continue its "upward trajectory to improvement", but didn't say what was improving or give a measure. |
 | Joshua Diamond ([1:34:19](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5659s)) | Devotion to students; leaning in on progressive education; engaging all students, not only conventional high performers; trying new ideas and changing course when needed; the right leader for a different era. | About teaching approach, not results. |
 | Anamika Bhatnagar ([1:36:24](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5784s)) | Receptive, and listens even when he disagrees; rethinking communication with families; more ways for families to take part than 11 years ago; a productive relationship with the board; sets the vision. | Said the relationship benefits students, with no measure. |
 | Sarah Carrier ([1:39:54](https://www.youtube.com/watch?v=P-88M8ja7EA&t=5994s)) | The change maker and visionary the board set out to hire; collaborative and thoughtful; willing to sit down with anyone. | No |
@@ -67,7 +67,7 @@ BoardDocs agendas list an "Annual Report" on October 17, 2017, January 17, 2019,
 
 The AP award shown in October 2024 is the closest thing we found to an answer to the June 2024 request. It gave one year's figures, not a trend.
 
-**After the vote, a trustee confirmed the yearly report had stopped.** On October 9, 2025, new trustee Allison Samuels asked to bring the report back ([0:45:53](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=2753s)). A longer-serving trustee, not named in the captions, said 2021 was "the last time that annual report was done" and that discussing scores had not been helpful to the administration or the board ([0:51:50](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=3110s)). School-by-school results presentations began on November 6, 2025, five months after the vote.
+**After the vote, a trustee confirmed the yearly report had stopped.** On October 9, 2025, new trustee Allison Samuels asked to bring the report back ([45:53](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=2753s)). A longer-serving trustee, not named in the captions, said 2021 was "the last time that annual report was done" and that discussing scores had not been helpful to the administration or the board ([51:50](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=3110s)). School-by-school results presentations began on November 6, 2025, five months after the vote.
 
 **What this does and doesn't show.** Trustees, including two who praised Walker before voting (Diamond and Teague), had shown they wanted results. It doesn't show why the report stopped or who decided that. Results may have reached trustees privately.
 
@@ -89,7 +89,7 @@ The spring 2025 results were not part of the discussion. The spring 2024 results
 
 Low-need districts are the state's group of districts with few students in poverty, which includes Croton.
 
-So if "upward trajectory" meant test scores, these results don't support it once state trends are considered. Reading was flat against the state, and the math lead had shrunk by about 7 points. Croton's raw math rate rose, but the state's rose more, and new tests in 2023 make 2022 and later raw rates not comparable. Haber may have meant something else.
+So if "upward trajectory" meant test scores, these results don't support it once state trends are considered. Reading was flat against the state, and the math lead had shrunk by about 7 points. Croton's raw math rate rose, but the state's rose more. Because the tests changed in 2023, raw rates from before and after that year can't be compared. Haber may have meant something else.
 
 State results by family income, also public by then, showed economically disadvantaged students in grades 5-7 falling from 0.6 to 27.9 points behind the same group in low-need districts in math between 2022 and 2024 ([data](../wealth/data/gap_by_income_group.csv)). The state released the 2024 results on [November 14, 2024](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson). No trustee mentioned this. The [main report](../reports/academic-performance-report.md#the-superintendents-2025-reappointment) sets it beside Diamond's remarks about engaging all students, with the elementary gains and small group sizes.
 

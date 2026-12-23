@@ -41,7 +41,7 @@ On NAEP, New York students in 2024 were at or below their 2019 level in every gr
 
 ## 3. Croton-Harmon vs districts nationally: not possible after 2014
 
-The Stanford Education Opportunity Project (SEDA) converts district state-test scores onto a national scale, and the Education Recovery Scorecard uses it to compare districts across states. **New York is excluded.**
+Stanford's Educational Opportunity Project, through its Stanford Education Data Archive (SEDA), converts district state-test scores onto a national scale, and the Education Recovery Scorecard uses it to compare districts across states. **New York is excluded.**
 - SEDA 2025.2 (`seda_admindist_long_ys_2025.2.csv`) has New York districts only for 2009-2014. Croton-Harmon's last year in the file is 2014.
 - SEDA 2023 (2016-2023) has no New York rows at all.
 - The Education Recovery Scorecard's states page lists New York among states left out "due to data limitations".
@@ -59,13 +59,14 @@ The report adds Croton's lead over New York (state tests) to New York's gap with
 | Grade 4 math | +21 → +11 | −7 → −3 | +15 → +8 | −7 |
 | Grade 8 math | +34 → +35 | +3 → −1 | +37 → +35 | −2 |
 
-Computed in [`../reports/number_checks.ipynb`](../reports/number_checks.ipynb).
+Each figure is rounded from unrounded gaps, so a row may not add exactly. Computed in [`../reports/number_checks.ipynb`](../reports/number_checks.ipynb).
 
 ## Files
 
 - `naep_comparison.ipynb`: downloads NAEP averages and percent proficient for all states (2013-2024), builds the NY vs US summary, compares NAEP with New York's own state tests, and checks statistical significance.
 - `naep_states_2013_2024.csv`: raw pull (2026 rows dropped; NAEP returns 999 placeholders for unreleased results).
 - `naep_ny_vs_us_summary.csv`: NY vs US public, difference and NY rank of 51, 2019/2022/2024.
+- `data/naep_significance.csv`: NAEP's own significance tests, New York vs the nation (2019, 2022, 2024) and New York's change from 2019 and 2022 to 2024, for average scores and percent proficient. `data/naep_significance_raw.json` keeps the raw API answers. The notebook reads these unless `DOWNLOAD = True`.
 
 ## Sources
 

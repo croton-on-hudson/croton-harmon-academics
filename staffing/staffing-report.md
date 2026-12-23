@@ -27,7 +27,7 @@ December 22, 2026.
 **Why this is a weak explanation**
 
 - The same 3rd graders’ reading held up. Third grade reading rose 3.1 points in 2023 while low-need districts fell 3.5. A general staffing problem would probably have hurt both subjects.
-- More new staff arrived in 2024-25, when CET added eight. Grades 3-4 math then closed from 7.5 points behind low-need districts in 2024 to 1.2 behind in 2026.
+- More new staff arrived in 2024-25, when CET added eight. Grades 3-4 math then narrowed the gap from 7.5 points behind low-need districts in 2024 to 1.2 behind in 2026.
 - The 2023 class largely caught up. It was 27.9 points behind low-need districts in 3rd grade, 9.6 behind in 4th and 1.2 behind in 5th.
 
 This points to something specific to 3rd grade math that year, such as what was taught, or to that year’s test. In June 2026 Superintendent Walker said the district [had looked into it at the time](https://www.youtube.com/watch?v=W5r4TvoAzJY&t=1295s) with CET’s principal and assistant principal. He didn’t say what they found.
@@ -45,14 +45,14 @@ This points to something specific to 3rd grade math that year, such as what was 
 
 - **The slide began earlier.** Grades 5-7 had already gone from 4.5 points ahead to 3.2 behind by 2024, with Plotkin in charge throughout.
 - **Support staff grew.** In March 2025 Plotkin said PVC had [“sparse academic support staff”](https://www.youtube.com/watch?v=awSTEKQyTaU&t=5505s) three or four years before and was now in a much better place. No cut to math support turned up.
-- **Little of the growth went to math.** In October 2026 Walker [said less of the added support staffing had gone to math than to English](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5955). He also said he wants PVC’s schedule to let students get math help from their own math teacher, which doesn’t always happen across the district now.
+- **Across the district, less of the added staff went to math than to English.** In October 2026 Walker [said less of the added support staffing had gone to math than to English](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5955). He was speaking of the intervention and support staff added across the district over the past three or four budgets, not of one school. He also said he wants PVC’s schedule to let students get math help from their own math teacher, which doesn’t always happen across the district now.
 - **Several things changed at once in 2025-26**, including coaches and interdisciplinary humanities, so their effects can’t be separated.
 
 ## High school: the math department turned over, mostly too late to matter yet
 
 **Five high school math teachers left between November 2025 and August 2026, but only one left before the June 2026 Regents.**
 
-Five math teachers left between November 2025 and August 2026: one mid-year resignation, [three retirements](https://croton.news/meeting/65) and [one summer resignation](https://croton.news/meeting/252). Four were hired for 2026-27. In September 2026 the interim principal said [most of the department was new to the district](https://croton.news/transcript/boarddocs-DWXP3Z62B9FE#t=2330).
+They were one mid-year resignation, [three retirements](https://croton.news/meeting/65) and [one summer resignation](https://croton.news/meeting/252). Four were hired for 2026-27. In September 2026 the high school’s interim principal said [most of the department was new to the district](https://croton.news/transcript/boarddocs-DWXP3Z62B9FE#t=2330).
 
 Only the mid-year departure came before the June 2026 Regents. Two colleagues each took on an extra class to cover. The turnover is a reason to watch the 2027 results, not an explanation for earlier ones.
 

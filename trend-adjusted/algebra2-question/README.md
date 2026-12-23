@@ -2,7 +2,7 @@
 
 *Part of [Croton-Harmon academic performance](../../README.md). The findings are in the [main report](../../reports/academic-performance-report.md).*
 
-**Answer so far.** Croton stopped giving the state Algebra II exam when the old Algebra 2/Trigonometry Regents ended in 2016, and still teaches the course without it. Most neighboring districts do the same: 11 of the 17 with a high school had 0-1% Advanced Designation in the class of 2025. Nobody has said publicly why. Details are in the main report under "Why almost no one earns Advanced Designation".
+**Answer so far.** Croton stopped giving the state Algebra II exam when the old Algebra 2/Trigonometry Regents ended in 2016, and still teaches the course without it. Most other PNW BOCES districts do the same: 10 of the other 16 with a high school had 0-1% Advanced Designation in the class of 2025. Nobody has said publicly why. Details are in the main report under "Why almost no one earns Advanced Designation".
 
 Sources (all public):
 - NYSED graduation researcher file 2024-25: https://data.nysed.gov/files/gradrate/24-25/gradrate.zip

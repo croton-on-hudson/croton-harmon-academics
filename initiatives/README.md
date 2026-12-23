@@ -2,7 +2,9 @@
 
 *Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../reports/academic-performance-report.md).*
 
-What the district did to raise academic performance, and whether results moved afterward compared with the state and similar low-need districts.
+What the district did to raise academic performance, and whether results moved afterward compared with the state and low-need districts.
+
+**Answer:** elementary reading is the one area that improved clearly after a major initiative: grades 3-4 went from 4.7 points behind low-need districts in 2022 to 4.9 ahead in 2026. The timing doesn't show the initiative caused it. Over the same years grades 5-7 math fell from 4.5 points ahead to 6.8 behind, and several high school Regents results fell behind low-need districts.
 
 **[Read the write-up](initiatives-report.md)**
 

@@ -2,11 +2,13 @@
 
 December 22, 2026.
 
-**Rising wealth should have added only a point or so to Croton’s math scores, and there is little sign that a larger gain is still on its way. What needs explaining is a loss at the middle school: grades 5-7 math fell 11 points against low-need districts between 2022 and 2026.** Students from poorer families lost the most ground, but better-off students lost ground too. The data show where the loss happened. They don’t show why.
+**Rising wealth should have added only a point or so to Croton’s math scores, and there is little sign that a larger gain is still on its way. What needs explaining is a loss at the middle school: grades 5-7 math fell 11 points against low-need districts between 2022 and 2026.** Economically disadvantaged students (the state’s label for students from low-income families, based on enrollment in aid programs) lost the most ground, but other students lost ground too. The data show where the loss happened. They don’t show why.
 
 “Low-need districts” are the state’s group of districts with few students in poverty, which includes Croton. Points are percentage points of students scoring proficient.
 
 ## Experts find small effects for families who are already well off
+
+**Studies find that extra income does little for test scores in families that are already well off.**
 
 | Study | What it found |
 | --- | --- |
@@ -21,6 +23,8 @@ Rich districts do score higher. But [Stanford research](https://edopportunity.or
 
 ## Is there a delay? It depends on how the money works
 
+**No study gives a single waiting time, but most of the ways wealth could help should already show in Croton’s scores.**
+
 No study we found gives a single waiting time for a town like Croton. The research points to different timing for each route.
 
 | How wealth could help | How long it takes | When Croton should have seen it |
@@ -34,17 +38,21 @@ We also tested for a delay across about 630 New York districts. Those whose inco
 
 ## Croton’s wealth was already rising by 2022
 
-- **Most of the rise in tax-return income came before or during 2022.** Average income per return went from $144,000 in 2018 to $176,000 in 2022 and $181,000 in 2023. The biggest jump was in 2021.
-- **Income rose in most low-need districts too.** Croton’s tax-return income rose 26% from 2018 to 2023, against a median of 21% in low-need districts. State tax records show Croton with roughly 1.3 to 1.5 times the income per pupil of the typical low-need district in most years since 1993. Census data show Croton pulling ahead by more, but with a wide margin of error.
+**Croton’s income was already rising by 2022 and, by tax records, grew only a little faster than in other low-need districts.**
+
+- **Most of the rise in tax-return income came before or during 2022.** Average income per return went from $144,000 in 2018 to $176,000 in 2022 and $180,000 in 2023. The biggest jump was in 2021.
+- **Income rose in most low-need districts too.** Croton’s tax-return income rose about 25% from 2018 to 2023, against a median of 21% in low-need districts. State tax records show Croton with roughly 1.3 to 1.5 times the income per pupil of the typical low-need district in most years since 1993. Census data show Croton pulling ahead by more, but with a wide margin of error.
 - **Some families with children did gain.** Their typical income rose about 42% between 2015-19 and 2020-24, against 24% in low-need districts. That figure is also imprecise.
-- **More students were also poor.** The share of students counted as economically disadvantaged rose from 10% in 2019 to 16% in 2026. It rose in low-need districts too, from 15% to 19%.
+- **More students were also economically disadvantaged.** The share of students counted as economically disadvantaged rose from 10% in 2019 to 16% in 2026. It rose in low-need districts too, from 15% to 19%.
 - **Schools didn’t get an unusual boost.** Spending per pupil rose 20% from 2018-19 to 2024-25, against 26% in low-need districts.
 
-Putting this together, wealth predicted a gain of 0.3 to 1.5 points in grades 3-8 math from 2022 to 2026, probably near the low end.
+Putting this together, wealth predicted a gain of 0.3 to 1.5 points against low-need districts in grades 3-8 math from 2022 to 2026, probably near the low end.
 
 ## Did richer families move in? Partly, but they don’t look like the main cause
 
-No public data follow individual families, so this rests on several partial views. Together they suggest that newcomers added to the rise, and that much of it came from people already living here.
+**Newcomers added to the rise in income, but much of it came from people already living here.**
+
+No public data follow individual families, so this rests on several partial views.
 
 - **Newcomers account for about a third of income growth in the wider area.** In northwest Westchester, which includes Croton, households in their homes for under five years made up 32% of households and about 33% of the growth. Among households with children, it was nearer half (31% to 64%, allowing for chance).
 - **Newcomers still earn less than long-term residents there.** They averaged $161,000 in 2020-24, against $189,000 for households there ten years or more. Newcomers’ incomes grew 35% and long-term residents’ grew 23%.
@@ -68,23 +76,27 @@ One other explanation remains open: lower-income households leaving would also r
 | Math, grades 3-4 | −3.3 | −1.2 | +2.1 |
 | Math, grades 5-7 | +4.2 | −7.1 | −11.3 |
 
-Grade 8 math is left out because many districts’ strongest students skip that test. Gaps here can differ by up to 0.3 points from the main report and the initiatives and staffing write-ups, because a few low-need districts with no matching income data are left out. At the high school, Geometry, Chemistry and English mastery rates also lost ground, as the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md) shows.
+Grade 8 math is left out because many districts’ strongest students skip that test. Gaps here match the main report’s section on disadvantaged students, but can differ by up to 0.3 points from its by-school figures and from the initiatives and staffing write-ups, because a few low-need districts with no matching income data are left out. At the high school, Geometry, Chemistry and English mastery rates also lost ground, as the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md) shows.
 
 ## Students from poorer families lost the most in middle school math
+
+**In grades 5-7 math, economically disadvantaged students went from about level with the same group in low-need districts in 2022 to 33 points behind in 2026, and other students lost ground too.**
 
 | Grades 5-7 math, Croton against the same group in low-need districts | Students tested, 2026 | 2022 | 2026 | Change |
 | --- | --- | --- | --- | --- |
 | Economically disadvantaged | 49 | −0.6 | −32.8 | −32 |
-| Not disadvantaged | 270 | +4.4 | −2.4 | −7 |
+| Other students | 270 | +4.4 | −2.4 | −7 |
 
-- **The poorer group is small, but the pattern has lasted three years.** The gap has been 28 points or more each year since 2024. Allowing for chance, the loss is between 14 and 51 points. None of 72 low-need districts did worse.
-- **Each group accounts for a little under half of the total loss.** Disadvantaged students are only 15% of those tested, but their loss was about five times as large.
-- **More poor students is not the main reason.** The change in the mix explains about 1 of the 11 points.
+- **The economically disadvantaged group is small, but the pattern has lasted three years.** The gap has been about 28 points or more each year since 2024. Allowing for chance, the loss is between 14 and 51 points. None of 72 low-need districts did worse.
+- **Each group accounts for a little under half of the total loss.** Disadvantaged students are only 15% of those tested, but their loss was about five times as large as other students’.
+- **The growing share of disadvantaged students is not the main reason.** The change in the mix explains about 1 of the 11 points.
 - **In grades 3-4 the reverse happened.** Disadvantaged students closed most of their gap in both reading and math.
 
-Rising wealth in town may do little for disadvantaged students if, as seems likely, their families are not the ones who became wealthier. Better-off students had more to gain from it, and they also slipped.
+Rising wealth in town may do little for disadvantaged students if, as seems likely, their families are not the ones who became wealthier. Other students had more to gain from it, and they also slipped.
 
 ## What best explains the gap between expected and actual
+
+**The best-supported explanations are that the expected boost was small to begin with and that the loss is specific to middle school math, for reasons the data don’t show.**
 
 | Explanation | How well the evidence supports it |
 | --- | --- |

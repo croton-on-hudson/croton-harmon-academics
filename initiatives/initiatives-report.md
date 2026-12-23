@@ -8,9 +8,9 @@ Dec 22, 2026
 
 **Against low-need districts, grades 3-4 reading rose from 4.7 points behind in 2022 to 4.9 ahead in 2026, while grades 5-7 math fell from 4.5 points ahead to 6.8 behind.**
 
-![Croton's gap to low-need districts, 2022 to 2026: grades 3-4 reading rose from 4.7 points below to 4.9 above, grades 3-4 math ended 1.2 below, and grades 5-7 math fell from 4.5 above to 6.8 below](images/gap_to_similar_districts.png)
+![Croton’s gap to low-need districts, 2022 to 2026. Against low-need districts, grades 3-4 reading went from 7.6 points behind in 2023 to 4.9 ahead in 2026. Grades 3-4 math narrowed the gap from 16.3 behind to 1.2 behind. Grades 5-7 math fell from 1.0 ahead to 6.8 behind. The 2022 points stand apart, labeled: reading 4.7 behind, grades 3-4 math 3.3 behind, grades 5-7 math 4.5 ahead.](images/gap_to_similar_districts.png)
 
-*NYSED School Report Card databases, 2022-2026. Grade 8 math is left out because many districts’ strongest 8th graders skip that test for the Algebra I Regents while Croton’s take it, so the scores aren’t comparable.*
+*Since the 2023 test change, grades 3-4 reading and math gained on low-need districts while grades 5-7 math fell behind. NYSED School Report Card databases, 2022-2026. Lines are not joined across the 2023 test change. Grade 8 math is left out because many districts’ strongest 8th graders skip that test for the Algebra I Regents while Croton’s take it, so the scores aren’t comparable.*
 
 Comparing with low-need districts removes changes that happened everywhere, such as pandemic recovery and new test passing scores.
 
@@ -23,11 +23,11 @@ Comparing with low-need districts removes changes that happened everywhere, such
 | Elementary literacy: teacher training, phonics, more reading intervention | 2022-23 | Grades 3-4 reading | Went from 4.7 points below low-need districts (2022) to 4.9 above (2026) | Improved |
 | Elementary coaching and intervention, math side | 2023-24 | Grades 3-4 math | Recovered from a very low 2023, ending 1.2 points below low-need districts (3.3 below in 2022) | No visible gain |
 | Middle school redesign: passion periods, interdisciplinary humanities, extra support staff | 2023-24 | Grades 5-8 reading, grades 5-7 math | Reading lead shrank from 7.4 to 4.0 points; math went from 4.5 above to 6.8 below | Fell behind |
-| Algebra for All in 8th grade | 2025-26 | Algebra I access and passing | 102 of 121 8th graders passed; the district-wide pass rate fell from 88% to 77% | Mixed |
-| High school instructional coaching | 2022-23 | Regents results | No subject gained clearly on low-need districts; Geometry and Chemistry fell behind | No visible gain |
-| Project-based AP Environmental Science | 2024-25 | AP scores | Share scoring 3+ went from 54% to 89%, then 79%; about half of the 2025 rise in average score matched a worldwide rise from College Board’s new scoring | Mixed |
+| Algebra for All in 8th grade | 2025-26 | Algebra I access and passing | 102 of 121 8th graders passed in 2026; the district-wide pass rate fell from 88% in 2025 to 77% in 2026 | Mixed |
+| High school instructional coaching | 2022-23 | Regents results | No subject gained clearly on low-need districts; Geometry’s lead narrowed and Chemistry fell behind | No visible gain |
+| Project-based AP Environmental Science | 2024-25 | AP scores | Share scoring 3+ went from 54% in 2024 to 89% in 2025, then 79% in 2026; about half of the 2025 rise in average score matched a worldwide rise from College Board’s new scoring | Mixed |
 | High school interdisciplinary courses, Connections for all 9th graders | 2024-25 | Not stated | No published outcome found | No measure |
-| Middle school coaching, team teaching, new high school schedule, Biology for all 9th graders, new reading and math curriculum | 2025-26 to 2027 | Various | One year of results or none | Too new |
+| Middle school coaching, team teaching, new high school schedule, Biology for all 9th graders, new reading and math curriculum | 2025-26 to 2026-27 | Various | One year of results or none | Too new |
 | Vision Map, the district’s strategic plan | 2022-23 | Not stated | Written without metrics or timelines | No measure |
 
 Passion periods are one period in PVC’s six-day cycle set aside for students to pursue a project on a topic of their choice, with teachers assigned to help ([Tri-State Consortium report, June 2024](https://resources.finalsite.net/images/v1717603356/chufsdorg/wwnhoclxnq8vonu55g0e/Croton-Harmon_Tri-State_Report_06-5-2024.pdf)). Connections is a team-taught 9th-grade course that replaced 9th-grade Global History (see the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md)).
@@ -48,7 +48,7 @@ Carrie E. Tompkins trained all K-2, intervention and English-language teachers i
 **Reasons for caution**
 
 - Much of the 3rd grade gain came early. Croton went from 14.9 points below low-need districts in 2022 to 1.7 below in 2024, when that class had been taught by newly trained teachers for only one year, in 2nd grade.
-- From 2023 to 2026, math rose even more than reading, although the superintendent [said less of the added support staffing had gone to math than to English](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5955). Math had an unusually low 2023, so part of that was a rebound.
+- From 2023 to 2026, grades 3-4 math gained even more on low-need districts than reading did. Math had an unusually low 2023, so part of that was a rebound.
 - About 110 children are tested in each grade, so one class can move a year’s result by several points.
 
 The best test is still to come. Children who had the daily phonics lessons from kindergarten reach the 3rd grade test in spring 2027.
@@ -64,13 +64,13 @@ Pierre Van Cortlandt added passion periods in 2023-24, extra literacy and specia
 - **Timing:** the math lead had already shrunk from 4.5 points to 1.0 by 2023, before most of these programs began. They did not cause the start of the decline. But most of the loss, from 1.0 point ahead to 6.8 behind, came while they were being introduced. That timing does not show they caused it.
 - **Which classes are enrolled:** the three classes in grades 5-7 in spring 2026 were already about 7 points behind low-need districts in math in 4th grade, on average, and are about 7 points behind now. So part of the decline may come from these classes replacing stronger ones. That doesn’t explain grade 7, where each of the last four classes lost ground from the year before.
 
-In October 2026 the superintendent [said less of the added support staffing had gone to math than to English](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5955), and that the district would look at this in the next budget.
+In October 2026 the superintendent [said less of the added support staffing had gone to math than to English](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5955), and that the district would look at this in the next budget. He was speaking of the intervention and support staff added across the district over the past three or four budgets, not of one school.
 
-**Algebra for All** did widen access: nearly all 8th graders (98%) now take Algebra I, and 102 of 121 passed the Regents in 2026. The district-wide pass rate, which includes high school students, fell from 88% to 77%, while low-need districts held at about 87%. The [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md) covers this in detail.
+**Algebra for All** did widen access: nearly all 8th graders (98%) now take Algebra I, and 102 of 121 passed the Regents in 2026. The district-wide pass rate, which includes high school students, fell from 88% in 2025 to 77% in 2026, while low-need districts went from 86% to 88%. The [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md) covers this in detail.
 
 ## High school results show no clear gain from coaching
 
-**No Regents subject gained clearly on low-need districts after the coaches arrived in 2022-23, and Geometry and Chemistry fell behind.**
+**No Regents subject gained clearly on low-need districts after the coaches arrived in 2022-23. Geometry stayed ahead, but its lead narrowed, and Chemistry fell behind.**
 
 Croton-Harmon High School has had two part-time instructional coaches since 2022-23. It added interdisciplinary courses from 2024-25 and expanded them in 2025-26.
 
@@ -87,7 +87,7 @@ Passed means a score of 65 or higher. Mastery is the top Regents level, a score 
 
 More students took some of these exams, which can lower the rate while helping more students. Chemistry takers doubled from about 50 in 2022 to about 100 in 2026, and the number passing rose from 40 to 65. Geometry takers rose from 75 to 101, and the number passing rose from 73 to 91.
 
-**AP Environmental Science** switched to a project-based course in 2024-25. The share scoring 3 or higher went from 54% in 2024, the same as worldwide, to 89% in 2025, the course’s first year, against 69% worldwide, which is too large a gap to be chance. College Board’s new scoring raised scores worldwide that year (see the main report), and about half of Croton’s 2025 rise in average score matched the worldwide rise. In 2026 the share was 79%, against 71% worldwide, a difference that could be chance with 39 students.
+**AP Environmental Science** switched to a project-based course in 2024-25. The share scoring 3 or higher went from 54% in 2024, the same as worldwide, to 89% in 2025, the course’s first year. Worldwide it was 69% that year, so Croton’s gap was too large to be chance. College Board’s new scoring raised scores worldwide that year (see the main report), and about half of Croton’s 2025 rise in average score matched the worldwide rise. In 2026 the share was 79%, against 71% worldwide, a difference that could be chance with 39 students.
 
 **AP results overall** kept pace with low-need districts and did not gain on them. From 2022 to 2025 the share of exams scoring 3 or higher rose from 72% to 84% in Croton and from 73% to 85% in low-need districts.
 
@@ -99,7 +99,7 @@ More students took some of these exams, which can lower the rate while helping m
 
 - **Vision Map:** an outside review in 2024 by the [Tri-State Consortium](https://resources.finalsite.net/images/v1717603356/chufsdorg/wwnhoclxnq8vonu55g0e/Croton-Harmon_Tri-State_Report_06-5-2024.pdf) found it was deliberately written without metrics or timelines. The reviewers recommended finding ways to measure its effect on students and the effectiveness of coaching.
 - **Superintendent’s goals:** the [2025-26 goals](https://resources.finalsite.net/images/v1784816874/chufsdorg/g2gxkucze42tufrpnvum/Supt_Evaluation_Final_SWalker_2025-26.pdf) included working out how to evaluate new programs such as team teaching. No such evaluation turned up in this search.
-- **Board questions:** in October 2026 a board member asked whether coaching and team teaching were [making a difference to results](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=4925).
+- **Board questions:** in October 2026 a trustee asked whether coaching and team teaching were [making a difference to results](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=4925).
 - **District credit:** the superintendent has credited added staffing for [high school results](https://www.youtube.com/watch?v=TzciddgWZcE&t=3750s) and expressed hope of seeing the investment pay off in elementary reading.
 - **District caution:** in November 2026 Laura Dubak, assistant superintendent since July 2026, said grades 3-4 reading had [generally followed the state’s pattern](https://croton.news/transcript/boarddocs-DZBKJW522927#t=1534). It does rise and fall with the state, but Croton’s lead has also grown since 2023.
 

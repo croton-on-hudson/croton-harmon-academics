@@ -1,6 +1,6 @@
 # Croton-Harmon academic performance: public data and the superintendent's report claims
 
-This repository looks at how Croton-Harmon UFSD students have performed academically under Superintendent Walker (2022-2026), using only public data, mainly from NYSED, NAEP, College Board and the Census. It covers state tests in grades 3-8, Regents exams, AP results and graduation, broken down by school and grade and compared with New York State, similar low-need districts and the other districts in the Putnam/Northern Westchester BOCES region.
+This repository looks at how Croton-Harmon UFSD students have performed academically under Superintendent Walker (2022-2026), using only public data, mainly from NYSED, NAEP, College Board and the Census. It covers state tests in grades 3-8, Regents exams, AP results and graduation, broken down by school and grade and compared with New York State, low-need districts and the other districts in the Putnam/Northern Westchester BOCES region.
 
 As one part of that, it checks the claims made in the superintendent's reports to the Board of Education against the same data. Claims made relative to the state or nation are tested with difference-in-differences: Croton's change minus the comparison group's change over the same years.
 
@@ -8,7 +8,7 @@ As one part of that, it checks the claims made in the superintendent's reports t
 
 - **Reading has held steady against the state.** Croton stayed about 19-23 points above the state average in grades 3-8 every year from 2022 to 2026.
 - **Math has lost ground.** Croton's grades 3-8 math lead over the state shrank from 26 points in 2022 to 15 in 2026, and it went from slightly ahead of low-need districts to about 4 points behind.
-- **Regents math and science pass and top-score rates fell**, in Algebra I, Geometry and Chemistry, while low-need districts held steady or rose.
+- **Regents pass rates fell in Algebra I, Geometry and Chemistry, and far fewer students reach the top (mastery) level in English, Algebra I and Geometry**, while low-need districts mostly held steady or rose.
 - **The district's slides are generally accurate, but 17 claims made to the board were misleading or false**, mostly by presenting a statewide rise as the district's own gain.
 - **Rising local wealth makes the math decline look worse, not better.**
 
@@ -44,7 +44,7 @@ This repository is the source of truth for the report and every write-up.
 
 1. Find the fact on the [board](https://github.com/orgs/croton-on-hudson/projects/3) or in [`facts/facts.csv`](facts/facts.csv). The report's appendix table "Where each finding comes from" lists the facts behind each Bottom-line finding.
 2. Its `computed_in` column names the notebook that computes it, and `source` names the public file.
-3. The raw NYSED files are listed with their download URLs and SHA-256 checksums in [`croton-data/csv/sources.csv`](croton-data/csv/sources.csv). Other sources (NAEP, Census, IRS, HMDA, College Board, district slides and meetings) are listed in [`sources_other.csv`](sources_other.csv), with the notebook that uses each.
+3. The NYSED report card, graduation and AP files are listed with their download URLs and SHA-256 checksums in [`croton-data/csv/sources.csv`](croton-data/csv/sources.csv). The other NYSED files (the 2018-19 grades 3-8 research file, enrollment, staff and fiscal data) and all other sources (NAEP, Census, IRS, HMDA, College Board, district slides and meetings) are listed in [`sources_other.csv`](sources_other.csv), with the notebook that uses each.
 
 The report was edited for a time in a [document on claude.ai](https://claude.ai/artifact/PuHHWad6ouqj1yazi7MQ55). Since Dec 22, 2026 the copy here is the current one again; that document is not kept up to date.
 
@@ -65,7 +65,7 @@ The report was edited for a time in a [document on claude.ai](https://claude.ai/
 | `.claude/`        | Instructions for the AI review and writing agents, and the shared review guide |
 | `reappointment/`  | What each board member praised when extending the superintendent's contract on June 12, 2025, whether academic results came up, and how trustees asked for a yearly performance report that had stopped |
 
-Each folder has its own README with sources and steps to reproduce its results.
+Each folder has its own README with sources and steps to reproduce its results ([`reports/`](reports/README.md) covers the main report, its charts and its number checks).
 
 ## Notebooks
 
@@ -88,7 +88,7 @@ Run the notebooks in this order (each one documents its inputs, outputs and sour
 13. [`wealth/wealth_timing.ipynb`](wealth/wealth_timing.ipynb): when income rose, whether score gains arrive years later, which students lost ground, and how closely disadvantage tracks scores.
 14. [`wealth/movers.ipynb`](wealth/movers.ipynb): whether richer families moving in explains the income growth.
 15. [`reports/number_checks.ipynb`](reports/number_checks.ipynb): top scores (Level 4), the English Regents near-ties, the rough national comparison, the gaps before and after COVID, and Croton's yearly gaps with the state and low-need districts. It reads the district panel built by the `initiatives/` scripts (see below), so run those first.
-16. [`staffing/staffing_checks.ipynb`](staffing/staffing_checks.ipynb): teacher turnover, experience and class sizes against similar districts, and when math fell. The hire and departure counts were made by hand from board votes, so they are the one part that can't be re-run.
+16. [`staffing/staffing_checks.ipynb`](staffing/staffing_checks.ipynb): teacher turnover, experience and class sizes against low-need districts, and when math fell. The hire and departure counts were made by hand from board votes, so they are the one part that can't be re-run.
 
 After step 3, `python3 claims/scripts/claims_v3.py` turns `claims_v2.csv` into the current list, `claims_v3.csv`.
 
@@ -137,9 +137,9 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated Dec 22, 2026, about 45 hours after the first message. The message count may be off by one or two, and the sorting into types is a rough hand count.
 
-- **About 265 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, using corrected wording on how the middle school's new programs line up with its math decline, tracking facts and claims as issues in this repository, starting with a fact-check of every item on the board, unlocking the report to apply every correction, and the ratings for claims 5 and 7, 18 and 23 and the attribution of claims 52 and 54, and how to fix two items the writer had left open.
+- **About 267 messages from the person** directing the AI, across the project chat and its working threads, plus approval choices such as adding this repository and correcting six statements in the report that the data did not support, using corrected wording on how the middle school's new programs line up with its math decline, tracking facts and claims as issues in this repository, starting with a fact-check of every item on the board, unlocking the report to apply every correction, and the ratings for claims 5 and 7, 18 and 23 and the attribution of claims 52 and 54, and how to fix two items the writer had left open.
 - **About 81 were probing questions**, such as why including Algebra I students could lower math scores, whether COVID explained the declines, whether NAEP includes private schools, whether "excellent growth" might mean enrollment rather than scores, and why Census and state tax figures on income disagree, what the source is for worldwide AP averages, and how the errors in the AI's own report happened and were caught, and whether staffing changes or new initiatives might explain the math decline, or whether it is better explained by lower-performing classes, what caused the 2025 statewide reading swing, and how experts say rising wealth affects scores, how long that takes, and why it didn't lift Croton's, and whether richer families moving in, rather than the same families getting richer, explains the rise, and how economic disadvantage is linked to the score gap and which state data show it, and why the board extended the superintendent's contract, and whether the environment's lock file should be shared, and what the two items the writer left open were, and what to do next, and how the Algebra I results verdict was decided, and whether the old shared copy of the report had been deleted.
-- **About 156 were instructions** that set the scope, methods, content and presentation. The person asked for:
+- **About 158 were instructions** that set the scope, methods, content and presentation. The person asked for:
   - the years to cover (Superintendent Walker's tenure);
   - the core method of judging claims against state and national trends;
   - breakdowns by grade and school;
@@ -172,6 +172,7 @@ These figures are counted from the project's conversation log and are updated wi
   - applying the merged review fixes batch by batch without stopping for approval, with suppressed Regents results no longer counted as failing, the national test table rebuilt from its source, and dates rather than a placeholder byline on the write-ups;
   - definitions of district program names (passion periods, STAR) where a source exists;
   - a final full review by every reviewer, a reviewable copy of the report as a shared doc, and the person's own edits to the Bottom line carried back into the report;
+  - applying every must-fix and should-fix finding of that review, including a stated rule for counting misleading or false claims, then re-importing the shared doc and removing stale copies, branches, scratch files and worktrees;
   - a pipenv environment for the notebooks and scripts, and a list of files for git to ignore.
 - **17 were corrections or reversals** of the AI's work: pointing out that not every meeting's slides had been reviewed, undoing an edit, pointing out a missing high school math decline, removing sentences or claims, fixing a mislabeled comparison group, pointing out that a draft made the 2023 test change sound like the cause of Croton's drop in top math scores when every district took the same tests, correcting how the AI described a former administrator's role, abandoning a restructured third version of the report in favor of the second, retitling the report twice so the title covers the district's overall performance rather than only the claim checks, pointing out that the board's status values had already been set, and pointing out that a math-rank claim the report rated minor was misleading and should be corrected for the record, and reversing the AI's upgrade of the Algebra I results claim back to partly true.
 

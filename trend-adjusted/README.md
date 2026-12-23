@@ -11,11 +11,12 @@
 - `gap_vs_state.png` - chart of district minus state, by school.
 - `build_data.ipynb` - rebuilds every data table from NYSED's public downloads (download step optional).
 - `data/` - tidy tables and the small Croton/state CSV extracts. The district decks are in `../claims/slides/`.
+- `data/source_checksums.txt` - SHA-256 checksums of the extracted NYSED databases (2019 and 2022-2026), so a rebuild can confirm it used the same files.
 
 - `algebra-attempt/` - the separate Algebra I adjustment; `algebra2-question/` - Advanced Designation and 8th-grade Algebra I shares.
 
 ## Reading the math results
-Against the state, Croton's grades 3-8 math lead shrank every year from 2022 to 2026. Against low-need districts, nearly all of the loss came between 2022 (+1.4) and 2023 (-3.9), the year the tests changed for everyone. Since 2023 that gap has been -3.9, -2.8, -2.6 and -4.3, so it is about level overall: grades 3-4 gained 15 points on low-need districts while grades 5-8 lost 8.
+Against the state, Croton's grades 3-8 math lead shrank every year from 2022 to 2026. Against low-need districts, nearly all of the loss came between 2022 (+1.4) and 2023 (−3.9), the year the tests changed for everyone. Since 2023 that gap has been −3.9, −2.8, −2.6 and −4.3, so it is about level overall: grades 3-4 gained 15 points on low-need districts while grades 5-8 lost 8.
 
 ## Sources (all public)
 - NYSED School Report Card databases, 2021-22 to 2025-26: https://data.nysed.gov/downloads.php (SRC2022.zip ... SRC2026.zip). Tables: Annual EM ELA, Annual EM MATH, Annual Regents Exams, BOCES and N/RC.
@@ -30,4 +31,4 @@ Run `build_data.ipynb` (set `RUN_DOWNLOAD = True` in its first code cell to redo
 
     jupyter nbconvert --to notebook --execute --inplace build_data.ipynb
     jupyter nbconvert --to notebook --execute --inplace analysis.ipynb
-Python 3.13, pandas 3.0, statsmodels 0.15, matplotlib, mdbtools 1.0.
+Python 3.13, pandas 3.1, statsmodels 0.15, matplotlib, mdbtools 1.0.
