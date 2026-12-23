@@ -9,5 +9,5 @@ MATH,3-4,All Students,219,233,65.3,75.5,-3.3,-16.4,-7.6,-6.1,-1.2,2.1,68,117
 MATH,3-4,Economically Disadvantaged,20,33,20.0,48.5,-23.5,-36.9,-25.2,-23.0,-8.3,15.2,63,66
 MATH,3-4,Not Economically Disadvantaged,199,200,69.8,80.0,-2.9,-15.3,-6.0,-3.7,-0.8,2.1,58,101
 MATH,5-7,All Students,334,319,66.5,68.0,4.2,0.8,-3.3,-1.4,-7.1,-11.3,3,112
-MATH,5-7,Economically Disadvantaged,42,49,38.1,22.4,-0.6,-2.6,-27.9,-29.2,-32.8,-32.2,0,72
-MATH,5-7,Not Economically Disadvantaged,292,270,70.5,76.3,4.4,0.1,0.0,1.7,-2.4,-6.8,9,83
+MATH,5-7,Economically Disadvantaged,42,49,38.1,22.4,-0.6,,-27.9,-29.2,-32.8,-32.2,0,72
+MATH,5-7,Not Economically Disadvantaged,292,270,70.5,76.3,4.4,,0.0,1.7,-2.4,-6.8,9,83

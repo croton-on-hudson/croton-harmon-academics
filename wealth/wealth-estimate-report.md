@@ -1,8 +1,10 @@
 # Croton-Harmon: did rising wealth lift test scores?
 
+*Part of [Croton-Harmon academic performance](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/README.md). The summary is in the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md).*
+
 December 21, 2026. [wealth-effect-report.md](wealth-effect-report.md) is the later report, with the research on timing and causes.
 
-**Rising wealth should have lifted Croton-Harmon’s scores a little against low-need districts: by about 0.5 to 2.3 points in math and 0.2 to 1.1 points in reading since 2019.** Math instead fell 6.5 points against them, so allowing for wealth makes the math decline look larger, not smaller. Reading rose 2.0 points, slightly more than wealth alone would predict. (Low-need districts are the state’s group of districts with few students in poverty, which includes Croton.)
+**Rising wealth should have lifted Croton-Harmon’s scores a little against low-need districts: by about 0.5 to 2.3 points in math and 0.2 to 1.1 points in reading since 2019.** Math instead fell 6.5 points against them, so allowing for wealth makes the math decline look larger, not smaller. Reading rose 2.0 points, slightly more than wealth alone would predict. The main report measures from 2022: on that basis wealth predicted a math gain of 0.3 to 1.5 points, and Croton’s math fell 6.1 points instead. (Low-need districts are the state’s group of districts with few students in poverty, which includes Croton.)
 
 ## Croton got richer, but sources disagree on whether it outpaced other low-need districts
 
@@ -23,15 +25,15 @@ Census rows compare the 2015-19 and 2020-24 averages. State rows compare the 201
 - **After inflation**, Croton’s typical household income rose about 23%. The low-need median barely moved.
 - **The Census figure is imprecise.** Croton is small, so the 51% could be anywhere from 30% to 74%.
 - **Federal tax returns side with the state.** Between 2015-19 and 2020-23, Croton’s average income per return grew 22%, against 20% in low-need districts. Its middle return grew 14%, against 17%.
-- **The student body doesn’t show the same shift.** Economically disadvantaged students rose from 10% to 16% of Croton’s enrollment from 2019 to 2026 (low-need median: 15% to 19%). Some of the new wealth may belong to households without children in the schools.
+- **The student body doesn’t show the same shift.** Economically disadvantaged students (the state’s label for students from low-income families, based on their families’ enrollment in aid programs) rose from 10% to 16% of Croton’s enrollment from 2019 to 2026 (low-need median: 15% to 19%). Some of the new wealth may belong to households without children in the schools.
 
 ## Census survey error is the likeliest reason the sources differ
 
 **Most of the gap between the Census and state tax figures is unexplained, and Census survey error is the likeliest reason.**
 
-These comparisons use log points, a way of measuring growth that lets rates be subtracted fairly (for small changes, a log point is about 1%). Census puts Croton’s growth in median household income 19 log points ahead of the typical low-need district. State tax records put its growth in income per pupil 2 log points ahead. That leaves a 17-point gap.
+These comparisons use log points, a way of measuring growth that lets rates be subtracted fairly (for small changes, a log point is about 1%). Census puts Croton’s growth in median household income 19 log points ahead of the typical low-need district. State tax records put its growth in income per pupil 2 log points ahead. That leaves a 17-log-point gap.
 
-| Possible reason | How much of the 17 points it explains |
+| Possible reason | How much of the 17 log points it explains |
 | --- | --- |
 | Pupil numbers | 1 to 7 points, depending on which count is used |
 | Top earners and capital gains | None |

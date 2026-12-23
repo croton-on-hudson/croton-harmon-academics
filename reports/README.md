@@ -8,10 +8,10 @@ The main write-up and the two notebooks that check its numbers and draw its char
 
 | File | What it is |
 |---|---|
-| [`academic-performance-report.md`](academic-performance-report.md) | The main report: grades 3-8, Regents, AP, national (NAEP) results, district claims, income and wealth, and the superintendent's reappointment |
+| [`academic-performance-report.md`](academic-performance-report.md) | The main report: grades 3-8, Regents, AP, test changes, national (NAEP) results, district claims, income and wealth, economically disadvantaged students, girls and boys, staffing, and the superintendent's reappointment |
 | [`number_checks.ipynb`](number_checks.ipynb) | Recomputes the report's grades 3-8 gaps, Level 4 rates, PNW BOCES ranks (with the margin in students for near-ties), national comparisons and poverty share |
 | [`charts/charts.ipynb`](charts/charts.ipynb) | Draws Charts 1-8 in the report from the tidy NYSED tables |
-| `charts/f*.png` | The chart images, written by `charts.ipynb` |
+| `charts/images/f*.png` | The chart images, written by `charts.ipynb` |
 | `charts/data/boces_peers.csv` | Pooled results for the other PNW BOCES districts, written by `charts.ipynb`. Its Advanced Designation rows need NYSED's graduation files; when those aren't present, the notebook keeps the saved rows |
 
 ## Reproduce

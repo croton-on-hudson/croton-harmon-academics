@@ -339,7 +339,10 @@ for y, k in SRC_FOR_YEAR.items():
 reg = pd.concat(reg, ignore_index=True)
 reg["pct_proficient"] = 100 * reg.prof_count / reg.tested         # Level 3+ (scale score 65+)
 # "mastery": Level 5 on Common Core 5-level exams, Level 4 on 4-level science exams
-reg["pct_mastery"] = np.where(reg.pct_L5.fillna(0) > 0, reg.pct_L5, reg.pct_L4)
+# NYSED fills PER_LEVEL5 with 0 on 4-level exams, so an exam counts as 5-level when any school or district had
+# students at Level 5 that year. (Testing each row would wrongly fall back to Level 4 where no one reached Level 5.)
+five_level = reg.groupby(["year", "exam"]).pct_L5.transform(lambda s: (s.fillna(0) > 0).any())
+reg["pct_mastery"] = np.where(five_level, reg.pct_L5, reg.pct_L4)
 reg = label(reg)
 
 # Exam families: NYSED renamed or replaced most exams between 2018 and 2026. Combine old and new versions taken

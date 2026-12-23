@@ -1,6 +1,8 @@
 # Staffing changes and Croton-Harmon’s math decline
 
-December 22, 2026.
+*Part of [Croton-Harmon academic performance](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/README.md). The summary is in the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md).*
+
+December 23, 2026.
 
 **No hiring or departure found in the public record explains the math decline.** Teacher turnover and the share of new teachers were ordinary for a low-need district. Two changes at the middle school in 2025-26 fit the timing of its largest drop, but that is not evidence that either caused it.
 
@@ -12,6 +14,9 @@ December 22, 2026.
 
 - **Elementary, spring 2023:** the drop was 3rd grade math alone. Proficiency fell from 66.4% to 46.8%, while low-need districts gained 5.6 points. None of 114 low-need districts fell as far. It was back to 66.7% a year later.
 - **Middle school, 2022 to 2026:** grades 5-7 went from 4.5 points ahead of low-need districts to 6.8 behind. The largest single-year loss against low-need districts was 2025 to 2026. Croton fell from 74.2% to 68.0% while low-need districts slipped 0.6 points, so the gap widened by 5.6 points. Only 10 of 124 low-need districts fell further.
+- **Who lost most in grades 5-7:** the loss was largest among economically disadvantaged students (the state’s label for students from low-income families, based on their families’ enrollment in aid programs). They went from 0.6 points behind the same group in low-need districts in 2022 to 32.8 behind in 2026. Boys went from 5.8 points ahead of boys in low-need districts to 9.0 behind, though their loss was not reliably larger than girls’ (see the main report on [economically disadvantaged students](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#poorer-students-fell-behind-in-middle-school-and-in-algebra-i-and-trailed-in-science) and [girls and boys](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#girls-and-boys-mostly-lost-ground-together)).
+
+The main report’s section on economically disadvantaged students gives the all-student grades 5-7 gaps as +4.2 and −7.1, about 0.3 points lower than here, because it leaves out a few low-need districts with no matching income data. The change is the same.
 
 ## Elementary school: staffing doesn’t explain a one-year, one-subject drop
 
@@ -72,13 +77,14 @@ Only the mid-year departure came before the June 2026 Regents. Two colleagues ea
 
 ## Board votes could miss a math-specific staffing change
 
-**Board votes don’t show who taught math, reassignments or short absences, so a math-specific staffing change could be missing.**
+**Board votes don’t show who taught math, reassignments or short absences, and some 2026 votes were not read, so a math-specific staffing change could be missing.**
 
 - **Who taught math.** Many elementary-certified teachers cover several subjects, and most votes don’t give a grade. Five PVC retirements from 2022 to 2024 were recorded without a subject, so a math departure could be among them.
 - **Reassignments.** Moving a teacher between grades or subjects needs no board vote.
 - **Short absences.** Only leaves that went to the board are counted.
 - **Discussion.** Meetings in 2022-23 have only YouTube automatic captions, which were not searched for staffing decisions.
 - **Turnover by school.** The state publishes it only for the whole district.
+- **Unread items.** Some 2026 board items were not read (listed under [Sources](#sources)).
 
 ## Questions for the district
 
@@ -91,7 +97,7 @@ Only the mid-year departure came before the June 2026 Regents. Two colleagues ea
 
 Figures are computed in [`staffing_checks.ipynb`](staffing_checks.ipynb) from the tables in [`data/`](data/); the hire and departure counts were made by hand from BoardDocs votes.
 
-- [Board of Education agendas](https://go.boarddocs.com/ny/chufsd/Board.nsf/Public): every instructional and administrative personnel item found from June 2020 to August 2026
+- [Board of Education agendas](https://go.boarddocs.com/ny/chufsd/Board.nsf/Public): instructional and administrative personnel items from June 2020 to August 2026. Seven items from the July 16 and September 3, 2026 meetings (non-instructional, coaching, mentor and co-curricular), and every meeting from September 17, 2026 on, were not read.
 - [NYSED data downloads](https://data.nysed.gov/downloads.php): Student and Educator databases 2018-2025, and School Report Card databases 2022-2026
 - [CET budget presentation, April 2026](https://croton.news/document/8519), for the eight new staff
 - [croton.news](https://croton.news) transcripts, which are AI-generated and can contain errors

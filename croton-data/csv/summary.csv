@@ -211,7 +211,7 @@ Regents Algebra I: % scoring 65+ (all takers incl. grade 8),2026,77.2,60.3,87.7,
 "Regents Algebra I: % at mastery (85+ math/ELA, top level)",2021,32.0,19.0,35.0,33.0,,44.0,3.0,-12.0,3.0,13.0,-15.0,-7.0,-3.0,True,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,False
 "Regents Algebra I: % at mastery (85+ math/ELA, top level)",2022,30.0,13.0,33.0,24.0,,48.0,11.0,-2.0,-6.0,17.0,4.0,-2.0,-3.0,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
 "Regents Algebra I: % at mastery (85+ math/ELA, top level)",2023,27.0,15.0,39.0,24.0,,43.0,12.0,-3.0,2.0,12.0,-5.0,6.0,-12.0,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
-"Regents Algebra I: % at mastery (85+ math/ELA, top level)",2024,25.3,11.5,38.3,23.4,,37.0,12.5,-1.7,-3.5,13.8,1.8,-0.7,-13.0,True,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
+"Regents Algebra I: % at mastery (85+ math/ELA, top level)",2024,25.3,11.5,38.3,23.4,,37.0,10.7,-1.7,-3.5,13.8,1.8,-0.7,-13.0,True,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
 "Regents Algebra I: % at mastery (85+ math/ELA, top level)",2025,27.0,12.0,36.0,22.0,,46.0,3.0,1.7,0.5,15.0,1.2,-2.3,-9.0,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
 "Regents Algebra I: % at mastery (85+ math/ELA, top level)",2026,19.0,12.0,37.0,22.0,,26.0,2.0,-8.0,0.0,7.0,-8.0,1.0,-18.0,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
 Regents Algebra I: number tested,2018,149.0,278337.0,34190.0,14716.0,,69.0,78.0,,,-278188.0,,,-34041.0,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,False
@@ -320,8 +320,8 @@ Regents US History: % scoring 65+ (all takers incl. grade 8),2025,76.9,75.0,92.5
 Regents US History: % scoring 65+ (all takers incl. grade 8),2026,84.8,80.1,94.9,86.9,,,83.9,7.9,5.0,4.8,2.9,2.4,-10.1,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
 "Regents US History: % at mastery (85+ math/ELA, top level)",2018,41.0,46.0,74.0,55.0,,,40.0,,,-5.0,,,-33.0,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,False
 "Regents US History: % at mastery (85+ math/ELA, top level)",2019,41.0,44.0,74.0,54.0,,,43.0,-0.0,-2.0,-3.0,2.0,0.0,-33.0,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,False
-"Regents US History: % at mastery (85+ math/ELA, top level)",2023,21.0,21.0,40.0,27.0,,,25.0,-20.0,-23.0,0.0,3.0,-34.0,-19.0,True,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
-"Regents US History: % at mastery (85+ math/ELA, top level)",2024,13.0,18.0,37.0,24.0,,,15.0,-8.0,-3.0,-5.0,-5.0,-3.0,-24.0,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
+"Regents US History: % at mastery (85+ math/ELA, top level)",2023,0.0,21.0,40.0,27.0,,,0.0,-41.0,-23.0,-21.0,-18.0,-34.0,-40.0,True,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
+"Regents US History: % at mastery (85+ math/ELA, top level)",2024,13.0,18.0,37.0,24.0,,,15.0,13.0,-3.0,-5.0,16.0,-3.0,-24.0,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
 "Regents US History: % at mastery (85+ math/ELA, top level)",2025,4.0,19.0,40.0,27.0,,,4.0,-9.0,1.0,-15.0,-10.0,3.0,-36.0,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
 "Regents US History: % at mastery (85+ math/ELA, top level)",2026,12.0,21.0,42.0,28.0,,,13.0,8.0,2.0,-9.0,6.0,2.0,-30.0,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
 Regents US History: number tested,2018,22.0,213224.0,31035.0,11522.0,,,20.0,,,-213202.0,,,-31013.0,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,False
@@ -371,7 +371,7 @@ Regents Earth Science: % scoring 65+ (all takers incl. grade 8),2026,43.8,50.4,7
 "Regents Earth Science: % at mastery (85+ math/ELA, top level)",2023,37.0,29.0,53.0,35.0,,,37.0,-14.0,2.0,8.0,-16.0,4.0,-16.0,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
 "Regents Earth Science: % at mastery (85+ math/ELA, top level)",2024,44.0,30.0,55.0,35.0,,,43.0,7.0,1.0,14.0,6.0,2.0,-11.0,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
 "Regents Earth Science: % at mastery (85+ math/ELA, top level)",2025,45.0,21.6,46.4,25.5,,,45.0,1.0,-8.4,23.4,9.4,-8.6,-1.4,True,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
-"Regents Earth Science: % at mastery (85+ math/ELA, top level)",2026,9.0,7.7,18.3,16.8,,,10.0,-36.0,-13.8,1.3,-22.2,-28.1,-9.3,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
+"Regents Earth Science: % at mastery (85+ math/ELA, top level)",2026,0.0,7.7,18.3,16.8,,,0.0,-45.0,-13.8,-7.7,-31.2,-28.1,-18.3,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,True
 Regents Earth Science: number tested,2018,92.0,155257.0,27805.0,8765.0,,25.0,67.0,,,-155165.0,,,-27713.0,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,False
 Regents Earth Science: number tested,2019,76.0,149683.0,27247.0,8782.0,,,76.0,-16.0,-5574.0,-149607.0,5558.0,-558.0,-27171.0,False,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,False
 Regents Earth Science: number tested,2021,35.0,31142.0,9245.0,1871.0,,,35.0,-41.0,-118541.0,-31107.0,118500.0,-18002.0,-9210.0,True,"SRC2018, SRC2019, SRC2021, SRC2022, SRC2023, SRC2024, SRC2025, SRC2026",,False

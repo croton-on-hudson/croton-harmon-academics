@@ -1,8 +1,10 @@
 # Why rising wealth didn’t lift Croton-Harmon’s scores
 
-December 22, 2026.
+*Part of [Croton-Harmon academic performance](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/README.md). The summary is in the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md).*
 
-**Rising wealth should have added only a point or so to Croton’s math scores, and there is little sign that a larger gain is still on its way. What needs explaining is a loss at the middle school: grades 5-7 math fell 11 points against low-need districts between 2022 and 2026.** Economically disadvantaged students (the state’s label for students from low-income families, based on enrollment in aid programs) lost the most ground, but other students lost ground too. The data show where the loss happened. They don’t show why.
+December 23, 2026.
+
+**Rising wealth should have added only a point or so to Croton’s math scores, and there is little sign that a larger gain is still on its way. What needs explaining is a loss at the middle school: grades 5-7 math fell 11 points against low-need districts between 2022 and 2026.** Economically disadvantaged students (the state’s label for students from low-income families, based on enrollment in aid programs; disadvantaged, for short) lost the most ground, but other students lost ground too. The data show where the loss happened. They don’t show why.
 
 “Low-need districts” are the state’s group of districts with few students in poverty, which includes Croton. Points are percentage points of students scoring proficient.
 
@@ -19,7 +21,7 @@ December 22, 2026.
 | [US house prices](https://www.asc.ohio-state.edu/blau.12/docs/JRER.pdf), 2017 | Higher local prices slightly lowered math scores and had no consistent effect on reading |
 | [Stanford district trends](https://edopportunity.org/papers/seda%20district%20trends%20paper.pdf) | Changes in who lives in a district explained less than 1% of differences in score trends |
 
-Rich districts do score higher. But [Stanford research](https://edopportunity.org/papers/wp17-12-v201712.pdf) ties affluence much more closely to scores in 3rd grade than to how much students learn from 3rd to 8th grade. The correlations are 0.68 and 0.32, on a scale where 1 means the two always move together and 0 means no link. Wealth mostly gives children a head start. Growth after that depends more on schools, though families still matter.
+Rich districts do score higher. But [Stanford research](https://edopportunity.org/papers/wp17-12-v201712.pdf) ties affluence much more closely to scores in 3rd grade than to how much students learn from 3rd to 8th grade. The correlations are 0.68 and 0.32, on a scale where 1 means the two always move together and 0 means no link. Wealth is tied mostly to where children start. How much they learn after that is less closely tied to wealth.
 
 ## Is there a delay? It depends on how the money works
 
@@ -34,7 +36,7 @@ No study we found gives a single waiting time for a town like Croton. The resear
 | Richer families move in, bringing well-prepared children | As soon as the children enroll | Already, though few new students arrive each year |
 | A better start before age 5 | Until those children reach the tests | 3rd grade from about 2026, 5th grade from about 2028 |
 
-We also tested for a delay across about 630 New York districts. That is more than the about 610 behind the 0.3 to 1.5 point estimate below, because this test uses only state tax records, so it keeps districts with missing Census income or with incomes above the Census top value. Those whose incomes grew fastest from 2012-13 to 2018-19 did not gain more in math from 2022 to 2026. They gained slightly less. That argues against a general delayed boost, but doesn’t rule one out for the youngest children.
+We also tested for a delay across about 630 New York districts. This test uses only state tax records. So it keeps districts that are missing Census income or are above the Census top value, about 20 more than the 610 behind the 0.3 to 1.5 point estimate below. Those whose incomes grew fastest from 2012-13 to 2018-19 did not gain more in math from 2022 to 2026. They gained slightly less. That argues against a general delayed boost, but doesn’t rule one out for the youngest children.
 
 ## Croton’s wealth was already rising by 2022
 
@@ -76,7 +78,9 @@ One other explanation remains open: lower-income households leaving would also r
 | Math, grades 3-4 | −3.3 | −1.2 | +2.1 |
 | Math, grades 5-7 | +4.2 | −7.1 | −11.3 |
 
-Grade 8 math is left out because many districts’ strongest students skip that test. Gaps here match the main report’s section on disadvantaged students, but can differ by up to 0.3 points from its by-school figures and from the initiatives and staffing write-ups, because a few low-need districts with no matching income data are left out. At the high school, Geometry, Chemistry and English mastery rates also lost ground, as the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md) shows.
+Grade 8 math is left out because many districts’ strongest students skip that test. Gaps here match the main report’s section on poorer students, but can differ by up to 0.3 points from its by-school figures and from the initiatives and staffing write-ups, because a few low-need districts with no matching income data are left out. At the high school, Geometry, Algebra I and English mastery rates and the Chemistry pass rate also lost ground, as the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md) shows. Part of the Algebra I drop reflects nearly every 8th grader now taking the exam.
+
+By sex, boys in grades 5-7 went from 5.8 points ahead of boys in low-need districts in math in 2022 to 9.0 behind in 2026. Only 3 of 107 other low-need districts saw boys lose more ground. Girls went from 2.4 points ahead to 4.5 behind. Boys’ loss was not reliably larger than girls’: the difference between them is within chance (see the main report on [girls and boys](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#girls-and-boys-mostly-lost-ground-together) and the [girls and boys write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/sex/girls-and-boys-report.md)).
 
 ## Students from poorer families lost the most in middle school math
 
@@ -93,12 +97,13 @@ Grade 8 math is left out because many districts’ strongest students skip that 
 | Other students | 376 | +8.8 | +7.7 | −1 |
 
 - **The economically disadvantaged group is small, but the math pattern has lasted three years.** The gap has been about 28 points or more each year since 2024. Allowing for chance, the loss is between 14 and 51 points. None of 72 low-need districts did worse.
-- **Each group accounts for a little under half of the total math loss.** Disadvantaged students are only 15% of those tested, but their loss was about five times as large as other students’.
+- **Each group accounts for a little under half of the total math loss.** Disadvantaged students are only about 1 in 6 of those tested, but their loss was about five times as large as other students’.
 - **The growing share of disadvantaged students is not the main reason.** The change in the mix explains about 1 of the 11 points.
 - **Grades 5-8 reading fell too, but less than math.** Disadvantaged students’ share proficient fell from 41% in 2022 to 27% in 2026, and only 5 of the 77 low-need districts with results for this group did worse. Other students were 78.5% proficient in both years. The group is small (66 tested in 2026, so one student is about 1.5 points), and its gap moved up and down along the way (−5.0 in 2024, −12.8 in 2025).
 - **In grades 3-4 the reverse happened.** Disadvantaged students closed most of their gap in both reading and math.
+- **On Regents exams and at the high school, disadvantaged students trailed on Algebra I and science, but not in graduation.** In 2026 they were 21 points behind the same group in low-need districts on the Algebra I Regents. Part of any 2026 Algebra I gap reflects Croton entering nearly its whole 8th grade for the exam. They also trailed on the Living Environment, Earth Science and Chemistry Regents. In English and Global History they were 7-9 points behind in 2026, but not clearly behind over 2022-2026. On AP exams they were about 4-5 points behind in 2024 and 2025, on the courses with results shown. They graduated on time at the same rate as the same group in low-need districts (see the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#poorer-students-fell-behind-in-middle-school-and-in-algebra-i-and-trailed-in-science)).
 
-Rising wealth in town may do little for disadvantaged students if, as seems likely, their families are not the ones who became wealthier. Other students had more to gain from it, and they also slipped.
+Rising wealth in town may do little for disadvantaged students if their families are not the ones who became wealthier. The data don’t show which families gained. Other students had more to gain from it, and they also slipped.
 
 ## The best-supported explanations: a small boost and a middle school math loss
 
@@ -126,7 +131,7 @@ Fast income growth didn’t hold other districts back. In the 24 low-need distri
 ## Limits
 
 - These are patterns across districts and groups, not proof of cause.
-- The student groups overlap with others, such as students with disabilities, who also lost ground in grades 5-7 math. The data can’t separate them.
+- The student groups overlap with others, such as students with disabilities, who also lost ground in grades 5-7 math. They went from about 4 points ahead of the same group in low-need districts in 2022 to about 18 behind in 2026 (about 45 students a year; [`wealth_timing.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_timing.ipynb), section 5b). The data can’t separate the groups.
 - Who counts as disadvantaged depends on enrollment in aid programs, which can change over time.
 - Most studies here cover low-income families or other countries. None looked specifically at well-off districts like Croton.
 - IRS figures come by zip code and are split between districts by an estimate. They stop at 2023.

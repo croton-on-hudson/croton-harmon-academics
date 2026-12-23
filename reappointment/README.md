@@ -8,13 +8,15 @@
 
 ## The board voted 6-0 for a new five-year term
 
+**The board approved a new five-year term 6-0, and the contract amendment names no academic measure.**
+
 - A new five-year term, June 12, 2025 to June 11, 2030, replacing his earlier appointment, plus an amendment to his July 1, 2023 employment agreement ([minutes, item 5.3][minutes]).
 - The [amendment][amendment] sets his 2025-26 salary at $282,000. Later raises depend on "a qualitative evaluation of his performance". The amendment names no academic measure. We did not review the underlying 2023 agreement.
 - It passed 6-0. Trustee Omar Mayyasi was absent.
 
 ## Trustees praised his leadership, not results
 
-In speaking order. Times link to the video.
+**All six trustees who spoke praised his leadership; none cited a measured result.** In speaking order. Times link to the video.
 
 | Trustee | What they praised | Anything about academics? |
 |---|---|---|
@@ -27,7 +29,7 @@ In speaking order. Times link to the video.
 
 ## Academics did come up, from the public
 
-Before the vote, several residents raised academics or asked the board to wait:
+**Five residents raised academics or asked the board to wait before the vote:**
 
 - James Curran asked for performance metrics and evaluation criteria to be published first ([26:10](https://www.youtube.com/watch?v=P-88M8ja7EA&t=1570s)).
 - Nicole Curran criticized the elementary literacy curriculum and academic rigor ([26:43](https://www.youtube.com/watch?v=P-88M8ja7EA&t=1603s)).
@@ -54,6 +56,8 @@ In the captioned meetings before the vote, no one gave figures for the state tes
 
 ## The yearly performance report stopped, and trustees asked for it
 
+**No yearly performance report was given from January 2022 to the vote, though trustees asked for one four times in 2022.**
+
 BoardDocs agendas list an "Annual Report" on October 17, 2017, January 17, 2019, January 16, 2020 and October 21, 2021. The [2021 report](https://go.boarddocs.com/ny/chufsd/Board.nsf/pfiles/C8BKN752A366/$file/2020-21%20Student%20Performance%20Overview.pdf) covered reading and math assessments, grades, and AP averages against New York and the world. None is listed after Walker started in January 2022.
 
 | Date | What was asked | What the board was told |
@@ -77,6 +81,8 @@ Every mention we relied on, with speaker confidence, is in [`score_mentions.csv`
 
 ## By 2024, Croton's math lead over the state had shrunk
 
+**By 2024, Croton's grades 3-8 math lead over the state had shrunk from 26 to 19 points, while its reading lead was about the same (23 points in 2022, 22 in 2024).**
+
 The spring 2025 results were not part of the discussion. The spring 2024 results were the latest full year the board could have used. Percent proficient, grades 3-8, from [`croton-data/csv/summary.csv`](../croton-data/csv/summary.csv):
 
 | | 2022 | 2023 | 2024 |
@@ -91,7 +97,7 @@ Low-need districts are the state's group of districts with few students in pover
 
 So if "upward trajectory" meant test scores, these results don't support it once state trends are considered. Reading was flat against the state, and the math lead had shrunk by about 7 points. Croton's raw math rate rose, but the state's rose more. Because the tests changed in 2023, raw rates from before and after that year can't be compared. Haber may have meant something else.
 
-State results by family income, also public by then, showed economically disadvantaged students in grades 5-7 falling from 0.6 to 27.9 points behind the same group in low-need districts in math between 2022 and 2024 ([data](../wealth/data/gap_by_income_group.csv)). The state released the 2024 results on [November 14, 2024](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson). No trustee mentioned this. The [main report](../reports/academic-performance-report.md#the-2025-reappointment-no-trustee-cited-academic-results) sets it beside Diamond's remarks about engaging all students, with the elementary gains and small group sizes.
+Economically disadvantaged students are the state's label for students from low-income families, based on their families' enrollment in aid programs. Results by family income were also public by then. In grades 5-7 math, these students went from 0.6 to 27.9 points behind the same group in low-need districts between 2022 and 2024 ([data](../wealth/data/gap_by_income_group.csv)). They also trailed the same group on the Living Environment Regents, which nearly all PVC 8th graders take: by 11.8 points in 2022, 3.5 in 2023 and 13.1 in 2024 ([`high_school_by_income.ipynb`](../trend-adjusted/high_school_by_income.ipynb)). Only 19-22 of them took it each year, so one student moves the rate by about 5 points. The state released the 2024 results on [November 14, 2024](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson). No trustee mentioned this. The [main report](../reports/academic-performance-report.md#the-2025-reappointment-no-trustee-cited-academic-results) sets it beside Diamond's remarks about engaging all students, with the elementary gains and small group sizes.
 
 ## Limits
 

@@ -10,6 +10,6 @@ Kept apart from `../analysis.ipynb` on purpose. The main report uses its results
 
 `algebra1_by_income.ipynb` compares Croton's economically disadvantaged and other students on the Algebra I Regents with the same groups in low-need districts (2022-2026; Croton alone from 2021), and follows PVC's disadvantaged 8th graders under Algebra for All. It reads `../data/raw_extracts/`, `../data/full_extracts/` and the low-need district list in `../../initiatives/data/district_grades_2022_2026.csv.gz`, and writes nothing.
 
-Inputs: `../data/region_tidy.csv` (NYSED "Annual EM MATH" tables, including the Combined7Math, Combined8Math and RegentsMath8 rows, SRC2022-SRC2026), built by `../build_data.ipynb`.
+Inputs for `analysis_algebra.ipynb`: `../data/region_tidy.csv` (NYSED "Annual EM MATH" tables, including the Combined7Math, Combined8Math and RegentsMath8 rows, SRC2022-SRC2026), built by `../build_data.ipynb`.
 `algebra_adjustment.csv`: Croton-Harmon minus each comparison group, 2022-2026, under five measures.
 Croton-Harmon 2023-24 combined grade 8 counts are suppressed by NYSED; they are estimated from the grade 8 test plus 2-3 Regents-only students counted as proficient (max error about 2.5 points in grade 8).
