@@ -77,7 +77,7 @@ APPEARS_IN = {'report': 'reports/academic-performance-report.md', 'catalog': 'cl
               'staffing': 'staffing/staffing-report.md', 'reappointment': 'reappointment/README.md'}
 TOPICS = ['covid', 'statewide-rise', 'test-changes', 'algebra-for-all', 'ap-scoring-change', 'wealth', 'staffing',
           'awards', 'college', 'cohort', 'students-with-disabilities', 'economically-disadvantaged', 'initiatives',
-          'reappointment']
+          'reappointment', 'gender']
 LABEL_COLORS = {'kind': '1d76db', 'school': '0e8a16', 'test': '5319e7', 'regents': 'b392f0', 'subject': 'fbca04',
                 'grade': 'c2e0c6', 'compare': 'f9d0c4', 'measure': 'bfdadc', 'topic': 'd4c5f9', 'verdict': 'e99695',
                 'in': 'ededed'}

@@ -17,6 +17,7 @@ reports/charts/grad_files/
 **/cache/
 *.mdb
 *.accdb
+*.ns.pkl
 
 # Secrets and local settings
 .env
