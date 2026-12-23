@@ -1,0 +1,262 @@
+family,exam,entity_role,year,tested
+Algebra I,REG_COMALG1,CHHS,2018,78
+Algebra I,REG_COMALG1,CHHS,2019,83
+Algebra I,REG_COMALG1,PVC,2018,69
+Algebra I,REG_COMALG1,PVC,2019,55
+Algebra I,REG_COMALG1,Westchester,2018,14716
+Algebra I,REG_COMALG1,Westchester,2019,14809
+Algebra I,REG_COMALG1,district,2018,149
+Algebra I,REG_COMALG1,district,2019,139
+Algebra I,Regents Algebra I,CHHS,2024,50
+Algebra I,Regents Algebra I,CHHS,2025,60
+Algebra I,Regents Algebra I,CHHS,2026,56
+Algebra I,Regents Algebra I,PVC,2024,68
+Algebra I,Regents Algebra I,PVC,2025,82
+Algebra I,Regents Algebra I,PVC,2026,122
+Algebra I,Regents Algebra I,Westchester,2024,12336
+Algebra I,Regents Algebra I,Westchester,2025,14932
+Algebra I,Regents Algebra I,Westchester,2026,15246
+Algebra I,Regents Algebra I,district,2024,118
+Algebra I,Regents Algebra I,district,2025,147
+Algebra I,Regents Algebra I,district,2026,180
+Algebra I,Regents Common Core Algebra I,CHHS,2021,30
+Algebra I,Regents Common Core Algebra I,CHHS,2022,57
+Algebra I,Regents Common Core Algebra I,CHHS,2023,82
+Algebra I,Regents Common Core Algebra I,CHHS,2024,6
+Algebra I,Regents Common Core Algebra I,PVC,2021,73
+Algebra I,Regents Common Core Algebra I,PVC,2022,64
+Algebra I,Regents Common Core Algebra I,PVC,2023,75
+Algebra I,Regents Common Core Algebra I,Westchester,2021,3350
+Algebra I,Regents Common Core Algebra I,Westchester,2022,11573
+Algebra I,Regents Common Core Algebra I,Westchester,2023,13375
+Algebra I,Regents Common Core Algebra I,Westchester,2024,1944
+Algebra I,Regents Common Core Algebra I,district,2021,103
+Algebra I,Regents Common Core Algebra I,district,2022,122
+Algebra I,Regents Common Core Algebra I,district,2023,158
+Algebra I,Regents Common Core Algebra I,district,2024,7
+Algebra II,REG_COMALG2,CHHS,2018,2
+Algebra II,REG_COMALG2,CHHS,2019,1
+Algebra II,REG_COMALG2,Westchester,2018,3079
+Algebra II,REG_COMALG2,Westchester,2019,2929
+Algebra II,REG_COMALG2,district,2018,2
+Algebra II,REG_COMALG2,district,2019,1
+Algebra II,Regents Algebra II,Westchester,2026,2435
+Algebra II,Regents Common Core Algebra II,Westchester,2021,0
+Algebra II,Regents Common Core Algebra II,Westchester,2022,2847
+Algebra II,Regents Common Core Algebra II,Westchester,2023,2745
+Algebra II,Regents Common Core Algebra II,Westchester,2024,2741
+Algebra II,Regents Common Core Algebra II,Westchester,2025,2533
+Algebra II,Regents Common Core Algebra II,Westchester,2026,103
+Algebra II,Regents Common Core Algebra II,district,2023,1
+Biology / Living Environment,REG_LENV,CHHS,2018,71
+Biology / Living Environment,REG_LENV,CHHS,2019,39
+Biology / Living Environment,REG_LENV,PVC,2018,99
+Biology / Living Environment,REG_LENV,PVC,2019,94
+Biology / Living Environment,REG_LENV,Westchester,2018,13480
+Biology / Living Environment,REG_LENV,Westchester,2019,13482
+Biology / Living Environment,REG_LENV,district,2018,171
+Biology / Living Environment,REG_LENV,district,2019,134
+Biology / Living Environment,Regents Life Science: Biology,Westchester,2025,6714
+Biology / Living Environment,Regents Life Science: Biology,Westchester,2026,10530
+Biology / Living Environment,Regents Living Environment,CHHS,2021,3
+Biology / Living Environment,Regents Living Environment,CHHS,2023,4
+Biology / Living Environment,Regents Living Environment,CHHS,2024,8
+Biology / Living Environment,Regents Living Environment,CHHS,2025,12
+Biology / Living Environment,Regents Living Environment,CHHS,2026,11
+Biology / Living Environment,Regents Living Environment,PVC,2021,123
+Biology / Living Environment,Regents Living Environment,PVC,2022,136
+Biology / Living Environment,Regents Living Environment,PVC,2023,125
+Biology / Living Environment,Regents Living Environment,PVC,2024,120
+Biology / Living Environment,Regents Living Environment,PVC,2025,118
+Biology / Living Environment,Regents Living Environment,Westchester,2021,3143
+Biology / Living Environment,Regents Living Environment,Westchester,2022,10475
+Biology / Living Environment,Regents Living Environment,Westchester,2023,11443
+Biology / Living Environment,Regents Living Environment,Westchester,2024,11880
+Biology / Living Environment,Regents Living Environment,Westchester,2025,7296
+Biology / Living Environment,Regents Living Environment,Westchester,2026,3261
+Biology / Living Environment,Regents Living Environment,district,2021,127
+Biology / Living Environment,Regents Living Environment,district,2022,137
+Biology / Living Environment,Regents Living Environment,district,2023,132
+Biology / Living Environment,Regents Living Environment,district,2024,130
+Biology / Living Environment,Regents Living Environment,district,2025,130
+Biology / Living Environment,Regents Living Environment,district,2026,11
+Chemistry,REG_CHEM_PS,CHHS,2018,40
+Chemistry,REG_CHEM_PS,CHHS,2019,44
+Chemistry,REG_CHEM_PS,Westchester,2018,6069
+Chemistry,REG_CHEM_PS,Westchester,2019,5665
+Chemistry,REG_CHEM_PS,district,2018,40
+Chemistry,REG_CHEM_PS,district,2019,44
+Chemistry,Regents Phy Set/Chemistry,CHHS,2021,0
+Chemistry,Regents Phy Set/Chemistry,CHHS,2022,50
+Chemistry,Regents Phy Set/Chemistry,CHHS,2023,73
+Chemistry,Regents Phy Set/Chemistry,CHHS,2024,76
+Chemistry,Regents Phy Set/Chemistry,CHHS,2025,62
+Chemistry,Regents Phy Set/Chemistry,CHHS,2026,100
+Chemistry,Regents Phy Set/Chemistry,PVC,2025,1
+Chemistry,Regents Phy Set/Chemistry,Westchester,2021,0
+Chemistry,Regents Phy Set/Chemistry,Westchester,2022,5033
+Chemistry,Regents Phy Set/Chemistry,Westchester,2023,5284
+Chemistry,Regents Phy Set/Chemistry,Westchester,2024,4704
+Chemistry,Regents Phy Set/Chemistry,Westchester,2025,4282
+Chemistry,Regents Phy Set/Chemistry,Westchester,2026,2739
+Chemistry,Regents Phy Set/Chemistry,district,2021,0
+Chemistry,Regents Phy Set/Chemistry,district,2022,50
+Chemistry,Regents Phy Set/Chemistry,district,2023,73
+Chemistry,Regents Phy Set/Chemistry,district,2024,76
+Chemistry,Regents Phy Set/Chemistry,district,2025,64
+Chemistry,Regents Phy Set/Chemistry,district,2026,100
+Chemistry,Regents Physical Science: Chemistry,Westchester,2026,1232
+ELA,REG_COMENG,CHHS,2018,113
+ELA,REG_COMENG,CHHS,2019,134
+ELA,REG_COMENG,Westchester,2018,11754
+ELA,REG_COMENG,Westchester,2019,11969
+ELA,REG_COMENG,district,2018,114
+ELA,REG_COMENG,district,2019,136
+ELA,Regents Common Core English Language Art,CHHS,2021,17
+ELA,Regents Common Core English Language Art,CHHS,2022,93
+ELA,Regents Common Core English Language Art,CHHS,2023,123
+ELA,Regents Common Core English Language Art,CHHS,2024,136
+ELA,Regents Common Core English Language Art,CHHS,2025,240
+ELA,Regents Common Core English Language Art,CHHS,2026,18
+ELA,Regents Common Core English Language Art,Westchester,2021,1529
+ELA,Regents Common Core English Language Art,Westchester,2022,10684
+ELA,Regents Common Core English Language Art,Westchester,2023,11700
+ELA,Regents Common Core English Language Art,Westchester,2024,11777
+ELA,Regents Common Core English Language Art,Westchester,2025,11726
+ELA,Regents Common Core English Language Art,Westchester,2026,4059
+ELA,Regents Common Core English Language Art,district,2021,17
+ELA,Regents Common Core English Language Art,district,2022,93
+ELA,Regents Common Core English Language Art,district,2023,126
+ELA,Regents Common Core English Language Art,district,2024,139
+ELA,Regents Common Core English Language Art,district,2025,242
+ELA,Regents Common Core English Language Art,district,2026,19
+ELA,Regents English Language Arts,CHHS,2026,122
+ELA,Regents English Language Arts,Westchester,2026,8762
+ELA,Regents English Language Arts,district,2026,125
+Earth Science,REG_ESCI_PS,CHHS,2018,67
+Earth Science,REG_ESCI_PS,CHHS,2019,76
+Earth Science,REG_ESCI_PS,PVC,2018,25
+Earth Science,REG_ESCI_PS,Westchester,2018,8765
+Earth Science,REG_ESCI_PS,Westchester,2019,8782
+Earth Science,REG_ESCI_PS,district,2018,92
+Earth Science,REG_ESCI_PS,district,2019,76
+Earth Science,Regents Earth and Space Sciences,CHHS,2026,31
+Earth Science,Regents Earth and Space Sciences,Westchester,2025,3355
+Earth Science,Regents Earth and Space Sciences,Westchester,2026,4937
+Earth Science,Regents Earth and Space Sciences,district,2025,1
+Earth Science,Regents Earth and Space Sciences,district,2026,32
+Earth Science,Regents Phy Set/Earth Sci,CHHS,2021,35
+Earth Science,Regents Phy Set/Earth Sci,CHHS,2022,77
+Earth Science,Regents Phy Set/Earth Sci,CHHS,2023,75
+Earth Science,Regents Phy Set/Earth Sci,CHHS,2024,37
+Earth Science,Regents Phy Set/Earth Sci,CHHS,2025,22
+Earth Science,Regents Phy Set/Earth Sci,CHHS,2026,1
+Earth Science,Regents Phy Set/Earth Sci,PVC,2022,1
+Earth Science,Regents Phy Set/Earth Sci,Westchester,2021,1871
+Earth Science,Regents Phy Set/Earth Sci,Westchester,2022,7172
+Earth Science,Regents Phy Set/Earth Sci,Westchester,2023,7891
+Earth Science,Regents Phy Set/Earth Sci,Westchester,2024,7699
+Earth Science,Regents Phy Set/Earth Sci,Westchester,2025,4122
+Earth Science,Regents Phy Set/Earth Sci,Westchester,2026,1495
+Earth Science,Regents Phy Set/Earth Sci,district,2021,35
+Earth Science,Regents Phy Set/Earth Sci,district,2022,80
+Earth Science,Regents Phy Set/Earth Sci,district,2023,75
+Earth Science,Regents Phy Set/Earth Sci,district,2024,39
+Earth Science,Regents Phy Set/Earth Sci,district,2025,22
+Earth Science,Regents Phy Set/Earth Sci,district,2026,2
+Geometry,REG_COMGEOM,CHHS,2018,62
+Geometry,REG_COMGEOM,CHHS,2019,67
+Geometry,REG_COMGEOM,PVC,2018,1
+Geometry,REG_COMGEOM,PVC,2019,1
+Geometry,REG_COMGEOM,Westchester,2018,5446
+Geometry,REG_COMGEOM,Westchester,2019,5359
+Geometry,REG_COMGEOM,district,2018,63
+Geometry,REG_COMGEOM,district,2019,68
+Geometry,Regents Common Core Geometry,CHHS,2021,0
+Geometry,Regents Common Core Geometry,CHHS,2022,72
+Geometry,Regents Common Core Geometry,CHHS,2023,63
+Geometry,Regents Common Core Geometry,CHHS,2024,68
+Geometry,Regents Common Core Geometry,CHHS,2025,2
+Geometry,Regents Common Core Geometry,PVC,2022,2
+Geometry,Regents Common Core Geometry,PVC,2023,1
+Geometry,Regents Common Core Geometry,Westchester,2021,0
+Geometry,Regents Common Core Geometry,Westchester,2022,4891
+Geometry,Regents Common Core Geometry,Westchester,2023,5369
+Geometry,Regents Common Core Geometry,Westchester,2024,4793
+Geometry,Regents Common Core Geometry,Westchester,2025,481
+Geometry,Regents Common Core Geometry,district,2021,0
+Geometry,Regents Common Core Geometry,district,2022,75
+Geometry,Regents Common Core Geometry,district,2023,64
+Geometry,Regents Common Core Geometry,district,2024,68
+Geometry,Regents Common Core Geometry,district,2025,2
+Geometry,Regents Geometry,CHHS,2025,70
+Geometry,Regents Geometry,CHHS,2026,101
+Geometry,Regents Geometry,Westchester,2025,4686
+Geometry,Regents Geometry,Westchester,2026,4572
+Geometry,Regents Geometry,district,2025,70
+Geometry,Regents Geometry,district,2026,101
+Global History,REG_GLHIST,CHHS,2018,12
+Global History,REG_GLHIST,Westchester,2018,1974
+Global History,REG_GLHIST,district,2018,13
+Global History,REG_GLHIST_T,CHHS,2018,138
+Global History,REG_GLHIST_T,CHHS,2019,9
+Global History,REG_GLHIST_T,Westchester,2018,11769
+Global History,REG_GLHIST_T,Westchester,2019,6724
+Global History,REG_GLHIST_T,district,2018,139
+Global History,REG_GLHIST_T,district,2019,9
+Global History,REG_NF_GLHIST,CHHS,2019,118
+Global History,REG_NF_GLHIST,Westchester,2019,6438
+Global History,REG_NF_GLHIST,district,2019,118
+Global History,Regents Global History and Geography,CHHS,2026,126
+Global History,Regents Global History and Geography,Westchester,2026,11789
+Global History,Regents Global History and Geography,district,2026,126
+Global History,Regents NF Global History,CHHS,2021,0
+Global History,Regents NF Global History,CHHS,2022,117
+Global History,Regents NF Global History,CHHS,2023,135
+Global History,Regents NF Global History,CHHS,2024,138
+Global History,Regents NF Global History,CHHS,2025,126
+Global History,Regents NF Global History,Westchester,2021,0
+Global History,Regents NF Global History,Westchester,2022,10459
+Global History,Regents NF Global History,Westchester,2023,11565
+Global History,Regents NF Global History,Westchester,2024,10916
+Global History,Regents NF Global History,Westchester,2025,11588
+Global History,Regents NF Global History,district,2021,0
+Global History,Regents NF Global History,district,2022,119
+Global History,Regents NF Global History,district,2023,136
+Global History,Regents NF Global History,district,2024,139
+Global History,Regents NF Global History,district,2025,130
+Physics,REG_PHYS_PS,Westchester,2018,1727
+Physics,REG_PHYS_PS,Westchester,2019,1637
+Physics,Regents Phy Set/Physics,Westchester,2021,0
+Physics,Regents Phy Set/Physics,Westchester,2022,1385
+Physics,Regents Phy Set/Physics,Westchester,2023,1058
+Physics,Regents Phy Set/Physics,Westchester,2024,1078
+Physics,Regents Phy Set/Physics,Westchester,2025,868
+Physics,Regents Phy Set/Physics,Westchester,2026,572
+Physics,Regents Physical Science: Physics,Westchester,2026,186
+US History,REG_USHG_RV,CHHS,2018,20
+US History,REG_USHG_RV,CHHS,2019,28
+US History,REG_USHG_RV,Westchester,2018,11522
+US History,REG_USHG_RV,Westchester,2019,11175
+US History,REG_USHG_RV,district,2018,22
+US History,REG_USHG_RV,district,2019,29
+US History,Regents US History&Gov't,CHHS,2021,0
+US History,Regents US History&Gov't,CHHS,2025,25
+US History,Regents US History&Gov't,CHHS,2026,31
+US History,Regents US History&Gov't,Westchester,2021,0
+US History,Regents US History&Gov't,Westchester,2022,0
+US History,Regents US History&Gov't,Westchester,2025,10664
+US History,Regents US History&Gov't,Westchester,2026,10442
+US History,Regents US History&Gov't,district,2021,0
+US History,Regents US History&Gov't,district,2025,26
+US History,Regents US History&Gov't,district,2026,33
+US History,Regents US History&Gov't (Framework),CHHS,2022,0
+US History,Regents US History&Gov't (Framework),CHHS,2023,12
+US History,Regents US History&Gov't (Framework),CHHS,2024,20
+US History,Regents US History&Gov't (Framework),Westchester,2021,0
+US History,Regents US History&Gov't (Framework),Westchester,2022,0
+US History,Regents US History&Gov't (Framework),Westchester,2023,9808
+US History,Regents US History&Gov't (Framework),Westchester,2024,10588
+US History,Regents US History&Gov't (Framework),district,2022,0
+US History,Regents US History&Gov't (Framework),district,2023,14
+US History,Regents US History&Gov't (Framework),district,2024,23

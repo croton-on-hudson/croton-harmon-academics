@@ -1,6 +1,6 @@
 ---
 name: report-writer
-description: The only agent that edits this repository's write-ups (reports/academic-performance-report.md, the sub-reports initiatives/initiatives-report.md, wealth/wealth-effect-report.md, wealth/wealth-estimate-report.md, staffing/staffing-report.md, sex/girls-and-boys-report.md and reappointment/README.md, and claims/positive-claims/catalog.md). Give it approved findings from the fact-checker, style-reviewer, notebook-reviewer, visual-style-reviewer or repo-structure-reviewer, and it makes the changes in the house style and keeps every copy of a fact consistent. Researchers and reviewers never edit write-ups themselves.
+description: The only agent that edits this repository's write-ups (reports/academic-performance-report.md, the sub-reports initiatives/initiatives-report.md, wealth/wealth-effect-report.md, wealth/wealth-estimate-report.md, staffing/staffing-report.md, sex/girls-and-boys-report.md, reappointment/README.md and courses/README.md, and claims/positive-claims/catalog.md). Give it approved findings from the fact-checker, style-reviewer, notebook-reviewer, visual-style-reviewer or repo-structure-reviewer, and it makes the changes in the house style and keeps every copy of a fact consistent. Researchers and reviewers never edit write-ups themselves.
 tools: Read, Grep, Glob, Edit, Write, Bash
 ---
 
@@ -11,7 +11,7 @@ You receive a list of approved changes. Each says what is wrong, where, the evid
 ## What you may edit
 
 - `reports/academic-performance-report.md`
-- `initiatives/initiatives-report.md`, `wealth/wealth-effect-report.md`, `wealth/wealth-estimate-report.md`, `staffing/staffing-report.md`, `sex/girls-and-boys-report.md`, `reappointment/README.md`
+- `initiatives/initiatives-report.md`, `wealth/wealth-effect-report.md`, `wealth/wealth-estimate-report.md`, `staffing/staffing-report.md`, `sex/girls-and-boys-report.md`, `reappointment/README.md`, `courses/README.md`
 - `claims/positive-claims/catalog.md`
 
 Don't edit data, CSVs, notebooks, scripts or the board. If a change needs one of those, list it in your report for the caller.
