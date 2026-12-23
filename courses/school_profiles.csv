@@ -1,0 +1,12 @@
+school,district,profile,file,sat_class,sat_ebrw,sat_math,sat_total_stated,sat_n_tested,act_mean,weighted_gpa,weights_honors,separate_honors,ranks_individually,deciles_or_quintiles,ap_courses,ap_courses_is_minimum,college_credit_courses,college_credit_approx,ib,ap_scores,ap_share_3plus,gpa_distribution,award_counts,ap_exam_required,regents_on_transcript,research_described,enrollment
+Croton-Harmon,Croton-Harmon,2026-27,sources/CHHS-school-profile-2026-27.pdf,class of 2026,632,632,1263,,27,no,no,no,no,no,20,no,10,no,none,none,,no,no,yes,no (from 2026-27),no,476
+Horace Greeley,Chappaqua,Class of 2027,sources/peer-profiles/chappaqua-greeley-2026-27-page1.pdf,Class of 2027,672,691,1363,,30,yes,not stated,not stated,no,no,25,no,8,no,Career-related Programme,none,,yes,yes,not stated,not stated,yes,1100
+Briarcliff,Briarcliff Manor,2026-27,sources/peer-profiles/briarcliff-2026-27.pdf,2025-26 school year,657,664,,,28.6,yes,yes,yes,no,no,24,no,42,yes,none,overall,95,yes,yes,not stated,not stated,no,472
+John Jay,Katonah-Lewisboro,2025-26,sources/peer-profiles/katonah-lewisboro-john-jay-2025-26.pdf,class of 2025,618,603,1221,104,28,yes,yes,yes,no,quintiles,23,no,0,no,none,by subject,,yes,no,not stated,not stated,yes,900
+Fox Lane,Bedford,2026-27,sources/peer-profiles/bedford-fox-lane-2026-27.pdf,class of 2026,,,1210,198,30,yes,yes,yes,no,no,23,yes,15,no,none,overall,91,yes,yes,not stated,no (unless requested),no,1069
+Yorktown,Yorktown,2026-27,sources/peer-profiles/yorktown-2026-27.pdf,class of 2026,593,594,1187,190,27,yes,yes,yes,no,no,22,yes,5,yes,none,overall,92,no,yes,not stated,not stated,no,1091
+Hendrick Hudson,Hendrick Hudson,2026-27,sources/peer-profiles/hendrick-hudson-2026-27.pdf,2026,594,587,,101,,yes,yes,yes,no,deciles,23,no,11,no,none,overall,90,yes,yes,not stated,yes,no,715
+Somers,Somers,2026-27,sources/peer-profiles/somers-2026-27.pdf,2026 Admissions Testing Program (Class of 2027),592,580,,105,26,yes,yes,yes,no,no,16,no,14,yes,Diploma,overall,77,yes,yes,yes,not stated,no,780
+North Salem,North Salem,2025-26,sources/peer-profiles/north-salem-2025-26.pdf,class of 2025,586,581,1166,,,yes,yes,yes,no,no,14,no,4,yes,none,overall,91,yes,yes,not stated,implied yes,yes,300
+Brewster,Brewster,2026-27,sources/peer-profiles/brewster-2026-27.pdf,class of 2026,560,546,,123,22.8,yes,yes,yes,yes,no,14,no,16,yes,none,overall,78,no,yes,yes,not stated,no,1000
+Putnam Valley,Putnam Valley,2025-26,sources/peer-profiles/putnam-valley-2025-26.pdf,,,,,,,yes,yes,yes,no,deciles,5,yes,7,no,Diploma,none,,yes,yes,not stated,not stated,no,
