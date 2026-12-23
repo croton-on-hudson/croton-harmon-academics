@@ -12,6 +12,7 @@
 - `build_data.ipynb` - rebuilds every data table from NYSED's public downloads (download step optional).
 - `grades38_by_income.ipynb` - grades 3-8 reading, math and science for economically disadvantaged students (the state's label for students from low-income families, based on their families' enrollment in aid programs) and other students against the same groups in low-need districts: change ranks, pooled levels, the longer view from 2016, cohorts and who sits the tests. Built the same way as `../sex/grades38_by_sex.ipynb`. Reads `data/full_extracts/`, the croton-data cache and the low-need list.
 - `high_school_by_income.ipynb` - Regents, graduation and AP results for economically disadvantaged and other students against the same groups in low-need districts. Reads `data/raw_extracts/`, `data/full_extracts/`, the croton-data cache and the low-need list in `../initiatives/data/district_grades_2022_2026.csv.gz`.
+- `global_history_mastery.ipynb` - Global History Regents mastery, 2022-2026: Croton's rate, gap and rank against every low-need district, and whether its 2025-to-2026 change (the first sitting with students from the 9th-grade Connections course) stands out. Reads `data/full_extracts/` and the low-need list.
 - `data/` - tidy tables and the small Croton/state CSV extracts. The district decks are in `../claims/slides/`.
 - `data/source_checksums.txt` - SHA-256 checksums of the extracted NYSED databases (2019 and 2022-2026), so a rebuild can confirm it used the same files.
 - `algebra-attempt/` - the separate Algebra I adjustment, and Algebra I results for economically disadvantaged and other students (`algebra1_by_income.ipynb`); `algebra2-question/` - Advanced Designation and 8th-grade Algebra I shares.
@@ -43,5 +44,5 @@ Run `build_data.ipynb` (set `RUN_DOWNLOAD = True` in its first code cell to redo
     pipenv run jupyter nbconvert --to notebook --execute --inplace build_data.ipynb
     pipenv run jupyter nbconvert --to notebook --execute --inplace analysis.ipynb
 
-Then, in any order, `high_school_by_income.ipynb`, `grades38_by_income.ipynb` and `algebra-attempt/algebra1_by_income.ipynb` (all need `data/full_extracts/` and the croton-data cache). Step 1 of `build_data.ipynb` leaves about 6.7 GB of zips and databases in `nysed_download/` (not committed); it can be deleted once `data/full_extracts/` is built.
+Then, in any order, `high_school_by_income.ipynb`, `grades38_by_income.ipynb`, `global_history_mastery.ipynb` and `algebra-attempt/algebra1_by_income.ipynb` (all need `data/full_extracts/` and the croton-data cache). Step 1 of `build_data.ipynb` leaves about 6.7 GB of zips and databases in `nysed_download/` (not committed); it can be deleted once `data/full_extracts/` is built.
 Python 3.13, pandas 3.1, statsmodels 0.15, matplotlib, mdbtools 1.0.
