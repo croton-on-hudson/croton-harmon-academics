@@ -14,7 +14,7 @@ Every key data point in the write-ups, and every district claim, is tracked as o
 
 1. Edit the CSV, never the board or the issue text. The next sync overwrites both. Comments on issues are kept.
 2. Run `python3 scripts/sync_board.py validate` to check your values.
-3. Commit and push to main. A [GitHub Action](../.github/workflows/sync-board.yml) syncs the board, using the repository secret `PROJECT_TOKEN` (a token with the `repo` and `project` scopes). To sync by hand: `python3 scripts/sync_board.py sync --dry-run`, then without `--dry-run`. In a fork without `PROJECT_TOKEN`, run only `validate`; the board belongs to this repository and can't be edited directly.
+3. Commit and push to main. A [GitHub Action](../.github/workflows/sync-board.yml) syncs the board, using the repository secret `PROJECT_TOKEN` (a token with the `repo` and `project` scopes). To sync by hand: `python3 scripts/sync_board.py sync --dry-run`, then without `--dry-run`. In a fork, run only `validate`: the board belongs to the croton-on-hudson organization, and only this repository's Action can update it.
 
 When a fact is checked against its source, record it with `python3 scripts/sync_board.py stamp ID --status Verified` (or `"Needs correction"`, `"Cannot verify"`, `Disputed`, with `--note`). The stamp stores a fingerprint of what was checked. If the statement, value or source changes later, the board shows **Needs recheck** until it's checked again.
 
@@ -22,10 +22,11 @@ To remove a fact, delete its row. Its issue is closed, not deleted.
 
 ## IDs
 
-`F-{school}-{test}-{nn}` for facts and `C-{school}-{test}-{claim #}` for claims. For example, `F-PVC-MATH-01` and `C-DIST-ELA-31` (claim 31 in `claims_v3.csv`, cited as [31] in the report).
+`F-{school}-{test}-{nn}` for facts and `C-{school}-{test}-{claim #}` for claims. For example, `F-PVC-MATH-01` and `C-DIST-ELAMATH-31` (claim 31 in `claims_v3.csv`, cited as [31] in the report).
 
 - **School:** `CET`, `PVC`, `CHHS`, `DIST` (district-wide), `NY` (state or national context), `COMM` (the community: income and residents).
-- **Test or topic:** `ELA`, `MATH`, `ELAMATH` (grades 3-8 tests); `ALG1`, `GEOM`, `ENG`, `GLOB`, `CHEM`, `REG` (several Regents); `AP`; `NAEP`; `WLTH`; `AWRD` (awards and rankings); `COLL` (college admissions); `TEST` (test changes); `OTHR`.
+- **Test or topic:** `ELA`, `MATH`, `ELAMATH` (grades 3-8 tests); `ALG1`, `ALG2`, `GEOM`, `ENG`, `GLOB`, `USH`, `CHEM`, `PHYS`, `ESCI`, `LE` (single Regents exams); `REG` (several Regents); `ADV` (Advanced Designation diplomas); `SCI` (science, including the grade 5 and 8 tests; F-PVC-SCI-01 is about Living Environment, which also has `LE`); `AP`; `NAEP`; `GRAD` (graduation rates); `COH` (one class followed over years); `PART` and `OPT` (who sits the tests, and who is left untested); `POV` (economically disadvantaged share); `SWD` (students with disabilities); `WLTH` (income and wealth); `AWRD` (awards and rankings); `COLL` (college admissions); `PROF` (the high school profile sent to colleges, compared with other districts' profiles); `TEST` (test changes); `REAP` (the superintendent's reappointment); `CLAIM` (counts of claims and verdicts); `OTHR`.
+- `ELAMATH`, `AWRD` and `OTHR` appear only in claim IDs so far.
 
 An ID never changes once given, even if a tag is later corrected. The fields and labels are what to filter on.
 

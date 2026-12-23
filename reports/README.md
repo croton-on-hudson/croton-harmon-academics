@@ -23,4 +23,4 @@ pipenv run jupyter nbconvert --to notebook --execute --inplace reports/number_ch
 pipenv run jupyter nbconvert --to notebook --execute --inplace reports/charts/charts.ipynb
 ```
 
-Both read the tables built by [`trend-adjusted/build_data.ipynb`](../trend-adjusted/build_data.ipynb) and [`croton-data`](../croton-data/). The sources behind each finding are listed in the report's appendix, "Where each finding comes from".
+Both read the tables built by [`trend-adjusted/build_data.ipynb`](../trend-adjusted/build_data.ipynb) and [`croton-data`](../croton-data/). `number_checks.ipynb` also reads `../initiatives/data/district_grades_2022_2026.csv.gz`, `../wealth/data/district_scores.csv`, `../wealth/data/low_need_scores_by_income_group.csv` and `../national/naep_ny_vs_us_summary.csv`, so run it after the root README's notebook steps and the initiatives scripts. The sources behind each finding are listed in the report's appendix, "Where each finding comes from".

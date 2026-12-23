@@ -11,9 +11,9 @@ households at $200k+,2019,902,122
   householder 45-64,2019,537,91
   householder 65+,2019,114,46
 married couples with own children under 18,2019,1014,104
-  at $200k+,2019,539,95
+"  with children, at $200k+",2019,539,95
 married couples without own children under 18,2019,967,124
-  at $200k+,2019,253,68
+"  without children, at $200k+",2019,253,68
 children 5-17,2019,1778,212
   moved within the county last year,2019,233,130
   moved from outside the county last year,2019,29,33
@@ -29,9 +29,9 @@ households at $200k+,2022,1345,192
   householder 45-64,2022,841,145
   householder 65+,2022,232,87
 married couples with own children under 18,2022,976,133
-  at $200k+,2022,541,130
+"  with children, at $200k+",2022,541,130
 married couples without own children under 18,2022,1185,182
-  at $200k+,2022,625,180
+"  without children, at $200k+",2022,625,180
 children 5-17,2022,1564,250
   moved within the county last year,2022,240,179
   moved from outside the county last year,2022,30,37
@@ -47,9 +47,9 @@ households at $200k+,2024,1615,244
   householder 45-64,2024,968,201
   householder 65+,2024,259,86
 married couples with own children under 18,2024,944,161
-  at $200k+,2024,659,138
+"  with children, at $200k+",2024,659,138
 married couples without own children under 18,2024,1387,211
-  at $200k+,2024,774,195
+"  without children, at $200k+",2024,774,195
 children 5-17,2024,1561,259
   moved within the county last year,2024,133,147
   moved from outside the county last year,2024,23,35

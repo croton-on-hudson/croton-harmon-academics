@@ -3,7 +3,7 @@
 *Working evidence (page-cited quotes) for two sections of the [course guide](../../README.md): [How Croton's profile compares with nearby low-need districts](../../README.md#how-crotons-profile-compares-with-nearby-low-need-districts) and [Can a college pick out Croton's strongest students?](../../README.md#can-a-college-pick-out-crotons-strongest-students). Compiled and corrected December 23, 2026. The counts are recomputed in [`school_profiles.ipynb`](../../school_profiles.ipynb) from [`school_profiles.csv`](../../school_profiles.csv); where this file and the guide differ, the guide is current.*
 
 
-Croton-Harmon HS is compared with the 9 low-need PNW BOCES peer high schools whose public profiles report an SAT mean: Horace Greeley, Briarcliff, John Jay (Katonah-Lewisboro), Fox Lane (Bedford), Yorktown, Hendrick Hudson, Somers, North Salem and Brewster. Excluded: Putnam Valley (its profile reports no SAT), Haldane (the only public profile is 2020-21) and Mahopac (no profile found).
+Croton-Harmon HS is compared with the 9 low-need PNW BOCES peer high schools whose public profiles report an SAT mean: Horace Greeley, Briarcliff, John Jay (Katonah-Lewisboro), Fox Lane (Bedford), Yorktown, Hendrick Hudson, Somers, North Salem and Brewster. Excluded: Putnam Valley (its profile reports no SAT; its evidence is still in section 3, because the profile counts use it), Haldane (the only public profile is 2020-21) and Mahopac (no profile found).
 
 The profiles are in `courses/sources/` and `courses/sources/peer-profiles/`. Text came from `pdftotext -layout`, and the key pages were checked as images. Greeley's profile is a Canva web page: page 1 is a PDF and pages 2-4 are PNG screenshots. Page numbers are PDF pages, or PNG pages for Greeley. Staff names are left out on purpose.
 
@@ -314,6 +314,30 @@ Profile years: 2026-27 for all except John Jay and North Salem (2025-26).
 **9. Outcomes (p. 1, 3).** "87% continued their education; 72% attended 4 year schools; 15% attended 2 year schools". "CLASS OF 2026 COLLEGE MATRICULATION".
 
 **10. Other.** Course-load minimums (above).
+
+### Putnam Valley HS, 2025-26 (`peer-profiles/putnam-valley-2025-26.pdf`)
+
+Not in the SAT-ordered tables above or the assessment below, because the profile reports no SAT or ACT scores. Used for the counts of current peer profiles in `school_profiles.csv` and the course guide.
+
+**1. GPA (p. 3).** "Grades are given on a 0-100 basis, with 65 as the lowest passing grade. Grades on the transcript reflect all courses taken and an unweighted final course average." "For cumulative G.P.A. and Class rank, grades are weighted: 1.05 for Honors, certain IB SL and college level courses, and 1.1 for Advanced Placement, IB HL and certain SL courses."
+
+**2. Distribution (p. 3).** Given as the weighted-average range of each decile: "Distribution of Class Rank: 1st decile 102.42 – 98.71 ... 10th decile 80.50 – 76.00 (using weighted averages)".
+
+**3. Rank (p. 3).** "Class rank is reported in deciles." No individual rank.
+
+**4. Levels (p. 2).** "Curricular offerings at PVHS include honors programs in Math, Science, English, and Spanish. Students are accepted into honors classes based on class performance, standardized test scores, and teacher recommendations. Eighth-grade students have an opportunity to accelerate in Spanish and Math."
+
+**5. IB and AP (p. 2-3).** "Putnam Valley High School is an International Baccalaureate World School." "We proudly implemented the IB Diploma Program in September, 2020", with 17 IB courses listed. AP: "Seniors will also have had the opportunity to choose from several different Advanced Placement courses, including English Language, World History, European History, Computer Science, and Art" (5 named, "including", so a minimum). IB Diploma recipients (p. 3): 13 (class of 2025), 11, 8, 6 and 16 (2024 back to 2021). "AP Scholars 14" (p. 3). No AP or IB score results.
+
+**6. College credit and research (p. 2).** "Students may also earn Dutchess County Community College credits from the following courses: IB Math SL Year 1 & 2, IB Spanish Year SL 1 & 2, College Calculus, College Precalculus, College Statistics. College credits can also be earned through SUNY Albany for Authentic Science Research. Students can also earn credits through Siena College upon completion of Intro to Computer Science." That is 7 courses. Authentic Science Research is named only.
+
+**7. Honors (p. 2-3).** Honor society chapters are listed (p. 2). Counts (p. 3): "Seal of Biliteracy 10", "Seal of Civic Readiness 11", AP Scholars 14, IB Diploma recipients as above.
+
+**8. Tests.** None reported.
+
+**9. Outcomes (p. 3-4).** "Post-Secondary Plans: 4 yr. colleges 81%; 2 yr. colleges 12%; Military 0%; Work Force 7%" (class of 2025). "The Class of 2025 was accepted to the following Colleges and Universities" (p. 4), with no counts per college.
+
+**10. Other (p. 2-3).** About 1,600 students in the district (p. 2); a 40-hour community service graduation requirement (p. 3).
 
 ## 4. Assessment: Croton compared with the 9 peers
 

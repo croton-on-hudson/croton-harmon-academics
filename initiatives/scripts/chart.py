@@ -8,14 +8,14 @@ plt.rcParams['font.family'] = 'DejaVu Sans'  # bundled with matplotlib, so re-ru
 
 L = pd.read_csv(f'{sys.argv[1]}/levels_by_year.csv')
 YEARS = ['2022', '2023', '2024', '2025', '2026']
-SERIES = [('Grades 3-4 MATH % proficient', 'Grades 3-4 math', '#257de0', '--'), ('Grades 5-7 MATH % proficient', 'Grades 5-7 math', '#ee7fac', '-'), ('Grades 3-4 ELA % proficient', 'Grades 3-4 reading', '#257de0', '-')]
+SERIES = [('Grades 3-4 MATH % proficient', 'Grades 3-4 math', '#257de0', ':'), ('Grades 5-7 MATH % proficient', 'Grades 5-7 math', '#ee7fac', '--'), ('Grades 3-4 ELA % proficient', 'Grades 3-4 reading', '#257de0', '-')]
 fmt = lambda v: f'{v:+.1f}'.replace('-', '\u2212')
 fig, ax = plt.subplots(figsize=(10, 5.2))
 ax.axhline(0, color='#191919', lw=0.8); ax.text(4.1, 0.3, 'Even with low-need districts', color='#666', va='bottom', fontsize=9)
 for name, label, color, ls in SERIES:
     d = L[L.outcome == name].set_index('group')[YEARS]
     g = (d.loc['Croton'] - d.loc['Low-need']).round(1)
-    mk = 'P' if name.startswith('Grades 5-7') else 'o'  # PVC pink with a plus marker, as in the report charts
+    mk = 'P' if name.startswith('Grades 5-7') else 'D'  # PVC pink with plus markers, CET blue with diamonds, as in the report's Chart 2
     ax.plot([0], [g.iloc[0]], color=color, marker=mk, ms=7, ls='none')  # 2022 stands alone: no line across the 2023 test change
     ax.plot(range(1, 5), g.iloc[1:], color=color, lw=2.5, marker=mk, ms=7, ls=ls)
     ax.text(4.1, g.iloc[-1] - (0.5 if name.startswith('Grades 3-4 MATH') else 0), f'{fmt(g.iloc[-1])}  {label}', va='center')
@@ -25,9 +25,9 @@ for name, label, color, ls in SERIES:
 ax.axvline(0.5, color='#999999', ls='--', lw=1); ax.text(0.55, 7.5, 'new state tests from 2023', fontsize=9, color='#666', va='top')
 ax.set_xticks(range(5), YEARS); ax.set_xlim(-1.3, 5.5); ax.set_ylim(-19, 8)
 ax.set_yticks([-15, -10, -5, 5], [fmt(v)[:-2] for v in (-15, -10, -5, 5)]); ax.grid(axis='y', color='#ececec'); ax.set_axisbelow(True)  # light scale for reading values
-ax.tick_params(length=0); ax.tick_params(axis='y', labelsize=9, labelcolor='#888')
+ax.tick_params(length=0); ax.tick_params(axis='y', labelsize=10, labelcolor='#555')
 for s in ax.spines.values(): s.set_visible(False)
-fig.suptitle('Elementary reading passed low-need districts while middle school math fell behind them', x=0.03, ha='left', fontsize=13, fontweight='bold')
-fig.text(0.03, 0.9, "Croton's percent proficient minus that of New York's low-need districts, in percentage points", color='#555')
-fig.subplots_adjust(left=0.05, right=0.99, top=0.88, bottom=0.07)
+fig.suptitle('Grades 3-4 reading passed low-need districts, grades 3-4 math recovered,\nand grades 5-7 math fell behind', x=0.03, ha='left', fontsize=13, fontweight='bold')
+fig.text(0.03, 0.865, "Croton's percent proficient minus that of New York's low-need districts, in percentage points", color='#555')
+fig.subplots_adjust(left=0.05, right=0.99, top=0.84, bottom=0.07)
 fig.savefig(sys.argv[2], dpi=160)

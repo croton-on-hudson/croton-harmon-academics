@@ -20,11 +20,11 @@ What the district did to raise academic performance, and whether results moved a
 
 ## Reproduce
 
-To rerun the tests and chart from the district files already in `data/` (seconds, needs only pandas and matplotlib):
+To rerun the tests and chart from the district files already in `data/` (seconds; uses the project's pipenv environment, see the root README):
 
 ```
-python3 scripts/test_initiatives.py data data
-python3 scripts/chart.py data images/gap_to_low_need_districts.png
+pipenv run python scripts/test_initiatives.py data data
+pipenv run python scripts/chart.py data images/gap_to_low_need_districts.png
 ```
 
 To rebuild those district files from NYSED's databases (large downloads, also needs `mdbtools` and `unzip`; `nysed_download/` is ignored by git, and the full extracts made by `../trend-adjusted/build_data.ipynb` in `../trend-adjusted/data/full_extracts` work too). Copy the two `.csv.gz` files from `nysed_download/panel` into `data/` to update them:
@@ -32,9 +32,9 @@ To rebuild those district files from NYSED's databases (large downloads, also ne
 ```
 for y in 2023 2025 2026; do scripts/download_nysed.sh $y nysed_download; done
 mkdir -p nysed_download/panel
-python3 scripts/build_panel.py nysed_download/full nysed_download/panel
-python3 scripts/test_initiatives.py nysed_download/panel data
-python3 scripts/chart.py data images/gap_to_low_need_districts.png
+pipenv run python scripts/build_panel.py nysed_download/full nysed_download/panel
+pipenv run python scripts/test_initiatives.py nysed_download/panel data
+pipenv run python scripts/chart.py data images/gap_to_low_need_districts.png
 ```
 
 AP figures come from `claims/positive-claims/ap_vs_global.csv` and `croton-data/csv/ap_exams.csv`. The 2019 comparison comes from `trend-adjusted/gaps_by_group.csv`.

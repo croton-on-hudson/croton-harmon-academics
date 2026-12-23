@@ -24,10 +24,10 @@
 | Living Environment, Earth Science, Chemistry, English, Global History, graduation, AP | `high_school_by_income.ipynb` | saved outputs only |
 | Longer view from 2016, ranges for the 2022-2026 changes, grade 5 science, the group's growing share, who sits the tests, cohorts | `grades38_by_income.ipynb` | saved outputs only |
 
-`grades38_by_income.ipynb` rebuilds withheld counts within bounds and uses a slightly different district set from `wealth_timing.ipynb`, so its 2022-2026 figures differ by up to half a point and in rank counts (for example, grades 5-7 math −0.3 to −32.4 here, −0.6 to −32.8 in the report).
+`grades38_by_income.ipynb` rebuilds withheld counts within bounds and uses a slightly different district set from `wealth_timing.ipynb`, so its 2022-2026 figures differ by up to half a point and in rank counts (for example, economically disadvantaged students' grades 5-7 math gap with the same group in low-need districts went from −0.3 points in 2022 to −32.4 in 2026 here, against −0.6 to −32.8 in the report).
 
 ## Reading the math results
-**Against low-need districts, Croton's grades 3-8 math went from about 1 point ahead in 2022 to about 4 behind in 2026.** Most of that change came in 2023. Every district took the new tests that year, so the test change alone doesn't explain Croton's drop. Since 2023 the gap has been −3.9, −2.8, −2.6 and −4.3 points. From 2023 to 2026, grades 3-4 gained 15 points from an unusually low 2023, and grades 5-8 lost 8. Grade 8 math flatters Croton, because many districts' strongest 8th graders take Algebra I instead of that test (see the main report's Algebra I section). Against the state, the math lead shrank every year.
+**Against low-need districts, Croton's grades 3-8 math went from about 1 point ahead in 2022 to about 4 behind in 2026.** Most of that change came in 2023. Every district took the new tests that year, so the test change alone doesn't explain Croton's drop. Since 2023 the gap has been −3.9, −2.8, −2.6 and −4.3 points. From 2023 to 2026, against low-need districts, grades 3-4 gained 15 points from an unusually low 2023, and grades 5-8 lost 8. Grade 8 math flatters Croton, because many districts' strongest 8th graders take Algebra I instead of that test (see the main report's Algebra I section). Against the state, the math lead shrank every year.
 
 ## Sources (all public)
 - NYSED School Report Card databases, 2021-22 to 2025-26: https://data.nysed.gov/downloads.php (SRC2022.zip ... SRC2026.zip). Tables: Annual EM ELA, Annual EM MATH, Annual EM SCIENCE, Annual Regents Exams, BOCES and N/RC. The full statewide tables go to `data/full_extracts/` (not committed); small Croton and statewide copies of the ELA, math and Regents tables are committed in `data/raw_extracts/`.
@@ -35,7 +35,7 @@
 - NAEP Data Service (NY and national public, 2019, 2022, 2024): https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx (queried by step 4 of `build_data.ipynb`, which prints the query URLs; raw answers in `data/naep_*.json`, table in `data/naep.csv`)
 - District decks: CET (November 6, 2025), PVC (December 4, 2025), CHHS (January 8, 2026), Fall 2026 Student Achievement Data Report, linked from https://www.chufsd.org/about-our-district/district-data
 - Claims list: ../claims/claims_v3.csv
-- Context: NYSED "Key facts about the 2026 state assessment results"; Times Union analysis of 2025 cut scores (via Yahoo News, August 16, 2025).
+- Context: NYSED "Key facts about the 2026 state assessment results"; Times Union analysis of 2025 cut scores (via Yahoo News, August 16, 2025). URLs in [`../sources_other.csv`](../sources_other.csv).
 
 ## Rebuild
 Run `build_data.ipynb` (set `RUN_DOWNLOAD = True` in its first code cell to redo the NYSED download), then `analysis.ipynb`:

@@ -2,17 +2,17 @@
 
 *Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../reports/academic-performance-report.md).*
 
-**No trustee cited academic results.** Six trustees spoke before the vote. None mentioned test scores, Regents or AP results, graduation, or any other measure of achievement. They praised his listening, collaboration, vision, openness to new ideas and devotion to all students, and the value of stable leadership.
+**None of the six trustees who spoke before the vote cited an academic result.** None mentioned test scores, Regents (state high school exams) or AP (Advanced Placement, College Board's college-level courses and exams) results, graduation, or any other measure of achievement. They praised his listening, collaboration, vision, openness to new ideas and devotion to all students, and the value of stable leadership.
 
-**Trustees asked for results in public, and no yearly report followed before the vote.** The district used to give the board a yearly report on student performance. The last one we found was on October 21, 2021, before Walker started. Trustees asked for it at four meetings between September and December 2022, and for year-over-year AP results in June 2024. No agenda or minutes from January 2022 through the vote show a report being given.
+**Trustees asked for results in public, and no yearly performance report followed before the vote.** The district used to give the board a yearly performance report, listed on agendas as the "Annual Report". The last one we found was on October 21, 2021, before Walker started. Trustees asked for it at four meetings between September and December 2022, and for year-over-year AP results in June 2024. No agenda or minutes from January 2022 through the vote show a report being given.
 
 ## The board voted 6-0 for a new five-year term
 
 **The board approved a new five-year term 6-0, and the contract amendment names no academic measure.**
 
-- A new five-year term, June 12, 2025 to June 11, 2030, replacing his earlier appointment, plus an amendment to his July 1, 2023 employment agreement ([minutes, item 5.3][minutes]).
-- The [amendment][amendment] sets his 2025-26 salary at $282,000. Later raises depend on "a qualitative evaluation of his performance". The amendment names no academic measure. We did not review the underlying 2023 agreement.
-- It passed 6-0. Trustee Omar Mayyasi was absent.
+- **The term:** a new five-year term, June 12, 2025 to June 11, 2030, replacing his earlier appointment, plus an amendment to his July 1, 2023 employment agreement ([minutes, item 5.3][minutes]).
+- **Pay:** the [amendment][amendment] sets his 2025-26 salary at $282,000. Later raises depend on "a qualitative evaluation of his performance". The amendment names no academic measure. We did not review the underlying 2023 agreement.
+- **The vote:** it passed 6-0. Trustee Omar Mayyasi was absent.
 
 ## Trustees praised his leadership, not results
 
@@ -31,34 +31,34 @@
 
 **Five residents raised academics or asked the board to wait before the vote:**
 
-- James Curran asked for performance metrics and evaluation criteria to be published first ([26:10](https://www.youtube.com/watch?v=P-88M8ja7EA&t=1570s)).
-- Nicole Curran criticized the elementary literacy curriculum and academic rigor ([26:43](https://www.youtube.com/watch?v=P-88M8ja7EA&t=1603s)).
-- Erica Laudon said test scores were down and questioned whether he was meeting any benchmarks ([30:20](https://www.youtube.com/watch?v=P-88M8ja7EA&t=1820s)).
-- Carol Traeger was troubled by an apparent decline in the focus on academics ([38:48](https://www.youtube.com/watch?v=P-88M8ja7EA&t=2328s)).
-- Don Laird said 3rd grade reading proficiency had fallen from about 70% in 2018 to 58% ([47:20](https://www.youtube.com/watch?v=P-88M8ja7EA&t=2840s)). State data match: 69% in 2018 and 58% in 2024. The state changed its tests in 2023, so the two years are not strictly comparable.
+- **James Curran** asked for performance metrics and evaluation criteria to be published first ([26:10](https://www.youtube.com/watch?v=P-88M8ja7EA&t=1570s)).
+- **Nicole Curran** criticized the elementary literacy curriculum and academic rigor ([26:43](https://www.youtube.com/watch?v=P-88M8ja7EA&t=1603s)).
+- **Erica Laudon** said test scores were down and questioned whether he was meeting any benchmarks ([30:20](https://www.youtube.com/watch?v=P-88M8ja7EA&t=1820s)).
+- **Carol Traeger** was troubled by an apparent decline in the focus on academics ([38:48](https://www.youtube.com/watch?v=P-88M8ja7EA&t=2328s)).
+- **Don Laird** said 3rd grade reading proficiency had fallen from about 70% in 2018 to 58% ([47:20](https://www.youtube.com/watch?v=P-88M8ja7EA&t=2840s)). State data match: 69% in 2018 and 58% in 2024. The state changed its tests in 2023, so the two years are not strictly comparable.
 
 Gwen Glaser spoke for the new term, and Allie Fraise defended the district's schools.
 
 In their remarks on the vote, trustees did not answer the points about scores. Haber addressed the salary question and Teague the call for transparency. After the vote, Susan Skrelja objected that only one of the six had acknowledged the speakers' concerns ([2:26:30](https://www.youtube.com/watch?v=P-88M8ja7EA&t=8790s)).
 
-## The superintendent's slides showed no state test or Regents results
+## The superintendent's report slides gave no state test or Regents results in their text
 
-**From February 2022 until the vote, the text of the superintendent's report slides contained no state test or Regents results.** The decks were mostly photos, titled "Points of Tiger Pride". These are the only academic results found in the board materials, minutes and video captions:
+**From February 2022 until the vote, the superintendent's report slides gave no state test or Regents results in their text.** The decks were mostly photos, titled "Points of Tiger Pride". These are the only academic results found in the board materials, minutes and video captions:
 
 | Date | What was presented |
 |---|---|
 | October 6, 2022 | The high school's National Blue Ribbon award |
 | October 10, 2024 | College Board's AP honor roll award, with participation and score figures ([38:06](https://www.youtube.com/watch?v=lxE06e6IiXQ&t=2286s)). Walker introduced it by saying the story of a great school "doesn't begin or end with standardized test scores". |
-| November 21, 2024 | A middle school teacher's Algebra I Regents results ([1:05:40](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=3940s)) |
-| June 12, 2025, the night of the vote | The same AP award, in the [year-in-review slides][review] (slide 7: 88% of graduates took an AP exam, 76% scored 3 or higher on one, 50% took five or more). Walker called it, from an academic perspective, "as good as it gets" ([59:01](https://www.youtube.com/watch?v=P-88M8ja7EA&t=3541s)). His spoken review didn't mention state test results. We rate this misleading by omission, not false, because the award is real and is College Board's top level (claim 69 in the [claims list](../claims/claims_v3.csv)). |
+| November 21, 2024 | In a separate work session presentation, not the superintendent's report: a middle school teacher's Algebra I Regents results, shown as charts we have not read ([1:05:40](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=3940s)) |
+| June 12, 2025, the night of the vote | The same AP award, in the [year-in-review slides][review] (slide 7: 88% of graduates took an AP exam, 76% scored 3 or higher on one, 50% took five or more). Walker called it, from an academic perspective, "as good as it gets" ([59:01](https://www.youtube.com/watch?v=P-88M8ja7EA&t=3541s)). His spoken review didn't mention state test results. We rate this misleading by omission, not false: the award is real and is College Board's top level, but it covers only high school AP, and the same year Croton's grades 3-8 math lead over the state had shrunk (claim 69 in the [claims list](../claims/claims_v3.csv)). |
 
 In the captioned meetings before the vote, no one gave figures for the state tests in grades 3-8. The only comment on them came on November 3, 2022, when an administrator called them "very very favorable" (see below).
 
 ## The yearly performance report stopped, and trustees asked for it
 
-**No yearly performance report was given from January 2022 to the vote, though trustees asked for one four times in 2022.**
+**No agenda, minutes or captions show a yearly performance report from January 2022 to the vote, though trustees asked for one at four meetings in 2022.**
 
-BoardDocs agendas list an "Annual Report" on October 17, 2017, January 17, 2019, January 16, 2020 and October 21, 2021. The [2021 report](https://go.boarddocs.com/ny/chufsd/Board.nsf/pfiles/C8BKN752A366/$file/2020-21%20Student%20Performance%20Overview.pdf) covered reading and math assessments, grades, and AP averages against New York and the world. None is listed after Walker started in January 2022.
+BoardDocs agendas list the yearly performance report, as an "Annual Report", on October 17, 2017, January 17, 2019, January 16, 2020 and October 21, 2021. The [2021 report](https://go.boarddocs.com/ny/chufsd/Board.nsf/pfiles/C8BKN752A366/$file/2020-21%20Student%20Performance%20Overview.pdf) covered reading and math assessments, grades, and AP averages against New York and the world. None is listed after Walker started in January 2022.
 
 | Date | What was asked | What the board was told |
 |---|---|---|
@@ -71,19 +71,21 @@ BoardDocs agendas list an "Annual Report" on October 17, 2017, January 17, 2019,
 
 The AP award shown in October 2024 is the closest thing we found to an answer to the June 2024 request. It gave one year's figures, not a trend.
 
-**After the vote, a trustee confirmed the yearly report had stopped.** On October 9, 2025, new trustee Allison Samuels asked to bring the report back ([45:53](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=2753s)). A longer-serving trustee, not named in the captions, said 2021 was "the last time that annual report was done" and that discussing scores had not been helpful to the administration or the board ([51:50](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=3110s)). School-by-school results presentations began on November 6, 2025, five months after the vote.
+**After the vote, a trustee confirmed the yearly performance report had stopped.** On October 9, 2025, new trustee Allison Samuels asked to bring the report back ([45:53](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=2753s)). A longer-serving trustee, not named in the captions, said 2021 was "the last time that annual report was done" and that discussing scores had not been helpful to the administration or the board ([51:50](https://www.youtube.com/watch?v=J1-OB8UuQF8&t=3110s)). School-by-school results presentations began on November 6, 2025, five months after the vote.
 
-**What this does and doesn't show.** Trustees, including two who praised Walker before voting (Diamond and Teague), had shown they wanted results. It doesn't show why the report stopped or who decided that. Results may have reached trustees privately.
+**Trustees, including Diamond, had asked for results; the record doesn't show why the report stopped or who decided that.** Teague agreed it was a topic for a work session and said the board should explain its evaluation more publicly. Results may have reached trustees privately.
 
-The favorable remark in November 2022 holds up: Croton ranked 5th of the 18 PNW BOCES districts in reading and 4th in math that year (claim 70 in the [claims list](../claims/claims_v3.csv)). By 2024 it ranked 7th and 8th. We found no false or misleading spoken claim about results by Walker or staff before the vote beyond those already in the claims list.
+**The favorable remark in November 2022 holds up, but Croton's ranks slipped by 2024.** Croton ranked 5th of the 18 PNW BOCES districts in reading and 4th in math that year (claim 70 in the [claims list](../claims/claims_v3.csv)). By 2024 it ranked 7th in reading and 8th in math. We found no false or misleading spoken claim about results by Walker or staff before the vote beyond those already in the claims list.
 
 Every mention we relied on, with speaker confidence, is in [`score_mentions.csv`](score_mentions.csv).
 
 ## By 2024, Croton's math lead over the state had shrunk
 
-**By 2024, Croton's grades 3-8 math lead over the state had shrunk from 26 to 19 points, while its reading lead was about the same (23 points in 2022, 22 in 2024).**
+**By 2024, Croton's grades 3-8 math lead over the state had shrunk from 26 to 19 points, while its reading lead was about the same (23 points in 2022, 22 in 2024).** The math figures count only the grade 3-8 tests, leaving out 7th and 8th graders who took a Regents math exam instead. How many 8th graders each district moves to the Algebra I Regents affects grades 3-8 math, but NYSED's report-card totals, which count those students, show the same 7-point drop (23.6 to 16.6 points).
 
-The spring 2025 results were not part of the discussion. The spring 2024 results were the latest full year the board could have used. Percent proficient, grades 3-8, from [`croton-data/csv/summary.csv`](../croton-data/csv/summary.csv):
+The spring 2025 results were not yet released at the time of the vote, so spring 2024 was the latest full year the board could have used.
+
+The table gives the percent proficient (Level 3 or 4 on the state tests, meaning at grade level) in grades 3-8, from the "grade tests" series in [`croton-data/csv/summary.csv`](../croton-data/csv/summary.csv). Low-need districts are the state's group of districts with few students in poverty relative to their resources (NYSED's Need/Resource group), which includes Croton.
 
 | | 2022 | 2023 | 2024 |
 |---|---|---|---|
@@ -93,11 +95,11 @@ The spring 2025 results were not part of the discussion. The spring 2024 results
 | Math: lead over the state (points) | 26.0 | 19.5 | 18.6 |
 | Math: vs low-need districts (points) | +1.4 | −3.9 | −2.8 |
 
-Low-need districts are the state's group of districts with few students in poverty, which includes Croton.
+So if "upward trajectory" meant test scores, these results don't support it once state trends are considered. Reading was flat against the state. The 2023 test change affects raw rates, so the comparison uses the lead over the state, which took the same tests and fell by about 7 points in math. Haber may have meant something else.
 
-So if "upward trajectory" meant test scores, these results don't support it once state trends are considered. Reading was flat against the state, and the math lead had shrunk by about 7 points. Croton's raw math rate rose, but the state's rose more. Because the tests changed in 2023, raw rates from before and after that year can't be compared. Haber may have meant something else.
+**Results by family income were public before the vote: in grades 5-7 math, Croton's economically disadvantaged students fell from 1 to 28 points behind the same students in low-need districts (2022-2024).** Economically disadvantaged students are the state's label for students from low-income families, based on their families' enrollment in aid programs. The comparison uses grades 5-7 because grade 8 math is distorted by how many 8th graders each district moves to the Algebra I Regents. The group is small: 42 were tested in 2022 and 49 in 2024 ([gaps](../wealth/data/gap_by_income_group.csv); [counts](../croton-data/csv/grades3_8_ela_math.csv)). The state released the 2024 results on [November 14, 2024](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson). No trustee mentioned them. The [main report](../reports/academic-performance-report.md#the-2025-reappointment-no-trustee-cited-academic-results) sets them beside Diamond's remarks about engaging all students, with the elementary gains and small group sizes.
 
-Economically disadvantaged students are the state's label for students from low-income families, based on their families' enrollment in aid programs. Results by family income were also public by then. In grades 5-7 math, these students went from 0.6 to 27.9 points behind the same group in low-need districts between 2022 and 2024 ([data](../wealth/data/gap_by_income_group.csv)). They also trailed the same group on the Living Environment Regents, which nearly all PVC 8th graders take: by 11.8 points in 2022, 3.5 in 2023 and 13.1 in 2024 ([`high_school_by_income.ipynb`](../trend-adjusted/high_school_by_income.ipynb)). Only 19-22 of them took it each year, so one student moves the rate by about 5 points. The state released the 2024 results on [November 14, 2024](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson). No trustee mentioned this. The [main report](../reports/academic-performance-report.md#the-2025-reappointment-no-trustee-cited-academic-results) sets it beside Diamond's remarks about engaging all students, with the elementary gains and small group sizes.
+The same students also trailed the same group in low-need districts on the Living Environment Regents (biology), which nearly all 8th graders at PVC (Pierre Van Cortlandt, the grades 5-8 middle school) took through 2024-25: by 12 points in 2022, 4 in 2023 and 13 in 2024 ([`high_school_by_income.ipynb`](../trend-adjusted/high_school_by_income.ipynb)). Only 19-22 of them took it each year (district count), so one student moves the rate by about 5 points, and the swings from year to year are within chance.
 
 ## Limits
 
@@ -106,15 +108,15 @@ Economically disadvantaged students are the state's label for students from low-
 - **Unnamed speakers:** where the minutes don't name a speaker, we say so rather than guess from the voice.
 - **Images:** some slides are pictures we have not read, including the October 10, 2024 AP slide and the November 21, 2024 algebra charts.
 - **Quotes and speakers:** quotes come from YouTube's automatic captions, which contain errors, and were not checked by ear. Speakers were identified by matching the captions to the order and content of the [official minutes][minutes].
-- **Private discussion:** the board met in executive session on "the employment of a particular person or persons" before the public session and again after it. Academic results may have been discussed there. The record can't show that.
-- **Written evaluation:** the board was still completing Walker's 2024-25 evaluation and said it would be posted on the district website. We did not find it. The [2025-26 form](https://resources.finalsite.net/images/v1784816874/chufsdorg/g2gxkucze42tufrpnvum/Supt_Evaluation_Final_SWalker_2025-26.pdf) rates "Instructional Leadership" and lists student performance results as one of several anticipated metrics for judging team teaching.
+- **Private discussion:** the board met in executive session (a closed meeting the public can't attend) on "the employment of a particular person or persons" before the public session and again after it. Academic results may have been discussed there. The record can't show that.
+- **Written evaluation:** the board was still completing Walker's 2024-25 evaluation and said it would be posted on the district website. We did not find it. The [2025-26 form](https://resources.finalsite.net/images/v1784816874/chufsdorg/g2gxkucze42tufrpnvum/Supt_Evaluation_Final_SWalker_2025-26.pdf) rates "Instructional Leadership". Under goal F.3, "Determine and implement ways to evaluate the effectiveness of the new programs and approaches", it lists "Student performance results" as one of 4 anticipated metrics for "Collaborative team-teaching models at all 3 schools".
 
 ## Sources
 
 - [Official minutes, June 12, 2025][minutes] (BoardDocs; open the meeting, then "View Minutes")
 - [Contract amendment, June 12, 2025][amendment]
 - [Meeting video](https://www.youtube.com/watch?v=P-88M8ja7EA). croton.news has no transcript of this meeting, so the video's captions were used.
-- Captions of the other meetings, December 22, 2026. YouTube blocks caption downloads from this project's cloud computer, so each video was opened in a desktop browser with captions on, and the caption file the player loaded was saved. The raw captions are not in the repository. Video ids are in [`board_videos_list.txt`](../claims/board_videos_list.txt).
+- Captions of the other meetings, saved December 22, 2026. YouTube blocks caption downloads from this project's cloud computer, so each video was opened in a desktop browser with captions on, and the caption file the player loaded was saved. The raw captions are not in the repository. Video ids are in [`board_videos_list.txt`](../claims/board_videos_list.txt).
 - Agendas and minutes of all meetings, from [BoardDocs](https://go.boarddocs.com/ny/chufsd/Board.nsf/Public)
 
 [minutes]: https://go.boarddocs.com/ny/chufsd/Board.nsf/goto?open&id=DH6QUM6B0669

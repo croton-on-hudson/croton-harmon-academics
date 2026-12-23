@@ -9,7 +9,7 @@ Prepared December 21, 2026, updated December 22, 2026. Public sources only.
 NAEP is the only test given the same way in every state (reading and math, grades 4 and 8, every two years).
 2026 NAEP results have not been released yet, so the latest year is 2024.
 
-**New York is an average state.** In 2019, 2022 and 2024 New York's average scores were statistically
+**On NAEP, New York scores about the same as the nation, except grade 4 math, which trailed until 2024.** In 2019, 2022 and 2024 New York's average scores were statistically
 the same as the national public-school average in every grade and subject except grade 4 math, where
 New York was below the nation in 2019 and 2022 and caught up (no significant difference) in 2024.
 New York ranks roughly 25th-38th of 51 (50 states plus DC) in 2024.
@@ -28,7 +28,7 @@ Significance from the NAEP Data Service (`sigacrossjuris`, `sigacrossyear`):
 
 ## 2. NAEP vs New York's own state tests: the state tests show gains NAEP does not
 
-Percent proficient. NAEP "proficient" is a much higher bar than New York's, so compare the direction of change, not the levels.
+**New York's own tests showed gains after 2019 that NAEP did not.** Percent proficient. NAEP "proficient" is a much higher bar than New York's, so compare the direction of change, not the levels.
 
 | | NAEP NY 2019 | NAEP NY 2022 | NAEP NY 2024 | NY state test 2019 | 2022 | 2024 |
 |---|---|---|---|---|---|---|
@@ -37,7 +37,7 @@ Percent proficient. NAEP "proficient" is a much higher bar than New York's, so c
 | Grade 4 math | 36.9 | 28.4 | 36.6 | 50.4 | 42.9 | 58.0 |
 | Grade 8 math | 33.5 | 28.4 | 26.2 | 33.2 | 23.8 | 40.7 |
 
-On NAEP, New York students in 2024 were at or below their 2019 level in every grade and subject. On the state tests, which were reset in 2023, New York proficiency in 2024 was above 2019 in three of four, by about 7.5 points in grade 4 and grade 8 math. That gap is consistent with the 2023 reset (new standards and new passing scores) making state-test proficiency easier to reach, which is why "highest in a decade" comparisons across 2023 don't hold. (Grade 8 state-test math also excludes students who took only the Algebra I Regents.)
+On NAEP, New York students in 2024 were at or below their 2019 level in every grade and subject. On the state tests, which were reset in 2023, New York proficiency in 2024 was above 2019 in three of four, by about 7.5 points in grade 4 and grade 8 math. That gap is consistent with the 2023 reset (new standards and new passing scores) making proficiency easier to reach. Either way, "highest in a decade" comparisons across the 2023 change compare different tests. (Grade 8 state-test math also excludes students who took only the Algebra I Regents.)
 
 ## 3. Croton-Harmon vs districts nationally: not possible after 2014
 
@@ -50,13 +50,13 @@ So there is no public, like-for-like national comparison for Croton-Harmon in th
 
 ## 4. Rough national position: two gaps added together
 
-The report adds Croton's lead over New York (state tests) to New York's gap with the nation (NAEP). The two tests set different bars for "proficient", so this is a rough guide.
+**Added together, the two gaps suggest Croton's lead over a typical state shrank in grade 4 from 2022 to 2024 and held in grade 8.** The report adds Croton's lead over New York (state tests) to New York's gap with the nation (NAEP). The two tests set different bars for "proficient", so this is a rough guide.
 
 | Percent proficient, gap in points | Croton minus NY, 2022 → 2024 | NY minus nation, 2022 → 2024 | Rough sum, 2022 → 2024 | Change |
 |---|---|---|---|---|
 | Grade 4 reading | +26 → +15 | −2 → 0 | +23 → +15 | −8 |
 | Grade 8 reading | +28 → +26 | +3 → +2 | +31 → +29 | −2 |
-| Grade 4 math | +21 → +11 | −7 → −3 | +15 → +8 | −7 |
+| Grade 4 math | +21 → +10 | −7 → −3 | +15 → +8 | −7 |
 | Grade 8 math | +34 → +35 | +3 → −1 | +37 → +35 | −2 |
 
 Each figure is rounded from unrounded gaps, so a row may not add exactly. Computed in [`../reports/number_checks.ipynb`](../reports/number_checks.ipynb).

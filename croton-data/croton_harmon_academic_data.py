@@ -105,7 +105,11 @@ def download(key):
     return dest
 
 manifest_path = OUT / "download_manifest.csv"
-old = pd.read_csv(manifest_path).set_index("key") if manifest_path.exists() else None
+# Compare with the last manifest written to OUT, or else the committed copy beside this notebook,
+# so the revision check also runs on a fresh clone.
+committed_manifest = (Path(__file__).parent if "__file__" in globals() else Path.cwd()) / "download_manifest.csv"
+earlier = manifest_path if manifest_path.exists() else committed_manifest
+old = pd.read_csv(earlier).set_index("key") if earlier.exists() else None
 rows = []
 for key in SOURCES:
     p = download(key)
@@ -660,7 +664,7 @@ summary[summary.metric.str.contains("grade 3-8 \\(grade tests\\)")][["metric", "
 
 # %%
 NOTES = pd.DataFrame([
-    ("Advanced Designation diplomas", "Croton's share of graduates earning a Regents diploma with Advanced Designation fell from 35.8% (class of 2016) to about 0-1.5% for every class since 2017, while the NYS share is 31-42%. Croton's Regents data show almost no Algebra II Regents takers (1-2 a year) and only 20-30 US History takers; Advanced Designation requires Algebra II, so this looks like a local exam policy rather than lower achievement. The high school still teaches the course but does not give the state exam, and most neighboring districts do the same (11 of the 17 with a high school had 0-1% in the class of 2025). The district has not said why.", "graduation, regents_annual sheets"),
+    ("Advanced Designation diplomas", "Croton's share of graduates earning a Regents diploma with Advanced Designation fell from 35.8% (class of 2016) to about 0-1.5% for every class since 2017, while the NYS share is 31-42%. Croton's Regents data show almost no Algebra II Regents takers (1-2 a year) and only 14-33 US History takers a year; Advanced Designation requires Algebra II, so this looks like a local exam policy rather than lower achievement. The high school still teaches the course but does not give the state exam, and most neighboring districts do the same (11 of the 17 with a high school had 0-1% in the class of 2025). The district has not said why.", "graduation, regents_annual sheets"),
     ("New Biology Regents", "Croton has no 'Life Science: Biology' Regents rows in the 2025 or 2026 data because no class took it yet. PVC 8th graders (about 120 a year) took the Living Environment Regents through 2025 and the state grade 8 science test in 2026. Biology becomes a 9th grade course in 2026-27 (Nov 21, 2024 board meeting). So Croton's grade 8 science results before 2026 are Regents results and 2026 is a different test; don't read the change as a trend.", "regents_annual"),
     ("Suppressed totals", "NYSED suppressed Croton's grades 3-8 math total in 2023 and 2024 and the grade 8 combined math figure in 2023-2024 (small Regents group). The 3-8 total is rebuilt here from grade-level counts and labelled in the 'note' column.", "grades3_8_ela_math"),
     ("Regents annual results", "Annual Regents results count every test taken that year, including grade 8 students at PVC (Algebra I, Living Environment, Earth Science) and retakes, so they are not cohort pass rates. See regents_cohort for 4-year cohort results.", "regents_annual"),

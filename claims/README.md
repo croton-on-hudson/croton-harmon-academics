@@ -4,14 +4,14 @@
 
 **Result:** of the 73 claims, the report discusses the ones about test results. 17 of those were misleading or false, and 4 more were only partly true (rule and list in [`../facts/README.md`](../facts/README.md) and fact F-COMM-CLAIM-01).
 
-**Current list: `claims_v3.csv`**, 73 rows, built by `scripts/claims_v3.py` from `claims_v2.csv`. It covers every board meeting since January 2022. Verdicts are in [`../trend-adjusted/claims_verdicts.csv`](../trend-adjusted/claims_verdicts.csv) and, for positive claims, in [`positive-claims/catalog.md`](positive-claims/catalog.md).
+**Current list: `claims_v3.csv`**, 73 rows, built by `scripts/claims_v3.py` from `claims_v2.csv`. It covers every board meeting since January 2022 except the December 17, 2026 meeting, which has not been searched (see Known gaps). Verdicts are in [`../trend-adjusted/claims_verdicts.csv`](../trend-adjusted/claims_verdicts.csv) and, for positive claims, in [`positive-claims/catalog.md`](positive-claims/catalog.md).
 
 **Earlier steps, kept as a record. Don't cite them:**
 
 | File | Rows | What it was |
 |---|---|---|
 | `claims_v1.csv` | 38 | Claims spoken at meetings, before any slides were read |
-| `claims_v2.csv` | 51 | Adds what the slides showed (`slide_value`, `transcript_vs_slide`, `slide_source`), 9 slide-only claims and 4 from the positive-claims check. It is the input to v3. It dates the Fall 2026 report "2026-11"; the report was presented October 15, 2026, and v3 has the right date |
+| `claims_v2.csv` | 51 | Adds what the slides showed (`slide_value`, `transcript_vs_slide`, `slide_source`), 9 slide-only claims and 4 from the positive-claims check. It is the input to v3. It dates the Fall 2026 report "2026-11" (presented October 15, 2026) and the CET deck claims (39, 40) November 5, 2025 (presented November 6); v3 has the right dates |
 
 Claim numbers are the same in all three files. v2 adds 39 to 51 and v3 adds 52 to 73.
 
@@ -36,8 +36,8 @@ Three more 2026 decks are not on the district site but were read later from Boar
 
 ## Data sources and how they were retrieved
 1. Video list: yt-dlp 2026.x, `yt-dlp --flat-playlist --print "%(id)s|%(title)s|%(duration)s" https://www.youtube.com/@streamchs1645/streams`
-2. Transcripts: https://croton.news/transcript/yt-<VIDEO_ID>. This is a third-party, AI-generated transcript site with speaker labels. **Speaker names can be wrong**, and the generic "Speaker N" labels are unidentified. Retrieved December 21, 2026 with `claims_list.ipynb` (section 1). Quotes are as transcribed, not checked against the audio.
-3. BoardDocs (go.boarddocs.com), chufsd.org and YouTube captions block this project's cloud computer. BoardDocs was later read through a desktop browser (see "v3 all-meetings pass"), and the main decks were downloaded from resources.finalsite.net into `slides/`.
+2. Transcripts: https://croton.news/transcript/yt-<VIDEO_ID>. This is a third-party, AI-generated transcript site with speaker labels. **Speaker names can be wrong**, and the generic "Speaker N" labels are unidentified. Retrieved December 21, 2026 with `claims_list.ipynb` (section 1). Quotes are as transcribed. Those the report relies on were checked against the video at the cited timestamp where noted.
+3. BoardDocs (go.boarddocs.com), chufsd.org and YouTube captions block this project's cloud computer. YouTube captions of 64 meetings were later saved and searched (see "Known gaps" and `../reappointment/search_captions.py`). BoardDocs was later read through a desktop browser (see "v3 all-meetings pass"), and the main decks were downloaded from resources.finalsite.net into `slides/`.
 
 ## Notebook
 `claims_list.ipynb` rebuilds everything here: it downloads and searches the transcripts (optional), builds `claims_v1.csv` and `claims_v2.csv`, and applies the December 21 additions. Then run `python3 scripts/claims_v3.py` to build `claims_v3.csv`.
@@ -150,7 +150,7 @@ croton.news files some 2026 meetings under a BoardDocs id instead of the YouTube
 `positive-claims/catalog.md` lists every positive claim about scores with a verdict, covering all meetings in `claims_v3.csv`, plus a table of what the district itself acknowledged. `positive_claims_checks.ipynb` produces its numbers: AP scores vs the worldwide and New York averages, Regents ranks in the region, and cohort growth against the state. Its outputs are `croton_ap.json` (Croton AP score counts from the Fall 2026 report) and `ap_vs_global.csv`.
 
 ## v3 all-meetings pass (December 2026)
-- `claims_v3.csv` (73 rows) is built by `scripts/claims_v3.py` from `claims_v2.csv`. It fixes the Fall 2026 report date to October 15, 2026 and adds 22 rows, the last five (69 to 73) from YouTube captions.
+- `claims_v3.csv` (73 rows) is built by `scripts/claims_v3.py` from `claims_v2.csv`. It fixes the Fall 2026 report date to October 15, 2026 and the CET deck date to November 6, 2025, and adds 22 rows, the last five (69 to 73) from YouTube captions.
 - BoardDocs read through a desktop browser (CloudFront blocks this project's cloud computer). The meeting list came from `BD-GetMeetingsList?open` (committee A9QMJP5B81AB): 134 meetings since January 2022. Agendas came from `BD-GetAgenda?open`, files from `BD-GetPublicFiles?open`, and text from pdf.js 4.4.168 in a clean BoardDocs tab. 106 agenda items were read, including every Superintendent's Report deck from February 2022 to October 2026.
 - croton.news transcripts used: `/transcript/boarddocs-<id>` for DY7L7Q5535C6 (October 15, 2026), DZBKJW522927 (November 19, 2026), DUQP9H63692D, DUWH7Y472F57, DVLGRF450EBC, DWXP3Z62B9FE, DXYQYY6B37A0, DYTJ4B4B5594 and DZBMJE5B76EA (other 2026 meetings). The `/document/<n>` pages hold OCR text of 2026 decks: 8519 (April 9 budget), 7646 (June 11 math) and 7113 (August 27 Superintendent's report).
 - Finding: the 2022 to September 2025 Superintendent's Reports are "Points of Tiger Pride" photo decks. Their text has no test or Regents data. The only academic items are the 2022 National Blue Ribbon (October 6, 2022) and the "AP Recognition" slides (October 10, 2024 and June 12, 2025), which are image-only.
