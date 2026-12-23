@@ -80,16 +80,22 @@ Grade 8 math is left out because many districts’ strongest students skip that 
 
 ## Students from poorer families lost the most in middle school math
 
-**In grades 5-7 math, economically disadvantaged students went from about level with the same group in low-need districts in 2022 to 33 points behind in 2026, and other students lost ground too.**
+**In grades 5-7 math, economically disadvantaged students went from about level with the same group in low-need districts in 2022 to 33 points behind in 2026, and other students lost ground too. In grades 5-8 reading, economically disadvantaged students fell from 4 to 19 points behind, while other students held steady.**
 
 | Grades 5-7 math, Croton against the same group in low-need districts | Students tested, 2026 | 2022 | 2026 | Change |
 | --- | --- | --- | --- | --- |
 | Economically disadvantaged | 49 | −0.6 | −32.8 | −32 |
 | Other students | 270 | +4.4 | −2.4 | −7 |
 
-- **The economically disadvantaged group is small, but the pattern has lasted three years.** The gap has been about 28 points or more each year since 2024. Allowing for chance, the loss is between 14 and 51 points. None of 72 low-need districts did worse.
-- **Each group accounts for a little under half of the total loss.** Disadvantaged students are only 15% of those tested, but their loss was about five times as large as other students’.
+| Grades 5-8 reading, Croton against the same group in low-need districts | Students tested, 2026 | 2022 | 2026 | Change |
+| --- | --- | --- | --- | --- |
+| Economically disadvantaged | 66 | −4.0 | −18.7 | −15 |
+| Other students | 376 | +8.8 | +7.7 | −1 |
+
+- **The economically disadvantaged group is small, but the math pattern has lasted three years.** The gap has been about 28 points or more each year since 2024. Allowing for chance, the loss is between 14 and 51 points. None of 72 low-need districts did worse.
+- **Each group accounts for a little under half of the total math loss.** Disadvantaged students are only 15% of those tested, but their loss was about five times as large as other students’.
 - **The growing share of disadvantaged students is not the main reason.** The change in the mix explains about 1 of the 11 points.
+- **Grades 5-8 reading fell too, but less than math.** Disadvantaged students’ share proficient fell from 41% in 2022 to 27% in 2026, and only 5 of the 77 low-need districts with results for this group did worse. Other students were 78.5% proficient in both years. The group is small (66 tested in 2026, so one student is about 1.5 points), and its gap moved up and down along the way (−5.0 in 2024, −12.8 in 2025).
 - **In grades 3-4 the reverse happened.** Disadvantaged students closed most of their gap in both reading and math.
 
 Rising wealth in town may do little for disadvantaged students if, as seems likely, their families are not the ones who became wealthier. Other students had more to gain from it, and they also slipped.
