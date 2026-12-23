@@ -11,8 +11,9 @@ How Croton-Harmon's girls and boys did on state tests, Regents exams, graduation
 | `girls-and-boys-report.md` | The written report |
 | `grades38_by_sex.ipynb` | Grades 3-8 reading, math and science by school (CET grades 3-4, PVC grades 5-8): gaps by sex 2022-2026 with ranks among low-need districts, the longer view from 2016, cohorts followed from grade to grade (named by the year they reach grade 8; the write-ups name them by high school class, so cohort 2027 is the class of 2031), and grade 8 math and Algebra I by sex at PVC |
 | `high_school_by_sex.ipynb` | Regents exams (version-matched across the 2024-2026 exam changes), graduation and AP by sex |
+| `charts/charts.ipynb` | Draws the five charts in `charts/images/` for the write-up, recomputing the gaps from `croton-data/csv/` with the analysis notebooks' method. Runs in seconds |
 
-Both notebooks write no files; their results are in their saved outputs.
+The two analysis notebooks write no files; their results are in their saved outputs. `charts/charts.ipynb` writes only the images.
 
 **Inputs.** `../trend-adjusted/data/full_extracts/` (every district, 2022-2026; not committed), `../trend-adjusted/data/raw_extracts/`, the croton-data cache (`../croton-data/nysed_cache/extracted_rows/`; not committed), `../croton-data/csv/graduation.csv` and the committed low-need list in `../initiatives/data/district_grades_2022_2026.csv.gz`.
 

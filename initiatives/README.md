@@ -11,7 +11,8 @@ What the district did to raise academic performance, and whether results moved a
 | File | What it is |
 |---|---|
 | `initiatives-report.md` | The write-up: scorecard, evidence, limits and questions for the district |
-| `images/` | The write-up's chart |
+| `images/` | The write-up's first chart (drawn by `scripts/chart.py`) |
+| `charts/charts.ipynb` | Draws the four charts in `charts/images/` for the write-up (Algebra for All at PVC, Regents gaps, AP). Runs from committed CSVs in seconds |
 | `data/levels_by_year.csv` | Results by year for Croton, the state and the low-need group |
 | `data/changes_vs_low_need_districts.csv` | Croton's change on each outcome against every low-need district's change |
 | `data/changes_adjusted_for_starting_point.csv` | The same comparison, allowing for where each district started |

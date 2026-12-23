@@ -16,6 +16,10 @@ December 23, 2026.
 - **Middle school, 2022 to 2026:** grades 5-7 went from 4.5 points ahead of low-need districts to 6.8 behind. The largest single-year loss against low-need districts was 2025 to 2026. Croton fell from 74.2% to 68.0% while low-need districts slipped 0.6 points, so the gap widened by 5.6 points. Of the 124 low-need districts with at least 30 students tested in grades 5-7 in both years, only 10 had a larger fall in their proficiency rate.
 - **Who lost most in grades 5-7:** the loss was largest among economically disadvantaged students (the state’s label for students from low-income families, based on their families’ enrollment in aid programs). They went from 0.6 points behind the same group in low-need districts in 2022 to 32.8 behind in 2026. The group is small (49 students tested in 2026), so the size of that loss is uncertain: allowing for chance, the main report puts it between 14 and 51 points. Boys went from 5.8 points ahead of boys in low-need districts to 9.0 behind, though their loss was not reliably larger than girls’ (see the main report on [economically disadvantaged students](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#poorer-students-fell-behind-in-middle-school-and-in-algebra-i-and-trailed-in-science) and [girls and boys](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#girls-and-boys-mostly-lost-ground-together)).
 
+**Chart 1. Croton’s math fell behind low-need districts in grades 3-4 in 2023 and then recovered. Grades 5-7 lost ground from 2022 to 2026, most of all in 2026.** Top: Croton minus low-need districts in math, in points, grades 3-4 (CET) and 5-7 (PVC), 2022-2026, from NYSED. Bottom: leadership, curriculum and staffing changes from Board of Education votes and meetings, by role. Grade 8 is left out.
+
+![Top: grades 3-4 math went from 3.3 points behind low-need districts in 2022 to 16.3 behind in 2023, then to 1.2 behind in 2026. Grades 5-7 went from 4.5 ahead in 2022 to 1.0 ahead in 2023 and 6.8 behind in 2026. Bottom: a timeline that includes CET’s principal change (March 2021) and 8 new staff in 2024-25; PVC’s assistant principal change (June 2022), reworked math curriculum (September 2025) and principal change (October 2025); and high school math departures, mostly after the 2026 tests.](charts/images/math_gaps_and_staffing_timeline.png)
+
 Grade 8 is left out because many Croton 8th graders take the Algebra I Regents exam instead of the grade 8 math test, and that share has changed over these years. Under Algebra for All (the district’s move, from 2025-26, to have nearly every 8th grader take Algebra I; see the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#algebra-for-all-nearly-all-8th-graders-98-now-take-algebra-i)), nearly all of them do.
 
 The main report’s section on economically disadvantaged students gives the all-student grades 5-7 gaps as +4.2 and −7.1, about 0.3 points lower than here, because it leaves out a few low-need districts with no matching income data. The change is the same.
@@ -36,6 +40,10 @@ The main report’s section on economically disadvantaged students gives the all
 - The same 3rd graders’ reading held up. Third grade reading rose 3.1 points in 2023 while low-need districts fell 3.5. A general staffing problem would probably have hurt both subjects.
 - More new staff arrived in 2024-25, when CET added eight. Grades 3-4 math then narrowed the gap from 7.5 points behind low-need districts in 2024 to 1.2 behind in 2026.
 - The students who were 3rd graders in 2023 largely caught up. They were 27.9 points behind low-need districts in 3rd grade, 9.6 behind in 4th, 1.2 behind in 5th and 3.2 behind in 6th (in 2026).
+
+**Chart 2. In 2023 Croton’s 3rd grade math fell while its reading rose. Math was back a year later, and that class largely caught up by 5th grade.** 3rd grade math and reading, % proficient, Croton and low-need districts, 2022-2026, and the class that was in 3rd grade in 2023 followed to 6th grade (Croton minus low-need districts, in points). New tests began in 2023. From NYSED.
+
+![Croton’s 3rd grade math fell from 66.4% to 46.8% proficient in 2023, while low-need districts rose from 69% to 75%. It was back to 66.7% in 2024. Croton’s 3rd grade reading rose from 52% to 55% that year. That class was 27.9 points behind low-need districts in math in 3rd grade, 9.6 in 4th, 1.2 in 5th and 3.2 in 6th.](charts/images/grade3_math_2023.png)
 
 This points to something specific to 3rd grade math that year, such as what was taught, or to that year’s test. In June 2026 Superintendent Walker said the district [had looked into it at the time](https://www.youtube.com/watch?v=W5r4TvoAzJY&t=1295s) with CET’s principal and assistant principal. He didn’t say what they found.
 
@@ -68,6 +76,10 @@ Only the mid-year departure came before the June 2026 Regents. From December 1, 
 
 **Between 6% and 11% of Croton’s teachers left each year from 2022 to 2025, against 9% to 10% in the typical low-need district. The state reports turnover only for the whole district, and its figures stop at 2025.**
 
+**Chart 3. Croton’s teacher turnover was close to the typical low-need district’s.** Share of teachers who left, Croton and the median of the other low-need districts (133 to 134 of them), 2017-18 to 2024-25, district-wide, from the NYSED Student and Educator database.
+
+![Line chart. From 2021-22 to 2024-25, 10%, 6%, 8% and 11% of Croton’s teachers left, against 10%, 9%, 9% and 9% in the typical low-need district.](charts/images/teacher_turnover.png)
+
 | State measure (school year ending) | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
 | Teacher turnover, Croton | 10% | 6% | 8% | 11% |
@@ -77,6 +89,10 @@ Only the mid-year departure came before the June 2026 Regents. From December 1, 
 | Inexperienced teachers, typical school in low-need districts | 11% | 12% | 11% | 11% |
 
 “Typical” is the median. 2022 means the 2021-22 school year. CET’s share of inexperienced teachers was 2 to 7 points above the typical school in low-need districts each year; PVC’s was at or below it. Between 0% and 2% of teachers at each Croton school were teaching out of certification (on more than one assignment, in the [state’s definition](https://data.nysed.gov/glossary.php?report=reportcards)). Third grade math classes averaged 19 students in 2023, against 18 in low-need districts.
+
+**Chart 4. CET had a somewhat higher share of inexperienced teachers than the typical school in low-need districts. PVC was at or below it.** Share of teachers the state counts as inexperienced, CET, PVC and the typical (median) school in low-need districts, 2021-22 to 2024-25, from the NYSED School Report Card databases 2023 and 2025.
+
+![CET’s share was 15%, 14%, 14% and 18%, 2 to 7 points above the typical school in low-need districts (11-12%). PVC’s was 8-10%, at or below it.](charts/images/inexperienced_teachers.png)
 
 ## Board votes could miss a math-specific staffing change
 

@@ -27,7 +27,7 @@ ax.set_xticks(range(5), YEARS); ax.set_xlim(-1.3, 5.5); ax.set_ylim(-19, 8)
 ax.set_yticks([-15, -10, -5, 5], [fmt(v)[:-2] for v in (-15, -10, -5, 5)]); ax.grid(axis='y', color='#ececec'); ax.set_axisbelow(True)  # light scale for reading values
 ax.tick_params(length=0); ax.tick_params(axis='y', labelsize=10, labelcolor='#555')
 for s in ax.spines.values(): s.set_visible(False)
-fig.suptitle('Grades 3-4 reading passed low-need districts, grades 3-4 math recovered,\nand grades 5-7 math fell behind', x=0.03, ha='left', fontsize=13, fontweight='bold')
+fig.suptitle('Grades 3-4 reading passed low-need districts, grades 3-4 math recovered,\nand grades 5-7 math fell behind', x=0.03, ha='left', fontsize=13)
 fig.text(0.03, 0.865, "Croton's percent proficient minus that of New York's low-need districts, in percentage points", color='#555')
 fig.subplots_adjust(left=0.05, right=0.99, top=0.84, bottom=0.07)
 fig.savefig(sys.argv[2], dpi=160)
