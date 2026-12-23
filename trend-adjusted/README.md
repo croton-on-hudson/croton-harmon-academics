@@ -22,7 +22,7 @@
 | Grades 3-4, grades 5-7 math, grades 5-8 reading, 2022-2026 | `../wealth/wealth_timing.ipynb` | `../wealth/data/gap_by_income_group.csv` |
 | Algebra I, and PVC under Algebra for All | `algebra-attempt/algebra1_by_income.ipynb` | saved outputs only |
 | Living Environment, Earth Science, Chemistry, English, Global History, graduation, AP | `high_school_by_income.ipynb` | saved outputs only |
-| Longer view from 2016, cohorts, science, who sits the tests | `grades38_by_income.ipynb` | saved outputs only |
+| Longer view from 2016, ranges for the 2022-2026 changes, grade 5 science, the group's growing share, who sits the tests, cohorts | `grades38_by_income.ipynb` | saved outputs only |
 
 `grades38_by_income.ipynb` rebuilds withheld counts within bounds and uses a slightly different district set from `wealth_timing.ipynb`, so its 2022-2026 figures differ by up to half a point and in rank counts (for example, grades 5-7 math −0.3 to −32.4 here, −0.6 to −32.8 in the report).
 

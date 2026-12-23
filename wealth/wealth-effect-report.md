@@ -97,7 +97,7 @@ By sex, boys in grades 5-7 went from 5.8 points ahead of boys in low-need distri
 | Other students | 376 | +8.8 | +7.7 | −1 |
 
 - **The economically disadvantaged group is small, but the math pattern has lasted three years.** The gap has been about 28 points or more each year since 2024. Allowing for chance, the loss is between 14 and 51 points. None of 72 low-need districts did worse.
-- **Each group accounts for a little under half of the total math loss.** Disadvantaged students are only about 1 in 6 of those tested, but their loss was about five times as large as other students’.
+- **Each group accounts for a little under half of the total math loss.** Disadvantaged students are only about 1 in 7 of those tested, but their loss was about five times as large as other students’.
 - **The growing share of disadvantaged students is not the main reason.** The change in the mix explains about 1 of the 11 points.
 - **Grades 5-8 reading fell too, but less than math.** Disadvantaged students’ share proficient fell from 41% in 2022 to 27% in 2026, and only 5 of the 77 low-need districts with results for this group did worse. Other students were 78.5% proficient in both years. The group is small (66 tested in 2026, so one student is about 1.5 points), and its gap moved up and down along the way (−5.0 in 2024, −12.8 in 2025).
 - **In grades 3-4 the reverse happened.** Disadvantaged students closed most of their gap in both reading and math.
