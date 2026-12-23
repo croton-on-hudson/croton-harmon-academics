@@ -1,4 +1,4 @@
-"""Draw images/gap_to_similar_districts.png. Usage: python chart.py DATA_DIR OUT_PNG"""
+"""Draw images/gap_to_low_need_districts.png. Usage: python chart.py DATA_DIR OUT_PNG"""
 import sys
 import pandas as pd
 import matplotlib

@@ -10,7 +10,7 @@ December 23, 2026.
 
 **Against low-need districts, grades 3-4 reading rose from 4.7 points behind in 2022 to 4.9 ahead in 2026, while grades 5-7 math fell from 4.5 points ahead to 6.8 behind.**
 
-![Croton’s gap to low-need districts, 2022 to 2026. Against low-need districts, grades 3-4 reading went from 7.6 points behind in 2023 to 4.9 ahead in 2026. Grades 3-4 math narrowed the gap from 16.3 behind to 1.2 behind. Grades 5-7 math fell from 1.0 ahead to 6.8 behind. The 2022 points stand apart, labeled: reading 4.7 behind, grades 3-4 math 3.3 behind, grades 5-7 math 4.5 ahead.](images/gap_to_similar_districts.png)
+![Croton’s gap to low-need districts, 2022 to 2026. Against low-need districts, grades 3-4 reading went from 7.6 points behind in 2023 to 4.9 ahead in 2026. Grades 3-4 math narrowed the gap from 16.3 behind to 1.2 behind. Grades 5-7 math fell from 1.0 ahead to 6.8 behind. The 2022 points stand apart, labeled: reading 4.7 behind, grades 3-4 math 3.3 behind, grades 5-7 math 4.5 ahead.](images/gap_to_low_need_districts.png)
 
 *Since the 2023 test change, grades 3-4 reading and math gained on low-need districts while grades 5-7 math fell behind. NYSED School Report Card databases, 2022-2026. Lines are not joined across the 2023 test change. Grade 8 math is left out because many districts’ strongest 8th graders skip that test for the Algebra I Regents while Croton’s take it, so the scores aren’t comparable.*
 
