@@ -267,7 +267,7 @@ At Croton-Harmon High School (CHHS), almost no students take the Algebra II Rege
 ![Croton’s Regents pass rates are near low-need districts’ on most exams. They are below them in US History in 2024 (61% vs 94%) and in Chemistry since 2024 (65-70% vs 83-86%). On the new Earth and Space Sciences exam in 2026, Croton’s 44% was below the state’s 50%.](charts/images/f5_regents_pass.png)
 
 - **English and Global History:** 88-98% pass every year, close to low-need districts and 13-19 points above the state since 2022. The district rose in 2024-25 while the state fell slightly. The gain is in the right direction but small enough to be chance.
-- **US History:** 50% in 2023 (only 14 test-takers, too few to chart) and 61% in 2024, recovering to 85% in 2026. Low-need districts stay around 93-95%.
+- **US History:** 50% in 2023 (only 14 test-takers, too few to chart) and 61% in 2024, recovering to 85% in 2026. Low-need districts stay around 93-95%. Only 14-33 Croton students a year sit the US History Regents, out of classes of about 120-150, so these rates describe a small group, not the whole class, and may not compare with districts where most juniors sit the exam ([how students move through their courses](../courses/README.md#what-the-exam-counts-show)).
 - **Geometry:** above low-need districts every year (87-98%), but the pass rate fell from 97% in 2022 to 90% in 2026, and the lead over low-need districts narrowed from 20 points to 7.5. Its mastery rate went from 59% in 2022 (low-need districts: 28%) to 38% in 2026 (37%).
 - **Algebra I:** the pass rate was 94% in 2022 and fell from 88% (2025) to 77% (2026) as nearly every 8th grader took it under “Algebra for All”. Part of that drop reflects who took the exam (see [Algebra for All](#algebra-for-all-nearly-all-8th-graders-98-now-take-algebra-i)).
 - **Chemistry:** fell from 80% (2022 and 2023) to 65-70%. All of Croton’s 2026 takers sat the old exam. On it, Croton was below the state (65% vs 73%) and well below low-need districts (86%). The shortfall showed up in every group: economically disadvantaged and other students, girls and boys. Takers doubled from about 50 in 2022 to about 100 in 2026, so the 2026 group was broader than before.
@@ -281,7 +281,7 @@ In 2026, Croton trails low-need districts on mastery on every exam with results 
 
 - English: 50% vs 60%
 - Global History: 35% vs 50%
-- US History: 12% vs 42%
+- US History: 12% vs 42%. As with the pass rate, this covers only the 14-33 students a year who sit the exam, not the whole class ([how students move through their courses](../courses/README.md#what-the-exam-counts-show)).
 - Algebra I: 19% vs 37%
 - Chemistry: 14% vs 38% on the same (old) exam (35% counting both versions)
 - Earth and Space Sciences: 0% vs 14% on the same exam (18% counting the old Earth Science exam too). None of Croton’s 32 takers reached the top level (Level 5).

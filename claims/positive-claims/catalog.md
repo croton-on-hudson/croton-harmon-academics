@@ -78,7 +78,7 @@ This catalog lists every time a superintendent’s report, school data presentat
 - **AP scores fell in 2026.** Against the worldwide average, Croton slipped in 16 of 17 subjects from 2025 to 2026. Some of the biggest falls, in points on the 1-5 scale relative to the worldwide average, were in Physics 1 (−0.76), Spanish (−0.75), French (−0.74) and English Literature (−0.63).
 - **AP Macroeconomics** is below the worldwide average every year. In 2026, 31% of Croton’s 65 test-takers scored 3 or higher, compared with 69% worldwide. The Fall 2026 report’s “warrants closer attention” list names Biology, Physics and Languages but not Macroeconomics.
 - **Chemistry Regents** ranks near the bottom of the region (9th or 10th of 11 districts since 2024).
-- **US History Regents** ranked last in the region in 2023 and 2024 (17th of 17), then 13th in 2025 and 12th in 2026. Few students take it at Croton (14-33 a year), so this is a rough signal.
+- **US History Regents** ranked last in the region in 2023 and 2024 (17th of 17), then 13th in 2025 and 12th in 2026. Few students take it at Croton (14-33 a year, out of classes of about 120-150), so this is a rough signal: the rank describes a small group, not the whole class, and may not compare with districts where most juniors sit the exam ([how students move through their courses](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/courses/README.md#what-the-exam-counts-show)).
 
 ## The district acknowledged some weaker results
 
