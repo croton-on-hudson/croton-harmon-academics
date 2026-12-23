@@ -34,7 +34,7 @@ No study we found gives a single waiting time for a town like Croton. The resear
 | Richer families move in, bringing well-prepared children | As soon as the children enroll | Already, though few new students arrive each year |
 | A better start before age 5 | Until those children reach the tests | 3rd grade from about 2026, 5th grade from about 2028 |
 
-We also tested for a delay across about 630 New York districts. Those whose incomes grew fastest from 2012-13 to 2018-19 did not gain more in math from 2022 to 2026. They gained slightly less. That argues against a general delayed boost, but doesn’t rule one out for the youngest children.
+We also tested for a delay across about 630 New York districts. That is more than the about 610 behind the 0.3 to 1.5 point estimate below, because this test uses only state tax records, so it keeps districts with missing Census income or with incomes above the Census top value. Those whose incomes grew fastest from 2012-13 to 2018-19 did not gain more in math from 2022 to 2026. They gained slightly less. That argues against a general delayed boost, but doesn’t rule one out for the youngest children.
 
 ## Croton’s wealth was already rising by 2022
 
@@ -42,7 +42,7 @@ We also tested for a delay across about 630 New York districts. Those whose inco
 
 - **Most of the rise in tax-return income came before or during 2022.** Average income per return went from $144,000 in 2018 to $176,000 in 2022 and $180,000 in 2023. The biggest jump was in 2021.
 - **Income rose in most low-need districts too.** Croton’s tax-return income rose about 25% from 2018 to 2023, against a median of 21% in low-need districts. State tax records show Croton with roughly 1.3 to 1.5 times the income per pupil of the typical low-need district in most years since 1993. Census data show Croton pulling ahead by more, but with a wide margin of error.
-- **Some families with children did gain.** Their typical income rose about 42% between 2015-19 and 2020-24, against 24% in low-need districts. That figure is also imprecise.
+- **Families with children gained more, by Census figures.** Their median income rose about 42% between 2015-19 and 2020-24, against 24% in low-need districts. Allowing for chance, Croton’s rise could be anywhere from about 20% to 68%.
 - **More students were also economically disadvantaged.** The share of students counted as economically disadvantaged rose from 10% in 2019 to 16% in 2026. It rose in low-need districts too, from 15% to 19%.
 - **Schools didn’t get an unusual boost.** Spending per pupil rose 20% from 2018-19 to 2024-25, against 26% in low-need districts.
 
@@ -94,7 +94,7 @@ Grade 8 math is left out because many districts’ strongest students skip that 
 
 Rising wealth in town may do little for disadvantaged students if, as seems likely, their families are not the ones who became wealthier. Other students had more to gain from it, and they also slipped.
 
-## What best explains the gap between expected and actual
+## The best-supported explanations: a small boost and a middle school math loss
 
 **The best-supported explanations are that the expected boost was small to begin with and that the loss is specific to middle school math, for reasons the data don’t show.**
 
@@ -109,7 +109,7 @@ Rising wealth in town may do little for disadvantaged students if, as seems like
 | Teacher turnover | No support in the [staffing review](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing-report.md) |
 | A delayed wealth effect still to come | Weak for current middle schoolers, possible for the youngest children |
 
-Fast income growth didn’t hold other districts back. In the 24 low-need districts with the fastest Census income growth, the typical gain in grades 3-7 math from 2022 to 2026 was 16 points. Croton gained 5. Scores rose almost everywhere partly because the state changed its tests in 2023.
+Fast income growth didn’t hold other districts back. In the 24 low-need districts with the fastest Census income growth, the typical gain in grades 3-7 math from 2022 to 2026 was 16 points, against 11 in other low-need districts. Croton gained 5. Most of the rise came in 2023, the first year of the new state tests and passing scores, when the typical low-need district gained about 10 points and Croton 3. The data can’t separate the new tests from recovery after the pandemic.
 
 ## Questions for the district
 

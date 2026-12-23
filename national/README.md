@@ -2,7 +2,7 @@
 
 *Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../reports/academic-performance-report.md).*
 
-Prepared 2026-12-21, updated 2026-12-22. Public sources only.
+Prepared December 21, 2026, updated December 22, 2026. Public sources only.
 
 ## 1. New York vs the nation (NAEP, the "Nation's Report Card")
 
@@ -64,7 +64,7 @@ Each figure is rounded from unrounded gaps, so a row may not add exactly. Comput
 ## Files
 
 - `naep_comparison.ipynb`: downloads NAEP averages and percent proficient for all states (2013-2024), builds the NY vs US summary, compares NAEP with New York's own state tests, and checks statistical significance.
-- `naep_states_2013_2024.csv`: raw pull (2026 rows dropped; NAEP returns 999 placeholders for unreleased results).
+- `naep_states_2013_2024.csv`: raw pull (2026 rows dropped; NAEP returns 999 placeholders for unreleased results). This is the main NAEP copy; `trend-adjusted/data/naep.csv` and `croton-data/csv/naep.csv` are separate pulls that agree on every New York value for 2019, 2022 and 2024.
 - `naep_ny_vs_us_summary.csv`: NY vs US public, difference and NY rank of 51, 2019/2022/2024.
 - `data/naep_significance.csv`: NAEP's own significance tests, New York vs the nation (2019, 2022, 2024) and New York's change from 2019 and 2022 to 2024, for average scores and percent proficient. `data/naep_significance_raw.json` keeps the raw API answers. The notebook reads these unless `DOWNLOAD = True`.
 

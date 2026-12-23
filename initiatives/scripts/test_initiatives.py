@@ -52,7 +52,7 @@ for f, pat in FAM.items():
     x = r[r.SUBJECT.str.contains(pat, regex=True)].copy()
     x['n'], x['pf'], x['l4'], x['l5'] = num(x.TESTED), num(x.NUM_PROF), num(x.NUM_LEVEL4), num(x.NUM_LEVEL5)
     five = x.SUBJECT.str.contains('Common Core|Framework|NF Global|Algebra|Geometry|English|Life|Biology|Space|Physical|Physics:') | (x.l5.fillna(0) > 0)
-    x['ms'] = np.where(five, (x.l5 if f not in ('English', 'Algebra I', 'Geometry', 'Algebra II') else x.l5), x.l4)
+    x['ms'] = np.where(five, x.l5, x.l4)
     x = x.dropna(subset=['n', 'pf'])
     g = x.groupby(['ENTITY_CD', 'YEAR'])[['n', 'pf', 'ms']].sum(min_count=1).reset_index().rename(columns={'ENTITY_CD': 'cd', 'YEAR': 'year'})
     m = g.groupby('cd').n.min().to_dict(); 

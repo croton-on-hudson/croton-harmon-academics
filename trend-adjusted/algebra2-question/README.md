@@ -1,4 +1,4 @@
-# Why so few Croton students take the Algebra II Regents (Dec 21, 2026)
+# Why so few Croton students take the Algebra II Regents (December 21, 2026)
 
 *Part of [Croton-Harmon academic performance](../../README.md). The findings are in the [main report](../../reports/academic-performance-report.md).*
 
@@ -11,7 +11,7 @@ Sources (all public):
 - Old CHHS report cards: https://data.nysed.gov/files/reportcards/archive/2010-11/CIR-2011-660202030003.pdf ,
   https://data.nysed.gov/files/reportcards/archive/2011-12/RC-2012-660202030003.pdf
 - Regents takers by district: ../data/region_tidy.csv
-- Board work session Nov 21, 2024 (croton.news transcript): https://www.youtube.com/watch?v=HAT-jdNYwlY&t=4777s , &t=5239s , &t=5503s
+- Board work session November 21, 2024 (croton.news transcript): https://www.youtube.com/watch?v=HAT-jdNYwlY&t=4777s , &t=5239s , &t=5503s
 - NYSED math diploma rules: https://nysed.gov/curriculum-instruction/regents-diploma-requirements-mathematics
 
 ## 8th-grade Algebra I share (Algebra for All comparison)

@@ -13,6 +13,7 @@ nysed_cache/
 nysed_download/
 trend-adjusted/data/full_extracts/
 croton-data/output/
+reports/charts/grad_files/
 **/cache/
 *.mdb
 *.accdb

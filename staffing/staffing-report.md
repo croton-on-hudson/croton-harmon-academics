@@ -11,7 +11,7 @@ December 22, 2026.
 **Croton’s math fell in two separate places: 3rd grade in 2023, and grades 5-7 from 2022 to 2026.**
 
 - **Elementary, spring 2023:** the drop was 3rd grade math alone. Proficiency fell from 66.4% to 46.8%, while low-need districts gained 5.6 points. None of 114 low-need districts fell as far. It was back to 66.7% a year later.
-- **Middle school, 2022 to 2026:** grades 5-7 went from 4.5 points ahead of low-need districts to 6.8 behind. The largest single-year loss was 2025 to 2026, when Croton fell from 74.2% to 68.0%.
+- **Middle school, 2022 to 2026:** grades 5-7 went from 4.5 points ahead of low-need districts to 6.8 behind. The largest single-year loss against low-need districts was 2025 to 2026. Croton fell from 74.2% to 68.0% while low-need districts slipped 0.6 points, so the gap widened by 5.6 points. Only 10 of 124 low-need districts fell further.
 
 ## Elementary school: staffing doesn’t explain a one-year, one-subject drop
 
@@ -70,7 +70,7 @@ Only the mid-year departure came before the June 2026 Regents. Two colleagues ea
 
 “Typical” is the median. Almost no Croton teachers were teaching outside their certification. Third grade math classes averaged 19 students in 2023, against 18 in low-need districts.
 
-## What the record can’t show
+## Board votes could miss a math-specific staffing change
 
 **Board votes don’t show who taught math, reassignments or short absences, so a math-specific staffing change could be missing.**
 

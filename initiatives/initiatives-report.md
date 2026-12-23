@@ -1,10 +1,10 @@
 # Croton-Harmon academic initiatives, 2022-2026: what changed
 
-Dec 22, 2026
+December 22, 2026
 
 **Elementary reading is the one area where results improved clearly after a major initiative, though the timing doesn’t prove the initiative caused it.** Middle school math and several high school Regents results fell behind low-need districts (the state’s group of districts with few students in poverty, which includes Croton) over the same years. The district has not published an evaluation of any of these programs that this search could find.
 
-## Results compared with low-need districts
+## Reading gained on low-need districts while grades 5-7 math fell behind
 
 **Against low-need districts, grades 3-4 reading rose from 4.7 points behind in 2022 to 4.9 ahead in 2026, while grades 5-7 math fell from 4.5 points ahead to 6.8 behind.**
 
@@ -14,7 +14,7 @@ Dec 22, 2026
 
 Comparing with low-need districts removes changes that happened everywhere, such as pandemic recovery and new test passing scores.
 
-## Scorecard
+## One of nine initiatives was followed by a clear improvement
 
 **Of nine initiatives or groups of initiatives, one was followed by a clear improvement.**
 
@@ -101,9 +101,9 @@ More students took some of these exams, which can lower the rate while helping m
 - **Superintendent’s goals:** the [2025-26 goals](https://resources.finalsite.net/images/v1784816874/chufsdorg/g2gxkucze42tufrpnvum/Supt_Evaluation_Final_SWalker_2025-26.pdf) included working out how to evaluate new programs such as team teaching. No such evaluation turned up in this search.
 - **Board questions:** in October 2026 a trustee asked whether coaching and team teaching were [making a difference to results](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=4925).
 - **District credit:** the superintendent has credited added staffing for [high school results](https://www.youtube.com/watch?v=TzciddgWZcE&t=3750s) and expressed hope of seeing the investment pay off in elementary reading.
-- **District caution:** in November 2026 Laura Dubak, assistant superintendent since July 2026, said grades 3-4 reading had [generally followed the state’s pattern](https://croton.news/transcript/boarddocs-DZBKJW522927#t=1534). It does rise and fall with the state, but Croton’s lead has also grown since 2023.
+- **District caution:** in November 2026 Dr. Laura Dubak, assistant superintendent since July 1, 2026, said grades 3-4 reading had [generally followed the state’s pattern](https://croton.news/transcript/boarddocs-DZBKJW522927#t=1534). It does rise and fall with the state, but Croton’s lead has also grown since 2023.
 
-## What this cannot show
+## The results show timing, not cause
 
 **These results show what happened after each program began, not what caused it.**
 

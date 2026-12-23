@@ -25,7 +25,7 @@ Census rows compare the 2015-19 and 2020-24 averages. State rows compare the 201
 - **Federal tax returns side with the state.** Between 2015-19 and 2020-23, Croton’s average income per return grew 22%, against 20% in low-need districts. Its middle return grew 14%, against 17%.
 - **The student body doesn’t show the same shift.** Economically disadvantaged students rose from 10% to 16% of Croton’s enrollment from 2019 to 2026 (low-need median: 15% to 19%). Some of the new wealth may belong to households without children in the schools.
 
-## Why Census and state tax figures differ
+## Census survey error is the likeliest reason the sources differ
 
 **Most of the gap between the Census and state tax figures is unexplained, and Census survey error is the likeliest reason.**
 

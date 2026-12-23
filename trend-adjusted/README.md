@@ -22,13 +22,13 @@ Against the state, Croton's grades 3-8 math lead shrank every year from 2022 to 
 - NYSED School Report Card databases, 2021-22 to 2025-26: https://data.nysed.gov/downloads.php (SRC2022.zip ... SRC2026.zip). Tables: Annual EM ELA, Annual EM MATH, Annual Regents Exams, BOCES and N/RC.
 - NYSED 2018-19 grades 3-8 researcher file: https://data.nysed.gov/files/assessment/18-19/3-8-2018-19.zip
 - NAEP Data Service (NY and national public, 2019, 2022, 2024): https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx (queried by step 4 of `build_data.ipynb`, which prints the query URLs; raw answers in `data/naep_*.json`, table in `data/naep.csv`)
-- District decks: CET (Nov 6, 2025), PVC (Dec 4, 2025), CHHS (Jan 8, 2026), Fall 2026 Student Achievement Data Report, linked from https://www.chufsd.org/about-our-district/district-data
+- District decks: CET (November 6, 2025), PVC (December 4, 2025), CHHS (January 8, 2026), Fall 2026 Student Achievement Data Report, linked from https://www.chufsd.org/about-our-district/district-data
 - Claims list: ../claims/claims_v3.csv
-- Context: NYSED "Key facts about the 2026 state assessment results"; Times Union analysis of 2025 cut scores (via Yahoo News, Aug 16, 2025).
+- Context: NYSED "Key facts about the 2026 state assessment results"; Times Union analysis of 2025 cut scores (via Yahoo News, August 16, 2025).
 
 ## Rebuild
 Run `build_data.ipynb` (set `RUN_DOWNLOAD = True` in its first code cell to redo the NYSED download), then `analysis.ipynb`:
 
-    jupyter nbconvert --to notebook --execute --inplace build_data.ipynb
-    jupyter nbconvert --to notebook --execute --inplace analysis.ipynb
+    pipenv run jupyter nbconvert --to notebook --execute --inplace build_data.ipynb
+    pipenv run jupyter nbconvert --to notebook --execute --inplace analysis.ipynb
 Python 3.13, pandas 3.1, statsmodels 0.15, matplotlib, mdbtools 1.0.
