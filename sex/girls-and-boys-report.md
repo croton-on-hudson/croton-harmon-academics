@@ -64,7 +64,7 @@ Gaps are in points: the share proficient for grades 3-8; the share passing (65 o
 | Boys | 223 | +7.9 | +7.2 | −1 |
 
 - **Boys’ math:** Croton’s boys went from 6 points ahead of boys in low-need districts to 9 behind. Their rate fell from 70% to 67% proficient, while the low-need rate rose from 64% to 76% (different tests). Allowing for chance, their 15-point loss against boys in low-need districts is between 5 and 24 points.
-- **Girls’ math:** Croton’s girls went from 2 points ahead of girls in low-need districts to 4.5 behind. Their rate rose from 62% to 69%, while the low-need rate rose from 60% to 73.5% (different tests). Allowing for chance, their 7-point loss against girls in low-need districts could be anywhere from an 18-point loss to a 4-point gain. 17 of 107 other low-need districts did worse.
+- **Girls’ math:** Croton’s girls went from 2 points ahead of girls in low-need districts to 4 behind. Their rate rose from 62% to 69%, while the low-need rate rose from 60% to 73.5% (different tests). Allowing for chance, their 7-point loss against girls in low-need districts could be anywhere from an 18-point loss to a 4-point gain. 17 of 107 other low-need districts did worse.
 - **Boys’ loss was not reliably larger than girls’.** It was about 8 points larger, but allowing for chance anywhere from 22 points larger to 7 points smaller. The boys’ result stands out by its rank among low-need districts.
 - **Girls’ reading:** Croton’s girls’ lead over girls in low-need districts slipped unevenly: 8.8, 4.5, 6.0, 3.5 and 0.5 points from 2022 to 2026. Their rate fell from 81% to 72% proficient (different tests). Allowing for chance, the loss is between 0.3 and 16 points. Only 8 of 108 other low-need districts did worse.
 - **Boys’ reading:** Croton’s boys were 8 points ahead of boys in low-need districts in 2022 and 7 ahead in 2026. Their rate went from 68% to 70% proficient.
@@ -177,7 +177,7 @@ The girls’ grade 4 math gap is shown to one decimal (−5.7) because it would 
 
 ## Sources
 
-- [NYSED School Report Card databases](https://data.nysed.gov/downloadreportcard.php), 2017-18 to 2025-26 (SRC2018-SRC2026): grades 3-8 ELA and math, and Annual Regents Exams, by sex.
+- [NYSED School Report Card databases](https://data.nysed.gov/downloads.php), 2017-18 to 2025-26 (SRC2018-SRC2026): grades 3-8 ELA and math, and Annual Regents Exams, by sex.
 - NYSED grades 3-8 researcher files for [2015-16](https://data.nysed.gov/files/assessment/15-16/3-8-2015-16.zip) and [2016-17](https://data.nysed.gov/files/assessment/16-17/3-8-2016-17.zip) (ASSESS2016, ASSESS2017), for the longer view.
 - [NYSED graduation rate databases](https://data.nysed.gov/downloadgradrate.php), classes of 2016-2025 (GRAD2016-GRAD2025); the classes of 2021-2025 are compared here.
 - [NYSED AP/IB databases](https://data.nysed.gov/downloads.php), 2018-19 to 2024-25 (APIB2019-APIB2025).

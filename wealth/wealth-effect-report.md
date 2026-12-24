@@ -40,7 +40,7 @@ The research points to different timing for each route.
 | Richer families move in, bringing well-prepared children | As soon as the children enroll | Already, though few children arrive from outside Westchester each year |
 | A better start before age 5 | Until those children reach the tests | 3rd grade from about 2026, 5th grade from about 2028 |
 
-We also checked whether districts whose incomes rose earlier saw their scores rise later. We found no clear sign of that: depending on which years of income growth are used, the link tips slightly one way or the other, and neither shows a delayed boost (details under Limits). This can’t rule out a delay for the youngest children, who haven’t reached the tests yet ([`wealth_timing.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_timing.ipynb), section 3).
+We also checked whether districts whose incomes rose earlier saw their scores rise later. We found no clear sign of that: depending on which years of income growth are used, the link points one way or the other, so there is no consistent sign of a delayed boost (details under Limits). This can’t rule out a delay for the youngest children, who haven’t reached the tests yet ([`wealth_timing.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_timing.ipynb), section 3).
 
 ## Croton’s wealth was already rising by 2022
 
@@ -169,7 +169,7 @@ The 5-point difference between the two groups of low-need districts is larger th
 - The student groups overlap with others, such as students with disabilities, who also lost ground in grades 5-7 math. They went from about 4 points ahead of the same group in low-need districts in 2022 to about 18 behind in 2026 (about 45 students a year; [`wealth_timing.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_timing.ipynb), section 5b). The data can’t separate the groups.
 - Who counts as economically disadvantaged depends on enrollment in aid programs, which can change over time.
 - The low-need figures here pool the students tested across districts. They include districts where the state withheld some grades’ results (about 5-7% of students tested), and leave out a few low-need districts with no matching income data. So the gaps match the main report’s section on poorer students but can differ by up to 0.3 points from its by-school figures and from the initiatives and staffing write-ups.
-- **The delay test.** Districts whose state tax records grew fastest from 2012-13 to 2018-19 gained slightly less in math from 2022 to 2026, about 0.7 points less for each 10% of extra income growth. Districts whose Census income grew fastest from 2015-19 to 2018-22 gained slightly more, about 0.9 points. The test was run 20 ways (five income windows, two subjects, all districts or low-need districts only), so one or two clear results among them are weak evidence on their own.
+- **The delay test.** Districts whose state tax records grew fastest from 2012-13 to 2018-19 gained slightly less in math from 2022 to 2026, about 0.7 points less for each 10% of extra income growth. Districts whose Census income grew fastest from 2015-19 to 2018-22 gained slightly more, about 0.9 points in math and 1 point in reading. The test was run 20 ways (five income windows, two subjects, all districts or low-need districts only), so three clear results among them, against about one expected by chance, are weak evidence on their own.
 - The delay test’s state tax windows cover about 635 districts, about 25 more than the roughly 610 behind the 0.3 to 1.5 point estimate. They keep districts with no Census income or with income at the Census top value ($250,001, the highest figure the Census publishes), whose growth the Census can’t measure.
 - Most studies here cover low-income families or other countries. None looked specifically at well-off districts like Croton.
 - IRS figures come by zip code and are split between districts in proportion to the number of census blocks in each. They stop at 2023.
@@ -177,7 +177,7 @@ The 5-point difference between the two groups of low-need districts is larger th
 
 ## Sources
 
-- [NYSED School Report Card and assessment databases](https://data.nysed.gov/downloadreportcard.php), 2022-2026, and NYSED enrollment data, 2019 and 2026
+- [NYSED School Report Card and assessment databases](https://data.nysed.gov/downloads.php), 2022-2026, and NYSED enrollment data, 2019 and 2026
 - [NYSED School District Fiscal Profiles](https://www.nysed.gov/fiscal-analysis-research/school-district-fiscal-profiles) (income and spending per pupil), 1993-94 to 2024-25
 - [Census American Community Survey, 5-year files](https://www2.census.gov/programs-surveys/acs/summary_file/), 2015-19 and 2020-24, and Census microdata for northwest Westchester
 - [IRS zip code income data](https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-zip-code-data-soi), tax years 2018-2023, and IRS migration files for Westchester, 2015-16 to 2022-23

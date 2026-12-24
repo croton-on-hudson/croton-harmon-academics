@@ -192,7 +192,7 @@ The yardstick is what two national guides say a profile should give colleges (ho
 
 ![Dot matrix of 11 high schools by 8 profile items. Croton-Harmon's orange row has only one filled dot, for requiring AP exams. Every other school has a filled dot for weighted GPA and at least one for GPA distribution, AP exam scores or award counts. The other schools give 4 to 7 of the 8 items.](charts/images/school_profiles.png)
 
-Schools are in SAT order, with Putnam Valley (no SAT) last. The first five columns follow items NACAC or the Common App list: weighting, the grade distribution (two columns: the distribution and how far up the class it reaches), the AP score distribution and course levels. The last two, student awards and research programs, are not on their lists, but they are other ways a profile can show who stands out. None of the 11 gives the middle 50% range of SAT scores that NACAC asks for. Briarcliff alone gives score bands; the rest give means or nothing.
+In the table below, schools are in SAT order, with Putnam Valley (no SAT) last. The first five columns follow items NACAC or the Common App list: weighting, the grade distribution (two columns: the distribution and how far up the class it reaches), the AP score distribution and course levels. The last two, student awards and research programs, are not on their lists, but they are other ways a profile can show who stands out. None of the 11 gives the middle 50% range of SAT scores that NACAC asks for. Briarcliff alone gives score bands; the rest give means or nothing.
 
 | High school | Weighted GPA | GPA distribution | How far up the class it shows | AP exam scores | Course levels and grade levels | Counts of student awards | Research program |
 |---|---|---|---|---|---|---|---|

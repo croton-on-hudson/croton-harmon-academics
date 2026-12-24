@@ -105,7 +105,7 @@ The same students also trailed the same group in low-need districts on the Livin
 
 ## Questions for the board
 
-1. What academic measures did the board use in its 2024-25 evaluation of the superintendent, and when will that evaluation be posted, as the board said it would be?
+1. What academic measures did the board use in its 2024-25 evaluation of the superintendent, and will it be posted?
 2. Why did the yearly performance report stop after October 2021, and who decided that?
 3. The contract amendment ties later raises to "a qualitative evaluation of his performance". Will the board name academic measures for those decisions?
 
@@ -117,7 +117,7 @@ The same students also trailed the same group in low-need districts on the Livin
 - **Images:** some slides are pictures we have not read, including the October 10, 2024 AP slide and the November 21, 2024 algebra charts.
 - **Quotes and speakers:** quotes come from YouTube's automatic captions, which contain errors, and were not checked by ear. Speakers were identified by matching the captions to the order and content of the [official minutes][minutes].
 - **Private discussion:** the board met in executive session (a closed meeting the public can't attend) on "the employment of a particular person or persons" before the public session and again after it. Academic results may have been discussed there. The record can't show that.
-- **Written evaluation:** the board was still completing Walker's 2024-25 evaluation and said it would be posted on the district website. We did not find it. The [2025-26 form](https://resources.finalsite.net/images/v1784816874/chufsdorg/g2gxkucze42tufrpnvum/Supt_Evaluation_Final_SWalker_2025-26.pdf) rates "Instructional Leadership". Under goal F.3, "Determine and implement ways to evaluate the effectiveness of the new programs and approaches", it lists "Student performance results" as one of 4 anticipated metrics for "Collaborative team-teaching models at all 3 schools".
+- **Written evaluation:** the board was still completing Walker's 2024-25 evaluation. We did not find it on the district website. The [2025-26 form](https://resources.finalsite.net/images/v1784816874/chufsdorg/g2gxkucze42tufrpnvum/Supt_Evaluation_Final_SWalker_2025-26.pdf) rates "Instructional Leadership". Under goal F.3, "Determine and implement ways to evaluate the effectiveness of the new programs and approaches", it lists "Student performance results" as one of 4 anticipated metrics for "Collaborative team-teaching models at all 3 schools".
 
 ## Sources
 

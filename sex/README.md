@@ -22,7 +22,7 @@ The two analysis notebooks write no files; their results are in their saved outp
 **Who sits the tests.** Croton tests about 90-97% of its students in grades 3-8; low-need districts test 59-84% on average over 2022-2026 (grade 8 math aside, at about 30%), fewer in the upper grades, mostly, it appears, because of opt-outs. Gaps compare nearly all of Croton's students with those who sat the test in low-need districts.
 
 **Sources** (all public, listed with checksums in [`../croton-data/csv/sources.csv`](../croton-data/csv/sources.csv)):
-- [NYSED School Report Card databases](https://data.nysed.gov/downloadreportcard.php), SRC2018-SRC2026 (grades 3-8 ELA, math and science; Annual Regents Exams)
+- [NYSED School Report Card databases](https://data.nysed.gov/downloads.php), SRC2018-SRC2026 (grades 3-8 ELA, math and science; Annual Regents Exams)
 - NYSED grades 3-8 researcher files for 2015-16 and 2016-17 (ASSESS2016, ASSESS2017)
 - [NYSED graduation rate databases](https://data.nysed.gov/downloadgradrate.php), GRAD2016-GRAD2025
 - NYSED AP/IB databases, APIB2019-APIB2025

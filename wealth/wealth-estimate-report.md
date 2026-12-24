@@ -55,7 +55,7 @@ IRS figures come by zip code and were split between districts in proportion to t
 
 **Rising wealth predicted a gain in grades 3-8 math of 0.3 to 1.5 points against low-need districts from 2022 to 2026, probably near the low end, but Croton lost about 6 points instead. Reading came out close to the prediction.** Measured from 2019, the predicted gain was 0.5 to 2.3 points and the loss 6.5.
 
-Across about 610 New York districts, a district whose income grew 10% faster than others gained about 1.1 more points in math and 0.5 in reading from 2019 to 2026. Applying that to Croton’s extra income growth gives the expected effect.
+Across about 610 New York districts, a district whose income grew 10% faster than others gained about 0.75 more points in math and 0.55 in reading from 2022 to 2026 (1.1 and 0.5 from 2019). Applying that to Croton’s extra income growth gives the expected effect.
 
 | Change against low-need districts, in points | Math, since 2019 | Math, since 2022 | Reading, since 2019 | Reading, since 2022 |
 | --- | --- | --- | --- | --- |
