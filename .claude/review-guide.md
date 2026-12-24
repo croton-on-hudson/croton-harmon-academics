@@ -13,6 +13,7 @@ Croton-Harmon parents, residents, trustees and journalists. Most are not statist
 - **Keep shell commands simple so they don't need approval.** Avoid shell loops and `$(...)` substitutions. For anything more than one command, put the work in a short Python script (for PDFs, call `pdftotext` from Python with `subprocess`) and run it with `.venv/bin/python`. Scratch scripts go in the session scratchpad under `/private/tmp/claude-503/`.
 - **Keep checks separate from the repo.** Write any scratch files, re-run notebooks or downloads outside the repository (use the session scratchpad or a `mktemp -d` folder). Never let a check change tracked files.
 - **Don't name teachers.** Leaders (superintendent, principals, assistant superintendents, trustees) may be named, because their roles are public. Teachers appear only as counts or roles ("a PVC math teacher").
+- **The preface is free-form.** `reports/preface.md` is the author's own discursive text. It carries no footnotes or citations and isn't held to the sourcing, verification or bold-sentence rules. Don't fact-check it, ask for sources, or flag its wording against the chapters; review it only if the person asks.
 - **Separate facts from judgment.** A finding about a wrong number is different from a finding about tone. Say which one each finding is.
 
 ## Facts about the data that reviewers need
