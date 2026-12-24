@@ -132,7 +132,7 @@ We tested five ways of grouping the 2022-2026 results: by school, by grade band,
 - **District initiatives:** the elementary literacy program and the middle school redesign, in the [initiatives write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/initiatives/initiatives-report.md).
 - **Staffing:** whether staffing changes could explain the 2023 grade 3 math drop or the middle school math decline, in the [staffing write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing-report.md).
 - **Wealth:** what Croton’s rising income and education would predict for its scores, in the [wealth write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-effect-report.md#croton-lost-ground-in-some-grades-and-subjects-not-all).
-- **The nation:** a rough estimate of Croton against the nation in grades 4 and 8, in the [national comparison](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/national/README.md#4-rough-national-position-two-gaps-added-together).
+- **The nation:** a rough estimate of Croton against the nation in grades 4 and 8, in the [national comparison](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/national/README.md#rough-national-position-croton-lost-ground-against-the-nation-from-2022-to-2024).
 - **Test changes:** New York’s grades 3-8 test changes and the 2025 reading swing, in [New York rebuilt its grades 3-8 tests four times since 2013](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#new-york-rebuilt-its-grades-3-8-tests-four-times-since-2013) in the main report.
 
 ## What limits these results

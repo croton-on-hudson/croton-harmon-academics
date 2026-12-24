@@ -1,18 +1,16 @@
-# National comparison: New York vs other states, and Croton-Harmon nationally
+# National comparison: New York matches the nation, and Croton-Harmon lost ground against it too
 
-*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../reports/academic-performance-report.md).*
+*Part of [Croton-Harmon academic performance](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/README.md). The summary is in the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#national-context-croton-lost-ground-against-the-nation-too).*
 
-Prepared December 21, 2026, updated December 22, 2026. Public sources only.
+December 24, 2026.
 
-## 1. New York vs the nation (NAEP, the "Nation's Report Card")
+**Counting New York’s own standing against the nation, Croton-Harmon lost roughly 7-8 points against the nation in grade 4 reading and math from 2022 to 2024, and about 2 points in grade 8. New York scores at about the national average, and on the national test its 2024 results were at or below 2019 in every grade and subject, while its own state tests showed gains.**
 
-NAEP is the only test given the same way in every state (reading and math, grades 4 and 8, every two years).
-2026 NAEP results have not been released yet, so the latest year is 2024.
+NAEP (the National Assessment of Educational Progress, the “Nation’s Report Card”) is the only test given the same way in every state: reading and math, grades 4 and 8, every two years. It samples whole states, not districts, so Croton-Harmon has no NAEP score. 2026 NAEP results have not been released yet, so the latest year is 2024. On New York’s grades 3-8 state tests, proficient means Level 3 or 4 (at grade level). NAEP’s “proficient” is a much higher bar, so levels on the two tests can’t be compared, only the direction of change. A gap is one group’s percent proficient minus another’s, in points.
 
-**On NAEP, New York scores about the same as the nation, except grade 4 math, which trailed until 2024.** In 2019, 2022 and 2024 New York's average scores were statistically
-the same as the national public-school average in every grade and subject except grade 4 math, where
-New York was below the nation in 2019 and 2022 and caught up (no significant difference) in 2024.
-New York ranks roughly 25th-38th of 51 (50 states plus DC) in 2024.
+## New York matches the nation on NAEP
+
+**On NAEP, New York scores about the same as the nation, except grade 4 math, which trailed until 2024.** In 2019, 2022 and 2024 New York’s average scores were statistically the same as the national public-school average in every grade and subject except grade 4 math, where New York was below the nation in 2019 and 2022 and caught up (no significant difference) in 2024. From 2022 to 2024, New York’s grade 4 math proficiency on NAEP rose from 28% to 37%; grade 8 math and grade 8 reading slipped, though not by a statistically significant amount. New York ranks roughly 25th-38th of 51 (50 states plus DC) by average score in 2024.
 
 | NAEP average score | 2019 NY / US | 2022 NY / US | 2024 NY / US | NY rank 2024 (of 51) |
 |---|---|---|---|---|
@@ -22,59 +20,93 @@ New York ranks roughly 25th-38th of 51 (50 states plus DC) in 2024.
 | Grade 8 math | 280.4 / 281.0 | 274.3 / 273.1 | 270.9 / 272.2 | 27 |
 
 Significance from the NAEP Data Service (`sigacrossjuris`, `sigacrossyear`):
-- NY vs US: not significantly different in any year, except grade 4 math in 2019 and 2022 (NY lower).
-- NY change 2022 to 2024: grade 4 math rose significantly; grade 8 math, grade 4 reading and grade 8 reading did not change significantly.
-- NY change 2019 to 2024: grade 4 reading and grade 8 math are significantly lower than in 2019; grade 4 math and grade 8 reading are not significantly different from 2019.
 
-## 2. NAEP vs New York's own state tests: the state tests show gains NAEP does not
+- **New York against the nation:** not significantly different in any year, except grade 4 math in 2019 and 2022 (New York lower).
+- **New York’s change, 2022 to 2024:** grade 4 math rose significantly; grade 8 math, grade 4 reading and grade 8 reading did not change significantly.
+- **New York’s change, 2019 to 2024:** grade 4 reading and grade 8 math are significantly lower than in 2019; grade 4 math and grade 8 reading are not significantly different from 2019.
 
-**New York's own tests showed gains after 2019 that NAEP did not.** Percent proficient. NAEP "proficient" is a much higher bar than New York's, so compare the direction of change, not the levels.
+## The state tests show gains NAEP does not
 
-| | NAEP NY 2019 | NAEP NY 2022 | NAEP NY 2024 | NY state test 2019 | 2022 | 2024 |
+**New York’s own tests showed gains after 2019 that NAEP did not.** Percent proficient. NAEP’s “proficient” is a much higher bar than New York’s, so compare the direction of change, not the levels.
+
+| Percent proficient | NAEP NY 2019 | NAEP NY 2022 | NAEP NY 2024 | NY state test 2019 | NY state test 2022 | NY state test 2024 |
 |---|---|---|---|---|---|---|
 | Grade 4 reading | 34.3 | 29.6 | 30.9 | 47.7 | 41.5 | 47.0 |
 | Grade 8 reading | 32.5 | 32.3 | 30.9 | 47.6 | 49.8 | 51.9 |
 | Grade 4 math | 36.9 | 28.4 | 36.6 | 50.4 | 42.9 | 58.0 |
 | Grade 8 math | 33.5 | 28.4 | 26.2 | 33.2 | 23.8 | 40.7 |
 
-On NAEP, New York students in 2024 were at or below their 2019 level in every grade and subject. On the state tests, which were reset in 2023, New York proficiency in 2024 was above 2019 in three of four, by about 7.5 points in grade 4 and grade 8 math. That gap is consistent with the 2023 reset (new standards and new passing scores) making proficiency easier to reach. Either way, "highest in a decade" comparisons across the 2023 change compare different tests. (Grade 8 state-test math also excludes students who took only the Algebra I Regents.)
+On NAEP, New York students in 2024 were at or below their 2019 level in every grade and subject. On the state tests, which were reset in 2023, New York proficiency in 2024 was above 2019 in three of four, by about 7.5 points in grade 4 and grade 8 math. That gap is consistent with the 2023 reset (new standards and new passing scores) making proficiency easier to reach. Either way, “highest in a decade” comparisons across the 2023 change compare different tests (see [New York rebuilt its grades 3-8 tests four times since 2013](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#new-york-rebuilt-its-grades-3-8-tests-four-times-since-2013) in the main report). Grade 8 state-test math also leaves out students who took only the Algebra I Regents.
 
-## 3. Croton-Harmon vs districts nationally: not possible after 2014
+## No national comparison for Croton-Harmon after 2014
 
-Stanford's Educational Opportunity Project, through its Stanford Education Data Archive (SEDA), converts district state-test scores onto a national scale, and the Education Recovery Scorecard uses it to compare districts across states. **New York is excluded.**
-- SEDA 2025.2 (`seda_admindist_long_ys_2025.2.csv`) has New York districts only for 2009-2014. Croton-Harmon's last year in the file is 2014.
-- SEDA 2023 (2016-2023) has no New York rows at all.
-- The Education Recovery Scorecard's states page lists New York among states left out "due to data limitations".
+**No public source puts Croton-Harmon on a national scale for the Walker years; the closest guide is its lead over New York, since New York scores at about the national average.**
 
-So there is no public, like-for-like national comparison for Croton-Harmon in the Walker years. The best available inference: since New York scores at about the national average on NAEP, Croton-Harmon's lead over the New York average (19 to 23 points in reading proficiency, 2022-2026) is roughly its lead over a typical U.S. state. This is a guess, not a measured result.
+Stanford’s Educational Opportunity Project, through its Stanford Education Data Archive (SEDA), converts district state-test scores onto a national scale, and the Education Recovery Scorecard uses it to compare districts across states. New York is left out:
 
-## 4. Rough national position: two gaps added together
+- **SEDA 2025.2** (`seda_admindist_long_ys_2025.2.csv`) has New York districts only for 2009-2014. Croton-Harmon’s last year in the file is 2014.
+- **SEDA 2023** (2016-2023) has no New York rows at all.
+- **The Education Recovery Scorecard’s** states page lists New York among states left out “due to data limitations”.
 
-**Added together, the two gaps suggest Croton's lead over a typical state shrank in grade 4 from 2022 to 2024 and held in grade 8.** The report adds Croton's lead over New York (state tests) to New York's gap with the nation (NAEP). The two tests set different bars for "proficient", so this is a rough guide.
+So there is no public, like-for-like national comparison for Croton-Harmon in the Walker years. The best available inference: since New York scores at about the national average on NAEP, Croton-Harmon’s lead over the New York average (19 to 23 points in reading proficiency, 2022-2026) is roughly its lead over a typical U.S. state. This is a guess, not a measured result.
 
-| Percent proficient, gap in points | Croton minus NY, 2022 → 2024 | NY minus nation, 2022 → 2024 | Rough sum, 2022 → 2024 | Change |
+## Rough national position: Croton lost ground against the nation from 2022 to 2024
+
+**Adding the two gaps, Croton-Harmon lost ground against the nation from 2022 to 2024 in every grade and subject: about 8 points in grade 4 reading, 7 in grade 4 math, and 2 in each grade 8 subject.**
+
+The main report measures Croton-Harmon against New York, but New York’s own standing against the nation also moves. Adding the two gaps (Croton’s lead over New York on the state tests, plus New York’s gap with the nation on NAEP) gives a rough national position.
+
+- **Grade 4:** Croton’s lead over New York shrank in both subjects. New York gained on the nation, which offsets part of that loss but not all.
+- **Grade 8:** Croton’s lead over New York shrank in reading and grew by about 1 point in math. New York slipped against the nation, which adds to the reading loss and accounts for all of the math loss.
+
+**Chart 1. Counting New York’s own standing against the nation, Croton lost about 7-8 points against the nation in grade 4 reading and math from 2022 to 2024, and about 2 in grade 8.** Croton’s lead over New York on the state tests, New York’s gap with the national public-school average on NAEP, and the two added together as a rough national position, percent proficient, 2022 and 2024, from NYSED School Report Card data (SRC2022 and SRC2024) and the [NAEP Data Service](https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx), computed in section 4 of [`number_checks.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/number_checks.ipynb) and drawn in [`reports/charts/charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/charts/charts.ipynb). NAEP sets a higher bar for “proficient”, so the right panel is a rough guide. It is Chart 18 in the main report.
+
+![Three dot charts, each with an arrow from 2022 to 2024 for four grade-subjects. Croton minus New York: grade 4 reading +26 to +15, grade 4 math +21 to +10, grade 8 reading +28 to +26, grade 8 math +34 to +35. New York minus the nation: −2 to 0, −7 to −3, +3 to +2, +3 to −1. Croton minus the nation (rough): +23 to +15 (−8), +15 to +8 (−7), +31 to +29 (−2), +37 to +35 (−2).](../reports/charts/images/f14_naep.png)
+
+| Percent proficient, gap in points | Croton minus NY, 2022 → 2024 | NY minus nation, 2022 → 2024 | Croton minus nation (rough), 2022 → 2024 | Change |
 |---|---|---|---|---|
 | Grade 4 reading | +26 → +15 | −2 → 0 | +23 → +15 | −8 |
 | Grade 8 reading | +28 → +26 | +3 → +2 | +31 → +29 | −2 |
 | Grade 4 math | +21 → +10 | −7 → −3 | +15 → +8 | −7 |
 | Grade 8 math | +34 → +35 | +3 → −1 | +37 → +35 | −2 |
 
-Each figure is rounded from unrounded gaps, so a row may not add exactly. Grade 8 math overstates Croton's lead, because Croton's Algebra I students also sit the grade 8 test while most of the state's strongest 8th graders take only the Algebra I Regents (see the report's [Algebra I section](../reports/academic-performance-report.md#algebra-i-testing-inflates-crotons-grade-8-math-lead)). Computed in [`../reports/number_checks.ipynb`](../reports/number_checks.ipynb).
+The first column uses New York’s state tests and the second uses NAEP, which has a higher bar for “proficient”. So the third column is a rough guide, not an exact measurement. Each figure is rounded from unrounded gaps, so a row may not add exactly. Grade 8 math overstates Croton’s lead, because Croton’s Algebra I students also sit the grade 8 test while most of the state’s strongest 8th graders take only the Algebra I Regents (see the [Algebra I write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/algebra/algebra-report.md)). By 2026, Croton-Harmon’s lead over New York was +24 (grade 4 reading), +24 (grade 8 reading), +18 (grade 4 math) and +22 (grade 8 math). 2026 NAEP results are not out yet.
+
+### How the table is calculated
+
+- **Croton minus NY:** Croton-Harmon’s percent proficient on the New York grade 4 and grade 8 state tests, minus the statewide percent, for 2022 and 2024. For example, grade 4 reading was 67.3% vs 41.5% in 2022 (+26) and 62.0% vs 47.0% in 2024 (+15). Source: NYSED.
+- **NY minus nation:** New York’s percent at or above “proficient” on NAEP, minus the national public-school percent, for 2022 and 2024. For example, grade 4 reading was 29.6% vs 32.1% in 2022 (−2) and 30.9% vs 30.5% in 2024 (0). Source: NAEP Data Service.
+- **Croton minus nation (rough):** the two gaps added together.
+- **Change:** the rough national gap in 2024 minus the gap in 2022.
+- **Why grades 4 and 8 only:** NAEP tests only those grades, and only every two years (2022 and 2024 are the latest).
+
+## What limits these results
+
+**The national position is an estimate built from two different tests, so it shows direction, not an exact standing.**
+
+- **Two different bars.** The sum treats the gap between New York and the nation as the same on both tests, which is an assumption.
+- **NAEP’s margin of error.** NAEP state results carry a margin of error of about 1 to 2 points. On NAEP’s own significance tests, New York’s gap with the nation in 2024 isn’t statistically different from zero in any grade or subject.
+- **No Croton NAEP score.** NAEP samples states, not districts, and SEDA has no New York districts after 2014.
+- **Grade 8 math is distorted** by Algebra I testing, which overstates Croton’s grade 8 math lead over New York.
+- **Two years only.** NAEP’s latest years are 2022 and 2024; the 2026 results are not out yet.
 
 ## Files
 
-- `naep_comparison.ipynb`: downloads NAEP averages and percent proficient for all states (2013-2024), builds the NY vs US summary, compares NAEP with New York's own state tests, and checks statistical significance.
+- `naep_comparison.ipynb`: downloads NAEP averages and percent proficient for all states (2013-2024), builds the NY vs US summary, compares NAEP with New York’s own state tests, and checks statistical significance.
 - `naep_states_2013_2024.csv`: raw pull (2026 rows dropped; NAEP returns 999 placeholders for unreleased results). This is the main NAEP copy; `trend-adjusted/data/naep.csv` and `croton-data/csv/naep.csv` are separate pulls that agree on every New York value for 2019, 2022 and 2024.
 - `naep_ny_vs_us_summary.csv`: NY vs US public, difference and NY rank of 51, 2019/2022/2024.
-- `data/naep_significance.csv`: NAEP's own significance tests, New York vs the nation (2019, 2022, 2024) and New York's change from 2019 and 2022 to 2024, for average scores and percent proficient. `data/naep_significance_raw.json` keeps the raw API answers. The notebook reads these unless `DOWNLOAD = True`.
+- `data/naep_significance.csv`: NAEP’s own significance tests, New York vs the nation (2019, 2022, 2024) and New York’s change from 2019 and 2022 to 2024, for average scores and percent proficient. `data/naep_significance_raw.json` keeps the raw API answers. The notebook reads these unless `DOWNLOAD = True`.
+- The rough national position (the last section’s table) is computed in section 4 of [`../reports/number_checks.ipynb`](../reports/number_checks.ipynb), from `naep_ny_vs_us_summary.csv` and [`../trend-adjusted/data/grades38_tidy.csv`](../trend-adjusted/data/grades38_tidy.csv). Chart 1 (`f14_naep.png`) is drawn in [`../reports/charts/charts.ipynb`](../reports/charts/charts.ipynb).
 
 ## Reproduce
 
-After `pipenv sync`: `pipenv run jupyter nbconvert --to notebook --execute --inplace national/naep_comparison.ipynb`. It reads the committed NAEP files; set `DOWNLOAD = True` at the top to pull fresh data from the NAEP API. Section 4's sums come from [`../reports/number_checks.ipynb`](../reports/number_checks.ipynb).
+After `pipenv sync`: `pipenv run jupyter nbconvert --to notebook --execute --inplace national/naep_comparison.ipynb`. It reads the committed NAEP files; set `DOWNLOAD = True` at the top to pull fresh data from the NAEP API. The rough national position comes from [`../reports/number_checks.ipynb`](../reports/number_checks.ipynb), section 4.
 
 ## Sources
 
 - NAEP Data Service API: https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx (type=data, sigacrossjuris, sigacrossyear)
-- NY state-test proficiency: `../croton-data/csv/grades3_8_ela_math.csv` (NYSED)
+- NY state-test proficiency: `../croton-data/csv/grades3_8_ela_math.csv` and `../trend-adjusted/data/grades38_tidy.csv`, from [NYSED School Report Card databases](https://data.nysed.gov/downloads.php) (SRC2019, SRC2022, SRC2024, SRC2026)
 - SEDA downloads: https://edopportunity.org/trends/data/downloads/ (files on stacks.stanford.edu)
 - Education Recovery Scorecard, states: https://educationscorecard.org/states/
+
+**Related:** [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md) · [grades 3-8](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/grades-3-8/grades-3-8-report.md) · [Algebra I](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/algebra/algebra-report.md)
