@@ -6,23 +6,21 @@ December 23, 2026.
 
 **No hiring or departure found in the public record explains the math decline.** Croton’s teacher turnover was close to the typical low-need district’s. Carrie E. Tompkins (CET) had a somewhat higher share of inexperienced teachers than the typical school in low-need districts (14-18%, against 11-12%, in 2022-2025). Two changes at the middle school in 2025-26 fit the timing of its largest drop, but that is not evidence that either caused it.
 
-“Low-need districts” are the state’s group of districts with few students in poverty, which includes Croton. Leaders are named because their roles are public. Teachers appear only as counts.
+“Low-need districts” are the state’s group of 135 districts with few students in poverty relative to their resources (NYSED’s Need/Resource group), which includes Croton. Leaders are named because their roles are public. Teachers appear only as counts.
 
 ## Two separate drops need explaining
 
-**Croton’s math fell in two separate places: 3rd grade in 2023 (from 66% to 47% proficient, while low-need districts rose), and grades 5-7 from 2022 to 2026 (from 4.5 points ahead of low-need districts to 6.8 behind).**
+**Croton’s math fell in two separate places: 3rd grade in 2023 (from 66% to 47% proficient, while low-need districts rose), and grades 5-7 from 2022 to 2026 (about 11 points lost against low-need districts).**
 
-- **Elementary, spring 2023:** the drop was 3rd grade math alone. Proficiency (the share of students scoring at Level 3 or 4) fell from 66.4% to 46.8%, while low-need districts gained 5.6 points. Of the 114 low-need districts with at least 30 3rd graders tested in both years, none had a larger fall in its proficiency rate. It was back to 66.7% a year later.
-- **Middle school, 2022 to 2026:** grades 5-7 went from 4.5 points ahead of low-need districts to 6.8 behind. The largest single-year loss against low-need districts was 2025 to 2026. Croton fell from 74.2% to 68.0% while low-need districts slipped 0.6 points, so the gap widened by 5.6 points. Of the 124 low-need districts with at least 30 students tested in grades 5-7 in both years, only 10 had a larger fall in their proficiency rate.
-- **Who lost most in grades 5-7:** the loss was largest among economically disadvantaged students (the state’s label for students from low-income families, based on their families’ enrollment in aid programs). They went from 0.6 points behind the same group in low-need districts in 2022 to 32.8 behind in 2026. The group is small (49 students tested in 2026), so the size of that loss is uncertain: allowing for chance, the main report puts it between 14 and 51 points. Boys went from 5.8 points ahead of boys in low-need districts to 9.0 behind, though their loss was not reliably larger than girls’ (see the main report on [economically disadvantaged students](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#poorer-students-fell-behind-in-middle-school-and-in-algebra-i-and-trailed-in-science) and [girls and boys](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#girls-and-boys-mostly-lost-ground-together)).
+- **Elementary, spring 2023:** the drop was 3rd grade math alone. Proficiency (the share of students scoring at Level 3 or 4) fell from 66% to 47%, while low-need districts gained about 6 points. Of the 114 low-need districts with at least 30 3rd graders tested in both years, none had a larger fall in its proficiency rate. It was back to 67% a year later.
+- **Middle school, 2022 to 2026:** grades 5-7 lost about 11 points against low-need districts, from ahead of them to about 7 behind. The largest single-year loss was 2025 to 2026. Croton fell from 74% to 68% while low-need districts slipped about half a point, so the gap widened by about 6 points. Of the 124 low-need districts with at least 30 students tested in grades 5-7 in both years, only 10 had a larger fall in their proficiency rate.
+- **Who lost most in grades 5-7:** the loss was largest among economically disadvantaged students (the state’s label for students from low-income families, based on their families’ enrollment in aid programs). They went from about level with the same group in low-need districts in 2022 (1 point behind) to 33 behind in 2026. The group is small (49 students tested in 2026), so the size of that loss is uncertain: allowing for chance, the main report puts it between 14 and 51 points. Boys went from 6 points ahead of boys in low-need districts to 9 behind, though their loss was not reliably larger than girls’ (see the main report on [economically disadvantaged students](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#poorer-students-fell-behind-in-middle-school-and-in-algebra-i-and-trailed-in-science) and [girls and boys](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#girls-and-boys-mostly-lost-ground-together)).
 
 **Chart 1. Croton’s math fell behind low-need districts in grades 3-4 in 2023 and then recovered. Grades 5-7 lost ground from 2022 to 2026, most of all in 2026.** Top: Croton minus low-need districts in math, in points, grades 3-4 (CET) and 5-7 (PVC), 2022-2026, from NYSED. Bottom: leadership, curriculum and staffing changes from Board of Education votes and meetings, by role. Grade 8 is left out.
 
 ![Top: grades 3-4 math went from 3.3 points behind low-need districts in 2022 to 16.3 behind in 2023, then to 1.2 behind in 2026. Grades 5-7 went from 4.5 ahead in 2022 to 1.0 ahead in 2023 and 6.8 behind in 2026. Bottom: a timeline that includes CET’s principal change (March 2021) and 8 new staff in 2024-25; PVC’s assistant principal change (June 2022), reworked math curriculum (September 2025) and principal change (October 2025); and high school math departures, mostly after the 2026 tests.](charts/images/math_gaps_and_staffing_timeline.png)
 
-Grade 8 is left out because many Croton 8th graders take the Algebra I Regents exam instead of the grade 8 math test, and that share has changed over these years. Under Algebra for All (the district’s move, from 2025-26, to have nearly every 8th grader take Algebra I; see the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#algebra-for-all-nearly-all-8th-graders-98-now-take-algebra-i)), nearly all of them do.
-
-The main report’s section on economically disadvantaged students gives the all-student grades 5-7 gaps as +4.2 and −7.1, about 0.3 points lower than here, because it leaves out a few low-need districts with no matching income data. The change is the same.
+Grade 8 is left out because its math results don’t compare fairly across districts. Croton’s Algebra I students sit both the grade 8 math test and the Algebra I Regents, so they stay in Croton’s grade 8 results. In many other districts the strongest 8th graders take only the Regents, so they are left out of those districts’ grade 8 results (see the main report’s [Algebra I section](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#algebra-i-testing-inflates-crotons-grade-8-math-lead)). Under Algebra for All (the district’s move, from 2025-26, to have nearly every 8th grader take Algebra I; see the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#algebra-for-all-nearly-all-8th-graders-98-now-take-algebra-i)), nearly all of Croton’s 8th graders now take Algebra I.
 
 ## Elementary school: staffing doesn’t explain a one-year, one-subject drop
 
@@ -37,9 +35,9 @@ The main report’s section on economically disadvantaged students gives the all
 
 ### Why this is a weak explanation
 
-- The same 3rd graders’ reading held up. Third grade reading rose 3.1 points in 2023 while low-need districts fell 3.5. A general staffing problem would probably have hurt both subjects.
-- More new staff arrived in 2024-25, when CET added eight. Grades 3-4 math then narrowed the gap from 7.5 points behind low-need districts in 2024 to 1.2 behind in 2026.
-- The students who were 3rd graders in 2023 largely caught up. They were 27.9 points behind low-need districts in 3rd grade, 9.6 behind in 4th, 1.2 behind in 5th and 3.2 behind in 6th (in 2026).
+- The same 3rd graders’ reading held up. Third grade reading rose about 3 points in 2023 while low-need districts fell about 3.5. A general staffing problem would probably have hurt both subjects.
+- More new staff arrived in 2024-25, when CET added eight. Grades 3-4 math then narrowed the gap from 7.5 points behind low-need districts in 2024 to 1 behind in 2026.
+- The students who were 3rd graders in 2023 largely caught up. They were 28 points behind low-need districts in 3rd grade, 10 behind in 4th, 1 behind in 5th and 3 behind in 6th (in 2026).
 
 **Chart 2. In 2023 Croton’s 3rd grade math fell while its reading rose. Math was back a year later, and that class largely caught up by 5th grade.** 3rd grade math and reading, % proficient, Croton and low-need districts, 2022-2026, and the class that was in 3rd grade in 2023 followed to 6th grade (Croton minus low-need districts, in points). New tests began in 2023. From NYSED.
 
@@ -58,7 +56,7 @@ This points to something specific to 3rd grade math that year, such as what was 
 | [Grades 5-8 math curriculum reworked](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=3162s) for Algebra for All | Work began 2024-25; launched September 2025 | Yes, for the 2026 drop only |
 | Math teachers hired or leaving | None identified, 2021 to 2026; 5 retirements in 2022-2024 had no subject listed | Unknown |
 
-- **The decline began earlier.** Grades 5-7 had already gone from 4.5 points ahead in 2022 to 3.2 behind by 2024, before the principal change.
+- **The decline began earlier.** Grades 5-7 had already gone from 4.5 points ahead in 2022 to 3 behind by 2024, before the principal change.
 - **Support staff grew, the principal said.** In March 2025 Plotkin said PVC had [“sparse academic support staff”](https://www.youtube.com/watch?v=awSTEKQyTaU&t=5505s) three or four years before and was now in a much better place. The board votes show no cut to math support.
 - **Less of the district’s added support staff went to math than to English, Walker said.** At the October 15, 2026 work session he said [less of the added intervention and support staffing had gone to math than to English](https://croton.news/watch/boarddocs-DY7L7Q5535C6?t=5955) ([transcript](https://croton.news/transcript/boarddocs-DY7L7Q5535C6#t=5955)). He was speaking of the staff added across the district over the past three or four budgets, not of one school. He also said he wants PVC’s schedule to let students get math help from their own math teacher, which, he said, [doesn’t always happen across the district now](https://croton.news/watch/boarddocs-DY7L7Q5535C6?t=6027).
 - **Several things changed at once in 2025-26**, including new coaches and interdisciplinary humanities at PVC (see [district initiatives](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/initiatives/initiatives-report.md#middle-school-math-fell-behind-during-the-redesign)), so their effects can’t be separated.
@@ -94,7 +92,14 @@ Only the mid-year departure came before the June 2026 Regents. From December 1, 
 
 ![CET’s share was 15%, 14%, 14% and 18%, 2 to 7 points above the typical school in low-need districts (11-12%). PVC’s was 8-10%, at or below it.](charts/images/inexperienced_teachers.png)
 
-## Board votes could miss a math-specific staffing change
+## Questions for the district
+
+1. What did the review of the 2023 3rd grade math results find?
+2. Which grades 5-8 math topics moved or were cut back for Algebra for All, and did 2026 scores fall on those topics?
+3. How many staff hours of math support did PVC provide each year since 2021-22?
+4. Who covered the assistant principal’s duties at PVC from October 2025 to June 2026?
+
+## Limits
 
 **Board votes don’t show who taught math, reassignments or short absences, and some 2026 votes were not read, so a math-specific staffing change could be missing.**
 
@@ -105,16 +110,9 @@ Only the mid-year departure came before the June 2026 Regents. From December 1, 
 - **Turnover by school.** The state publishes it only for the whole district.
 - **Unread items.** Some 2026 board items were not read (listed under [Sources](#sources)).
 
-## Questions for the district
-
-1. What did the review of the 2023 3rd grade math results find?
-2. Which grades 5-8 math topics moved or were cut back for Algebra for All, and did 2026 scores fall on those topics?
-3. How many staff hours of math support did PVC provide each year since 2021-22?
-4. Who covered the assistant principal’s duties at PVC from October 2025 to June 2026?
-
 ## Sources
 
-Figures are computed in [`staffing_checks.ipynb`](staffing_checks.ipynb) from the tables in [`data/`](data/); the hire and departure counts were made by hand from BoardDocs votes.
+Figures are computed in [`staffing_checks.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing_checks.ipynb) from the tables in [`data/`](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/staffing/data); the hire and departure counts were made by hand from BoardDocs votes. The main report’s section on economically disadvantaged students gives the all-student grades 5-7 gaps as +4.2 and −7.1, about 0.3 points lower than the +4.5 and −6.8 used here, because it leaves out a few low-need districts with no matching income data. The change is the same.
 
 - [Board of Education agendas](https://go.boarddocs.com/ny/chufsd/Board.nsf/Public): instructional and administrative personnel items from June 2020 to August 2026. Seven items from the July 16 and September 3, 2026 meetings (non-instructional, coaching, mentor and co-curricular), and every meeting from September 17, 2026 on, were not read.
 - [NYSED data downloads](https://data.nysed.gov/downloads.php): Student and Educator databases 2018-2025 (turnover and class size), and School Report Card databases 2023 and 2025, which each cover two years (inexperienced and out-of-certification teachers, 2022-2025). Test results for 2022-2026 come from the project’s district file, [`initiatives/data/district_grades_2022_2026.csv.gz`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/initiatives/data/district_grades_2022_2026.csv.gz).

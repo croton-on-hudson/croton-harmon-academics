@@ -4,9 +4,14 @@
 
 December 23, 2026.
 
-**Most of Croton’s weak spots hit girls and boys alike: Chemistry and Algebra I in 2026, and the long slide in grades 3-7 math. Four results stand out for one sex. Croton’s boys lost more ground in grades 5-7 math than boys in all but 3 of 107 other low-need districts, and CET boys went from 4 points behind boys in low-need districts in reading to 12 ahead; in both, the difference from girls is within chance. Girls lost nearly all of their grades 5-8 reading lead. On the Global History Regents, boys trailed boys in low-need districts while girls were level, a difference that opened only in 2025 and 2026 and, with 7 exams compared, could be chance.**
+**Most of Croton’s weak spots hit girls and boys alike: Chemistry and Algebra I in 2026, and the long slide in grades 3-7 math. Four results stand out for one sex.**
 
-“Low-need districts” are the state’s group of 135 districts with few students in poverty, which includes Croton. CET is Carrie E. Tompkins Elementary (tested in grades 3-4), PVC is Pierre Van Cortlandt Middle School (grades 5-8) and CHHS is the high school. Points are percentage points. Proficient means Level 3 or 4 on the grades 3-8 state tests. Regents are New York’s high school subject exams; passing is 65 or higher. AP (Advanced Placement) exams are scored 1-5. NYSED is the New York State Education Department.
+- **Boys, grades 5-7 math:** Croton’s boys lost more ground than boys in all but 3 of 107 other low-need districts. The difference from girls is within chance.
+- **Boys, grades 3-4 reading:** CET boys went from 4 points behind boys in low-need districts to 12 ahead. The difference from girls is within chance.
+- **Girls, grades 5-8 reading:** girls lost nearly all of their lead.
+- **Boys, Global History Regents:** boys trailed boys in low-need districts while girls were level. The difference opened only in 2025 and 2026 and, with 7 exams compared, could be chance.
+
+“Low-need districts” are the state’s group of 135 districts with few students in poverty relative to their resources (NYSED’s Need/Resource group), which includes Croton. CET is Carrie E. Tompkins Elementary (tested in grades 3-4), PVC is Pierre Van Cortlandt Middle School (grades 5-8) and CHHS is the high school. Points are percentage points. Proficient means Level 3 or 4 on the grades 3-8 state tests. Regents are New York’s high school subject exams; passing is 65 or higher. AP (Advanced Placement) exams are scored 1-5. NYSED is the New York State Education Department.
 
 Every comparison is with the same sex in low-need districts, so Croton’s mix of girls and boys doesn’t affect the gaps. Croton’s girls are compared with girls there, and Croton’s boys with boys there. How the comparisons work is described [near the end](#how-the-comparisons-work).
 
@@ -39,9 +44,9 @@ Gaps are in points: the share proficient for grades 3-8; the share passing (65 o
 
 **At CET, Croton’s boys went from about 4 points behind boys in low-need districts in 2022 to 12 points ahead in reading and 4 ahead in math in 2026. Croton’s girls changed little against girls there. The boys’ gain over the girls’ is within chance.**
 
-- **Reading:** boys went from 4.4 points behind boys in low-need districts to 11.9 ahead (from 55.5% to 69.0% proficient, on different tests). Only 4 of 113 other low-need districts saw a larger rise. Allowing for chance, their 16-point gain against boys in low-need districts is between 4 and 29 points.
-- **Math:** boys went from 4.3 points behind to 4.0 ahead (from 66.1% to 82.6% proficient, on different tests). 19 of 113 other low-need districts saw a larger rise.
-- **Girls:** from 5.0 to 2.1 points behind in reading, and from 2.2 to 6.2 behind in math. The girls’ 4-point math loss is within chance.
+- **Reading:** boys went from 4 points behind boys in low-need districts to 12 ahead (from 55.5% to 69% proficient, on different tests). Only 4 of 113 other low-need districts saw a larger rise. Allowing for chance, their 16-point gain against boys in low-need districts is between 4 and 29 points.
+- **Math:** boys went from 4 points behind to 4 ahead (from 66% to 83% proficient, on different tests). 19 of 113 other low-need districts saw a larger rise.
+- **Girls:** from 5 to 2 points behind in reading, and from 2 to 6 behind in math. The girls’ 4-point math loss is within chance.
 - **Boys’ gain over girls’ is within chance.** About 115 of each sex were tested in 2026, so the difference is suggestive, not proof that one sex did better.
 
 ## Grades 5-8: boys lost more ground in grades 5-7 math than in almost any low-need district; girls lost nearly all of their reading lead
@@ -58,20 +63,20 @@ Gaps are in points: the share proficient for grades 3-8; the share passing (65 o
 | Girls | 218 | +8.8 | +0.5 | −8 |
 | Boys | 223 | +7.9 | +7.2 | −1 |
 
-- **Boys’ math:** Croton’s boys went from 5.8 points ahead of boys in low-need districts to 9.0 behind. Their rate fell from 69.8% to 67.1% proficient, while the low-need rate rose from 64.0% to 76.0% (different tests). Allowing for chance, their 15-point loss against boys in low-need districts is between 5 and 24 points.
-- **Girls’ math:** Croton’s girls went from 2.4 points ahead of girls in low-need districts to 4.5 behind. Their rate rose from 62.1% to 69.0%, while the low-need rate rose from 59.8% to 73.5% (different tests). Allowing for chance, their 7-point loss against girls in low-need districts could be anywhere from an 18-point loss to a 4-point gain. 17 of 107 other low-need districts did worse.
+- **Boys’ math:** Croton’s boys went from 6 points ahead of boys in low-need districts to 9 behind. Their rate fell from 70% to 67% proficient, while the low-need rate rose from 64% to 76% (different tests). Allowing for chance, their 15-point loss against boys in low-need districts is between 5 and 24 points.
+- **Girls’ math:** Croton’s girls went from 2 points ahead of girls in low-need districts to 4.5 behind. Their rate rose from 62% to 69%, while the low-need rate rose from 60% to 73.5% (different tests). Allowing for chance, their 7-point loss against girls in low-need districts could be anywhere from an 18-point loss to a 4-point gain. 17 of 107 other low-need districts did worse.
 - **Boys’ loss was not reliably larger than girls’.** It was about 8 points larger, but allowing for chance anywhere from 22 points larger to 7 points smaller. The boys’ result stands out by its rank among low-need districts.
-- **Girls’ reading:** Croton’s girls’ lead over girls in low-need districts slipped unevenly: 8.8, 4.5, 6.0, 3.5 and 0.5 points from 2022 to 2026. Their rate fell from 81.0% to 71.6% proficient (different tests). Allowing for chance, the loss is between 0.3 and 16 points. Only 8 of 108 other low-need districts did worse.
-- **Boys’ reading:** Croton’s boys were 7.9 points ahead of boys in low-need districts in 2022 and 7.2 ahead in 2026. Their rate went from 68.2% to 70.2% proficient.
+- **Girls’ reading:** Croton’s girls’ lead over girls in low-need districts slipped unevenly: 8.8, 4.5, 6.0, 3.5 and 0.5 points from 2022 to 2026. Their rate fell from 81% to 72% proficient (different tests). Allowing for chance, the loss is between 0.3 and 16 points. Only 8 of 108 other low-need districts did worse.
+- **Boys’ reading:** Croton’s boys were 8 points ahead of boys in low-need districts in 2022 and 7 ahead in 2026. Their rate went from 68% to 70% proficient.
 - **In grades 7-8, who sat the test in low-need districts differs a little by sex,** so boy-girl differences in those grades are less certain (see [Limits specific to sex](#limits-specific-to-sex)).
 
-**Chart 2. Boys gained ground in grades 3-4 reading and lost it in grades 5-7 math, and girls lost ground in grades 5-8 reading. The other five changes could be chance.** Change in each gap to the same sex in low-need districts, 2022 to 2026, with a 95% range from resampling Croton’s students. NYSED, 2022 and 2026.
+**Chart 2. Boys gained ground in grades 3-4 reading and lost it in grades 5-7 math, and girls lost ground in grades 5-8 reading. The other five changes could be chance.** Change in each gap to the same sex in low-need districts, 2022 to 2026, with the likely range, allowing for chance. NYSED, 2022 and 2026.
 
 ![Boys gained 16.3 points in grades 3-4 reading (range 4 to 29) and lost 14.8 in grades 5-7 math (range 5 to 24). Girls lost 8.3 in grades 5-8 reading (range 0.3 to 16). The other five changes, from a 6.8-point loss to an 8.3-point gain, have ranges that cross zero.](charts/images/sex_change_2022_2026.png)
 
 ## The longer view: both girls and boys lost ground in math
 
-**Comparing the 2016-2019 average with 2023-2026, Croton’s girls in grades 3-7 math went from 3.4 points ahead of girls in low-need districts to 5.2 behind, and its boys from 0.6 behind to 4.0 behind. In grades 3-8 reading, girls went from 3.4 to 1.1 points ahead, and boys from 0.4 to 6.7 ahead. This view starts before Superintendent Walker’s tenure (January 2022), and its 2016-2019 baseline is less certain.**
+**Comparing the 2016-2019 average with 2023-2026, Croton’s girls in grades 3-7 math went from 3 points ahead of girls in low-need districts to 5 behind, and its boys from 1 behind to 4 behind. In grades 3-8 reading, girls went from 3 to 1 point ahead, and boys from under 1 to 7 ahead. This view starts before Superintendent Walker’s tenure (January 2022), and its 2016-2019 baseline is less certain.**
 
 **Chart 3. Girls and boys both lost ground in grades 3-7 math between 2016-2019 and 2023-2026.** Average gap to the same sex in low-need districts, 2016-2019 (hollow) and 2023-2026 (filled), weighted by students tested. The early baseline is less certain. NYSED, including the 2015-16 and 2016-17 grades 3-8 files.
 

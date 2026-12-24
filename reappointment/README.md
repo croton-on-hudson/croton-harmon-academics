@@ -1,6 +1,8 @@
 # What trustees said when they gave Superintendent Walker a new term, June 12, 2025
 
-*Part of [Croton-Harmon academic performance](../README.md). The findings are in the [main report](../reports/academic-performance-report.md).*
+*Part of [Croton-Harmon academic performance](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/README.md). The summary is in the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#the-2025-reappointment-no-trustee-cited-academic-results).*
+
+December 23, 2026.
 
 **None of the six trustees who spoke before the vote cited an academic result.** None mentioned test scores, Regents (state high school exams) or AP (Advanced Placement, College Board's college-level courses and exams) results, graduation, or any other measure of achievement. They praised his listening, collaboration, vision, openness to new ideas and devotion to all students, and the value of stable leadership.
 
@@ -50,7 +52,7 @@ In their remarks on the vote, trustees did not answer the points about scores. H
 | October 6, 2022 | The high school's National Blue Ribbon award |
 | October 10, 2024 | College Board's AP honor roll award, with participation and score figures ([38:06](https://www.youtube.com/watch?v=lxE06e6IiXQ&t=2286s)). Walker introduced it by saying the story of a great school "doesn't begin or end with standardized test scores". |
 | November 21, 2024 | In a separate work session presentation, not the superintendent's report: a middle school teacher's Algebra I Regents results, shown as charts we have not read ([1:05:40](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=3940s)) |
-| June 12, 2025, the night of the vote | The same AP award, in the [year-in-review slides][review] (slide 7: 88% of graduates took an AP exam, 76% scored 3 or higher on one, 50% took five or more). Walker called it, from an academic perspective, "as good as it gets" ([59:01](https://www.youtube.com/watch?v=P-88M8ja7EA&t=3541s)). His spoken review didn't mention state test results. We rate this misleading by omission, not false: the award is real and is College Board's top level, but it covers only high school AP, and the same year Croton's grades 3-8 math lead over the state had shrunk (claim 69 in the [claims list](../claims/claims_v3.csv)). |
+| June 12, 2025, the night of the vote | The same AP award, in the [year-in-review slides][review] (slide 7: 88% of graduates took an AP exam, 76% scored 3 or higher on one, 50% took five or more). Walker called it, from an academic perspective, "as good as it gets" ([59:01](https://www.youtube.com/watch?v=P-88M8ja7EA&t=3541s)). His spoken review didn't mention state test results. We rate this misleading by omission, not false: the award is real and is College Board's top level, but it covers only high school AP, and the same year Croton's grades 3-8 math lead over the state had shrunk (claim 69 in the [claims list](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/claims/claims_v3.csv)). |
 
 In the captioned meetings before the vote, no one gave figures for the state tests in grades 3-8. The only comment on them came on November 3, 2022, when an administrator called them "very very favorable" (see below).
 
@@ -75,9 +77,9 @@ The AP award shown in October 2024 is the closest thing we found to an answer to
 
 **Trustees, including Diamond, had asked for results; the record doesn't show why the report stopped or who decided that.** Teague agreed it was a topic for a work session and said the board should explain its evaluation more publicly. Results may have reached trustees privately.
 
-**The favorable remark in November 2022 holds up, but Croton's ranks slipped by 2024.** Croton ranked 5th of the 18 PNW BOCES districts in reading and 4th in math that year (claim 70 in the [claims list](../claims/claims_v3.csv)). By 2024 it ranked 7th in reading and 8th in math. We found no false or misleading spoken claim about results by Walker or staff before the vote beyond those already in the claims list.
+**The favorable remark in November 2022 holds up, but Croton's ranks slipped by 2024.** Croton ranked 5th of the 18 PNW BOCES districts in reading and 4th in math that year (claim 70 in the [claims list](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/claims/claims_v3.csv)). By 2024 it ranked 7th in reading and 8th in math. We found no false or misleading spoken claim about results by Walker or staff before the vote beyond those already in the claims list.
 
-Every mention we relied on, with speaker confidence, is in [`score_mentions.csv`](score_mentions.csv).
+Every mention we relied on, with speaker confidence, is in [`score_mentions.csv`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reappointment/score_mentions.csv).
 
 ## By 2024, Croton's math lead over the state had shrunk
 
@@ -85,7 +87,7 @@ Every mention we relied on, with speaker confidence, is in [`score_mentions.csv`
 
 The spring 2025 results were not yet released at the time of the vote, so spring 2024 was the latest full year the board could have used.
 
-The table gives the percent proficient (Level 3 or 4 on the state tests, meaning at grade level) in grades 3-8, from the "grade tests" series in [`croton-data/csv/summary.csv`](../croton-data/csv/summary.csv). Low-need districts are the state's group of districts with few students in poverty relative to their resources (NYSED's Need/Resource group), which includes Croton.
+The table gives the percent proficient (Level 3 or 4 on the state tests, meaning at grade level) in grades 3-8, from the "grade tests" series in [`croton-data/csv/summary.csv`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/croton-data/csv/summary.csv). Low-need districts are the state's group of 135 districts with few students in poverty relative to their resources (NYSED's Need/Resource group), which includes Croton.
 
 | | 2022 | 2023 | 2024 |
 |---|---|---|---|
@@ -97,14 +99,20 @@ The table gives the percent proficient (Level 3 or 4 on the state tests, meaning
 
 So if "upward trajectory" meant test scores, these results don't support it once state trends are considered. Reading was flat against the state. The 2023 test change affects raw rates, so the comparison uses the lead over the state, which took the same tests and fell by about 7 points in math. Haber may have meant something else.
 
-**Results by family income were public before the vote: in grades 5-7 math, Croton's economically disadvantaged students fell from 1 to 28 points behind the same students in low-need districts (2022-2024).** Economically disadvantaged students are the state's label for students from low-income families, based on their families' enrollment in aid programs. The comparison uses grades 5-7 because grade 8 math is distorted by how many 8th graders each district moves to the Algebra I Regents. The group is small: 42 were tested in 2022 and 49 in 2024 ([gaps](../wealth/data/gap_by_income_group.csv); [counts](../croton-data/csv/grades3_8_ela_math.csv)). The state released the 2024 results on [November 14, 2024](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson). No trustee mentioned them. The [main report](../reports/academic-performance-report.md#the-2025-reappointment-no-trustee-cited-academic-results) sets them beside Diamond's remarks about engaging all students, with the elementary gains and small group sizes.
+**Results by family income were public before the vote: in grades 5-7 math, Croton's economically disadvantaged students fell from 1 to 28 points behind the same students in low-need districts (2022-2024).** Economically disadvantaged students are the state's label for students from low-income families, based on their families' enrollment in aid programs. The comparison uses grades 5-7 because grade 8 math is distorted by how many 8th graders each district moves to the Algebra I Regents. The group is small: 42 were tested in 2022 and 49 in 2024 ([gaps](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/data/gap_by_income_group.csv); [counts](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/croton-data/csv/grades3_8_ela_math.csv)). The state released the 2024 results on [November 14, 2024](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson). No trustee mentioned them. The [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#the-2025-reappointment-no-trustee-cited-academic-results) sets them beside Diamond's remarks about engaging all students, with the elementary gains and small group sizes.
 
-The same students also trailed the same group in low-need districts on the Living Environment Regents (biology), which nearly all 8th graders at PVC (Pierre Van Cortlandt, the grades 5-8 middle school) took through 2024-25: by 12 points in 2022, 4 in 2023 and 13 in 2024 ([`high_school_by_income.ipynb`](../trend-adjusted/high_school_by_income.ipynb)). Only 19-22 of them took it each year (district count), so one student moves the rate by about 5 points, and the swings from year to year are within chance.
+The same students also trailed the same group in low-need districts on the Living Environment Regents (biology), which nearly all 8th graders at PVC (Pierre Van Cortlandt, the grades 5-8 middle school) took through 2024-25: by 12 points in 2022, 4 in 2023 and 13 in 2024 ([`high_school_by_income.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/trend-adjusted/high_school_by_income.ipynb)). Only 19-22 of them took it each year (district count), so one student moves the rate by about 5 points, and the swings from year to year are within chance.
+
+## Questions for the board
+
+1. What academic measures did the board use in its 2024-25 evaluation of the superintendent, and when will that evaluation be posted, as the board said it would be?
+2. Why did the yearly performance report stop after October 2021, and who decided that?
+3. The contract amendment ties later raises to "a qualitative evaluation of his performance". Will the board name academic measures for those decisions?
 
 ## Limits
 
 - **Coverage of earlier meetings:** we read the official minutes of all 95 board meetings from January 6, 2022 to June 12, 2025, and searched YouTube captions for 64 of them. The other 31 have minutes only: 30 have no video in the district's list, and the April 4, 2024 video has no captions. Minutes are summaries and can leave things out, as they did with the October 6, 2022 request.
-- **Search method:** captions were searched for about 40 terms with [`search_captions.py`](search_captions.py), not read in full. Captions often mishear "Regents" and "annual report". The search allows for the common errors, but may have missed some.
+- **Search method:** captions were searched for about 40 terms with [`search_captions.py`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reappointment/search_captions.py), not read in full. Captions often mishear "Regents" and "annual report". The search allows for the common errors, but may have missed some.
 - **Unnamed speakers:** where the minutes don't name a speaker, we say so rather than guess from the voice.
 - **Images:** some slides are pictures we have not read, including the October 10, 2024 AP slide and the November 21, 2024 algebra charts.
 - **Quotes and speakers:** quotes come from YouTube's automatic captions, which contain errors, and were not checked by ear. Speakers were identified by matching the captions to the order and content of the [official minutes][minutes].
@@ -116,8 +124,10 @@ The same students also trailed the same group in low-need districts on the Livin
 - [Official minutes, June 12, 2025][minutes] (BoardDocs; open the meeting, then "View Minutes")
 - [Contract amendment, June 12, 2025][amendment]
 - [Meeting video](https://www.youtube.com/watch?v=P-88M8ja7EA). croton.news has no transcript of this meeting, so the video's captions were used.
-- Captions of the other meetings, saved December 22, 2026. YouTube blocks caption downloads from this project's cloud computer, so each video was opened in a desktop browser with captions on, and the caption file the player loaded was saved. The raw captions are not in the repository. Video ids are in [`board_videos_list.txt`](../claims/board_videos_list.txt).
+- Captions of the other meetings, saved December 22, 2026. YouTube blocks caption downloads from this project's cloud computer, so each video was opened in a desktop browser with captions on, and the caption file the player loaded was saved. The raw captions are not in the repository. Video ids are in [`board_videos_list.txt`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/claims/board_videos_list.txt).
 - Agendas and minutes of all meetings, from [BoardDocs](https://go.boarddocs.com/ny/chufsd/Board.nsf/Public)
+
+**Related:** [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md) · [claims checked](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#superintendents-report-claims-accurate-numbers-misleading-story) · [district initiatives](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/initiatives/initiatives-report.md) · [data and caption search](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/reappointment)
 
 [minutes]: https://go.boarddocs.com/ny/chufsd/Board.nsf/goto?open&id=DH6QUM6B0669
 [amendment]: https://go.boarddocs.com/ny/chufsd/Board.nsf/files/DHKKPK52C683/$file/Stephen%20Walker%20Contract%20Amendment%206.12.25%20FINAL.pdf

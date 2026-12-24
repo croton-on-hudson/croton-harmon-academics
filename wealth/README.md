@@ -21,11 +21,11 @@ The report shows only 2022 to 2026, the superintendent's tenure: 0.3 to 1.5 poin
 | `wealth-effect-report.md` | The written report: why rising wealth didn't lift scores. |
 | `wealth-estimate-report.md` | The first report: how much Croton's wealth grew and the score change to expect. |
 | `build_wealth_data.ipynb` | Downloads the public sources and builds `data/`. Needs `mdbtools` and about 12 GB of disk |
-| `wealth_analysis.ipynb` | The analysis, tables and chart. Runs from `data/` in seconds |
+| `wealth_analysis.ipynb` | The analysis and tables (its chart is drawn in `charts/charts.ipynb`). Runs from `data/` in seconds |
 | `census_vs_tax_gap.ipynb` | Tests how much pupil numbers, top earners and capital gains explain the gap between Census and state tax growth |
 | `wealth_timing.ipynb` | When income rose, whether gains arrive with a delay, which students lost ground, and how closely disadvantage tracks scores |
 | `movers.ipynb` | Tests whether richer newcomers explain the income growth. Downloads about 3 GB |
-| `charts/charts.ipynb` | Draws the eight charts in `charts/images/` for both wealth write-ups. Runs from `data/` in seconds |
+| `charts/charts.ipynb` | Draws the nine charts in `charts/images/` for both wealth write-ups. Runs from `data/` in seconds |
 | `data/movers_croton_census.csv` | Croton households by move-in date, income, age and children, three Census periods |
 | `data/income_by_time_in_home.csv` | Income by years in the home, northwest Westchester, with margins |
 | `data/home_buyers.csv` | Home buyers' incomes and prices by year, Croton and Westchester |
