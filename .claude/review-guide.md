@@ -39,7 +39,7 @@ Croton-Harmon parents, residents, trustees and journalists. Most are not statist
 
 | What | Source of truth | Copies that must match it |
 |---|---|---|
-| Claims (who said what, when) | `claims/claims_v3.csv` | the report, `claims/positive-claims/catalog.md` |
+| Claims (who said what, when) | `claims/claims_v3.csv` (numbers in brackets like [31] in the report are its `#` column) | the report, `claims/positive-claims/catalog.md` |
 | Verdicts on claims | `trend-adjusted/claims_verdicts.csv` | the report's claims section, `catalog.md` |
 | Raw source files | `croton-data/csv/sources.csv` and `trend-adjusted/data/source_checksums.txt` (URLs, sizes, SHA-256); other sources in `sources_other.csv` | every footnote that cites NYSED |
 | District slides | `claims/slides/*.pdf` (cet_nov6, pvc_dec4, jan8b = CHHS Jan 8 2026, fall2026) | footnotes citing "deck, p.N" |
