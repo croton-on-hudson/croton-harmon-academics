@@ -1,8 +1,10 @@
 # National comparison: New York matches the nation, and Croton-Harmon lost ground against it too
 
-*Part of [Croton-Harmon academic performance](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/README.md). The summary is in the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#national-context-croton-lost-ground-against-the-nation-too).*
+*Part of [Croton-Harmon academic performance](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/README.md), a study of the district’s academic results from 2022 to 2026, based on public data. The summary is in the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#national-context-croton-lost-ground-against-the-nation-too).*
 
 December 24, 2026.
+
+New York’s own tests have changed several times, so a national test is a check on what they show. The national test (NAEP) reports only state results, so New York is compared with the nation for 2019-2024, and Croton-Harmon’s change against the nation from 2022 to 2024 is estimated from its standing against New York.
 
 **Counting New York’s own standing against the nation, Croton-Harmon lost roughly 7-8 points against the nation in grade 4 reading and math from 2022 to 2024, and about 2 points in grade 8. New York scores at about the national average, and on the national test its 2024 results were at or below 2019 in every grade and subject, while its own state tests showed gains.**
 

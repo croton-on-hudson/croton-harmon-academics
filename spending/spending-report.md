@@ -1,12 +1,14 @@
 # School spending in Croton-Harmon: an average tax burden, but less spent per pupil
 
-*Part of [Croton-Harmon academic performance](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/README.md). The summary is in the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#school-spending-an-average-tax-burden-but-less-spent-per-pupil).*
+*Part of [Croton-Harmon academic performance](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/README.md), a study of the district’s academic results from 2022 to 2026, based on public data. The summary is in the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#school-spending-an-average-tax-burden-but-less-spent-per-pupil).*
 
 December 24, 2026.
 
+How much Croton-Harmon spends on its schools bears on any explanation of its math decline. Its spending per pupil, what the money pays for and its tax burden are compared with low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, Croton among them), mainly in 2024-25, the latest year of state financial data. Across those districts, spending is also set against test scores.
+
 **Croton’s school tax burden is about average for a low-need district, but it spends less per pupil than most of them, and much less on instruction. Outside instruction it spends more than most, mostly on debt for building work. Its administration costs are about typical for a district its size, and its teacher salaries per pupil are low mainly because its spending overall is low. Across low-need districts, spending isn’t linked to test scores, so these data don’t show whether the lower spending contributed to the math decline.**
 
-“Low-need districts” are the state’s group of 135 districts with few students in poverty relative to their resources (NYSED’s Need/Resource group), which includes Croton. Spending figures are per pupil educated at district expense (NYSED’s count of the pupils a district pays to educate, including those it sends to schools elsewhere), from [NYSED School District Fiscal Profiles](https://www.nysed.gov/fiscal-analysis-research/school-district-fiscal-profiles) unless the text says otherwise. In ranks, 1st is the highest spender.
+Spending figures are per pupil educated at district expense (NYSED’s count of the pupils a district pays to educate, including those it sends to schools elsewhere), from [NYSED School District Fiscal Profiles](https://www.nysed.gov/fiscal-analysis-research/school-district-fiscal-profiles) unless the text says otherwise. In ranks, 1st is the highest spender.
 
 ## Croton spends less per pupil than most low-need districts, at an about-average tax burden
 

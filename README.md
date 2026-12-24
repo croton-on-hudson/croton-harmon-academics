@@ -10,7 +10,7 @@ As one part of that, it checks the claims made in the superintendent's reports t
 
 Also:
 
-- [Positive claims catalog](claims/positive-claims/catalog.md): every positive claim made to the board about scores, each with a verdict, and what the district itself acknowledged.
+- [Positive claims made to the board](claims/positive-claims/catalog.md): every positive claim about scores that the superintendent and other administrators made to the board, each checked against public data, rated and corrected where needed, and what the district itself acknowledged.
 - [District initiatives, 2022-2026](initiatives/initiatives-report.md): what the district did to raise performance, and whether results changed.
 - [Rising wealth and scores](wealth/wealth-effect-report.md): how rising local wealth relates to scores.
 - [Girls and boys](sex/girls-and-boys-report.md): how girls and boys did against the same sex in low-need districts, by grade, school, subject and class. 
@@ -142,6 +142,6 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-As of December 24, 2026, 4:05 PM New York time, the person had sent about 490 messages over about 85 hours: about 148 probing questions, 274 instructions on scope, methods, content and presentation, and 28 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
+As of December 24, 2026, 4:30 PM New York time, the person had sent about 496 messages over about 85 hours: about 148 probing questions, 277 instructions on scope, methods, content and presentation, and 30 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
 
 AI can make mistakes. Because every step is in the notebooks and scripts, anyone can re-run the work and check it. If you find an error, please open an issue.

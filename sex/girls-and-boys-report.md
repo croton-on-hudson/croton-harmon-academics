@@ -1,17 +1,19 @@
 # Girls and boys at Croton-Harmon: results by sex, 2016-2026
 
-*Part of [Croton-Harmon academic performance](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/README.md). The summary is in the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#girls-and-boys-mostly-lost-ground-together).*
+*Part of [Croton-Harmon academic performance](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/README.md), a study of the district’s academic results from 2022 to 2026, based on public data. The summary is in the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#girls-and-boys-mostly-lost-ground-together).*
 
-December 23, 2026.
+December 24, 2026.
+
+Results by sex show whether Croton-Harmon’s weak spots hit girls and boys alike or one more than the other. Croton’s girls and boys are compared on the grades 3-8 tests, Regents exams, AP and graduation, mainly for 2022-2026 with a longer view back to 2016, each against the same sex in low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, Croton among them).
 
 **Most of Croton’s weak spots hit girls and boys alike: Chemistry and Algebra I in 2026, and the long slide in grades 3-7 math. Four results stand out for one sex.**
 
-- **Boys lost ground in grades 5-7 math:** Croton’s boys lost more ground than boys in all but 3 of 107 other low-need districts (the state’s group of districts with few students in poverty, defined below). The difference from girls is within chance.
+- **Boys lost ground in grades 5-7 math:** Croton’s boys lost more ground than boys in all but 3 of 107 other low-need districts. The difference from girls is within chance.
 - **CET boys gained in grades 3-4 reading:** at Carrie E. Tompkins Elementary (CET), boys went from 4 points behind boys in low-need districts in 2022 to 12 ahead in 2026. The difference from girls is within chance.
 - **Girls lost most of their grades 5-8 reading lead:** from 9 points ahead of girls in low-need districts in 2022 to under 1 in 2026.
 - **Boys trailed on the Global History Regents:** boys trailed boys in low-need districts while girls were level. The difference opened only in 2025 and 2026 and, with 7 exams compared, could be chance.
 
-“Low-need districts” are the state’s group of 135 districts with few students in poverty relative to their resources (NYSED’s Need/Resource group), which includes Croton. CET is Carrie E. Tompkins Elementary (tested in grades 3-4), PVC is Pierre Van Cortlandt Middle School (grades 5-8) and CHHS is the high school. Points are percentage points. Proficient means Level 3 or 4 on the grades 3-8 state tests. Regents are New York’s high school subject exams; passing is 65 or higher. AP (Advanced Placement) exams are scored 1-5. NYSED is the New York State Education Department.
+CET is Carrie E. Tompkins Elementary (tested in grades 3-4), PVC is Pierre Van Cortlandt Middle School (grades 5-8) and CHHS is the high school. Points are percentage points. Proficient means Level 3 or 4 on the grades 3-8 state tests. Regents are New York’s high school subject exams; passing is 65 or higher. AP (Advanced Placement) exams are scored 1-5. NYSED is the New York State Education Department.
 
 Every comparison is with the same sex in low-need districts, so Croton’s mix of girls and boys doesn’t affect the gaps. Croton’s girls are compared with girls there, and Croton’s boys with boys there. How the comparisons work is described [near the end](#how-the-comparisons-work).
 
@@ -87,7 +89,7 @@ Gaps are in points: the share proficient for grades 3-8; the share passing (65 o
 - **The math slide is shared.** Both girls and boys lost ground in grades 3-7 math. In grades 3-7 combined, from 2022 to 2026 alone, their losses against the same sex were about the same (5.6 points for girls, 5.4 for boys).
 - **The early baseline is less certain.** In 2016-2019 Croton tested noticeably fewer students in some of grades 6-8 than it has since 2022: 81-90 in grade 7 in 2016 and 2018 and in grade 6 in 2017, and 67-93 in grade 8 every year, against about 100-130 a grade in 2022-2026. NYSED’s files for those years don’t give enrollment, so the share tested isn’t known. Leaving out 2016-2017 raises the math baseline (girls about 5 points ahead, boys about 1 ahead), and 2019 alone gives girls 4 ahead and boys 1 ahead, so the loss in math would look larger, not smaller.
 - **New York changed its tests in 2023,** for Croton and low-need districts alike. Croton’s own rates before and after can’t be compared, but its gaps can. Averages are weighted by students tested.
-- **This view starts before Superintendent Walker’s tenure** (January 2022). The rest of this write-up and the main report measure from 2022.
+- **This view starts before Superintendent Walker’s tenure** (January 2022). All other comparisons by sex, and the main report, measure from 2022.
 
 ## The class of 2031 trailed in 16 of its 20 results
 
@@ -159,7 +161,7 @@ The girls’ grade 4 math gap is shown to one decimal (−5.7) because it would 
 
 **Every comparison is with the same sex in low-need districts, so Croton’s mix of girls and boys doesn’t affect the gaps.**
 
-- **Sex:** NYSED labels this field gender. This write-up uses its Female and Male groups and calls them girls and boys, or sex.
+- **Sex:** NYSED labels this field gender. Its Female and Male groups appear as girls and boys, and the comparison as one by sex.
 - **Gap:** Croton’s share proficient (grades 3-8) or passing (Regents, 65 or higher) minus the share for the same sex in low-need districts. Regents results are matched by exam version.
 - **Boys-minus-girls difference:** the boys’ gap minus the girls’ gap. It asks whether a gap belongs to one sex. A larger difference against boys means Croton’s boys trail boys in low-need districts by more, or lead them by less, than Croton’s girls do against girls there.
 - **Allowing for chance:** a 95% range from resampling Croton’s students, the range the true figure likely falls in given how few students were tested. For PVC’s Algebra I takers, where girls are compared with boys directly, we use a standard test for small groups (Fisher’s exact test).
@@ -172,7 +174,7 @@ The girls’ grade 4 math gap is shown to one decimal (−5.7) because it would 
 
 - **Low-need districts test fewer of their students, and a little differently by sex.** On average over 2022-2026, Croton tests about 90-97% of its enrolled students in grades 3-8. Low-need districts test 59-84% (except grade 8 math, below), fewer in grades 7-8. In grades 7-8 the low-need share tested also differs by sex (59% of girls and 63% of boys in grade 8 reading), so boy-girl differences in those grades partly reflect who sat the test. Low-need participation rose about 5-9 points from 2022 to 2026 in every grade except grade 8 math. If the extra students tested score lower, Croton’s measured losses over time would if anything be understated.
 - **Grade 8 math and science can’t be compared.** In low-need districts most 8th graders take a Regents exam instead of the grade 8 test, or aren’t tested: only about 30% of enrolled 8th graders sit the grade 8 math test, and about a quarter the grade 8 science test. Croton’s 8th graders sit the grade 8 math test even when they take Algebra I, and sat the grade 8 science test in 2026. This is a difference in who takes the test, not an error by Croton or anyone else, but it makes grade 8 comparisons flatter Croton (see the main report’s [Algebra I section](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#algebra-i-testing-inflates-crotons-grade-8-math-lead)). So grade 8 science is left out, and math stops at grade 7, to keep the comparison even. Elsewhere in the main report, leaving grade 8 out makes a negligible difference, so the main report keeps it. Here it changes the picture. With grade 8 in (grades 5-8), Croton’s boys and girls each lost about 10 points against the same sex in low-need districts from 2022 to 2026. Without it (grades 5-7), boys lost about 15, more than in all but 3 of 107 other low-need districts, and girls about 7, within chance.
-- **Some counts are rebuilt.** NYSED has reported non-binary students since 2023 (1-5 Croton students in a grade or exam). When their count is small, NYSED also withholds the boys’ or girls’ count for privacy, so it can’t be worked out. We rebuild it from the all-students count minus the other sex, within ±2 students. The ranges in this write-up show where that matters.
+- **Some counts are rebuilt.** NYSED has reported non-binary students since 2023 (1-5 Croton students in a grade or exam). When their count is small, NYSED also withholds the boys’ or girls’ count for privacy, so it can’t be worked out. We rebuild it from the all-students count minus the other sex, within ±2 students. The ranges given show where that matters.
 - **How ranks are counted.** The grades 3-8 ranks count low-need districts with at least 30 students of that sex tested in both 2022 and 2026. The 2026 Regents ranks count districts with at least 10 takers of that sex. The boys-minus-girls ranks count districts with at least 30 takers of each sex over the years shown.
 - **Many comparisons.** With two sexes and many grades, subjects and exams, some gaps will look large by chance. Districts also differ more than chance alone would predict, so standard significance tests overstate the evidence. We rely instead on Croton’s rank among low-need districts and on ranges from resampling Croton’s students.
 - **What we can’t tell:** why any of this happened.

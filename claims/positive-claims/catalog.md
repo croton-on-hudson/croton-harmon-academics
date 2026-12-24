@@ -1,14 +1,16 @@
-# Positive claims about scores: full catalog and fact-check
+# Positive claims about scores made to the board: each one checked, rated and corrected
 
 *Part of [Croton-Harmon academic performance](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/README.md). The claims are summarized in the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#superintendents-report-claims-accurate-numbers-misleading-story).*
 
 December 24, 2026.
 
-**Of the 48 catalog entries, 26 hold up (some only when said, and 1 understated), 5 are partly true, 8 are misleading or overstated, 3 are false and 6 can’t be verified.**
+The superintendent’s reports and data presentations to the Board of Education are the district’s own public account of how Croton-Harmon’s students are doing, so whether their claims hold up is part of the picture of 2022-2026. Every positive claim about student results that the superintendent and other administrators made to the board from October 2022 to November 2026 is checked against public data, rated and, where wrong or misleading, corrected with what the data actually show.
 
-This catalog checks every positive claim about scores made to the board from October 2022 to November 2026: every time a superintendent’s report, school data presentation or board-meeting statement described results as high or improving. It covers every board meeting since Superintendent Walker started in January 2022, including every Superintendent’s Report deck, the other data presentations, the Fall 2026 data report (presented October 15, 2026) and all meeting transcripts that exist. Almost all claims date from November 2025 on, because the superintendent’s reports from 2022 to September 2025 are photo slideshows with no test data.
+**Of the 48 entries below, 26 hold up (some only when said, and 1 understated), 5 are partly true, 8 are misleading or overstated, 3 are false and 6 can’t be verified.**
 
-Numbers in brackets match the [project’s claims list](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/claims/claims_v3.csv). Terms shared with the main report, such as CET, PVC, CHHS, proficient, mastery, Regents, low-need districts and PNW BOCES districts, are defined in its [glossary](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#glossary). Verdicts and comparisons used only here are explained in [How to read the verdicts](#how-to-read-the-verdicts) below.
+A claim is included whenever a superintendent’s report, school data presentation or board-meeting statement described results as high or improving. The review covers every board meeting since Superintendent Walker started in January 2022: every Superintendent’s Report deck, the other data presentations, the Fall 2026 data report (presented October 15, 2026) and all meeting transcripts that exist. Almost all claims date from November 2025 on, because the superintendent’s reports from 2022 to September 2025 are photo slideshows with no test data.
+
+Numbers in brackets match the [project’s claims list](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/claims/claims_v3.csv). Shared terms (CET, PVC, CHHS, proficient, mastery, Regents, low-need districts, PNW BOCES districts) are defined in the main report’s [glossary](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#glossary); verdicts and comparisons used only here are explained in [How to read the verdicts](#how-to-read-the-verdicts).
 
 ## Catalog, by date
 

@@ -1,12 +1,14 @@
 # Rising wealth and Croton-Harmon’s scores: a small expected gain, and a middle school math loss
 
-*Part of [Croton-Harmon academic performance](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/README.md). The summary is in the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md).*
+*Part of [Croton-Harmon academic performance](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/README.md), a study of the district’s academic results from 2022 to 2026, based on public data. The summary is in the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#math-fell-short-of-what-rising-wealth-predicts).*
 
-December 23, 2026.
+December 24, 2026.
+
+Croton-Harmon’s families have grown wealthier, and family income goes with test scores, so rising wealth would be expected to lift its results. How much it should have added is set against Croton’s grades 3-8 results against low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, Croton among them) from 2022 to 2026.
 
 **Rising wealth would be expected to add only a point or so to Croton’s math scores, and there is little sign that a larger gain is still on its way. What needs explaining is a loss at the middle school: grades 5-8 math fell 10 points against low-need districts between 2022 and 2026.** Economically disadvantaged students (the state’s label for students from low-income families, based on their families’ enrollment in aid programs; poorer, for short) lost the most ground, but other students lost ground too. The data show where the loss happened. They don’t show why.
 
-“Low-need districts” are the state’s group of 135 districts with few students in poverty relative to their resources (NYSED’s Need/Resource group), which includes Croton. Points are percentage points of students scoring proficient (Level 3 or 4 on the state’s grades 3-8 tests).
+Points are percentage points of students scoring proficient (Level 3 or 4 on the state’s grades 3-8 tests).
 
 **Chart 1. Rising income predicted a gain of 0.1 to 1.6 points in grades 3-8 math against low-need districts from 2022 to 2026 (about 1.3 counting parents’ education and poverty); grades 3-8 math fell 5.7 instead. Grades 5-8 math fell 10 points and grades 5-8 reading 3, while grades 3-4 gained 2 in math and 10 in reading.** Croton minus low-need districts, change from 2022 to 2026, in points, from NYSED assessment databases, 2022-2026. Worked out in [`wealth_analysis.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_analysis.ipynb) and [`wealth_timing.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_timing.ipynb), section 5; drawn in [`charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/charts/charts.ipynb).
 

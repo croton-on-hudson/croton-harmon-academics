@@ -1,8 +1,10 @@
 # What trustees said when they gave Superintendent Walker a new term, June 12, 2025
 
-*Part of [Croton-Harmon academic performance](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/README.md). The summary is in the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#the-2025-reappointment-no-trustee-cited-academic-results).*
+*Part of [Croton-Harmon academic performance](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/README.md), a study of the district's academic results from 2022 to 2026, based on public data. The summary is in the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#the-2025-reappointment-no-trustee-cited-academic-results).*
 
 December 24, 2026.
+
+On June 12, 2025, the Board of Education gave Superintendent Walker, who has led the district since January 2022, a new five-year term. What trustees said that night is set against the academic results the board had been shown since 2022 and those already public.
 
 **None of the six trustees who spoke before the vote cited an academic result.** None mentioned test scores, Regents (state high school exams) or AP (Advanced Placement, College Board's college-level courses and exams) results, graduation, or any other measure of achievement. They praised his listening, collaboration, vision, openness to new ideas and devotion to all students, and the value of stable leadership.
 
@@ -147,7 +149,7 @@ The same students also trailed the same group in low-need districts on the Livin
 
 | File | What it is |
 |---|---|
-| [`README.md`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reappointment/README.md) | This write-up |
+| [`README.md`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reappointment/README.md) | What trustees said at the reappointment, and the results before it |
 | [`charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reappointment/charts.ipynb) | Draws Chart 1 and checks its figures against the source tables |
 | [`charts/images/public_before_vote.png`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reappointment/charts/images/public_before_vote.png) | Chart 1 |
 | [`score_mentions.csv`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reappointment/score_mentions.csv) | Every mention of results we relied on, with speaker confidence |
