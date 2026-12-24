@@ -25,7 +25,7 @@ December 23, 2026.
 | [US house prices](https://www.asc.ohio-state.edu/blau.12/docs/JRER.pdf), 2017 | Higher local prices slightly lowered math scores and had no consistent effect on reading |
 | [Stanford district trends](https://edopportunity.org/papers/seda%20district%20trends%20paper.pdf) | Changes in who lives in a district explained less than 1% of differences in score trends |
 
-Rich districts do score higher. But [Stanford research](https://edopportunity.org/papers/wp17-12-v201712.pdf) ties affluence much more closely to scores in 3rd grade than to how much students learn from 3rd to 8th grade. The correlations are 0.68 and 0.32, on a scale where 1 means the two always move together and 0 means no link. Wealth is tied mostly to where children start. How much they learn after that is less closely tied to wealth.
+Rich districts do score higher. But [Stanford research](https://pmc.ncbi.nlm.nih.gov/articles/PMC6545991/) ties affluence much more closely to scores in 3rd grade than to how much students learn from 3rd to 8th grade. The correlations are 0.68 and 0.32, on a scale where 1 means the two always move together and 0 means no link. Wealth is tied mostly to where children start. How much they learn after that is less closely tied to wealth.
 
 ## Most ways wealth could help should already show in the scores
 
