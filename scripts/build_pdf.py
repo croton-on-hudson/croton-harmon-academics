@@ -14,6 +14,7 @@ changes" if the working tree differs from it), and every page footer repeats it.
 """
 import argparse
 import hashlib
+import json
 import html
 import re
 import shutil
@@ -26,6 +27,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import stamp_version  # noqa: E402
 
 REPO = 'https://github.com/croton-on-hudson/croton-harmon-academics'
+AUTHOR = 'Amos Bloomberg'
 TITLE = 'Croton-Harmon academic performance 2022-2026: what public data show'
 
 # Chapter order: the overview, then results by level, by group, context and explanations, the district's account.
@@ -83,6 +85,7 @@ section.footnotes, .footnotes { font-size: 8.5pt; border-top: 1px solid #ccc; ma
 .title-page { height: 9in; display: flex; flex-direction: column; justify-content: center; }
 .title-page h1 { font-size: 28pt; margin-bottom: 0.4em; border: none; }
 .title-page .sub { font-size: 13pt; color: #444; }
+.title-page .author { margin-top: 2em; font: 15pt "Helvetica Neue", Arial, sans-serif; color: #1a1a1a; }
 .title-page .meta { margin-top: 2.5em; font-size: 10pt; color: #444; line-height: 1.6; }
 nav.toc { break-before: page; }
 nav.toc h2 { border: none; }
@@ -193,6 +196,26 @@ def short_ids(doc, limit=80):
     doc = re.sub(r' id="([^"]+)"', lambda m: f' id="{new.get(m[1], m[1])}"', doc)
     return re.sub(r'href="#([^"]+)"', lambda m: f'href="#{new.get(m[1], m[1])}"', doc)
 
+
+def set_author(pdf_path):
+    """Chrome leaves the Author out of the PDF's properties; add it with qpdf, if installed."""
+    if not shutil.which('qpdf'):
+        return
+    trailer = subprocess.run(['qpdf', '--show-object=trailer', str(pdf_path)], check=True, stdout=subprocess.PIPE, text=True).stdout
+    m = re.search(r'/Info (\d+) (\d+) R', trailer)
+    if not m:
+        return
+    ref = f'obj:{m[1]} {m[2]} R'
+    info = json.loads(subprocess.run(['qpdf', '--json=2', '--json-key=qpdf', f'--json-object={m[1]} {m[2]} R', str(pdf_path)],
+                                     check=True, stdout=subprocess.PIPE, text=True).stdout)['qpdf'][1][ref]['value']
+    info['/Author'] = 'u:' + AUTHOR
+    upd = pdf_path.with_suffix('.info.json')
+    upd.write_text(json.dumps({'qpdf': [{'jsonversion': 2}, {ref: {'value': info}}]}))
+    tmp = pdf_path.with_suffix('.tmp.pdf')
+    subprocess.run(['qpdf', str(pdf_path), f'--update-from-json={upd}', str(tmp)], check=True)
+    tmp.replace(pdf_path)
+    upd.unlink()
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument('--out', default=str(ROOT / 'pdf' / 'croton-harmon-academic-performance.pdf'))
@@ -206,13 +229,14 @@ def main():
     title = (f'<section class="title-page"><h1>{html.escape(TITLE)}</h1>'
              '<div class="sub">State tests in grades 3-8, Regents exams, AP, graduation and college, compared with similar districts and the state; '
              'the district\'s own claims about its results; and its spending, staffing and community wealth. From public data.</div>'
+             f'<div class="author">{AUTHOR}</div>'
              f'<div class="meta">Version {html.escape(label)}<br>'
              f'<strong>{when:%B} {when.day}, {when:%Y}, {when:%-I:%M %p} New York time</strong></div></section>')
     css = CSS % {'short': 'Croton-Harmon academic performance 2022-2026', 'version': label}
     page = out.parent / 'book.html'
 
     def write(pages):
-        doc = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{html.escape(TITLE)}</title>'
+        doc = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="author" content="{AUTHOR}"><title>{html.escape(TITLE)}</title>'
                f'<style>{css}</style></head><body>{title}{toc(chapters, pages)}{"".join(chapters)}</body></html>')
         page.write_text(short_ids(doc))
 
@@ -257,6 +281,7 @@ def main():
             print(f'Contents: no page found for {len(missing)} headings, e.g. {missing[:3]}')
     else:
         print('pdftotext not found: the contents have no page numbers.')
+    set_author(out)
     print(f'PDF:  {out}  (version {label})')
 
 
