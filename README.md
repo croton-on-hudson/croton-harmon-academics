@@ -6,7 +6,7 @@ As one part of that, it checks the claims made in the superintendent's reports t
 
 ## What it found
 
-- **Where Croton stands now: above the state on most measures, level with low-need districts in reading and in grades 3-4, and behind them in grades 5-7 math and on most Regents exams.** In 2026, CET (grades 3-4) was 16-20 points above the state and level with low-need districts; PVC's reading was level with them but its grades 5-7 math was 7 points behind; the high school was level in English and Global History pass rates and graduation, ahead in Geometry, and behind in Algebra I, Chemistry, Earth and Space Sciences and most mastery rates.
+- **Where Croton stands now: in 2026, above the state on most measures, level with low-need districts in reading and in grades 3-4, and behind them in grades 5-7 math and on most Regents exams.** In 2026, CET (grades 3-4) was 16-20 points above the state and level with low-need districts; PVC's reading was level with them in 2026 alone, though ahead by about 6 points over 2023-2026, but its grades 5-7 math was 7 points behind; the high school was level in English and Global History pass rates and graduation, ahead in Geometry, and behind in Algebra I, Chemistry, Earth and Space Sciences and most mastery rates.
 - **Reading has held steady against the state for students as a whole.** Croton stayed about 19-23 points above the state average in grades 3-8 every year from 2022 to 2026.
 - **Math has lost ground.** Croton's grades 3-8 math lead over the state shrank from 26 points in 2022 to 15 in 2026, and it went from slightly ahead of low-need districts to about 4 points behind. Most of the drop came in 2023, the first year of the new state tests (against low-need districts, almost all of it); since then the clearest, most reliable decline is at the middle school (PVC).
 - **The elementary school is the clearest bright spot in reading.** At CET, grades 3-4 gained about 9 points on the state in reading from 2023 to 2026. Math recovered from an unusually weak 2023 but is still below its 2022 lead over the state (20 points then, 16 now).
@@ -157,6 +157,6 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-As of December 24, 2026, the person had sent about 374 messages over about 75 hours: about 118 probing questions, 212 instructions on scope, methods, content and presentation, and 22 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
+As of December 24, 2026, the person had sent about 376 messages over about 75 hours: about 119 probing questions, 212 instructions on scope, methods, content and presentation, and 22 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
 
 AI can make mistakes. Because every step is in the notebooks and scripts, anyone can re-run the work and check it. If you find an error, please open an issue.
