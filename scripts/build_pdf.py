@@ -189,9 +189,10 @@ def main():
     label, when = version_text()
     chapters = [convert(k, p, i + 1, not a.no_numbers) for i, (k, p) in enumerate(CHAPTERS)]
     title = (f'<section class="title-page"><h1>{html.escape(TITLE)}</h1>'
-             f'<div class="sub">The main report and {len(CHAPTERS) - 1} detailed chapters, from public data</div>'
+             '<div class="sub">State tests in grades 3-8, Regents exams, AP, graduation and college, compared with similar districts and the state; '
+             'the district\'s own claims about its results; and its spending, staffing and community wealth. From public data.</div>'
              f'<div class="meta">Version {html.escape(label)}<br>'
-             f'<strong>{when:%B} {when.day}, {when:%Y}</strong>, {when:%-I:%M %p} New York time</div></section>')
+             f'<strong>{when:%B} {when.day}, {when:%Y}, {when:%-I:%M %p} New York time</strong></div></section>')
     css = CSS % {'short': 'Croton-Harmon academic performance 2022-2026', 'version': label}
     page = out.parent / 'book.html'
 

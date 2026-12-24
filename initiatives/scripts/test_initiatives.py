@@ -33,7 +33,7 @@ P = {}
 for b, gr in B.items():
     for s in ('ELA', 'MATH'):
         # Grades 5-8 math is the headline, as the state reports it. Grades 5-7 math is kept as a sensitivity check: many districts'
-        # top 8th graders skip the grade 8 test for the Algebra I Regents (Croton's do not), which flatters Croton's grade 8 results.
+        # top 8th graders skip the grade 8 test for the Algebra I Regents (Croton's do not), which makes Croton's grade 8 results look better against other districts than they are.
         for k, l in (('prof', 'proficient'), ('l1', 'at Level 1'), ('l4', 'at Level 4')):
             t, m = bygrade(s, gr, k); P[b, s, k] = (t, m); rank(t, f'{b} {s} % {l}', m)
 for b in ('Grades 3-4', 'Grade 3'):                          # literacy-specific effect: ELA change minus math change

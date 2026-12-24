@@ -2,7 +2,7 @@
 
 *Part of [Croton-Harmon academic performance](../README.md). The summary is in the [main report](../reports/academic-performance-report.md#algebra-i-testing-inflates-crotons-grade-8-math-lead).*
 
-Why grade 8 math comparisons flatter Croton-Harmon, the two ways to count 8th graders like for like, and the first years of Algebra for All, when nearly every 8th grader took Algebra I, with results by group.
+Why grade 8 math comparisons make Croton-Harmon look stronger than it is, the two ways to count 8th graders like for like, and the first years of Algebra for All, when nearly every 8th grader took Algebra I, with results by group.
 
 | File | What it is |
 |---|---|
