@@ -51,14 +51,24 @@ We also checked whether districts whose incomes rose earlier saw their scores ri
 ![Line chart of growth since 2018 in average income per tax return, 2018 to 2023. Croton-Harmon rose 25%, from $144,000 to $180,000, most of it by 2022. The median low-need district rose 21%. Both jumped most from 2020 to 2021.](charts/images/irs_income_growth.png)
 
 - **Most of the rise in income on federal tax returns came before or during 2022.** Average income per return went from $144,000 in 2018 to $176,000 in 2022 and $180,000 in 2023. The biggest jump was in 2021.
-- **Income rose in most low-need districts too.** Croton’s average income per federal tax return rose about 25% from 2018 to 2023, against a median of 21% in low-need districts. State tax records show Croton with roughly 1.3 to 1.5 times the income per pupil of the typical low-need district in most years since 1993. By state tax records, Croton’s income per pupil rose 63% from the 2018-19 fiscal profile to tax year 2024, against 60% in the typical low-need district. Census puts Croton’s median household income growth from 2015-19 to 2020-24 at 51%, against 24% (it could be anywhere from 30% to 74%) ([estimate report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-estimate-report.md#croton-got-richer-but-sources-disagree-on-whether-it-outpaced-other-low-need-districts)).
+- **Income rose in most low-need districts too.** Croton’s average income per federal tax return rose about 25% from 2018 to 2023, against a median of 21% in low-need districts. State tax records show Croton with roughly 1.3 to 1.5 times the income per pupil of the typical low-need district in most years since 1993. By state tax records, Croton’s income per pupil rose 63% from the 2018-19 fiscal profile to tax year 2024, against 60% in the typical low-need district. Census puts Croton’s median household income growth from 2015-19 to 2020-24 at 51%, against 24% (it could be anywhere from 30% to 74%). Why the sources differ is under [How the estimate was made](#census-survey-error-is-the-likeliest-reason-the-sources-differ).
+
+**Chart 3. Census figures put Croton’s income growth at about twice the low-need median; state tax records and federal tax returns put it close.** Income growth, Croton-Harmon against the median low-need district, from Census 5-year files, 2015-19 and 2020-24 (the line shows the Census’s 90% margin of error, 30% to 74%); NYSED fiscal profiles and State Aid files, 2018-19 and tax year 2024; and IRS zip code income data, 2015-19 and 2020-23. Drawn in [`charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/charts/charts.ipynb).
+
+![Bar chart of income growth, Croton-Harmon against the median low-need district. Census median household income: 51% (could be 30% to 74%) against 24%. State taxable income per pupil: 63% against 60%. Federal tax returns: average income per return 22% against 20%; median return 14% against 17%.](charts/images/income_growth_by_source.png)
+
 - **Croton’s families with children also pulled ahead of low-need districts, by Census figures.** Their median income rose about 42% between 2015-19 and 2020-24 (all Croton households: 51%), against 24% in low-need districts. Allowing for chance, Croton’s rise could be anywhere from about 20% to 68%.
 - **More students were also economically disadvantaged.** The share of enrolled students counted as economically disadvantaged rose from 10% in 2019 to 16% in 2026. It rose in low-need districts too, from 16% to 19%.
+
+**Chart 4. The share of Croton’s students counted as economically disadvantaged rose from 10% in 2019 to 16% in 2026; the low-need median rose from 16% to 19%.** Share of enrolled students, from NYSED enrollment data, 2019 and 2022-2026 (none for 2020-21). Drawn in [`charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/charts/charts.ipynb).
+
+![Line chart of the share of enrolled students who are economically disadvantaged, 2019 and 2022 to 2026. Croton-Harmon rose from 10% to 16%. The median low-need district rose from 16% to 19% and was above Croton in every year.](charts/images/econ_disadvantaged_share.png)
+
 - **Schools didn’t get an unusual boost.** Spending per pupil rose 20% from 2018-19 to 2024-25, against 26% in low-need districts.
 
-Putting this together, wealth predicted a gain of 0.1 to 1.6 points against low-need districts in grades 3-8 math from 2022 to 2026 from income alone, or about 1.3 counting parents’ education and poverty too. The income-only estimate comes from how scores changed across about 615 New York districts as incomes rose. The 1.3 is fitted across low-need districts only; fitted across all districts, the same measure gives about 0.3. Details are in the [estimate report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-estimate-report.md).
+Putting this together, wealth predicted a gain of 0.1 to 1.6 points against low-need districts in grades 3-8 math from 2022 to 2026 from income alone, or about 1.3 counting parents’ education and poverty too. The income-only estimate comes from how scores changed across about 615 New York districts as incomes rose. The 1.3 is fitted across low-need districts only; fitted across all districts, the same measure gives about 0.3. Details are under [How the estimate was made](#how-the-estimate-was-made).
 
-*Sources: IRS zip code income data, tax years 2018-2023; Census 5-year files, 2015-19 and 2020-24; NYSED fiscal profiles (income and spending per pupil), 1993-94 to 2024-25; NYSED enrollment data, 2019 and 2026. Worked out in [`wealth_timing.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_timing.ipynb), sections 1-2, [`wealth_analysis.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_analysis.ipynb), sections 1 and 2b, and [`ses_change.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/ses_change.ipynb).*
+*Sources: IRS zip code income data, tax years 2015-2023; Census 5-year files, 2015-19 and 2020-24; NYSED fiscal profiles (income and spending per pupil), 1993-94 to 2024-25, and State Aid files; NYSED enrollment data, 2019 and 2022-2026. Worked out in [`wealth_timing.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_timing.ipynb), sections 1-2, [`wealth_analysis.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_analysis.ipynb), sections 1 and 2b, and [`ses_change.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/ses_change.ipynb).*
 
 ## Did richer families move in? Partly, but they don’t look like the main cause
 
@@ -66,7 +76,7 @@ Putting this together, wealth predicted a gain of 0.1 to 1.6 points against low-
 
 No public data follow individual families, so this rests on several partial views.
 
-**Chart 3. In northwest Westchester, which includes Croton, households in their homes under five years were 32% of households and accounted for about 33% of the income rise.** Share of households and share of the rise in total income, by years in the home; among households with children, newcomers accounted for 48% (31% to 64%). Census ACS 5-year microdata, 2015-19 and 2020-24. Worked out in [`movers.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/movers.ipynb), section 3, and drawn in [`charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/charts/charts.ipynb).
+**Chart 5. In northwest Westchester, which includes Croton, households in their homes under five years were 32% of households and accounted for about 33% of the income rise.** Share of households and share of the rise in total income, by years in the home; among households with children, newcomers accounted for 48% (31% to 64%). Census ACS 5-year microdata, 2015-19 and 2020-24. Worked out in [`movers.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/movers.ipynb), section 3, and drawn in [`charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/charts/charts.ipynb).
 
 ![Two bar charts comparing share of households with share of the rise in total income, by years in the home, for northwest Westchester. All households: under 5 years 32% and 33%; 5-9 years 17% and 22%; 10 years or more 51% and 45%. Households with children: 40% and 48%; 25% and 18%; 36% and 33%.](charts/images/newcomers_share_of_growth.png)
 
@@ -116,7 +126,7 @@ By sex, boys in grades 5-7 (grade 8 is left out here, as in the girls and boys w
 
 *Sources: NYSED assessment databases, 2022-2026; worked out in [`wealth_timing.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_timing.ipynb), section 5. High school figures are from the [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#poorer-students-fell-behind-in-middle-school-and-in-algebra-i-and-trailed-in-science).*
 
-**Chart 4. In grades 5-8 math, economically disadvantaged students went from about level with the same group in low-need districts in 2022 (2 points behind) to 32 points behind in 2026; other students went from 4 ahead to 2 behind. In grades 5-8 reading, economically disadvantaged students fell from 4 to 19 behind, while other students stayed about 8 ahead.** Croton minus the same group in low-need districts, in points, from NYSED assessment databases, 2022-2026. The 2023 math points (hollow) are rebuilt from withheld counts in [`grades38_by_income.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/trend-adjusted/grades38_by_income.ipynb): economically disadvantaged students 1.4 ahead, give or take 4. Worked out in [`wealth_timing.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_timing.ipynb), section 5; drawn in [`charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/charts/charts.ipynb).
+**Chart 6. In grades 5-8 math, economically disadvantaged students went from about level with the same group in low-need districts in 2022 (2 points behind) to 32 points behind in 2026; other students went from 4 ahead to 2 behind. In grades 5-8 reading, economically disadvantaged students fell from 4 to 19 behind, while other students stayed about 8 ahead.** Croton minus the same group in low-need districts, in points, from NYSED assessment databases, 2022-2026. The 2023 math points (hollow) are rebuilt from withheld counts in [`grades38_by_income.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/trend-adjusted/grades38_by_income.ipynb): economically disadvantaged students 1.4 ahead, give or take 4. Worked out in [`wealth_timing.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_timing.ipynb), section 5; drawn in [`charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/charts/charts.ipynb).
 
 ![Two line charts of Croton-Harmon’s gap to the same group in low-need districts, 2022 to 2026. Grades 5-8 math: economically disadvantaged from −1.8 to −32.4 (63 tested in 2026), other students from +4.2 to −2.4. The 2023 math points are hollow, rebuilt from withheld counts: economically disadvantaged +1.4, give or take 4, and other students about +0.5. Grades 5-8 reading: economically disadvantaged from −4.0 to −18.7 (66 tested), other students from +8.8 to +7.7.](charts/images/gap_by_income_group.png)
 
@@ -157,33 +167,87 @@ The data don’t show which families gained from rising wealth, so they can’t 
 
 The 4-point difference between the two groups of low-need districts is larger than the link between income and scores behind the income-only estimate of 0.1 to 1.6 points would suggest. But it is a raw comparison of two groups, chosen by Census income alone, with no allowance for chance or for other ways the districts differ. The estimate rests on about 615 districts, so it is the better guide.
 
+## How the estimate was made
+
+**The expected effect applies how scores changed across New York districts as incomes rose to Croton’s own extra income growth. Measured from 2019 rather than 2022, it gives the same answer: income predicted a math gain of 0.2 to 2.4 points against low-need districts, and math fell 6.1.**
+
+Across New York districts, one whose Census income grew 10% faster than others gained about 0.8 more points in math and 0.6 in reading from 2022 to 2026 (1.2 and 0.6 from 2019). By state tax records the link is weaker: 0.3 in math and about 0 in reading (0.4 and 0.1 from 2019). Applying each to Croton’s extra growth by the same measure gives the expected effect. The actual change is the change in Croton’s gap with the low-need group, counting every student tested (the main report’s gaps). The 2022 figures still use income growth over the whole period, because Census data are too coarse to isolate 2022 to 2026.
+
+Measured from 2019, reading rose 1.9, slightly above the 0.1 to 1.2 that income alone predicts, but within the range counting education and poverty (−2.4 to +4.2).
+
+*Sources: NYSED assessment databases, 2019 and 2022-2026; Census 5-year files, 2015-19 and 2020-24; NYSED fiscal profiles and State Aid files. Models in [`wealth_analysis.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_analysis.ipynb) and [`ses_change.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/ses_change.ipynb).*
+
+### Census survey error is the likeliest reason the sources differ
+
+**Most of the gap between the Census and state tax figures is unexplained, and Census survey error is the likeliest reason.**
+
+Census puts Croton’s income growth well ahead of the typical low-need district, and state tax records only slightly ahead (the figures are under [Croton’s wealth was already rising by 2022](#crotons-wealth-was-already-rising-by-2022)). Pupil numbers explain a little of the difference, top earners push the other way, and most of it is unexplained. The same comparison in log points, with a table, is under [Limits](#limits).
+
+**Chart 7. Most of the gap between the Census and state tax figures is unexplained.** How much each reason explains of the gap between Census and state tax income growth, in log points (17 in all; a log point is about 1%, explained under Limits): pupil numbers 1 to 7, top earners about 4 the other way, and 14 to 20 unexplained. From Census 5-year files, 2015-19 and 2020-24; NYSED fiscal profiles and State Aid files; and IRS zip code income data, 2015-19 and 2020-23. Worked out in [`census_vs_tax_gap.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/census_vs_tax_gap.ipynb) and drawn in [`charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/charts/charts.ipynb).
+
+![Bar chart of how much each reason explains of the 17-log-point gap between Census and state tax income growth: pupil numbers 1 to 7, top earners and capital gains minus 4 (the other way), unexplained 14 to 20.](charts/images/census_vs_tax_gap.png)
+
+- **Pupil numbers explain a little:** the state divides total income by pupils. Croton held on to more of its pupils than other low-need districts did, so its income was spread over relatively more children. That makes its growth look smaller.
+- **Top earners push the other way:** in federal tax returns, they lift Croton’s average income more than its median return, compared with low-need districts. The state figure counts all income, so top earners should have pushed it above the Census one. Instead it is lower.
+- **Most of the difference is unexplained:** the sources disagree about ordinary households. The median household in the Census and the median federal tax return give very different growth figures for Croton. Only about 6% of low-need districts, Croton included, disagree by that much or more. Census surveys only a sample of a small community, while tax records cover nearly everyone who files. That makes survey error the likeliest reason, though it isn’t proven.
+
+### Croton’s math fell from above to below what its income predicts
+
+**Croton’s grades 3-8 math went from 2-5 points above what its income predicts (2019 and 2022) to 6-8 points below (2026).**
+
+The prediction is the level typical for districts with Croton’s income. Reading stayed 2 to 3 points above in 2026. Both income sources agree on this.
+
+**Chart 8. Croton’s math fell from above to below what its income predicts, and reading stayed above.** Croton’s grades 3-8 scores minus the score predicted from its income, one line for each income source, 2019 and 2022-2026, from NYSED assessment databases; Census 5-year household income; and NYSED fiscal profiles (taxable income and property value per pupil). Model in [`wealth_analysis.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_analysis.ipynb), drawn in [`charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/charts/charts.ipynb). Lines are not joined across 2020 (no tests) and 2021 (optional tests, not shown) or the 2023 test change.
+
+![Two line charts of Croton-Harmon’s grades 3-8 scores minus the score predicted from its income, 2019 to 2026, one line for each income source. Croton’s grades 3-8 math went from 2 to 5 points above what its income predicts in 2019 and 2022 to 6 to 8 points below in 2026. Reading stays 0 to 6 points above in every year shown, 2019 and 2022 to 2026. A solid line with circles uses Census household income; a dashed line with squares uses tax-return income and property value.](charts/images/score_given_income.png)
+
+Most of the math drop appears in 2023, the year New York introduced new tests and passing scores. Every district took the new tests, so the change doesn’t explain why Croton fell further that year.
+
 ## Questions for the district
 
-1. Why did poorer students in grades 5-8 fall so far behind in math from 2024 on?
-2. How many of them received extra math help each year since 2021-22?
-3. What did the elementary school do for poorer students, and could any of it work at the middle school?
+1. Rising wealth predicted a small gain in math against low-need districts. What does the district see as the reason its grades 3-8 math fell about 6 points against them instead?
+2. Why did poorer students in grades 5-8 fall so far behind in math from 2024 on?
+3. How many of them received extra math help each year since 2021-22?
+4. The share of Croton’s students counted as economically disadvantaged rose from 10% in 2019 to 16% in 2026. What support does the district give these students, and has it grown with the group?
+5. What did the elementary school do for poorer students, and could any of it work at the middle school?
 
 ## Limits
 
 - These are patterns across districts and groups, not proof of cause.
+- The expected effects carry their own uncertainty. With Census income, allowing for chance in the slope, the range is +0.5 to +2.7 points for math and +0.3 to +2.2 for reading since 2022 (+1.1 to +3.7 and +0.1 to +2.3 since 2019), before counting the error in Croton’s own income figure. The estimate that counts education and poverty is less certain still (math since 2022: −1.0 to +3.7), but in every version the low end for math is above Croton’s actual change.
+- Among low-need districts alone, the link between Census income growth and score growth is similar in size but too noisy to be certain; the state tax link is near zero.
+- The actual change in the estimate is pooled from counts: every student tested in Croton against every student tested in a low-need district. Each income source is applied with its own rate, and Croton is left out of the fits, so its prediction doesn’t use its own result. These choices replace an earlier version that averaged district changes and applied the Census rate to both sources (+0.3 to +1.5 expected in math since 2022, −6.1 actual).
+- Croton’s Census rates of child poverty and SNAP fell to near zero, and single-mother families from 18% ± 8 to 5% ± 3. These swings are within or near the margins of error of a small Census sample, and they drive most of Croton’s rise on the measure that counts education and poverty. The extended version, which adds the state’s economically disadvantaged share and state tax income, moves Croton up less.
+- Grades 3-8 math counts grade 8 only for students who took the grade 8 test. In many districts the strongest 8th graders take the Algebra I Regents instead. Grades 3-7 give the same picture for the expected effect.
+- Income data stop at 2024, so they don’t cover the 2025 and 2026 tests directly.
+- The 24% low-need median for household income is across 123 low-need districts. The Census-versus-tax comparison leaves out the 6 low-need districts at the Census top value ($250,001, the highest figure the Census publishes), so its median, across the other 117, is 24.6%.
+- New York City is left out, and high school Regents results were not modeled.
 - The student groups overlap with others, such as students with disabilities, who also lost ground in grades 5-8 math. They went from about 6 points ahead of the same group in low-need districts in 2022 to about 17 behind in 2026 (about 55-75 students a year; [`wealth_timing.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth_timing.ipynb), section 5b). The data can’t separate the groups.
-- Who counts as economically disadvantaged depends on enrollment in aid programs, which can change over time.
+- Who counts as economically disadvantaged depends on enrollment in aid programs, which can change over time. The low-need median jumped in 2023, when Croton’s share fell, so that change doesn’t appear to have reached Croton more than other districts. Croton’s own relative rise came from 2019 to 2022; a counting change then can’t be ruled out.
 - The low-need figures here pool the students tested across districts. They include districts where the state withheld some grades’ results: in grades 5-8 math, about 10-15% of economically disadvantaged and 14-21% of other students tested are in districts with part of the band withheld, so which districts make up the comparison shifts between years. On a fixed set of districts that report every grade in both years, other students’ math change is about −8 rather than −7; economically disadvantaged students’ change and reading barely move. The figures also leave out a few low-need districts with no matching income data. So the gaps match the main report’s section on economically disadvantaged students but can differ by up to 0.6 points from its by-school figures and from the initiatives and staffing write-ups.
 - **The delay test.** Districts whose state tax records grew fastest from 2012-13 to 2018-19 gained slightly less in math from 2022 to 2026, about 0.7 points less for each 10% of extra income growth. Districts whose Census income grew fastest from 2015-19 to 2018-22 gained slightly more, about 0.9 points in math and 1 point in reading. The test was run 20 ways (five income windows, two subjects, all districts or low-need districts only), so three clear results among them, against about one expected by chance, are weak evidence on their own.
 - The delay test’s state tax windows cover about 635 districts, about 20 more than the roughly 615 behind the Census-based estimate. They keep districts with no Census income or with income at the Census top value ($250,001, the highest figure the Census publishes), whose growth the Census can’t measure.
 - Most studies here cover low-income families or other countries. None looked specifically at well-off districts like Croton.
-- IRS figures come by zip code and are split between districts in proportion to the number of census blocks in each. They stop at 2023.
-- Croton’s Census samples are small. The wider area’s income grew more slowly than Croton’s, so its split between newcomers and existing residents may not match Croton’s exactly. Mortgage records leave out cash buyers and renters.
+- IRS figures come by zip code and are split between districts in proportion to the number of census blocks in each. A tax return isn’t the same as a household. They stop at 2023.
+- Croton’s Census samples are small: its 51% growth in median household income has a 90% margin of error of 30% to 74%. The wider area’s income grew more slowly than Croton’s, so its split between newcomers and existing residents may not match Croton’s exactly. Mortgage records leave out cash buyers and renters.
+- **The source comparison in log points.** Log points measure growth in a way that lets rates be subtracted fairly (for small changes, a log point is about 1%). Census puts Croton’s growth in median household income 19 log points ahead of the typical low-need district, and state tax records put its growth in income per pupil 2 log points ahead, leaving a 17-log-point gap. Top earners lift Croton’s average federal return about 4 log points more than its median return, against low-need districts. The median Census household and the median federal tax return put Croton’s growth 22 log points apart.
+
+| Possible reason | How much of the 17 log points it explains |
+| --- | --- |
+| Pupil numbers | 1 to 7 log points, depending on which count is used |
+| Top earners and capital gains | None. They push the other way, by about 4 log points |
+| Unexplained, most likely Census survey error | About 14 to 20 log points |
 
 ## Sources
 
-- [NYSED School Report Card and assessment databases](https://data.nysed.gov/downloads.php), 2022-2026, and NYSED enrollment data, 2019 and 2026
-- [NYSED School District Fiscal Profiles](https://www.nysed.gov/fiscal-analysis-research/school-district-fiscal-profiles) (income and spending per pupil), 1993-94 to 2024-25
+- [NYSED School Report Card and assessment databases](https://data.nysed.gov/downloads.php), 2019 and 2022-2026, and NYSED enrollment data, 2019 and 2022-2026
+- [NYSED School District Fiscal Profiles](https://www.nysed.gov/fiscal-analysis-research/school-district-fiscal-profiles) (income, property value and spending per pupil), 1993-94 to 2024-25, and [State Aid data files](https://www.nysed.gov/fiscal-analysis-research/state-aid-data-files)
 - [Census American Community Survey, 5-year files](https://www2.census.gov/programs-surveys/acs/summary_file/), 2015-19 and 2020-24, and Census microdata for northwest Westchester
-- [IRS zip code income data](https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-zip-code-data-soi), tax years 2018-2023, and IRS migration files for Westchester, 2015-16 to 2022-23
+- [IRS zip code income data](https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-zip-code-data-soi), tax years 2015-2023, and IRS migration files for Westchester, 2015-16 to 2022-23
 - Federal mortgage (HMDA) records, 2018-2025
+- Reardon (2019), *RSF: The Russell Sage Foundation Journal of the Social Sciences*, for the socioeconomic measure ([PMC6545991](https://pmc.ncbi.nlm.nih.gov/articles/PMC6545991/))
 - The studies linked in the tables above
 
 The local figures are worked out in the [wealth folder](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/wealth) of the project repository.
 
-**Related:** [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md) · [earlier estimate of the wealth effect](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-estimate-report.md) · [staffing changes](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing-report.md) · [district initiatives](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/initiatives/initiatives-report.md)
+**Related:** [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md) · [staffing changes](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing-report.md) · [district initiatives](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/initiatives/initiatives-report.md)

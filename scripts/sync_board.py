@@ -73,7 +73,7 @@ COLORS = {  # colors for options that carry meaning; everything else is gray
     'Kind': {'Fact': 'BLUE', 'District claim': 'PINK'},
 }
 APPEARS_IN = {'report': 'reports/academic-performance-report.md', 'catalog': 'claims/positive-claims/catalog.md',
-              'initiatives': 'initiatives/initiatives-report.md', 'wealth': 'wealth/wealth-effect-report.md', 'wealth-estimate': 'wealth/wealth-estimate-report.md',
+              'initiatives': 'initiatives/initiatives-report.md', 'wealth': 'wealth/wealth-effect-report.md',
               'staffing': 'staffing/staffing-report.md', 'reappointment': 'reappointment/README.md',
               'sex': 'sex/girls-and-boys-report.md', 'courses': 'courses/README.md'}
 TOPICS = ['covid', 'statewide-rise', 'test-changes', 'algebra-for-all', 'ap-scoring-change', 'wealth', 'staffing',
