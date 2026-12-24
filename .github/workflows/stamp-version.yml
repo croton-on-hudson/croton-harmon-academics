@@ -1,0 +1,38 @@
+name: Stamp the report version
+
+# Writes the calendar version of each pushed commit (date, time to the minute, short hash)
+# into the main report, in a follow-up commit marked [skip ci] so it doesn't trigger itself.
+# See scripts/stamp_version.py.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.md'
+  workflow_dispatch:
+
+concurrency:
+  group: stamp-version
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  stamp:
+    if: ${{ !contains(github.event.head_commit.message, '[skip ci]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Stamp
+        run: python3 scripts/stamp_version.py --stamp --commit "$GITHUB_SHA"
+      - name: Commit
+        run: |
+          if git diff --quiet; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Stamp report version $(python3 scripts/stamp_version.py --commit "$GITHUB_SHA") [skip ci]"
+          git pull --rebase origin main
+          git push
