@@ -1,12 +1,16 @@
-# Croton-Harmon academic performance under Superintendent Walker: what public data show, and how the superintendent’s reports compare
-
-> Charts are drawn by [`charts/charts.ipynb`](charts/charts.ipynb), except Chart 1, drawn by [`current_state.ipynb`](current_state.ipynb), and Charts 7, 13, 15, 16, 19 and 20, which come from the initiatives, girls and boys, wealth and staffing write-ups (their captions name the notebook). Numbers in brackets, like [31], refer to rows of [`claims/claims_v3.csv`](../claims/claims_v3.csv).
+# Croton-Harmon academic performance 2022-2026: what public data show, and how the superintendent’s reports compare
 
 December 24, 2026.
 
 ## Bottom line
 
-**Croton-Harmon still scores well above the New York average, like most low-need districts. These are the 135 districts that the New York State Education Department (NYSED) counts as having few students in poverty relative to their resources (its Need/Resource group); Croton is one of them. But since 2022 Croton’s math has gone from slightly ahead of low-need districts to about 4 points behind. The largest losses were at the middle school, where every group of students lost ground in math. There, economically disadvantaged students (the state’s label for students from low-income families) lost more ground than others. Reading held steady against the state, and elementary reading improved. The numbers on the district’s slides are mostly accurate, but 17 of the 35 claims this report checks were misleading or false, the most serious of them presenting statewide rises as the district’s own gains.**
+**Croton-Harmon still scores well above the New York average, like most low-need districts. These are the 135 districts that the New York State Education Department (NYSED) counts as having few students in poverty relative to their resources (its Need/Resource group); Croton is one of them.**
+
+**But since 2022 Croton’s math has gone from slightly ahead of low-need districts to about 4 points behind. The largest losses were at the middle school, where every group of students lost ground in math. There, economically disadvantaged students (the state’s label for students from low-income families) lost more ground than others.**
+
+**Reading held steady against the state, and elementary reading improved.**
+
+**The numbers on the district’s slides are mostly accurate, but 17 of the 35 claims this report checks were misleading or false, the most serious of them presenting statewide rises as the district’s own gains.**
 
 - **Where Croton stands now: in 2026, above the state on most measures, level with low-need districts in reading and in grades 3-4, and behind them in middle school math (grades 5-8) and on most Regents exams (New York’s high school subject exams).** Middle school reading (grades 5-8) was still ahead of low-need districts in every year from 2023 to 2026, by about 6 points over the four years combined (see [where Croton stands now](#where-croton-stands-in-2026-above-the-state-level-with-low-need-districts-in-reading-behind-them-in-middle-school-math-and-most-regents-exams)).
 - **Math in grades 3-8 lost ground: Croton’s lead over the state shrank from 26 points in 2022 to 15 in 2026.** Points are percentage points of students proficient (Level 3 or 4 on the state test, meaning at grade level). Most of the drop came in 2023; since then the district-wide decline has been small, and the clearest decline is at the middle school. From 2022 to 2026 Croton’s math rank fell from 4th to 7th of the 18 districts in its region (PNW BOCES, the Putnam/Northern Westchester Board of Cooperative Educational Services). Grade 8 math comparisons with other districts flatter Croton, because many districts’ strongest 8th graders take only the Algebra I Regents; see the [Algebra I section](#algebra-i-testing-inflates-crotons-grade-8-math-lead).

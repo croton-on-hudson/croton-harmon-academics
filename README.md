@@ -1,12 +1,12 @@
 # Croton-Harmon academic performance: public data and the superintendent's report claims
 
-This repository looks at how Croton-Harmon UFSD students have performed academically under Superintendent Walker (2022-2026), using only public data, mainly from NYSED, NAEP, College Board and the Census. It covers state tests in grades 3-8, Regents exams, AP results and graduation, broken down by school and grade and compared with New York State, low-need districts and the other districts in the Putnam/Northern Westchester BOCES region.
+This repository looks at how Croton-Harmon UFSD students performed academically from 2022 to 2026, the years of Superintendent Walker's tenure, using only public data, mainly from NYSED, NAEP, College Board and the Census. It covers state tests in grades 3-8, Regents exams, AP results and graduation, broken down by school and grade and compared with New York State, low-need districts and the other districts in the Putnam/Northern Westchester BOCES region.
 
 As one part of that, it checks the claims made in the superintendent's reports to the Board of Education against the same data. It compares Croton's change with other districts' change over the same years; the report's How to read section explains the method.
 
 ## Start here
 
-**[Read the report.](reports/academic-performance-report.md)** Croton-Harmon's academic performance under Superintendent Walker, what public data show and how the superintendent's reports compare, with charts. Its [Bottom line](reports/academic-performance-report.md#bottom-line) summarizes the findings.
+**[Read the report.](reports/academic-performance-report.md)** Croton-Harmon's academic performance from 2022 to 2026, what public data show and how the superintendent's reports compare, with charts. Its [Bottom line](reports/academic-performance-report.md#bottom-line) summarizes the findings.
 
 Also:
 
@@ -130,6 +130,6 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-As of December 24, 2026, the person had sent about 423 messages over about 76 hours: about 130 probing questions, 239 instructions on scope, methods, content and presentation, and 25 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
+As of December 24, 2026, the person had sent about 427 messages over about 77 hours: about 130 probing questions, 242 instructions on scope, methods, content and presentation, and 26 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
 
 AI can make mistakes. Because every step is in the notebooks and scripts, anyone can re-run the work and check it. If you find an error, please open an issue.
