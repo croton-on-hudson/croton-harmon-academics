@@ -13,6 +13,7 @@ with sections 1.1, 1.2, ...; a title page carries the calendar version from scri
 changes" if the working tree differs from it), and every page footer repeats it.
 """
 import argparse
+import hashlib
 import html
 import re
 import shutil
@@ -64,6 +65,7 @@ h2 { font-size: 14pt; margin: 1.4em 0 0.4em; border-bottom: 1px solid #ccc; padd
 h3 { font-size: 11.5pt; margin: 1.1em 0 0.3em; }
 h4 { font-size: 10.5pt; margin: 1em 0 0.3em; }
 .header-section-number { color: #555; margin-right: 0.45em; }
+section.chapter > h1 > .header-section-number { display: none; }
 section.chapter { break-before: page; }
 .chapter-label { font: 600 9pt "Helvetica Neue", Arial, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #8a5a00; margin-bottom: 0.3em; }
 p, li { orphans: 3; widows: 3; }
@@ -178,6 +180,19 @@ def toc(chapters_html, pages=None):
     return '<nav class="toc"><h2>Contents</h2><ol>' + '\n'.join(items) + '</ol></nav>'
 
 
+
+def short_ids(doc, limit=80):
+    """Shorten long heading ids: Chrome turns each id into a PDF link destination, and PDF names over 127 bytes
+    break links in some viewers. Keeps the readable start of the id and adds a short hash so ids stay unique."""
+    new = {}
+    for i in set(re.findall(r' id="([^"]+)"', doc)):
+        if len(i.encode()) > limit:
+            new[i] = i[:limit - 9].rstrip('-') + '-' + hashlib.sha1(i.encode()).hexdigest()[:8]
+    if not new:
+        return doc
+    doc = re.sub(r' id="([^"]+)"', lambda m: f' id="{new.get(m[1], m[1])}"', doc)
+    return re.sub(r'href="#([^"]+)"', lambda m: f'href="#{new.get(m[1], m[1])}"', doc)
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument('--out', default=str(ROOT / 'pdf' / 'croton-harmon-academic-performance.pdf'))
@@ -197,8 +212,9 @@ def main():
     page = out.parent / 'book.html'
 
     def write(pages):
-        page.write_text(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{html.escape(TITLE)}</title>'
-                        f'<style>{css}</style></head><body>{title}{toc(chapters, pages)}{"".join(chapters)}</body></html>')
+        doc = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{html.escape(TITLE)}</title>'
+               f'<style>{css}</style></head><body>{title}{toc(chapters, pages)}{"".join(chapters)}</body></html>')
+        page.write_text(short_ids(doc))
 
     # Pass 1 marks each contents entry with a placeholder page so the contents keep their length;
     # the printed PDF's text then gives each heading's page for pass 2 (Chrome has no target-counter()).
