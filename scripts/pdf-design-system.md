@@ -100,3 +100,7 @@ No vertical lines in tables, no boxes around text or charts.
 ## Checking a change
 
 Build with `.venv/bin/python scripts/build_pdf.py`, then render and look at: the title page, the contents, the Preface, a chapter opening, a chart and its caption, a wide table (the college-admissions table in the courses chapter has 9 columns), a footnotes page, a code block (courses chapter, "Reproduce") and the claims catalog. Check that the page count hasn't jumped (it was 251 with the 2-page Preface when this system was set) and that nothing is wider than the measure.
+
+## Utilities
+
+- `.nobreak`: keeps a hyphenated word (such as "fact-checking" on the title page) on one line.

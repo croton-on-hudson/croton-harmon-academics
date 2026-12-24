@@ -187,3 +187,6 @@ nav.toc li.ch .num { color: var(--orange); }
 nav.toc li.sec .num { min-width: var(--toc-num); }
 nav.toc .pg { margin-left: var(--space-4); min-width: var(--toc-pg); text-align: right; color: var(--ink-3); }
 nav.toc li.ch .pg { color: var(--ink); font-weight: var(--weight-semibold); }
+
+/* Keeps a hyphenated word on one line. */
+.nobreak { white-space: nowrap; }
