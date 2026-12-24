@@ -28,8 +28,6 @@ This repository is the source of truth for the report and every write-up.
 2. Its `computed_in` column names the notebook that computes it, and `source` names the public file.
 3. The NYSED report card, graduation and AP files are listed with their download URLs and SHA-256 checksums in [`croton-data/csv/sources.csv`](croton-data/csv/sources.csv). The other NYSED files (the 2018-19 grades 3-8 research file, enrollment, staff and fiscal data) and all other sources (NAEP, Census, IRS, HMDA, College Board, district slides and meetings) are listed in [`sources_other.csv`](sources_other.csv), with the notebook that uses each.
 
-A [reviewable copy of the report](https://claude.ai/artifact/314tzUGFrd8TSWmLZRPshf) is on claude.ai, re-imported after each round of changes. The copy here is the source of truth.
-
 ## Folders
 
 | Folder            | What it holds                                                                                                                                                                                           |
@@ -130,6 +128,6 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-As of December 24, 2026, the person had sent about 448 messages over about 84 hours: about 138 probing questions, 250 instructions on scope, methods, content and presentation, and 27 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
+As of December 24, 2026, the person had sent about 454 messages over about 83 hours: about 139 probing questions, 254 instructions on scope, methods, content and presentation, and 27 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
 
 AI can make mistakes. Because every step is in the notebooks and scripts, anyone can re-run the work and check it. If you find an error, please open an issue.
