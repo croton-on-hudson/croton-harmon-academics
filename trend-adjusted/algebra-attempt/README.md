@@ -2,9 +2,9 @@
 
 *Part of [Croton-Harmon academic performance](../../README.md). The findings are in the [main report](../../reports/academic-performance-report.md).*
 
-Kept apart from `../analysis.ipynb` on purpose. The main report uses its results in the "Algebra I testing inflates Croton’s grade 8 math lead" section and Chart 4; the headline math figures elsewhere in the report are unadjusted.
+Kept apart from `../analysis.ipynb` on purpose. The main report uses its results in the "Algebra I testing inflates Croton’s grade 8 math lead" section and Chart 6; the headline math figures elsewhere in the report are unadjusted.
 
-**Result:** Chart 4 and the table below it, in the report's section "Algebra I testing inflates Croton’s grade 8 math lead", show how Croton's grades 3-8 math lead changes when its 8th graders are counted the way other districts' are (folding in students who take only the Algebra I Regents, or leaving out grade 8).
+**Result:** Chart 6 and the table below it, in the report's section "Algebra I testing inflates Croton’s grade 8 math lead", show how Croton's grades 3-8 math lead changes when its 8th graders are counted the way other districts' are (folding in students who take only the Algebra I Regents, or leaving out grade 8).
 
 `analysis_algebra.ipynb` starts with an earlier copy (December 21, 2026) of sections 1-7 of `../analysis.ipynb`, which have since changed there, plus section 8, the adjustment. Run it from this folder: it reads `../data/` and writes only `algebra_adjustment.csv`.
 

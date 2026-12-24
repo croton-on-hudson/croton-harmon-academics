@@ -11,7 +11,7 @@ The main write-up and the three notebooks that check its numbers and draw its ch
 | [`academic-performance-report.md`](academic-performance-report.md) | The main report: grades 3-8, Regents, AP, test changes, national (NAEP) results, district claims, income and wealth, economically disadvantaged students, girls and boys, staffing, and the superintendent's reappointment |
 | [`number_checks.ipynb`](number_checks.ipynb) | Recomputes the report's grades 3-8 gaps, Level 4 rates, PNW BOCES ranks (with the margin in students for near-ties), national comparisons and poverty share |
 | [`current_state.ipynb`](current_state.ipynb) | A static picture of the latest year by school (CET, PVC, CHHS) against the state, low-need districts and PNW BOCES districts, with ranks and chance ranges; draws Chart 1 (`charts/images/f0_current_state.png`) |
-| [`charts/charts.ipynb`](charts/charts.ipynb) | Draws Charts 2-5, 7-12 and 15 in the report from the tidy NYSED tables |
+| [`charts/charts.ipynb`](charts/charts.ipynb) | Draws Charts 2-6, 8-12, 14, 17, 18 and 21 in the report from the tidy NYSED tables |
 | `charts/images/f*.png` | The chart images, written by `charts.ipynb` (and `f0_current_state.png` by `current_state.ipynb`) |
 | `charts/data/boces_peers.csv` | Pooled results for the other PNW BOCES districts, written by `charts.ipynb`. Its Advanced Designation rows need NYSED's graduation files; when those aren't present, the notebook keeps the saved rows |
 
