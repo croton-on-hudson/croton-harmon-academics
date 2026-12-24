@@ -17,6 +17,7 @@ Sources (all public):
 **Reproduce.** `pipenv run jupyter nbconvert --to notebook --execute --inplace trend-adjusted/algebra2-question/grade8_algebra1_share.ipynb` (needs the full extracts from root README step 2). The class-of-2025 table is filtered by hand as described above.
 
 ## 8th-grade Algebra I share (Algebra for All comparison)
+The district table appears in [`../../algebra/algebra-report.md`](../../algebra/algebra-report.md).
 - `grade8_algebra1_share.ipynb` -> grade8_algebra1_share_pnw.csv, middle_school_algebra1_takers.csv
 - Inputs: the full NYSED "Annual Regents Exams" and "Annual EM MATH" tables for 2023-2026, made by step 1 of `../build_data.ipynb`.
 - Share = Algebra I Regents takers at non-high-school buildings / district Combined8Math tested. Over 100% = 7th graders or retakes included.
