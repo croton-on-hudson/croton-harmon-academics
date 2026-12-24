@@ -2,7 +2,7 @@
 
 This page counts how the person directed the AI that helped produce this project. See [How this was made](README.md#how-this-was-made) in the README for the tools, data and methods.
 
-These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated December 24, 2026, about 81 hours after the first message. The message count may be off by one or two, and the sorting into types is a rough hand count.
+These figures are counted from the project's conversation log and are updated with every commit, at the person's request. Last updated December 24, 2026, about 82 hours after the first message. The message count may be off by one or two, and the sorting into types is a rough hand count.
 
 - **About 440 messages from the person** directed the AI, across the project chat and its working threads. The person also made approval choices: adding this repository; tracking facts and claims as issues; correcting six statements in the report that the data did not support; corrected wording on how the middle school's new programs line up with its math decline; the ratings for claims 5, 7, 18 and 23 and the attribution of claims 52 and 54; starting with a fact-check of every item on the board; unlocking the report to apply every correction; how to fix two items the writer had left open; and, for the last full review, its scope (everything), re-checking claim 26 before aligning its copies, keeping counselor names in the published school profiles as they are, and applying every must-fix and should-fix finding.
 - **About 133 were probing questions:**
