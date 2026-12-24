@@ -185,6 +185,7 @@ Rank 1 is the highest spender. Each median is taken separately, so the medians o
 1. Why is instructional spending per pupil among the lowest of the low-need districts, and still low leaving benefits out, while debt service is among the highest?
 2. How much of Croton’s low benefit cost is a saving, for example from its health cooperative?
 3. How is instructional spending divided among the schools and subjects?
+4. What does the public information spending pay for? At $118 per pupil in 2024-25, it was the highest of the 31 low-need districts of Croton’s size, against a median of $48.
 
 ## Sources
 
