@@ -4,7 +4,7 @@
 
 What the district did to raise academic performance, and whether results moved afterward compared with the state and low-need districts.
 
-**Answer:** elementary reading is the one area that improved clearly after a major initiative: grades 3-4 went from 4.7 points behind low-need districts in 2022 to 4.9 ahead in 2026. The timing doesn't show the initiative caused it. Over the same years grades 5-7 math fell from 4.5 points ahead to 6.8 behind, and several high school Regents results fell behind low-need districts.
+**Answer:** elementary reading is the one area that improved clearly after a major initiative: grades 3-4 went from 4.7 points behind low-need districts in 2022 to 4.9 ahead in 2026. The timing doesn't show the initiative caused it. Over the same years grades 5-8 math fell from 4.5 points ahead to 5.8 behind, and several high school Regents results fell behind low-need districts.
 
 **[Read the write-up](initiatives-report.md)**
 
@@ -45,4 +45,4 @@ AP figures come from `claims/positive-claims/ap_vs_global.csv` and `croton-data/
 - `pct_of_peers_below` is the share of low-need districts whose change was lower than Croton's. For "at Level 1" outcomes, lower is better.
 - Low-need districts are included if they tested at least 30 students in every year available.
 - Living Environment/Biology in 2026 has only 11 Croton test-takers, so its change is too small to interpret.
-- Grade 8 math is left out. Many districts' strongest 8th graders skip that test for the Algebra I Regents, while Croton's take it, so the scores aren't comparable.
+- Grade 8 math flatters Croton: many districts' strongest 8th graders skip that test for the Algebra I Regents, while Croton's take it. Middle school math is reported as grades 5-8, as the state does; the data files keep grades 5-7 as a check (4.5 ahead to 6.8 behind).

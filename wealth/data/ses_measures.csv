@@ -1,0 +1,12 @@
+measure,column,croton_before,croton_after,low_need_median_before,low_need_median_after,croton_change,low_need_median_change,low_need_weighted_change,croton_minus_median_change,croton_minus_weighted_change,croton_pctile_low_need_before,croton_pctile_low_need_after,croton_advantage_z_before,croton_advantage_z_after,low_need_n,higher_is_advantage
+"Median household income (Census, log)",ln_hh_income,1.292e+05,1.945e+05,1.216e+05,1.505e+05,0.4093,0.2167,0.2053,0.1925,0.2039,63.31,86.8,1.65,2.159,124,True
+"Median family income (Census, log)",ln_family_income,1.519e+05,2.302e+05,1.436e+05,1.801e+05,0.4154,0.2068,0.1953,0.2086,0.2201,61.69,84.4,1.627,2.216,124,True
+"Adults 25+ with a bachelor's degree or higher, % (Census)",pct_bachelors_plus,61.3,72.7,53.74,56.95,11.4,4.425,3.919,6.975,7.481,70.56,82,1.879,2.286,124,True
+"Children 5-17 in poverty, % (Census)",pct_child_poverty,2.389,0.577,2.765,2.827,-1.812,0,0.3094,-1.812,-2.121,39.11,14.8,1.055,1.078,124,False
+"Unemployed, % of civilian labor force (Census)",pct_unemployed,5.397,7.645,3.692,4.298,2.248,0.696,0.5891,1.552,1.659,89.92,97.2,-0.3163,-1.365,124,False
+"Households with children receiving SNAP, % (Census)",pct_snap_hh_children,2.87,0,2.668,2.555,-2.87,0.2055,0.3889,-3.075,-3.259,54.44,8.4,1.053,1.339,124,False
+"Single-mother families, % of families with children (Census)",pct_single_mother,18.31,5.253,10.46,10.33,-13.06,-0.8095,-0.6382,-12.25,-12.42,86.69,14.8,0.226,1.337,124,False
+"Economically disadvantaged, % of enrolled students (NYSED)",pct_econ_disadvantaged,10,16,15,19,6,3,2.857,3,3.143,25.98,36.59,1.784,1.522,122,False
+"Taxable income per pupil (state, log)",ln_tax_income,4.157e+05,6.788e+05,2.937e+05,5.132e+05,0.4903,0.4699,0.4465,0.02038,0.04377,67.58,63.1,1.766,1.618,126,True
+"SES composite, Census (Reardon), SD",ses_census,1.29,1.759,1.367,1.389,0.4691,-0.0468,-0.06408,0.5159,0.5332,39.92,82.8,1.29,1.759,124,True
+"SES composite, broad, SD",ses_broad,1.534,1.836,1.426,1.418,0.3019,-0.03793,-0.06022,0.3399,0.3622,59.76,82.63,1.534,1.836,116,True

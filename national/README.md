@@ -59,7 +59,7 @@ So there is no public, like-for-like national comparison for Croton-Harmon in th
 | Grade 4 math | +21 → +10 | −7 → −3 | +15 → +8 | −7 |
 | Grade 8 math | +34 → +35 | +3 → −1 | +37 → +35 | −2 |
 
-Each figure is rounded from unrounded gaps, so a row may not add exactly. Computed in [`../reports/number_checks.ipynb`](../reports/number_checks.ipynb).
+Each figure is rounded from unrounded gaps, so a row may not add exactly. Grade 8 math overstates Croton's lead, because Croton's Algebra I students also sit the grade 8 test while most of the state's strongest 8th graders take only the Algebra I Regents (see the report's [Algebra I section](../reports/academic-performance-report.md#algebra-i-testing-inflates-crotons-grade-8-math-lead)). Computed in [`../reports/number_checks.ipynb`](../reports/number_checks.ipynb).
 
 ## Files
 
@@ -67,6 +67,10 @@ Each figure is rounded from unrounded gaps, so a row may not add exactly. Comput
 - `naep_states_2013_2024.csv`: raw pull (2026 rows dropped; NAEP returns 999 placeholders for unreleased results). This is the main NAEP copy; `trend-adjusted/data/naep.csv` and `croton-data/csv/naep.csv` are separate pulls that agree on every New York value for 2019, 2022 and 2024.
 - `naep_ny_vs_us_summary.csv`: NY vs US public, difference and NY rank of 51, 2019/2022/2024.
 - `data/naep_significance.csv`: NAEP's own significance tests, New York vs the nation (2019, 2022, 2024) and New York's change from 2019 and 2022 to 2024, for average scores and percent proficient. `data/naep_significance_raw.json` keeps the raw API answers. The notebook reads these unless `DOWNLOAD = True`.
+
+## Reproduce
+
+After `pipenv sync`: `pipenv run jupyter nbconvert --to notebook --execute --inplace national/naep_comparison.ipynb`. It reads the committed NAEP files; set `DOWNLOAD = True` at the top to pull fresh data from the NAEP API. Section 4's sums come from [`../reports/number_checks.ipynb`](../reports/number_checks.ipynb).
 
 ## Sources
 

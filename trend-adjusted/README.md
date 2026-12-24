@@ -20,12 +20,12 @@
 ## Where the economically disadvantaged results are computed
 | Report result (economically disadvantaged) | Computed in | Output |
 |---|---|---|
-| Grades 3-4, grades 5-7 math, grades 5-8 reading, 2022-2026 | `../wealth/wealth_timing.ipynb` | `../wealth/data/gap_by_income_group.csv` |
+| Grades 3-4, grades 5-8 math (grades 5-7 as a check), grades 5-8 reading, 2022-2026 | `../wealth/wealth_timing.ipynb` | `../wealth/data/gap_by_income_group.csv` |
 | Algebra I, and PVC under Algebra for All | `algebra-attempt/algebra1_by_income.ipynb` | saved outputs only |
 | Living Environment, Earth Science, Chemistry, English, Global History, graduation, AP | `high_school_by_income.ipynb` | saved outputs only |
-| Longer view from 2016, ranges for the 2022-2026 changes, grade 5 science, the group's growing share, who sits the tests, cohorts | `grades38_by_income.ipynb` | saved outputs only |
+| Longer view from 2016, ranges for the 2022-2026 changes, grade 5 science, the group's growing share, who sits the tests and the participation bound, cohorts | `grades38_by_income.ipynb` | saved outputs; `../reports/charts/data/econ_gaps_grades38.csv` (report Chart 14) |
 
-`grades38_by_income.ipynb` rebuilds withheld counts within bounds and uses a slightly different district set from `wealth_timing.ipynb`, so its 2022-2026 figures differ by up to half a point and in rank counts (for example, economically disadvantaged students' grades 5-7 math gap with the same group in low-need districts went from −0.3 points in 2022 to −32.4 in 2026 here, against −0.6 to −32.8 in the report).
+`grades38_by_income.ipynb` rebuilds withheld counts within bounds and uses a slightly different district set from `wealth_timing.ipynb`, so its 2022-2026 figures differ by up to about 0.7 points and in rank counts (for example, economically disadvantaged students' grades 5-8 math gap with the same group in low-need districts went from −1.3 points in 2022 to −31.7 in 2026 here, against −1.8 to −32.4 in the report).
 
 ## Reading the math results
 **Against low-need districts, Croton's grades 3-8 math went from about 1 point ahead in 2022 to about 4 behind in 2026.** Most of that change came in 2023. Every district took the new tests that year, so the test change alone doesn't explain Croton's drop. Since 2023 the gap has been −3.9, −2.8, −2.6 and −4.3 points. From 2023 to 2026, against low-need districts, grades 3-4 gained 15 points from an unusually low 2023, and grades 5-8 lost 8. Grade 8 math flatters Croton, because many districts' strongest 8th graders take Algebra I instead of that test (see the main report's Algebra I section). Against the state, the math lead shrank every year.

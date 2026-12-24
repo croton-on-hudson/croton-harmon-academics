@@ -24,4 +24,6 @@ Could hirings, departures or position changes explain why Croton-Harmon fell beh
 - Reassignments between grades or subjects need no board vote, and some retirements were recorded without a subject.
 - Turnover is published for the district, not by school.
 
+**Reproduce.** After `pipenv sync`, from the repository root: `pipenv run jupyter nbconvert --to notebook --execute --inplace staffing/staffing_checks.ipynb` (downloads several GB into a local cache; needs `mdbtools`), then the same for `staffing/charts/charts.ipynb`, which runs from the committed CSVs. The hand count in `data/appointments_and_departures_by_school.csv` is the one input that can't be re-run.
+
 **Sources:** BoardDocs personnel votes; NYSED Student and Educator databases (2018-2025) and School Report Card databases (2023 and 2025, which each cover two years); [croton.news](https://croton.news) transcripts.

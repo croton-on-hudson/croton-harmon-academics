@@ -4,7 +4,7 @@
 
 **Main file:** `croton_harmon_academic_data.xlsx`. Start with the `summary` sheet: one row per metric and year, showing Croton, NYS, low-need districts and Westchester, with each school (CET, PVC, CHHS), year-over-year changes, the gap to NYS and how that gap changed (`gap_change`, the state-adjusted change). `break_flag` marks changes that cross a test-format break.
 
-**Detail sheets:** `grades3_8_ela_math` (by grade, school and subgroup), `science`, `regents_annual`, `regents_by_family`, `regents_cohort`, `graduation`, `college_enrollment`, `chronic_absenteeism`, `cccr_index`, `accountability`, `ap_exams`, `naep`, `comparability`, `data_notes`, `sources`. Each sheet is also in `csv/`.
+**Detail sheets:** `grades3_8_ela_math` (by grade, school and subgroup), `science`, `regents_annual`, `regents_by_family`, `regents_cohort`, `graduation`, `college_enrollment`, `chronic_absenteeism`, `cccr_index`, `accountability`, `ap_exams`, `naep`, `naep_raw` (the raw NAEP API answers), `comparability`, `data_notes`, `sources`, and `README` (a sheet describing the others, saved as `csv/README.csv`). Each sheet is also in `csv/`.
 
 **Provenance:** every row has `source_file` (a key in `csv/sources.csv`, the `sources` sheet, giving the URL and SHA-256; `download_manifest.csv` is the same table, also written by the notebook) and `source_table` (the Access table inside that file). NAEP rows carry the exact API query URL.
 

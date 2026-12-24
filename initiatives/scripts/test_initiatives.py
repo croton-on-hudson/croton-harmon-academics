@@ -32,7 +32,8 @@ B = {'Grades 3-4': [3, 4], 'Grade 3': [3], 'Grade 4': [4], 'Grades 5-7': [5, 6, 
 P = {}
 for b, gr in B.items():
     for s in ('ELA', 'MATH'):
-        if b == 'Grades 5-8' and s == 'MATH': continue      # not comparable: many districts' top 8th graders skip this test for the Algebra I Regents; Croton's do not
+        # Grades 5-8 math is the headline, as the state reports it. Grades 5-7 math is kept as a sensitivity check: many districts'
+        # top 8th graders skip the grade 8 test for the Algebra I Regents (Croton's do not), which flatters Croton's grade 8 results.
         for k, l in (('prof', 'proficient'), ('l1', 'at Level 1'), ('l4', 'at Level 4')):
             t, m = bygrade(s, gr, k); P[b, s, k] = (t, m); rank(t, f'{b} {s} % {l}', m)
 for b in ('Grades 3-4', 'Grade 3'):                          # literacy-specific effect: ELA change minus math change
@@ -63,6 +64,19 @@ R, L = pd.DataFrame(rows).round(1), pd.DataFrame(lev).round(2)  # levels keep 2 
 R.to_csv(f'{O}/changes_vs_low_need_districts.csv', index=False); L.to_csv(f'{O}/levels_by_year.csv', index=False)
 pd.set_option('display.width', 250, 'display.max_rows', 500, 'display.max_colwidth', 60)
 print(L.to_string()); print(R[R.window.isin(list(WIN)[:4])].to_string())
+# checks: grades 5-8 math (headline) and grades 5-7 math (sensitivity), Croton minus low-need districts, and the 2022-2026 rank
+def gap(o): d = L[L.outcome == o].set_index('group'); return (d.loc['Croton', [str(y) for y in range(2022, 2027)]] - d.loc['Low-need', [str(y) for y in range(2022, 2027)]]).round(1).tolist()
+assert gap('Grades 5-8 MATH % proficient') == [4.5, 2.5, -0.3, -0.7, -5.8], gap('Grades 5-8 MATH % proficient')
+assert gap('Grades 5-7 MATH % proficient') == [4.5, 1.0, -3.2, -1.2, -6.8], gap('Grades 5-7 MATH % proficient')
+q = R[(R.window == '2022 to 2026') & (R.outcome == 'Grades 5-7 MATH % proficient')].iloc[0]
+assert (q.vs_low_need, q.pct_of_peers_below, q.n_peers) == (-11.3, 2.7, 111)
+q = R[(R.window == '2022 to 2026') & (R.outcome == 'Grades 5-8 MATH % proficient')].iloc[0]
+assert (q.vs_low_need, q.pct_of_peers_below, q.n_peers) == (-10.3, 3.8, 105)   # the write-up's "4 of 105" (3.8%)
+assert round(q.pct_of_peers_below * q.n_peers / 100) == 4
+# The comparison districts are those with at least 30 tested in every year and every grade of the band in both years of a window,
+# so a district missing grade 8 in one year drops out only of the windows that use that year: the grades 5-8 pool varies by window
+# (grades 5-7 stays at 111). Each rank is out of its own n_peers.
+print('Grades 5-8 math, comparison districts by window:', R[R.outcome == 'Grades 5-8 MATH % proficient'].set_index('window').n_peers.to_dict())
 
 # Starting point: districts that start low tend to bounce back, so also compare Croton with the change expected from its own baseline
 adj = []
