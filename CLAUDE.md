@@ -12,10 +12,10 @@ See `README.md` for what the project is, and `.claude/review-guide.md` for house
 
 ## Before every commit: update the AI usage stats
 
-The README's "How much the person directed the work" section must be current in every commit. A hook blocks `git commit` unless `README.md` is staged.
+`AI-USAGE.md` holds the full count of how the person directed the work, and the README's "How much the person directed the work" section holds a two-sentence summary of it. Both must be current in every commit. A hook blocks `git commit` unless `AI-USAGE.md` and `README.md` are both staged.
 
 1. Count the person's messages since the last update from this project's Claude Code conversation logs (`~/.claude/projects/<this project>/*.jsonl`), and add them to the totals. A message is either an entry of type `user` that the person typed (not a tool result or system text) or an `attachment` of type `queued_command` (a message sent while Claude was working). Answers to Claude's multiple-choice questions arrive as tool results; count them as approval choices, not messages.
-2. Sort each new message into one type: **probing question**, **instruction** (scope, methods, content, presentation, workflow) or **correction or reversal**. Approvals and short replies ("I've written it") count toward the total but no type, as the section already does.
-3. Update the "Last updated" date and the hours since the first message, the three counts, and the total.
-4. Add each new instruction to the "The person asked for" list as a short clause, and each new question or correction to its sentence, in the section's existing style.
-5. Stage `README.md` with the rest of the commit.
+2. Sort each new message into one type: **probing question**, **instruction** (scope, methods, content, presentation, workflow) or **correction or reversal**. Approvals and short replies ("I've written it") count toward the total but no type, as `AI-USAGE.md` already does.
+3. In `AI-USAGE.md`, update the "Last updated" date and the hours since the first message, the three counts, and the total. Copy the date, hours and counts into the README summary.
+4. Add each new instruction to the "The person asked for" list as a short clause, and each new question or correction to its sentence, in `AI-USAGE.md`'s existing style.
+5. Stage `AI-USAGE.md` and `README.md` with the rest of the commit.
