@@ -18,6 +18,9 @@
 - `algebra-attempt/` - the separate Algebra I adjustment, and Algebra I results for economically disadvantaged and other students (`algebra1_by_income.ipynb`); `algebra2-question/` - Advanced Designation and 8th-grade Algebra I shares.
 
 ## Where the economically disadvantaged results are computed
+
+The results are written up in [`../disadvantaged/economically-disadvantaged-report.md`](../disadvantaged/economically-disadvantaged-report.md), with a summary in the main report.
+
 | Report result (economically disadvantaged) | Computed in | Output |
 |---|---|---|
 | Grades 3-4, grades 5-8 math (grades 5-7 as a check), grades 5-8 reading, 2022-2026 | `../wealth/wealth_timing.ipynb` | `../wealth/data/gap_by_income_group.csv` |
