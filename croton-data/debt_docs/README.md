@@ -1,6 +1,6 @@
 # District debt documents
 
-*Part of [Croton-Harmon academic performance](../../README.md). Used in [What the debt pays for](../../reports/academic-performance-report.md#what-the-debt-pays-for), in the main report's school spending section (fact F-COMM-SES-14).*
+*Part of [Croton-Harmon academic performance](../../README.md). Used in [What the debt pays for](../../spending/spending-report.md#what-the-debt-pays-for), in the school spending sub-report (fact F-COMM-SES-14).*
 
 Public documents on what Croton-Harmon UFSD's debt pays for. Both were downloaded by hand on December 24, 2026.
 
