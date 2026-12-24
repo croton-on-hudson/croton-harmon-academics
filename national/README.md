@@ -46,7 +46,7 @@ On NAEP, New York students in 2024 were at or below their 2019 level in every gr
 
 Stanford’s Educational Opportunity Project, through its Stanford Education Data Archive (SEDA), converts district state-test scores onto a national scale, and the Education Recovery Scorecard uses it to compare districts across states. New York is left out:
 
-- **SEDA 2025.2** (`seda_admindist_long_ys_2025.2.csv`) has New York districts only for 2009-2014. Croton-Harmon’s last year in the file is 2014.
+- **SEDA 2025.2** has New York districts only for 2009-2014. Croton-Harmon’s last year in the file is 2014.
 - **SEDA 2023** (2016-2023) has no New York rows at all.
 - **The Education Recovery Scorecard’s** states page lists New York among states left out “due to data limitations”.
 
@@ -61,7 +61,7 @@ The main report measures Croton-Harmon against New York, but New York’s own st
 - **Grade 4:** Croton’s lead over New York shrank in both subjects. New York gained on the nation, which offsets part of that loss but not all.
 - **Grade 8:** Croton’s lead over New York shrank in reading and grew by about 1 point in math. New York slipped against the nation, which adds to the reading loss and accounts for all of the math loss.
 
-**Chart 1. Counting New York’s own standing against the nation, Croton lost about 7-8 points against the nation in grade 4 reading and math from 2022 to 2024, and about 2 in grade 8.** Croton’s lead over New York on the state tests, New York’s gap with the national public-school average on NAEP, and the two added together as a rough national position, percent proficient, 2022 and 2024, from NYSED School Report Card data (SRC2022 and SRC2024) and the [NAEP Data Service](https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx), computed in section 4 of [`number_checks.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/number_checks.ipynb) and drawn in [`reports/charts/charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/charts/charts.ipynb). NAEP sets a higher bar for “proficient”, so the right panel is a rough guide. It is Chart 18 in the main report.
+**Chart 1. Counting New York’s own standing against the nation, Croton lost about 7-8 points against the nation in grade 4 reading and math from 2022 to 2024, and about 2 in grade 8.** Croton’s lead over New York on the state tests, New York’s gap with the national public-school average on NAEP, and the two added together as a rough national position, percent proficient, 2022 and 2024, from NYSED School Report Card data (SRC2022 and SRC2024) and the [NAEP Data Service](https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx). NAEP sets a higher bar for “proficient”, so the right panel is a rough guide. It is Chart 18 in the main report.
 
 ![Three dot charts, each with an arrow from 2022 to 2024 for four grade-subjects. Croton minus New York: grade 4 reading +26 to +15, grade 4 math +21 to +10, grade 8 reading +28 to +26, grade 8 math +34 to +35. New York minus the nation: −2 to 0, −7 to −3, +3 to +2, +3 to −1. Croton minus the nation (rough): +23 to +15 (−8), +15 to +8 (−7), +31 to +29 (−2), +37 to +35 (−2).](../reports/charts/images/f14_naep.png)
 
@@ -99,6 +99,8 @@ The first column uses New York’s state tests and the second uses NAEP, which h
 - `naep_ny_vs_us_summary.csv`: NY vs US public, difference and NY rank of 51, 2019/2022/2024.
 - `data/naep_significance.csv`: NAEP’s own significance tests, New York vs the nation (2019, 2022, 2024) and New York’s change from 2019 and 2022 to 2024, for average scores and percent proficient. `data/naep_significance_raw.json` keeps the raw API answers. The notebook reads these unless `DOWNLOAD = True`.
 - The rough national position (the last section’s table) is computed in section 4 of [`../reports/number_checks.ipynb`](../reports/number_checks.ipynb), from `naep_ny_vs_us_summary.csv` and [`../trend-adjusted/data/grades38_tidy.csv`](../trend-adjusted/data/grades38_tidy.csv). Chart 1 (`f14_naep.png`) is drawn in [`../reports/charts/charts.ipynb`](../reports/charts/charts.ipynb).
+- New York’s state-test proficiency comes from `../croton-data/csv/grades3_8_ela_math.csv` and `../trend-adjusted/data/grades38_tidy.csv`.
+- The SEDA check used the district file `seda_admindist_long_ys_2025.2.csv` (SEDA 2025.2), whose New York rows end in 2014.
 
 ## Reproduce
 
@@ -107,7 +109,7 @@ After `pipenv sync`: `pipenv run jupyter nbconvert --to notebook --execute --inp
 ## Sources
 
 - NAEP Data Service API: https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx (type=data, sigacrossjuris, sigacrossyear)
-- NY state-test proficiency: `../croton-data/csv/grades3_8_ela_math.csv` and `../trend-adjusted/data/grades38_tidy.csv`, from [NYSED School Report Card databases](https://data.nysed.gov/downloads.php) (SRC2019, SRC2022, SRC2024, SRC2026)
+- NY state-test proficiency: [NYSED School Report Card databases](https://data.nysed.gov/downloads.php) (SRC2019, SRC2022, SRC2024, SRC2026)
 - SEDA downloads: https://edopportunity.org/trends/data/downloads/ (files on stacks.stanford.edu)
 - Education Recovery Scorecard, states: https://educationscorecard.org/states/
 

@@ -32,7 +32,7 @@ This repository is the source of truth for the report and every write-up.
 
 ## Check a number
 
-1. Find the fact on the [board](https://github.com/orgs/croton-on-hudson/projects/3) or in [`facts/facts.csv`](facts/facts.csv). The report's appendix table, [Where each finding comes from](reports/academic-performance-report.md#where-each-finding-comes-from), lists the facts behind each Bottom-line finding.
+1. Find the fact on the [board](https://github.com/orgs/croton-on-hudson/projects/3) or in [`facts/facts.csv`](facts/facts.csv). The report's appendix table, [Where each finding comes from](reports/academic-performance-report.md#where-each-finding-comes-from), lists the facts behind each Bottom-line finding. Its [Where the numbers come from](reports/academic-performance-report.md#where-the-numbers-come-from) section names the notebook that computes each figure; every chapter has one (in the PDF they are gathered in the technical appendix).
 2. Its `computed_in` column names the notebook that computes it, and `source` names the public file.
 3. The NYSED report card, graduation and AP files are listed with their download URLs and SHA-256 checksums in [`croton-data/csv/sources.csv`](croton-data/csv/sources.csv). The other NYSED files (the 2018-19 grades 3-8 research file, enrollment, staff and fiscal data) and all other sources (NAEP, Census, IRS, HMDA, College Board, district slides and meetings) are listed in [`sources_other.csv`](sources_other.csv), with the notebook that uses each.
 
@@ -143,6 +143,6 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-As of December 24, 2026, 5:12 PM New York time, the person had sent about 544 messages over about 86 hours: about 150 probing questions, 320 instructions on scope, methods, content and presentation, and 32 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
+As of December 24, 2026, 5:20 PM New York time, the person had sent about 545 messages over about 86 hours: about 150 probing questions, 321 instructions on scope, methods, content and presentation, and 32 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
 
 AI can make mistakes. Because every step is in the notebooks and scripts, anyone can re-run the work and check it. If you find an error, please open an issue.

@@ -14,7 +14,7 @@ On Regents exams, passing is a score of 65 or higher, and mastery is the top lev
 
 **In 2026 Croton was level with low-need districts in passing English and Global History and ahead in Geometry, but behind in passing Algebra I, Chemistry, US History and Earth and Space Sciences. In mastery it trailed on every exam except Geometry.**
 
-**Chart 1. In 2026, Croton trailed low-need districts in passing on four Regents exams and in mastery on every exam except Geometry.** Croton minus low-need districts, percent passing (65+) and percent at mastery, 2026, by exam (exams with fewer than 20 Croton takers left out), from NYSED’s Annual Regents Exams data (SRC2026), drawn in [`reports/charts/charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/charts/charts.ipynb). Gaps are computed from unrounded rates, so they can differ by a point from the rounded rates in the text. It is Chart 8 in the main report.
+**Chart 1. In 2026, Croton trailed low-need districts in passing on four Regents exams and in mastery on every exam except Geometry.** Croton minus low-need districts, percent passing (65+) and percent at mastery, 2026, by exam (exams with fewer than 20 Croton takers left out), from NYSED’s Annual Regents Exams data (SRC2026). Gaps are computed from unrounded rates, so they can differ by a point from the rounded rates in the text. It is Chart 8 in the main report.
 
 ![In 2026 Croton led low-need districts in Geometry passing (+8) and was level in English (0) and Global History (−1), but trailed in US History (−10), Algebra I (−10), Chemistry (−21) and Earth and Space Sciences (−30). In mastery it trailed on every exam except Geometry (+1), by 6 to 30 points.](../reports/charts/images/f5a_regents_gap_2026.png)
 
@@ -30,7 +30,7 @@ Ranks count from the top. The 2026 ranks count low-need districts with at least 
 
 **English and Global History pass rates stayed close to low-need districts. Geometry stayed ahead of them, by less. Algebra I and Chemistry fell behind, and US History, taken by a small group, recovered but still trails.**
 
-**Chart 2. In 2026, Croton’s Regents pass rates matched low-need districts’ in English and Global History and led in Geometry, but trailed in US History, Algebra I, Chemistry and the new Earth and Space Sciences exam.** Percent scoring 65+, 2018-2026: Croton, the other PNW BOCES districts (2022-2026), low-need districts and the state, from NYSED’s Annual Regents Exams data (SRC2018-SRC2026), drawn in [`reports/charts/charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/charts/charts.ipynb). Where old and new versions overlap (Algebra I 2024; Geometry, Earth Science and Biology 2025; English, Chemistry and Earth Science 2026), every group is shown on the version Croton’s students sat. It is Chart 9 in the main report.
+**Chart 2. In 2026, Croton’s Regents pass rates matched low-need districts’ in English and Global History and led in Geometry, but trailed in US History, Algebra I, Chemistry and the new Earth and Space Sciences exam.** Percent scoring 65+, 2018-2026: Croton, the other PNW BOCES districts (2022-2026), low-need districts and the state, from NYSED’s Annual Regents Exams data (SRC2018-SRC2026). Where old and new versions overlap (Algebra I 2024; Geometry, Earth Science and Biology 2025; English, Chemistry and Earth Science 2026), every group is shown on the version Croton’s students sat. It is Chart 9 in the main report.
 
 ![In 2026, Croton matched low-need districts in English (95% vs 95%, new exam) and Global History (91% vs 92%) and led them in Geometry (90% vs 83%). It trailed them in US History (85% vs 95%, only 33 takers), Algebra I (77% vs 88%), Chemistry (65% vs 86%, old exam) and the new Earth and Space Sciences exam (44%, against 74% in low-need districts and 50% statewide). Croton was also below low-need districts in US History in 2024 (61% vs 94%) and in Chemistry since 2024.](../reports/charts/images/f5_regents_pass.png)
 
@@ -103,7 +103,7 @@ Of Croton’s 32 takers, 14 passed. The gap with low-need districts is more than
 
 **In 2026 Croton trailed low-need districts in the share reaching mastery on every exam with results except Geometry. Croton gets most students over the passing line, but a smaller share to mastery.**
 
-**Chart 3. In 2026, Croton’s mastery rates trail low-need districts’ on every exam with results except Geometry.** Percent of test-takers reaching the top level (mastery), not just passing, 2018-2026: Croton, low-need districts and the state, from NYSED’s Annual Regents Exams data (SRC2018-SRC2026), drawn in [`reports/charts/charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/charts/charts.ipynb). Where old and new versions overlap (Algebra I 2024; Geometry, Earth Science and Biology 2025; English, Chemistry and Earth Science 2026), every group is shown on the version Croton’s students sat. It is Chart 10 in the main report.
+**Chart 3. In 2026, Croton’s mastery rates trail low-need districts’ on every exam with results except Geometry.** Percent of test-takers reaching the top level (mastery), not just passing, 2018-2026: Croton, low-need districts and the state, from NYSED’s Annual Regents Exams data (SRC2018-SRC2026). Where old and new versions overlap (Algebra I 2024; Geometry, Earth Science and Biology 2025; English, Chemistry and Earth Science 2026), every group is shown on the version Croton’s students sat. It is Chart 10 in the main report.
 
 ![In 2026, Croton’s mastery rates trail low-need districts in English (52% vs 58%, new exam), Global History (35% vs 50%), US History (12% vs 42%), Algebra I (19% vs 37%), Chemistry (14% vs 38%, old exam) and Earth and Space Sciences (0% vs 14%, new exam). Geometry is level (38% vs 37%).](../reports/charts/images/f6_regents_mastery.png)
 
@@ -145,7 +145,7 @@ Since 2024-25 a team-taught 9th-grade course called “Connections” (renamed �
 
 **Croton’s grade 5 science results are close to low-need districts’ and well above the state’s. Grade 8 science can’t be compared fairly, and Croton’s 8th graders stopped taking the Living Environment Regents in 2025-26.**
 
-**Chart 4. Grade 5 science: Croton is close to low-need districts and well above the state.** Grade 5 science, percent proficient, 2024-2026 (new test from 2024), from NYSED School Report Card data (SRC2024-SRC2026), drawn in [`reports/charts/charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/charts/charts.ipynb). Grade 8 isn’t charted because the comparison isn’t like for like (see below). It is Chart 11 in the main report.
+**Chart 4. Grade 5 science: Croton is close to low-need districts and well above the state.** Grade 5 science, percent proficient, 2024-2026 (new test from 2024), from NYSED School Report Card data (SRC2024-SRC2026). Grade 8 isn’t charted because the comparison isn’t like for like (see below). It is Chart 11 in the main report.
 
 ![Croton’s grade 5 science results are close to low-need districts’ and well above the state’s: 48%, 68% and 60% in 2024-2026, against 55%, 66% and 65% for low-need districts and 35%, 45% and 45% statewide.](../reports/charts/images/f7_science.png)
 
@@ -159,7 +159,7 @@ Since 2024-25 a team-taught 9th-grade course called “Connections” (renamed �
 
 **Croton graduates and sends students to college at about low-need districts’ rates, but almost none of its graduates earn Advanced Designation.**
 
-**Chart 5. Croton graduates and sends students to college at about low-need districts’ rates, but almost none of its graduates earn Advanced Designation.** Graduation, Advanced Designation (with the other PNW BOCES districts), college, AP, absenteeism and opt-outs, by graduating class or school year, 2016-2026 where available, from NYSED report card, graduation rate and AP/IB data, drawn in [`reports/charts/charts.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/charts/charts.ipynb). It is Chart 12 in the main report.
+**Chart 5. Croton graduates and sends students to college at about low-need districts’ rates, but almost none of its graduates earn Advanced Designation.** Graduation, Advanced Designation (with the other PNW BOCES districts), college, AP, absenteeism and opt-outs, by graduating class or school year, 2016-2026 where available, from NYSED report card, graduation rate and AP/IB data. It is Chart 12 in the main report.
 
 ![Croton graduates 91-98% of students on time and sends about 84-88% to college, like low-need districts. Almost none of its graduates have earned Advanced Designation since 2017 (0-1.5%). Most other PNW BOCES districts with a high school are also near zero (10 of 16 at 0-1% in 2025); their pooled rate fell from 39% to 10% because a few districts are far higher.](../reports/charts/images/f8_other_outcomes.png)
 

@@ -112,12 +112,17 @@ Only the mid-year departure came before the June 2026 Regents. From December 1, 
 - **Turnover by school.** The state publishes it only for the whole district.
 - **Unread items.** Some 2026 board items were not read (listed under [Sources](#sources)).
 
+## Where the numbers come from
+
+- The figures are computed in [`staffing/staffing_checks.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing_checks.ipynb) from the tables in [`staffing/data/`](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/staffing/data).
+- Test results for 2022-2026 come from the project’s district file, [`initiatives/data/district_grades_2022_2026.csv.gz`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/initiatives/data/district_grades_2022_2026.csv.gz).
+
 ## Sources
 
-Figures are computed in [`staffing_checks.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/staffing/staffing_checks.ipynb) from the tables in [`data/`](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/staffing/data); the hire and departure counts were made by hand from BoardDocs votes. The main report’s section on economically disadvantaged students gives the all-student grades 5-8 gaps as +3.9 and −6.3, about half a point lower than the +4.5 and −5.8 used here, because it leaves out a few low-need districts with no matching income data. The change is about the same (−10.2 against −10.3).
+The hire and departure counts were made by hand from BoardDocs votes. The main report’s section on economically disadvantaged students gives the all-student grades 5-8 gaps as +3.9 and −6.3, about half a point lower than the +4.5 and −5.8 used here, because it leaves out a few low-need districts with no matching income data. The change is about the same (−10.2 against −10.3).
 
 - [Board of Education agendas](https://go.boarddocs.com/ny/chufsd/Board.nsf/Public): instructional and administrative personnel items from June 2020 to August 2026. Seven items from the July 16 and September 3, 2026 meetings (non-instructional, coaching, mentor and co-curricular), and every meeting from September 17, 2026 on, were not read.
-- [NYSED data downloads](https://data.nysed.gov/downloads.php): Student and Educator databases 2018-2025 (turnover and class size), and School Report Card databases 2023 and 2025, which each cover two years (inexperienced and out-of-certification teachers, 2022-2025). Test results for 2022-2026 come from the project’s district file, [`initiatives/data/district_grades_2022_2026.csv.gz`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/initiatives/data/district_grades_2022_2026.csv.gz).
+- [NYSED data downloads](https://data.nysed.gov/downloads.php): Student and Educator databases 2018-2025 (turnover and class size), and School Report Card databases 2023 and 2025, which each cover two years (inexperienced and out-of-certification teachers, 2022-2025). Test results for 2022-2026 come from the School Report Card databases for those years.
 - [CET budget presentation, April 2026](https://croton.news/document/8519), for the eight new staff
 - [croton.news](https://croton.news) meeting summaries, transcripts and video. The transcripts are AI-generated and can contain errors
 

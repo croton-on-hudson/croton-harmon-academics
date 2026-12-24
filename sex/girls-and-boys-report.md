@@ -179,14 +179,18 @@ The girls’ grade 4 math gap is shown to one decimal (−5.7) because it would 
 - **Many comparisons.** With two sexes and many grades, subjects and exams, some gaps will look large by chance. Districts also differ more than chance alone would predict, so standard significance tests overstate the evidence. We rely instead on Croton’s rank among low-need districts and on ranges from resampling Croton’s students.
 - **What we can’t tell:** why any of this happened.
 
+## Where the numbers come from
+
+- [`sex/grades38_by_sex.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/sex/grades38_by_sex.ipynb): grades 3-8, the longer view, the class of 2031 and PVC’s Algebra I by sex.
+- [`sex/high_school_by_sex.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/sex/high_school_by_sex.ipynb): Regents, graduation and AP by sex.
+- Their inputs and how hidden counts are rebuilt are described in the [folder README](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/sex/README.md).
+- File sizes and checksums for every download are in [`croton-data/csv/sources.csv`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/croton-data/csv/sources.csv).
+
 ## Sources
 
 - [NYSED School Report Card databases](https://data.nysed.gov/downloads.php), 2017-18 to 2025-26 (SRC2018-SRC2026): grades 3-8 ELA and math, and Annual Regents Exams, by sex.
 - NYSED grades 3-8 researcher files for [2015-16](https://data.nysed.gov/files/assessment/15-16/3-8-2015-16.zip) and [2016-17](https://data.nysed.gov/files/assessment/16-17/3-8-2016-17.zip) (ASSESS2016, ASSESS2017), for the longer view.
 - [NYSED graduation rate databases](https://data.nysed.gov/downloadgradrate.php), classes of 2016-2025 (GRAD2016-GRAD2025); the classes of 2021-2025 are compared here.
 - [NYSED AP/IB databases](https://data.nysed.gov/downloads.php), 2018-19 to 2024-25 (APIB2019-APIB2025).
-- File sizes and checksums for every download are in [`croton-data/csv/sources.csv`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/croton-data/csv/sources.csv).
-
-Figures are computed in [`grades38_by_sex.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/sex/grades38_by_sex.ipynb) (grades 3-8, the longer view, the class of 2031 and PVC’s Algebra I by sex) and [`high_school_by_sex.ipynb`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/sex/high_school_by_sex.ipynb) (Regents, graduation and AP by sex). Their inputs and how hidden counts are rebuilt are described in the [folder README](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/sex/README.md).
 
 **Related:** [main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md) · [girls and boys in the main report](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#girls-and-boys-mostly-lost-ground-together) · [economically disadvantaged students](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/disadvantaged/economically-disadvantaged-report.md) · [rising wealth and scores](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/wealth/wealth-effect-report.md) · [data and notebooks](https://github.com/croton-on-hudson/croton-harmon-academics/tree/main/sex)

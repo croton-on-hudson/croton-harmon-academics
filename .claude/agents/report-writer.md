@@ -31,3 +31,7 @@ Don't edit data, CSVs, notebooks, scripts or the board. If a change needs one of
 - A table: change, files and lines edited, done or skipped (with the reason).
 - Any data, CSV or script changes the edits depend on that someone else must make.
 - A note of any bold sentence or summary you changed as a result.
+
+## No file names in the readers' text
+
+Never put notebook, script, data-file or repository names or paths in body text, bold sentences, captions, alt text, footnotes, source lines, Sources sections or the main report's appendix. Name public sources in plain words. Document titles are fine ("the Fall 2026 data report"); file names (`fall2026.pdf`, `regents_annual.csv`) are not. Put each file's role (which notebook produces which figure) in the chapter's "Where the numbers come from" section, which the PDF moves to its technical appendix. Create that section if the chapter has none. See `.claude/review-guide.md`.

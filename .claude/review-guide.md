@@ -84,6 +84,7 @@ These rules come from the existing reports. Where a file already follows a diffe
 
 **Sources**
 - Every factual sentence about data, a claim or an event needs a footnote or link.
+- **No notebook, script or file names in the readers' text.** The write-ups are for a general audience. Body text, bold sentences, chart captions, alt text, footnotes, source lines, "Sources" sections and the main report's appendix name public sources in plain words ("NYSED School Report Card data, 2022-2026"), never `.ipynb`, `.py`, `.csv` or other repository files or paths. Document titles are fine (for example "the district's Fall 2026 data report" or "the CET parent handbook"); file names (`fall2026.pdf`) are not. Those names go only in a chapter's technical sections ("Where the numbers come from", "Files", "Reproduce", "How the search was done"), which the PDF build moves to its technical appendix. Every chapter that relies on notebooks has a "Where the numbers come from" section that says which file produces which figure.
 - Footnotes follow the pattern `Claim: [speaker, date, venue](video link with timestamp). Data: [source](link), table, years.`
 - Video links carry a `&t=` timestamp. Slide citations give a page number.
 
