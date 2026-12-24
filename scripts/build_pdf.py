@@ -104,8 +104,9 @@ def is_repo_href(href, src):
 # move out of each chapter into one appendix at the end, grouped by chapter. The markdown files keep them.
 APPENDIX_SECTIONS = re.compile(r'(where the numbers come from|files|reproduce|files and reproduce|how the search was done)', re.I)
 APPENDIX_TITLE = 'How the numbers were produced'
-APPENDIX_INTRO = ('Each chapter’s figures are computed by notebooks and scripts from the public data files named in its '
-                  'sources. This appendix lists, chapter by chapter, which files produce which figures and how to run them again.')
+APPENDIX_INTRO = ('This appendix is for data scientists and others with access to the source code used to produce this report. '
+                  'Each chapter’s figures are computed by notebooks and scripts from the public data files named in its '
+                  'sources. It lists, chapter by chapter, which files produce which figures and how to run them again.')
 
 
 def split_appendix(md):
