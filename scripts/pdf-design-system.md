@@ -105,3 +105,4 @@ Build with `.venv/bin/python scripts/build_pdf.py`, then render and look at: the
 ## Utilities
 
 - `.nobreak`: keeps a hyphenated word (such as "fact-checking" on the title page) on one line.
+- **Appendix** (`section.chapter.appendix`, last in the PDF): the chapter component with the label "Appendix" and no numbers. `build_pdf.py` moves each chapter's file and reproduction sections here, one h2 per chapter ("Chapter N. Title"), their own headings demoted one level.

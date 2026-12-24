@@ -46,7 +46,7 @@ Three more 2026 decks are not on the district site but were read later from Boar
 
 croton.news files some 2026 meetings under a BoardDocs id instead of the YouTube id. The table gives the working address where there is one. Checked December 22, 2026. Three more meetings have transcripts but no video in this list: [June 29, 2026](https://croton.news/transcript/boarddocs-DUWH7Y472F57), [July 16, 2026](https://croton.news/transcript/boarddocs-DUQP9H63692D) and [August 6, 2026](https://croton.news/transcript/boarddocs-DVLGRF450EBC).
 
-"Captions searched" means croton.news has no transcript, so the YouTube automatic captions were searched instead (see [`reappointment/`](../reappointment/README.md#limits)).
+"Captions searched" means croton.news has no transcript, so the YouTube automatic captions were searched instead (see [`reappointment/`](../reappointment/README.md#how-the-search-was-done)).
 
 | Video title | ID | Transcript |
 |---|---|---|

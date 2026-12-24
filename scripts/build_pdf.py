@@ -100,10 +100,42 @@ def is_repo_href(href, src):
     return True
 
 
-def convert(key, path, n, numbers, front=False):
+# Sections about files, code and how to re-run the analysis are for readers of the repository. In the PDF they
+# move out of each chapter into one appendix at the end, grouped by chapter. The markdown files keep them.
+APPENDIX_SECTIONS = re.compile(r'(where the numbers come from|files|reproduce|files and reproduce|how the search was done)', re.I)
+APPENDIX_TITLE = 'How the numbers were produced'
+APPENDIX_INTRO = ('Each chapter’s figures are computed by notebooks and scripts from the public data files named in its '
+                  'sources. This appendix lists, chapter by chapter, which files produce which figures and how to run them again.')
+
+
+def split_appendix(md):
+    """Return (chapter markdown without the appendix sections, [section markdown]). Footnote definitions stay put."""
+    keep, moved, cur, fence = [], [], None, False
+    for line in md.splitlines(keepends=True):
+        if line.lstrip().startswith(('```', '~~~')):
+            fence = not fence
+        if not fence and line.startswith('## '):
+            cur = [] if APPENDIX_SECTIONS.fullmatch(line[3:].strip()) else None
+            if cur is not None:
+                moved.append(cur)
+        if cur is not None and not re.match(r'\[\^[^\]]+\]:', line):
+            cur.append(line)
+        else:
+            if cur is not None:
+                cur = None  # a footnote definition ends the moved section
+            keep.append(line)
+    return ''.join(keep), [''.join(m) for m in moved]
+
+
+def chapter_md(path):
+    md = (ROOT / path).read_text()
+    return re.sub(r'<!-- version -->.*?<!-- /version -->', '', md, flags=re.S)
+
+
+def convert(key, path, n, numbers, front=False, md=None, wrap=True):
     src = ROOT / path
-    md = src.read_text()
-    md = re.sub(r'<!-- version -->.*?<!-- /version -->', '', md, flags=re.S)
+    if md is None:
+        md = chapter_md(path)
     cmd = ['pandoc', '-f', 'gfm+footnotes', '-t', 'html5', '--id-prefix', f'{key}-', '--wrap=none']
     if numbers and not front:
         cmd += ['--number-sections', f'--number-offset={n - 1}']
@@ -129,6 +161,8 @@ def convert(key, path, n, numbers, front=False):
     out = re.sub(r'src="([^"]*)"', fix_src, out)
     # Chart captions (paragraphs that open with a bold "Chart N.") get a class the stylesheet can target.
     out = re.sub(r'<p>(?=<strong>Chart \d+[a-z]?\.)', '<p class="caption">', out)
+    if not wrap:
+        return out
     if front:
         return f'<section class="front" id="{key}-top">\n{out}\n</section>'
     return f'<section class="chapter" id="{key}-top"><div class="chapter-label">Chapter {n}</div>\n{out}\n</section>'
@@ -194,7 +228,19 @@ def main():
     out.parent.mkdir(parents=True, exist_ok=True)
     label, when = version_text()
     front = [convert(k, p, 0, False, front=True) for k, p in FRONT if (ROOT / p).exists()]
-    chapters = front + [convert(k, p, i + 1, not a.no_numbers) for i, (k, p) in enumerate(CHAPTERS)]
+    body, parts = [], []
+    for i, (k, p) in enumerate(CHAPTERS):
+        md, moved = split_appendix(chapter_md(p))
+        body.append(convert(k, p, i + 1, not a.no_numbers, md=md))
+        if moved:
+            title = re.sub(r'[*_`]', '', re.search(r'^# (.+)$', md, re.M).group(1)).strip()
+            part = f'## Chapter {i + 1}. {title}\n\n' + ''.join(re.sub(r'^(#{2,5}) ', r'#\1 ', m, flags=re.M) for m in moved)
+            parts.append(convert(f'apx-{k}', p, 0, False, front=True, md=part, wrap=False))
+    if parts:
+        head = run(['pandoc', '-f', 'gfm', '-t', 'html5', '--id-prefix', 'apx-', '--wrap=none'],
+                   input=f'# {APPENDIX_TITLE}\n\n{APPENDIX_INTRO}\n').stdout
+        body.append(f'<section class="chapter appendix" id="apx-top"><div class="chapter-label">Appendix</div>\n{head}{"".join(parts)}\n</section>')
+    chapters = front + body
     title = (f'<section class="title-page"><h1>{html.escape(TITLE)}</h1>'
              '<div class="sub">State test results compared with similar districts and the state; '
              '<span class="nobreak">fact-checking</span> the district\'s own claims about its results; and how the district\'s spending, staffing and community wealth influence academic outcomes. From public data.</div>'
@@ -207,6 +253,16 @@ def main():
     def write(pages):
         doc = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="author" content="{AUTHOR}"><title>{html.escape(TITLE)}</title>'
                f'<style>{css}</style></head><body>{title}{toc(chapters, pages)}{"".join(chapters)}</body></html>')
+        ids = set(re.findall(r' id="([^"]+)"', doc))
+        def relink(m):  # links into or out of the appendix's moved sections
+            h = m[1]
+            if h in ids:
+                return m[0]
+            for alt in (f'apx-{h}', h[4:] if h.startswith('apx-') else None):
+                if alt and alt in ids:
+                    return f'href="#{alt}"'
+            return m[0]
+        doc = re.sub(r'href="#([^"]+)"', relink, doc)
         page.write_text(short_ids(doc))
 
     # Pass 1 marks each contents entry with a placeholder page so the contents keep their length;

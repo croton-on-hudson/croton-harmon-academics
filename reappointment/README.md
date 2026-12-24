@@ -65,9 +65,9 @@ In the captioned meetings before the vote, no one gave figures for the state tes
 For context on how meetings spent their time, we counted two kinds of words in the automatic captions of the 23 board meetings from January 11, 2024 to the vote ([`count_mentions.csv`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reappointment/count_mentions.csv)):
 
 - **"Tiger" or "Tigers": 114 times.** 41 were names of programs and places: Tiger Day (a multi-disciplinary day at CET, Carrie E. Tompkins elementary school, begun in January 2025), Tiger Den (a learning space), Tiger Tuesday (a new CHHS schedule block), the Tiger Sports Showcase, Tiger Tech night and the "Tiger welcome" for new staff. The other 73 were the mascot and greetings ("good evening, Tigers", "Tiger students", "once a tiger always a tiger") and athletics.
-- **The terms the caption search uses to find talk of results: 62 times.** These are proficiency, test scores, Regents exams, AP scores, graduation rates, rankings, Blue Ribbon, academic achievement or rigor, and similar. The count includes everyone who spoke: administrators, trustees and public commenters. Some matches are not measured results, such as the phrases "student achievement", "academic achievement", "academic excellence" and "academic rigor" (8 together) and "Blue Ribbon" (7), so not all 62 are mentions of measured results. The keyword search can also miss some (see [Limits](#limits)).
+- **The terms the caption search uses to find talk of results: 62 times.** These are proficiency, test scores, Regents exams, AP scores, graduation rates, rankings, Blue Ribbon, academic achievement or rigor, and similar. The count includes everyone who spoke: administrators, trustees and public commenters. Some matches are not measured results, such as the phrases "student achievement", "academic achievement", "academic excellence" and "academic rigor" (8 together) and "Blue Ribbon" (7), so not all 62 are mentions of measured results. The keyword search can also miss some (see [How the search was done](#how-the-search-was-done)).
 
-"Tiger" came up more often than those terms in 14 of the 23 meetings. Much of it was greetings and school spirit. The count does not cover 2022-2023 (see [Limits](#limits)).
+"Tiger" came up more often than those terms in 14 of the 23 meetings. Much of it was greetings and school spirit. The count does not cover 2022-2023 (see [How the search was done](#how-the-search-was-done)).
 
 ## The yearly performance report stopped, and trustees asked for it
 
@@ -137,13 +137,16 @@ The same students also trailed the same group in low-need districts on the Livin
 ## Limits
 
 - **Coverage of earlier meetings:** we read the official minutes of all 95 board meetings from January 6, 2022 to June 12, 2025, and searched YouTube captions for 64 of them. The other 31 have minutes only: 30 have no video in the district's list, and the April 4, 2024 video has no captions. Minutes are summaries and can leave things out, as they did with the October 6, 2022 request.
-- **Search method:** captions were searched for about 40 terms with [`search_captions.py`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reappointment/search_captions.py), not read in full. Captions often mishear "Regents" and "annual report". The search allows for the common errors, but may have missed some.
-- **Coverage of the word count:** the count of "tiger" and of the results terms covers only the 23 meetings from January 11, 2024 to June 12, 2025, out of the 64 captioned meetings the search used. The 2022-2023 captions are not counted, because they couldn't be downloaded again (YouTube is blocking requests). The June 12, 2025 meeting is counted only up to the vote, and the May 2025 candidate forum is left out. Words were counted by keyword, not read in full, and captions can mishear words.
-- **Unnamed speakers:** where the minutes don't name a speaker, we say so rather than guess from the voice.
-- **Images:** some slides are pictures we have not read, including the October 10, 2024 AP slide and the November 21, 2024 algebra charts.
-- **Quotes and speakers:** quotes come from YouTube's automatic captions, which contain errors, and were not checked by ear. Speakers were identified by matching the captions to the order and content of the [official minutes][minutes].
 - **Private discussion:** the board met in executive session (a closed meeting the public can't attend) on "the employment of a particular person or persons" before the public session and again after it. Academic results may have been discussed there. The record can't show that.
 - **Written evaluation:** the board was still completing Walker's 2024-25 evaluation. We did not find it on the district website. The [2025-26 form](https://resources.finalsite.net/images/v1784816874/chufsdorg/g2gxkucze42tufrpnvum/Supt_Evaluation_Final_SWalker_2025-26.pdf) rates "Instructional Leadership". Under goal F.3, "Determine and implement ways to evaluate the effectiveness of the new programs and approaches", it lists "Student performance results" as one of 4 anticipated metrics for "Collaborative team-teaching models at all 3 schools".
+
+## How the search was done
+
+- **Search method:** captions were searched for about 40 terms with [`search_captions.py`](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reappointment/search_captions.py), not read in full. Captions often mishear "Regents" and "annual report". The search allows for the common errors, but may have missed some.
+- **Coverage of the word count:** the count of "tiger" and of the results terms covers only the 23 meetings from January 11, 2024 to June 12, 2025, out of the 64 captioned meetings the search used. The 2022-2023 captions are not counted, because they couldn't be downloaded again (YouTube is blocking requests). The June 12, 2025 meeting is counted only up to the vote, and the May 2025 candidate forum is left out. Words were counted by keyword, not read in full, and captions can mishear words.
+- **Quotes and speakers:** quotes come from YouTube's automatic captions, which contain errors, and were not checked by ear. Speakers were identified by matching the captions to the order and content of the [official minutes][minutes].
+- **Unnamed speakers:** where the minutes don't name a speaker, we say so rather than guess from the voice.
+- **Images:** some slides are pictures we have not read, including the October 10, 2024 AP slide and the November 21, 2024 algebra charts.
 
 ## Files and reproduce
 
