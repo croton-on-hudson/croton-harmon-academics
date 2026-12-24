@@ -53,10 +53,9 @@ CHROMES = ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
 
 CSS = r"""
 @page { size: Letter; margin: 0.8in 0.75in 0.85in 0.75in;
-  @bottom-left { content: "%(title)s"; font: 7.5pt Georgia, serif; color: #666; }
-  @bottom-center { content: "Version %(version)s"; font: 7.5pt Georgia, serif; color: #666; }
-  @bottom-right { content: counter(page); font: 8pt Georgia, serif; color: #444; } }
-@page :first { @bottom-left { content: none; } @bottom-center { content: none; } @bottom-right { content: none; } }
+  @bottom-left { content: "%(short)s  \00B7  Version %(version)s"; font: 7.5pt Georgia, serif; color: #666; white-space: nowrap; width: 85%%; }
+  @bottom-right { content: counter(page); font: 8pt Georgia, serif; color: #444; width: 10%%; } }
+@page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
 html { font: 10.5pt/1.45 Georgia, "Times New Roman", serif; color: #1a1a1a; }
 body { margin: 0; }
 h1, h2, h3, h4 { font-family: "Helvetica Neue", Arial, sans-serif; line-height: 1.25; break-after: avoid; }
@@ -69,7 +68,9 @@ section.chapter { break-before: page; }
 .chapter-label { font: 600 9pt "Helvetica Neue", Arial, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #8a5a00; margin-bottom: 0.3em; }
 p, li { orphans: 3; widows: 3; }
 a { color: #1f4e8c; text-decoration: none; }
-img { max-width: 100%%; max-height: 7.2in; display: block; margin: 0.6em auto; break-inside: avoid; }
+p:has(+ p > img) { break-after: avoid; }
+p:has(> img) { break-inside: avoid; break-before: avoid; }
+img { max-width: 100%%; max-height: 5.6in; display: block; margin: 0.6em auto; break-inside: avoid; }
 table { border-collapse: collapse; width: 100%%; margin: 0.6em 0 0.9em; font-size: 8.6pt; line-height: 1.3; break-inside: auto; }
 th, td { border-bottom: 1px solid #ddd; padding: 3px 5px; vertical-align: top; text-align: left; }
 th { background: #f3f3f3; font-family: "Helvetica Neue", Arial, sans-serif; }
@@ -86,8 +87,10 @@ nav.toc h2 { border: none; }
 nav.toc ol { list-style: none; padding-left: 0; }
 nav.toc li.ch { margin-top: 0.55em; font-weight: 600; }
 nav.toc li.sec { padding-left: 2.2em; font-size: 9.5pt; }
-nav.toc a::after { content: leader('.') target-counter(attr(href), page); }
-nav.toc .num { display: inline-block; min-width: 2.2em; color: #555; }
+nav.toc li { display: flex; align-items: baseline; }
+nav.toc a { flex: 1; }
+nav.toc .pg { margin-left: 1em; color: #444; min-width: 2em; text-align: right; }
+nav.toc .num { display: inline-block; min-width: 3.2em; color: #555; }
 """
 
 
@@ -121,17 +124,13 @@ def target_for(href, src):
     return f'#{key}-{frag[1:]}' if frag else f'#{key}-top'
 
 
-def repo_link(href, src):
-    """Relative links to other repository files go to GitHub (a PDF can't open them)."""
+def is_repo_href(href, src):
+    """True for links into the repository that aren't chapters: GitHub links, or relative paths to repo files."""
+    if re.match(r'^https?://(www\.)?github\.com/', href):
+        return True
     if re.match(r'^[a-z]+:', href) or href.startswith('#'):
-        return href
-    p, _, frag = href.partition('#')
-    try:
-        rel = (src.parent / p).resolve().relative_to(ROOT).as_posix()
-    except ValueError:
-        return href
-    kind = 'tree' if (ROOT / rel).is_dir() else 'blob'
-    return f'{REPO}/{kind}/main/{rel}' + (f'#{frag}' if frag else '')
+        return False
+    return True
 
 
 def convert(key, path, n, numbers):
@@ -143,11 +142,17 @@ def convert(key, path, n, numbers):
         cmd += ['--number-sections', f'--number-offset={n - 1}']
     out = run(cmd, input=md, cwd=src.parent).stdout
 
-    def fix_href(m):
+    # Links to another chapter jump within the PDF. The PDF is shared outside GitHub, so any other
+    # link into the repository (notebooks, data files, GitHub pages) becomes plain text.
+    def fix_link(m):
         href = html.unescape(m.group(1))
         t = target_for(href, src)
-        return f'href="{html.escape(t if t else repo_link(href, src))}"'
-    out = re.sub(r'href="([^"]*)"', fix_href, out)
+        if t:
+            return f'<a href="{html.escape(t)}"{m.group(2)}>{m.group(3)}</a>'
+        if is_repo_href(href, src):
+            return f'<span class="file">{m.group(3)}</span>'
+        return m.group(0)
+    out = re.sub(r'<a href="([^"]*)"([^>]*)>(.*?)</a>', fix_link, out, flags=re.S)
 
     def fix_src(m):
         s = html.unescape(m.group(1))
@@ -158,7 +163,8 @@ def convert(key, path, n, numbers):
     return f'<section class="chapter" id="{key}-top"><div class="chapter-label">Chapter {n}</div>\n{out}\n</section>'
 
 
-def toc(chapters_html):
+def toc(chapters_html, pages=None):
+    pages = pages or {}
     items = []
     for chunk in chapters_html:
         for m in re.finditer(r'<h([12])[^>]*id="([^"]+)"[^>]*>(.*?)</h\1>', chunk, re.S):
@@ -167,7 +173,8 @@ def toc(chapters_html):
             text = re.sub(r'<[^>]+>', '', re.sub(r'<span class="header-section-number">[^<]*</span>', '', inner)).strip()
             n = f'<span class="num">{num.group(1)}</span>' if num else ''
             cls = 'ch' if level == '1' else 'sec'
-            items.append(f'<li class="{cls}">{n}<a href="#{hid}">{text}</a></li>')
+            pg = pages.get(hid, '')
+            items.append(f'<li class="{cls}">{n}<a href="#{hid}">{text}</a><span class="pg">{pg}</span></li>')
     return '<nav class="toc"><h2>Contents</h2><ol>' + '\n'.join(items) + '</ol></nav>'
 
 
@@ -184,21 +191,55 @@ def main():
     title = (f'<section class="title-page"><h1>{html.escape(TITLE)}</h1>'
              f'<div class="sub">The main report and {len(CHAPTERS) - 1} detailed chapters, from public data</div>'
              f'<div class="meta">Version {html.escape(label)}<br>'
-             f'{when:%B} {when.day}, {when:%Y}, {when:%-I:%M %p} New York time<br>'
-             f'Source and data: <a href="{REPO}">{REPO.replace("https://", "")}</a></div></section>')
-    css = CSS % {'title': TITLE.replace('"', '\\"'), 'version': label}
-    doc = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{html.escape(TITLE)}</title>'
-           f'<style>{css}</style></head><body>{title}{toc(chapters)}{"".join(chapters)}</body></html>')
+             f'<strong>{when:%B} {when.day}, {when:%Y}</strong>, {when:%-I:%M %p} New York time</div></section>')
+    css = CSS % {'short': 'Croton-Harmon academic performance 2022-2026', 'version': label}
     page = out.parent / 'book.html'
-    page.write_text(doc)
+
+    def write(pages):
+        page.write_text(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{html.escape(TITLE)}</title>'
+                        f'<style>{css}</style></head><body>{title}{toc(chapters, pages)}{"".join(chapters)}</body></html>')
+
+    # Pass 1 marks each contents entry with a placeholder page so the contents keep their length;
+    # the printed PDF's text then gives each heading's page for pass 2 (Chrome has no target-counter()).
+    heads = [(hid, re.sub(r'<[^>]+>', '', re.sub(r'<span class="header-section-number">[^<]*</span>', '', inner)).strip(),
+              (re.search(r'<span class="header-section-number">([^<]*)</span>', inner) or [None, ''])[1])
+             for c in chapters for _, hid, inner in re.findall(r'<h([12])[^>]*id="([^"]+)"[^>]*>(.*?)</h\1>', c, re.S)]
+    write({h: '000' for h, _, _ in heads})
     print(f'HTML: {page}')
     if a.html_only:
         return
     chrome = next((c for c in CHROMES if c and Path(c).exists()), None)
     if not chrome:
         sys.exit('Chrome or Chromium not found; open the HTML and print it to PDF instead.')
-    run([chrome, '--headless=new', '--disable-gpu', '--allow-file-access-from-files', '--no-pdf-header-footer',
-         f'--print-to-pdf={out}', page.as_uri()])
+
+    def pdf():
+        run([chrome, '--headless=new', '--disable-gpu', '--allow-file-access-from-files', '--no-pdf-header-footer',
+             f'--print-to-pdf={out}', page.as_uri()])
+    pdf()
+    if shutil.which('pdftotext'):
+        texts = subprocess.run(['pdftotext', '-layout', str(out), '-'], check=True, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True).stdout.split('\f')
+        # Compare without spaces or hyphens (line breaks split words), and drop each page's footer line.
+        norm = lambda t: re.sub(r'[\s\-\u00ad]+', '', t)
+        flat = [norm(t.rstrip().rsplit('\n', 1)[0]) for t in texts]
+        toc_pages = [i for i, t in enumerate(flat) if 'Contents' in t[:20]]
+        start = (toc_pages[-1] if toc_pages else 0) + 1
+        while start < len(flat) and not flat[start].startswith(norm('Chapter')) and 'CHAPTER' not in flat[start][:12]:
+            start += 1
+        pages = {}
+        for hid, text, num in heads:
+            key = norm(((num + ' ') if num else '') + text)[:40]
+            for i in range(start, len(flat)):
+                if key in flat[i]:
+                    pages[hid] = i + 1
+                    start = i
+                    break
+        write(pages)
+        pdf()
+        missing = [t for h, t, _ in heads if h not in pages]
+        if missing:
+            print(f'Contents: no page found for {len(missing)} headings, e.g. {missing[:3]}')
+    else:
+        print('pdftotext not found: the contents have no page numbers.')
     print(f'PDF:  {out}  (version {label})')
 
 

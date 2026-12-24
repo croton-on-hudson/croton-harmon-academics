@@ -34,12 +34,70 @@ Ranks count from the top. The 2026 ranks count low-need districts with at least 
 
 ![In 2026, Croton matched low-need districts in English (95% vs 95%, new exam) and Global History (91% vs 92%) and led them in Geometry (90% vs 83%). It trailed them in US History (85% vs 95%, only 33 takers), Algebra I (77% vs 88%), Chemistry (65% vs 86%, old exam) and the new Earth and Space Sciences exam (44%, against 74% in low-need districts and 50% statewide). Croton was also below low-need districts in US History in 2024 (61% vs 94%) and in Chemistry since 2024.](../reports/charts/images/f5_regents_pass.png)
 
-- **English and Global History:** 88-98% pass every year, close to low-need districts and 13-19 points above the state since 2022. The district rose in 2024-25 while the state fell slightly. The gain is in the right direction but small enough to be chance. For economically disadvantaged students on these exams, see the [economically disadvantaged write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/disadvantaged/economically-disadvantaged-report.md#english-global-history-and-ap-close-over-several-years-behind-in-the-latest-years); for girls and boys, the [girls and boys write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/sex/girls-and-boys-report.md#regents-boys-trailed-boys-in-low-need-districts-on-global-history-and-living-environment).
-- **US History:** 50% in 2023 (only 14 test-takers, too few to chart) and 61% in 2024, recovering to 85% in 2026. Low-need districts stay around 93-95%. Only 14-33 Croton students a year sit the US History Regents, out of classes of about 100-140, so these rates describe a small group, not the whole class, and may not compare with districts where most juniors sit the exam ([how students move through their courses](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/courses/README.md#what-the-exam-counts-show)).
-- **Geometry:** above low-need districts every year (87-98%). The pass rate was 97% in 2022 (old exam) and 90% in 2026 (new exam, from 2025), so the lead over low-need districts is the fairer measure: it narrowed from 20 points to about 8. The mastery rate was 59% in 2022 (low-need districts: 28%) and 38% in 2026 (37%).
-- **Algebra I:** the pass rate was 94% in 2022 on the old exam. On the new exam (from 2024), it fell from 88% (2025) to 77% (2026) as nearly every 8th grader took it under “Algebra for All”, the district’s policy since 2025-26 of placing the whole 8th grade at PVC in Algebra I. Part of that drop reflects who took the exam. Algebra I is now mostly a middle school result: 122 of its 180 takers in 2026 were PVC 8th graders. The details, including how many PVC students passed and did not pass, are in the [Algebra I write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/algebra/algebra-report.md#about-20-more-students-passed-and-about-20-more-did-not).
-- **Chemistry:** fell from 80% (2022 and 2023) to 65-70%. All of Croton’s 2026 takers sat the old exam. On it, Croton was below the state (65% vs 73%) and well below low-need districts (86%). The shortfall showed up in every group: economically disadvantaged and other students, girls and boys ([economically disadvantaged students](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/disadvantaged/economically-disadvantaged-report.md#economically-disadvantaged-students-trailed-on-three-science-regents-exams); [girls and boys](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/sex/girls-and-boys-report.md#chemistry-and-ap-girls-and-boys-were-behind-by-similar-amounts)). Takers doubled from about 50 in 2022 to about 100 in 2026, so the 2026 group was broader than before.
-- **Earth and Space Sciences:** on the new exam in 2026, 14 of Croton’s 32 takers passed (44%), against 74% in low-need districts and 50% statewide. These results aren’t directly comparable with the old Earth Science exam’s.
+### English and Global History: level with low-need districts and well above the state
+
+**In 2026 Croton passed English and Global History at low-need districts’ rates (95% vs 95% and 91% vs 92%). Since 2022 its pass rates on both have stayed close to low-need districts’ and 13-19 points above the state’s.**
+
+Croton’s pass rates on the two exams were 88-98% every year. On Global History, compared on the same exam version, Croton was level with low-need districts in 2022 (93% each, 119 Croton takers) and 1 point behind in 2026 (91% vs 92%, 126 takers). The district rose in 2024-25 while the state fell slightly. The gain is in the right direction but small enough to be chance.
+
+Both exams changed in 2026: English moved to a new exam, and Global History became Global History and Geography. Where the old and new English exams overlapped in 2026, each group is compared on the version Croton’s students sat. Both exams have only 1 or 2 years on the current version. The English takers jumped from 139 in 2024 to 242 in 2025, probably two grades testing in one year, but that is not yet confirmed.
+
+For economically disadvantaged students on these exams, see the [economically disadvantaged write-up](../disadvantaged/economically-disadvantaged-report.md#english-global-history-and-ap-close-over-several-years-behind-in-the-latest-years); for girls and boys, the [girls and boys write-up](../sex/girls-and-boys-report.md#regents-boys-trailed-boys-in-low-need-districts-on-global-history-and-living-environment).
+
+### US History: up from 50% to 85% since 2023, still behind low-need districts, with few takers
+
+**Croton’s US History pass rate rose from 50% in 2023 to 85% in 2026, but still trailed low-need districts (95%), which stayed at 93-95% throughout. Only 14-33 Croton students a year sit the exam.**
+
+| US History pass rate | Croton | Croton takers | Low-need districts | Croton’s rank of 17 PNW BOCES districts |
+| --- | --- | --- | --- | --- |
+| 2023 | 50% | 14 | 94% | 17th |
+| 2024 | 61% | 23 | 94% | 17th |
+| 2025 | 77% | 26 | 93% | 13th |
+| 2026 | 85% | 33 | 95% | 12th |
+
+No Croton student took the exam in 2022, and the 2023 group is too small to chart. Like English and Global History, US History has only 1 or 2 years on the current exam. With 33 takers, the 10-point gap in 2026 is within chance, and one student moves Croton’s rate by about 3 points.
+
+The takers are out of classes of about 100-140, so these rates describe a small group, not the whole class, and may not compare with districts where most juniors sit the exam ([how students move through their courses](../courses/README.md#what-the-exam-counts-show)).
+
+### Geometry: still ahead of low-need districts, but by less than in 2022
+
+**Croton’s Geometry pass rate in 2026, 90%, was about 8 points above low-need districts (83%) and 29 above the state (61%), 3rd of 11 PNW BOCES districts. But its lead over low-need districts narrowed from 20 points in 2022.**
+
+Croton passed above low-need districts every year, at 87-98%. The pass rate was 97% in 2022 on the old exam and 90% in 2026 on the new one (from 2025), so the lead over low-need districts is the fairer measure. Over the same years the lead over the state shrank from 44 points to 29, as the state rose from 53% to 61%.
+
+More students took the exam: takers rose from 75 in 2022 to 101 in 2026, and the number passing from 73 to 91.
+
+Mastery fell further. Croton’s mastery rate was 59% in 2022 (low-need districts: 28%) and 38% in 2026 (37%), so its mastery lead went from 31 points to about 1. Geometry mastery has only 1 or 2 years on the current exam.
+
+### Algebra I: from ahead of low-need districts to behind, as nearly every 8th grader took it
+
+**Croton’s Algebra I pass rate in 2026, 77%, was 10 points below low-need districts (88%), after about 5 points ahead in 2022 on the old exam. The gap opened in 2026, when nearly every 8th grader took the exam.**
+
+| Algebra I pass rate | Exam | Croton | Low-need districts | Gap (points) |
+| --- | --- | --- | --- | --- |
+| 2022 | Old | 94% | 90% | +5 |
+| 2025 | New | 88% | 86% | +1 |
+| 2026 | New | 77% | 88% | −10 |
+
+The new exam began in 2024, when Croton was about 1 point behind low-need districts. In 2026, nearly every 8th grader took it under “Algebra for All”, the district’s policy since 2025-26 of placing the whole 8th grade at PVC in Algebra I. PVC takers rose from 82 in 2025 to 122 in 2026, and Croton’s takers from 122 in 2022 to 180 in 2026. Algebra I is now mostly a middle school result: 122 of the 180 takers in 2026 were PVC 8th graders.
+
+The 2026 gap is more than chance would explain, but it is one year: over 2024-2026 the gap was not consistent. Part of it reflects who took the exam, because in low-need districts mostly stronger 8th graders take Algebra I. The details, including how many PVC students passed and did not pass, are in the [Algebra I write-up](../algebra/algebra-report.md#about-20-more-students-passed-and-about-20-more-did-not).
+
+### Chemistry: from level with low-need districts to 21 points behind, as takers doubled
+
+**Croton’s Chemistry pass rate in 2026, 65%, was 21 points below low-need districts (86%) and 8 below the state (73%), on the same (old) exam. In 2022 it matched low-need districts at 80%. It has ranked 9th or 10th of 11 PNW BOCES districts every year since 2024.**
+
+Croton passed 80% in 2022 and 2023, then 65-70% from 2024. In 2024 it was 66% against 85% in low-need districts. Among PNW BOCES districts it ranked 5th of 11 in 2022 and 8th of 10 in 2023, then 9th, 10th and 10th of 11 in 2024-2026. In 2026 it ranked 76th of 79 low-need districts. The 2026 gap with low-need districts is more than chance would explain.
+
+The new Chemistry exam began in 2026, but all of Croton’s 2026 takers sat the old one, so Croton is compared with low-need districts on the old exam (85% counting both versions).
+
+Takers doubled from about 50 in 2022 to about 100 in 2026 (40-44 a year in 2018-2019), so the 2026 group was broader than before. The number passing rose from 40 to 65 even as the rate fell. The shortfall showed up in every group: economically disadvantaged and other students, girls and boys ([economically disadvantaged students](../disadvantaged/economically-disadvantaged-report.md#economically-disadvantaged-students-trailed-on-three-science-regents-exams); [girls and boys](../sex/girls-and-boys-report.md#chemistry-and-ap-girls-and-boys-were-behind-by-similar-amounts)).
+
+### Earth and Space Sciences: 30 points behind low-need districts in the new exam’s first year
+
+**On the new Earth and Space Sciences exam in 2026, 44% of Croton’s 32 takers passed, 30 points below low-need districts (74%) and 6 below the state (50%). With one year of results, there is no trend yet.**
+
+Of Croton’s 32 takers, 14 passed. The gap with low-need districts is more than chance would explain, though with 32 takers one student moves Croton’s rate by about 3 points. These results aren’t directly comparable with the old Earth Science exam’s. Fewer Croton students take the exam than before: Earth Science takers fell from 76-92 a year in 2018-2019 to 23-39 in 2024-2025.
 
 ## Mastery: behind low-need districts on every exam except Geometry
 
