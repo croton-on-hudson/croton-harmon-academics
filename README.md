@@ -16,6 +16,7 @@ Also:
 - [Girls and boys](sex/girls-and-boys-report.md): how girls and boys did against the same sex in low-need districts, by grade, school, subject and class. 
 - [Economically disadvantaged students](disadvantaged/economically-disadvantaged-report.md): how economically disadvantaged students did against the same group in low-need districts, by grade, school and exam.
 - [Staffing changes](staffing/staffing-report.md): whether hirings, departures or other staffing changes explain the change in math results.
+- [Grades 3-8](grades-3-8/grades-3-8-report.md): state test results in reading and math by school and grade, against the state and low-need districts, before and after the pandemic, and top (Level 4) scores.
 - [Algebra I](algebra/algebra-report.md): why grade 8 math comparisons flatter Croton, the two fixes, and Algebra for All's first year, by group.
 - [High school results](high-school/high-school-report.md): Regents pass and mastery rates exam by exam against low-need districts, Global History, science, graduation, Advanced Designation and Regents exam changes.
 - [AP results](ap/ap-report.md): AP scores against low-need districts and the worldwide average, the 2025 scoring change and the 2026 fall, subject by subject, AP math against nearby districts, and results by economic status and sex.
@@ -46,6 +47,7 @@ This repository is the source of truth for the report and every write-up.
 | `national/`       | NAEP comparison of New York with other states                                                                                                                                                           |
 | `wealth/`         | How district income and wealth changed, and the test-score change that would be expected from it, with a written report (`wealth-effect-report.md`)                |
 | `staffing/`       | Whether hirings, departures or other staffing changes could explain the change in math results, with a written report (`staffing-report.md`)                                                                      |
+| `grades-3-8/`     | Grades 3-8 state test results, with a written report (`grades-3-8-report.md`); the figures come from the notebooks it lists |
 | `high-school/`    | High school Regents, graduation and Advanced Designation results, with a written report (`high-school-report.md`); the figures come from the notebooks it lists |
 | `algebra/`       | Algebra I and Algebra for All, with a written report (`algebra-report.md`); the figures come from `trend-adjusted/algebra-attempt/`, `trend-adjusted/algebra2-question/` and the notebooks it lists |
 | `disadvantaged/`  | Results for economically disadvantaged students, with a written report (`economically-disadvantaged-report.md`); the figures come from the notebooks it lists |
@@ -139,6 +141,6 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-As of December 24, 2026, 3:20 PM New York time, the person had sent about 489 messages over about 85 hours: about 148 probing questions, 273 instructions on scope, methods, content and presentation, and 28 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
+As of December 24, 2026, 3:45 PM New York time, the person had sent about 489 messages over about 85 hours: about 148 probing questions, 273 instructions on scope, methods, content and presentation, and 28 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
 
 AI can make mistakes. Because every step is in the notebooks and scripts, anyone can re-run the work and check it. If you find an error, please open an issue.

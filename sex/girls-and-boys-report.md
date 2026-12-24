@@ -91,7 +91,7 @@ Gaps are in points: the share proficient for grades 3-8; the share passing (65 o
 
 ## The class of 2031 trailed in 16 of its 20 results
 
-**The class of 2031 (grade 7 in spring 2026, grade 8 in 2027) trailed the same sex in low-need districts in 16 of its 20 results since grade 3 (2022-2026), by 6 or more points in 10, though each result is uncertain by about 13 points. It was ahead by 6 or more in 1. In grade 7 in 2026, its girls were 13 points behind in math and 9 in reading, and its boys 10 behind in math.** The main report follows the same class for all students in its [COVID aside](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/reports/academic-performance-report.md#aside-the-slide-began-after-the-pandemic-not-during-it).
+**The class of 2031 (grade 7 in spring 2026, grade 8 in 2027) trailed the same sex in low-need districts in 16 of its 20 results since grade 3 (2022-2026), by 6 or more points in 10, though each result is uncertain by about 13 points. It was ahead by 6 or more in 1. In grade 7 in 2026, its girls were 13 points behind in math and 9 in reading, and its boys 10 behind in math.** The [grades 3-8 write-up](https://github.com/croton-on-hudson/croton-harmon-academics/blob/main/grades-3-8/grades-3-8-report.md#the-slide-began-after-the-pandemic-not-during-it) follows the same class for all students.
 
 | Class of 2031: gap to the same sex in low-need districts (points) | Grade 3 (2022) | Grade 4 (2023) | Grade 5 (2024) | Grade 6 (2025) | Grade 7 (2026) |
 | --- | --- | --- | --- | --- | --- |
