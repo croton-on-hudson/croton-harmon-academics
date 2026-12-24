@@ -17,7 +17,7 @@ Also:
 - [Staffing changes](staffing/staffing-report.md): whether hirings, departures or other staffing changes explain the change in math results.
 - [How students move through their courses](courses/README.md): Regents, local and AP courses at Croton, the usual order, what changed from 2025-26, and three example students. It also compares Croton's school profile with the current public profiles of 10 of the 12 other low-need PNW BOCES high schools (the other 2 have no current public profile), and asks whether a college can pick out Croton's strongest students from it.
 - [2025 reappointment](reappointment/README.md): what trustees praised when they extended the superintendent's contract, and whether results came up.
-- [Claims list](claims/claims_v3.csv): all 73 claims, with quotes, video links and slide sources. [Verdicts](trend-adjusted/claims_verdicts.csv) for each are in a separate table.
+- [Claims list](claims/claims_v3.csv): all 75 claims, with quotes, video links and slide sources. [Verdicts](trend-adjusted/claims_verdicts.csv) for each are in a separate table.
 - [Facts and claims board](https://github.com/orgs/croton-on-hudson/projects/3): every key data point and every district claim as one issue, filterable by school, test, grade, comparison, verdict and check status. It is generated from the CSVs in [`facts/`](facts/README.md).
 
 This repository is the source of truth for the report and every write-up.
@@ -130,6 +130,6 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-As of December 24, 2026, the person had sent about 433 messages over about 78 hours: about 130 probing questions, 246 instructions on scope, methods, content and presentation, and 26 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
+As of December 24, 2026, the person had sent about 433 messages over about 79 hours: about 130 probing questions, 246 instructions on scope, methods, content and presentation, and 26 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
 
 AI can make mistakes. Because every step is in the notebooks and scripts, anyone can re-run the work and check it. If you find an error, please open an issue.

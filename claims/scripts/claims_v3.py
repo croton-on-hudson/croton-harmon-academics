@@ -182,4 +182,17 @@ fix('59', video_link=(None, 'https://www.youtube.com/watch?v=2-4Ns3qUSeA&t=2983s
 # Transcript timestamps for the October 15, 2026 quotes (checked December 23, 2026 against boarddocs-DY7L7Q5535C6)
 for n, t in (('52', 3812), ('53', 3878), ('54', 4020), ('55', 5234), ('56', 6234), ('57', 6288)):
     fix(n, transcript_link=('DY7L7Q5535C6', f'DY7L7Q5535C6#t={t}'))
+# December 24, 2026: claims found in a second search of the YouTube captions of the 2024-2025 meetings.
+add(meeting_date='2025-09-18',meeting='BOE work session Sep 18, 2025 (building goals)',speaker='High school administrator, not named in the captions',role='Administrator; unconfirmed',
+    metric='Students in interdisciplinary courses, CHHS, 2025-26',stated_value='about 250 students, more than half the school',
+    exact_quote='we now have approximately 250 of our students enrolled in one or more interdisciplinary classes this year ... more than half of our students are taking one or more of these classes',
+    comparison_to='own enrollment',video_link=YT+'uSlP_QSKds0&t=6400s',
+    notes_and_flags='Quote from YouTube automatic captions. CHECKED Dec 24, 2026: the count is not public. It is consistent with the school profile\'s enrollment of 484 for 2025-26 (250 is 52%). At the March 27, 2025 budget presentation the high school had projected "almost 300 discrete students" of about 500 for 2025-26 (awSTEKQyTaU, 6725s). On Sep 19, 2024 it said about 60% of 9th graders took at least one such course (v0IqVG732zQ, 3491s).',
+    slide_source='none (spoken only)')
+add(meeting_date='2025-11-06',meeting='BOE business meeting Nov 6, 2025 (CET data)',speaker='Administrator, not named in the captions',role='Unconfirmed; refers to the superintendent in the third person',
+    metric='CET ELA results on non-fiction questions vs demographically similar schools',stated_value='outscored many similar schools in the region by more than 15% on ELA non-fiction questions',
+    exact_quote='specifically in the area of um ELA questions around non-fiction text, we had outscored many of the similar schools by more than 15%',
+    comparison_to='demographically similar PNW BOCES schools',video_link=YT+'OCB-OCObhIA&t=2053s',
+    notes_and_flags='Quote from YouTube automatic captions. CHECKED Dec 24, 2026: cannot be verified. Results by question type come from a regional data tool, not from NYSED\'s public files, and the comparison schools were not named.',
+    slide_source='none (spoken only)')
 w=csv.DictWriter(open(OUT,'w',newline=''),fieldnames=F); w.writeheader(); w.writerows(rows); print(len(rows))
