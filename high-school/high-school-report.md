@@ -4,7 +4,7 @@
 
 December 24, 2026.
 
-Regents exams (New York’s high school subject exams) and graduation are the main public measures of how Croton-Harmon High School’s students do. Results on the Regents exams, graduation, college-going and the Advanced Designation diploma, mainly for 2018-2026, are compared with low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, Croton among them).
+Regents exams (New York’s high school subject exams) and graduation are public measures of how Croton-Harmon High School’s students do. Results on the Regents exams, graduation, college-going and the Advanced Designation diploma, mainly for 2018-2026, are compared with low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, its Need/Resource group, Croton among them).
 
 **Croton’s Regents pass rates are high on most exams, but they fell in Algebra I, Geometry and Chemistry (in Algebra I partly because nearly every 8th grader now takes it). In 2026 they trailed low-need districts in Algebra I, Chemistry, US History (a small group of takers) and the new Earth and Space Sciences exam. A smaller share of Croton students reached mastery than in other low-need districts on every exam with results except Geometry. Croton graduates and sends students to college at about low-need districts’ rates, but almost none of its graduates earn Advanced Designation, as in most other PNW BOCES districts.**
 

@@ -4,7 +4,7 @@
 
 December 24, 2026.
 
-The superintendent’s reports and data presentations to the Board of Education are the district’s own public account of how Croton-Harmon’s students are doing, so whether their claims hold up is part of the picture of 2022-2026. Every positive claim about student results that the superintendent and other administrators made to the board from October 2022 to November 2026 is checked against public data, rated and, where wrong or misleading, corrected with what the data actually show.
+The superintendent’s reports and data presentations are how the district reports its students’ results to the Board of Education, so whether their claims hold up is part of the picture of 2022-2026. Every positive claim about student results that the superintendent and other administrators made to the board from October 2022 to November 2026 is checked against public data, rated and, where wrong or misleading, corrected with what the data actually show.
 
 **Of the 48 entries below, 26 hold up (some only when said, and 1 understated), 5 are partly true, 8 are misleading or overstated, 3 are false and 6 can’t be verified.**
 

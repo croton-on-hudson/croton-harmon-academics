@@ -32,3 +32,6 @@ reports/charts/grad_files/
 .vscode/
 .idea/
 *.swp
+
+# Built PDF (scripts/build_pdf.py)
+pdf/

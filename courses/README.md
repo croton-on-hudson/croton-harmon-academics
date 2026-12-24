@@ -4,7 +4,7 @@
 
 December 24, 2026.
 
-Croton-Harmon's Regents and AP results depend on which courses students take and when, and colleges read those courses through the profile the high school sends them. Course paths at the middle and high schools, the changes in 2025 and 2026, and what the profile shows are compared with those of the other high schools in PNW BOCES (defined below) that, like Croton's, are in low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources).
+Croton-Harmon's Regents and AP results depend on which courses students take and when, and colleges read those courses through the profile the high school sends them. Course paths at the middle and high schools, the changes in 2025 and 2026, and what the profile shows are compared with those of the other high schools in PNW BOCES (defined below) that, like Croton's, are in low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, its Need/Resource group).
 
 **Of the 11 low-need high schools in PNW BOCES with a current public profile, Croton-Harmon High School (CHHS) sends colleges the profile with the fewest ways to pick out its strongest students. Almost no Croton student earns Advanced Designation (a higher-level Regents diploma; 1 of 135 in the class of 2025), and the high school has given almost no Algebra II Regents since 2018.**
 

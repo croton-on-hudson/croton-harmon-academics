@@ -4,7 +4,7 @@
 
 December 24, 2026.
 
-Croton’s economically disadvantaged students (the state’s label for students from low-income families) are a growing share of its students, about 1 in 7 of those tested in grades 3-8 since 2024. Their results on the grades 3-8 tests, Regents exams, AP and graduation, mainly in 2022-2026, are compared with the same group in low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, Croton among them).
+Croton’s economically disadvantaged students (the state’s label for students from low-income families) are a growing share of its students, about 1 in 7 of those tested in grades 3-8 since 2024. Their results on the grades 3-8 tests, Regents exams, AP and graduation, mainly in 2022-2026, are compared with the same group in low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, its Need/Resource group, Croton among them).
 
 **Croton’s economically disadvantaged students lost the most ground in middle school and Algebra I, trailed in science, and closed most of their gap at CET. Against the same group in low-need districts, they went from about level to 32 points behind in grades 5-8 math from 2022 to 2026, were 21 points behind on the Algebra I Regents in 2026, and trailed on three science Regents exams and the grade 5 science test. In grades 3-4 they closed most of their gap. On the English and Global History Regents they were close over 2022-2026 but 7-9 points behind in 2026. On AP they were 4-5 points behind in 2024 and 2025. They graduated on time at the same rate.**
 

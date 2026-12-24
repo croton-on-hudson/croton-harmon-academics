@@ -4,7 +4,7 @@
 
 December 24, 2026.
 
-Croton-Harmon’s families have grown wealthier, and family income goes with test scores, so rising wealth would be expected to lift its results. How much it should have added is set against Croton’s grades 3-8 results against low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, Croton among them) from 2022 to 2026.
+Croton-Harmon’s families have grown wealthier, and family income goes with test scores, so rising wealth would be expected to lift its results. How much it should have added is set against Croton’s grades 3-8 results against low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, its Need/Resource group, Croton among them) from 2022 to 2026.
 
 **Rising wealth would be expected to add only a point or so to Croton’s math scores, and there is little sign that a larger gain is still on its way. What needs explaining is a loss at the middle school: grades 5-8 math fell 10 points against low-need districts between 2022 and 2026.** Economically disadvantaged students (the state’s label for students from low-income families, based on their families’ enrollment in aid programs; poorer, for short) lost the most ground, but other students lost ground too. The data show where the loss happened. They don’t show why.
 

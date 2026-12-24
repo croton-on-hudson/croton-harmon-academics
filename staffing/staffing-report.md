@@ -4,7 +4,7 @@
 
 December 24, 2026.
 
-Changes in who teaches and leads Croton-Harmon’s schools are one possible explanation for its math decline. Hiring, departures, teacher turnover and teacher experience at the elementary, middle and high schools are examined for 2020-2026, against low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, Croton among them).
+Changes in who teaches and leads Croton-Harmon’s schools are one possible explanation for its math decline. Hiring, departures, teacher turnover and teacher experience at the elementary, middle and high schools are examined for 2020-2026, against low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, its Need/Resource group, Croton among them).
 
 **No hiring or departure found in the public record explains the math decline.** Croton’s teacher turnover was close to the typical low-need district’s. Carrie E. Tompkins (CET) had a somewhat higher share of inexperienced teachers (the state’s term for teachers with fewer than four years of experience in their positions) than the typical school in low-need districts (14-18%, against 11-12%, in 2022-2025). Two changes at the middle school in 2025-26 fit the timing of its largest drop, but that is not evidence that either caused it.
 

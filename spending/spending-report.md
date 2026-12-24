@@ -4,7 +4,7 @@
 
 December 24, 2026.
 
-How much Croton-Harmon spends on its schools bears on any explanation of its math decline. Its spending per pupil, what the money pays for and its tax burden are compared with low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, Croton among them), mainly in 2024-25, the latest year of state financial data. Across those districts, spending is also set against test scores.
+How much Croton-Harmon spends on its schools bears on any explanation of its math decline. Its spending per pupil, what the money pays for and its tax burden are compared with low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, its Need/Resource group, Croton among them), mainly in 2024-25, the latest year of state financial data. Across those districts, spending is also set against test scores.
 
 **Croton’s school tax burden is about average for a low-need district, but it spends less per pupil than most of them, and much less on instruction. Outside instruction it spends more than most, mostly on debt for building work. Its administration costs are about typical for a district its size, and its teacher salaries per pupil are low mainly because its spending overall is low. Across low-need districts, spending isn’t linked to test scores, so these data don’t show whether the lower spending contributed to the math decline.**
 

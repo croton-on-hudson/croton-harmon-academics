@@ -4,7 +4,7 @@
 
 December 24, 2026.
 
-Results by sex show whether Croton-Harmon’s weak spots hit girls and boys alike or one more than the other. Croton’s girls and boys are compared on the grades 3-8 tests, Regents exams, AP and graduation, mainly for 2022-2026 with a longer view back to 2016, each against the same sex in low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, Croton among them).
+Results by sex show whether Croton-Harmon’s weak spots hit girls and boys alike or one more than the other. Croton’s girls and boys are compared on the grades 3-8 tests, Regents exams, AP and graduation, mainly for 2022-2026 with a longer view back to 2016, each against the same sex in low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, its Need/Resource group, Croton among them).
 
 **Most of Croton’s weak spots hit girls and boys alike: Chemistry and Algebra I in 2026, and the long slide in grades 3-7 math. Four results stand out for one sex.**
 

@@ -4,7 +4,7 @@
 
 December 24, 2026.
 
-New York’s yearly grades 3-8 reading and math tests are the broadest public measure of how Croton-Harmon’s younger students do, and the clearest view of its math decline. Results for 2016-2026 are compared by school, grade and class, against the state and low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, Croton among them).
+New York’s yearly grades 3-8 reading and math tests are the broadest public measure of how Croton-Harmon’s younger students do, and they show its math decline since 2022. Results for 2016-2026 are compared by school, grade and class, against the state and low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, its Need/Resource group, Croton among them).
 
 **CET (grades 3-4) has gained ground on the state in reading since 2023, and its math has recovered from an unusually weak 2023 but is still below its 2022 lead. PVC (grades 5-8) has lost ground in math: its lead over the state fell from 27 points in 2023 to 14 in 2026, and against low-need districts it went from 4.5 points ahead in 2022 to 5.8 behind in 2026. In reading, PVC as a whole stayed roughly level, but its economically disadvantaged students and its girls lost ground; Croton’s grades 3-8 reading stayed about 19-23 points above the state. Croton came through the pandemic in about the same position it went in with; the math slide began after 2022. Croton’s Level 4 (top score) math lead over the state fell from 20 points in 2022 to 8 in 2026.**
 

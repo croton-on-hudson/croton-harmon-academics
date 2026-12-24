@@ -4,7 +4,7 @@
 
 December 24, 2026.
 
-From 2022 to 2026 the district adopted a series of academic initiatives, from teacher training and coaching to a middle school redesign and Algebra for All, and whether results improved after them bears on its own choices. Nine initiatives, or groups of initiatives, are each matched to the results they should move, and Croton’s change on those results is compared with low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, Croton among them).
+From 2022 to 2026 the district adopted a series of academic initiatives, from teacher training and coaching to a middle school redesign and Algebra for All, and whether results improved after them bears on its own choices. Nine initiatives, or groups of initiatives, are each matched to the results they should move, and Croton’s change on those results is compared with low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, its Need/Resource group, Croton among them).
 
 **Elementary reading is the one area where results improved clearly after a major initiative, though the timing doesn’t prove the initiative caused it.** Middle school math and several high school Regents results fell behind low-need districts over the same years. Regents are the state’s high school subject exams. The district has not published an evaluation of any of these programs that this search could find.
 
