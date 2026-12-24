@@ -197,7 +197,7 @@ def main():
     chapters = front + [convert(k, p, i + 1, not a.no_numbers) for i, (k, p) in enumerate(CHAPTERS)]
     title = (f'<section class="title-page"><h1>{html.escape(TITLE)}</h1>'
              '<div class="sub">State test results compared with similar districts and the state; '
-             '<span class="nobreak">fact-checking</span> of the district\'s own claims about its results; and the district\'s spending, staffing and community wealth. From public data.</div>'
+             '<span class="nobreak">fact-checking</span> the district\'s own claims about its results; and the district\'s spending, staffing and community wealth. From public data.</div>'
              f'<div class="author">{AUTHOR}</div>'
              f'<div class="meta">Version {html.escape(label)}<br>'
              f'<strong>{when:%B} {when.day}, {when:%Y}, {when:%-I:%M %p} New York time</strong></div></section>')
