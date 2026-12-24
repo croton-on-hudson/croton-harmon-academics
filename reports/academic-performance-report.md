@@ -6,7 +6,7 @@ December 24, 2026.
 
 ## Bottom line
 
-**Croton-Harmon has the advantages that usually go with high test scores, and it still scores well above the New York average on most measures. But it falls short of what those advantages predict, most clearly in math.** Croton is one of the 135 low-need districts, those the New York State Education Department (NYSED) counts as having few students in poverty relative to their resources (its Need/Resource group). Its families earn more and are more educated than those in most low-need districts, so it would be expected to score about 1 to 10 points above them in grades 3-8 (see [what to expect](#what-to-expect-from-croton)). In 2026 its reading was within that range; its math, about 4 points behind them, was not.
+**Croton-Harmon has the advantages that usually go with high test scores, and it still scores well above the New York average on most measures. But it falls short of what those advantages predict, most clearly in math.** Croton is one of the 135 low-need districts, those the New York State Education Department (NYSED) counts as having few students in poverty relative to their resources. Its families earn more and are more educated than those in most low-need districts, so it would be expected to score about 1 to 10 points above them in grades 3-8 (see [what to expect](#what-to-expect-from-croton)). In 2026 its reading was within that range; its math, about 4 points behind them, was not.
 
 **Reading is holding its own.** It has kept about the same lead over the state since 2022, it is level with or ahead of low-need districts, and elementary reading has improved.
 
