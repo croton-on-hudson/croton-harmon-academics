@@ -15,6 +15,7 @@ Also:
 - [Rising wealth and scores](wealth/wealth-effect-report.md): how rising local wealth relates to scores.
 - [Girls and boys](sex/girls-and-boys-report.md): how girls and boys did against the same sex in low-need districts, by grade, school, subject and class. The report's section on [economically disadvantaged students](reports/academic-performance-report.md#economically-disadvantaged-students-fell-behind-in-middle-school-and-in-algebra-i-and-trailed-in-science) does the same for economically disadvantaged students.
 - [Staffing changes](staffing/staffing-report.md): whether hirings, departures or other staffing changes explain the change in math results.
+- [AP results](ap/ap-report.md): AP scores against low-need districts and the worldwide average, the 2025 scoring change and the 2026 fall, subject by subject, AP math against nearby districts, and results by economic status and sex.
 - [School spending](spending/spending-report.md): spending per pupil and tax burden against low-need districts, where the money goes, what the debt pays for, administration against districts of a similar size and by office, and whether spending is linked to results.
 - [How students move through their courses](courses/README.md): Regents, local and AP courses at Croton, the usual order, what changed from 2025-26, and three example students. It also compares Croton's school profile with the current public profiles of 10 of the 12 other low-need PNW BOCES high schools (the other 2 have no current public profile), and asks whether a college can pick out Croton's strongest students from it.
 - [2025 reappointment](reappointment/README.md): what trustees praised when they extended the superintendent's contract, and whether results came up.
@@ -42,6 +43,7 @@ This repository is the source of truth for the report and every write-up.
 | `national/`       | NAEP comparison of New York with other states                                                                                                                                                           |
 | `wealth/`         | How district income and wealth changed, and the test-score change that would be expected from it, with a written report (`wealth-effect-report.md`)                |
 | `staffing/`       | Whether hirings, departures or other staffing changes could explain the change in math results, with a written report (`staffing-report.md`)                                                                      |
+| `ap/`             | AP results, with a written report (`ap-report.md`); the figures come from the notebooks it lists |
 | `spending/`       | School spending against low-need districts, with a written report (`spending-report.md`); the analysis is in `reports/expected_standing.ipynb` |
 | `courses/`        | A guide to Croton's course sequences (Regents, local and AP courses, before and after the changes from 2025-26), the 2023-24 high school course catalog, which Regents exams Croton students sat, and the school profiles of Croton and the other low-need PNW BOCES high schools (`school_profiles.csv`, `school_profiles.ipynb`) |
 | `reappointment/`  | What each board member praised when extending the superintendent's contract on June 12, 2025, whether academic results came up, and how trustees asked for a yearly performance report that had stopped |
@@ -131,6 +133,6 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-As of December 24, 2026, the person had sent about 481 messages over about 85 hours: about 146 probing questions, 268 instructions on scope, methods, content and presentation, and 28 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
+As of December 24, 2026, the person had sent about 486 messages over about 85 hours: about 148 probing questions, 270 instructions on scope, methods, content and presentation, and 28 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
 
 AI can make mistakes. Because every step is in the notebooks and scripts, anyone can re-run the work and check it. If you find an error, please open an issue.
