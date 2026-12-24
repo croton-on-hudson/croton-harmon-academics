@@ -48,55 +48,17 @@ CHAPTERS = [
     ('claims', 'claims/positive-claims/catalog.md'),
     ('reappt', 'reappointment/README.md'),
 ]
-PREFIX = {path: key for key, path in CHAPTERS}
+# Front matter: after the contents, before Chapter 1; unnumbered, with no chapter label.
+FRONT = [
+    ('preface', 'reports/preface.md'),
+]
+PREFIX = {path: key for key, path in FRONT + CHAPTERS}
 
 CHROMES = ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
            '/Applications/Chromium.app/Contents/MacOS/Chromium',
            shutil.which('google-chrome') or '', shutil.which('chromium') or '']
 
-CSS = r"""
-@page { size: Letter; margin: 0.8in 0.75in 0.85in 0.75in;
-  @bottom-left { content: "%(short)s  \00B7  Version %(version)s"; font: 7.5pt Georgia, serif; color: #666; white-space: nowrap; width: 85%%; }
-  @bottom-right { content: counter(page); font: 8pt Georgia, serif; color: #444; width: 10%%; } }
-@page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
-html { font: 10.5pt/1.45 Georgia, "Times New Roman", serif; color: #1a1a1a; }
-body { margin: 0; }
-h1, h2, h3, h4 { font-family: "Helvetica Neue", Arial, sans-serif; line-height: 1.25; break-after: avoid; }
-h1 { font-size: 20pt; margin: 0 0 0.6em; }
-h2 { font-size: 14pt; margin: 1.4em 0 0.4em; border-bottom: 1px solid #ccc; padding-bottom: 2px; }
-h3 { font-size: 11.5pt; margin: 1.1em 0 0.3em; }
-h4 { font-size: 10.5pt; margin: 1em 0 0.3em; }
-.header-section-number { color: #555; margin-right: 0.45em; }
-section.chapter > h1 > .header-section-number { display: none; }
-section.chapter { break-before: page; }
-.chapter-label { font: 600 9pt "Helvetica Neue", Arial, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #8a5a00; margin-bottom: 0.3em; }
-p, li { orphans: 3; widows: 3; }
-a { color: #1f4e8c; text-decoration: none; }
-p:has(+ p > img) { break-after: avoid; }
-p:has(> img) { break-inside: avoid; break-before: avoid; }
-img { max-width: 100%%; max-height: 5.6in; display: block; margin: 0.6em auto; break-inside: avoid; }
-table { border-collapse: collapse; width: 100%%; margin: 0.6em 0 0.9em; font-size: 8.6pt; line-height: 1.3; break-inside: auto; }
-th, td { border-bottom: 1px solid #ddd; padding: 3px 5px; vertical-align: top; text-align: left; }
-th { background: #f3f3f3; font-family: "Helvetica Neue", Arial, sans-serif; }
-tr { break-inside: avoid; }
-blockquote { margin: 0.6em 1.2em; color: #444; }
-code { font-size: 8.5pt; word-break: break-all; }
-section.footnotes, .footnotes { font-size: 8.5pt; border-top: 1px solid #ccc; margin-top: 1.5em; }
-.title-page { height: 9in; display: flex; flex-direction: column; justify-content: center; }
-.title-page h1 { font-size: 28pt; margin-bottom: 0.4em; border: none; }
-.title-page .sub { font-size: 13pt; color: #444; }
-.title-page .author { margin-top: 2em; font: 15pt "Helvetica Neue", Arial, sans-serif; color: #1a1a1a; }
-.title-page .meta { margin-top: 2.5em; font-size: 10pt; color: #444; line-height: 1.6; }
-nav.toc { break-before: page; }
-nav.toc h2 { border: none; }
-nav.toc ol { list-style: none; padding-left: 0; }
-nav.toc li.ch { margin-top: 0.55em; font-weight: 600; }
-nav.toc li.sec { padding-left: 2.2em; font-size: 9.5pt; }
-nav.toc li { display: flex; align-items: baseline; }
-nav.toc a { flex: 1; }
-nav.toc .pg { margin-left: 1em; color: #444; min-width: 2em; text-align: right; }
-nav.toc .num { display: inline-block; min-width: 3.2em; color: #555; }
-"""
+CSS = (Path(__file__).with_name('pdf-style.css')).read_text()
 
 
 def run(cmd, **kw):
@@ -105,7 +67,7 @@ def run(cmd, **kw):
 
 def version_text():
     v, when = stamp_version.version('HEAD')
-    dirty = run(['git', 'status', '--porcelain', '--'] + [p for _, p in CHAPTERS], cwd=ROOT).stdout.strip()
+    dirty = run(['git', 'status', '--porcelain', '--'] + [p for _, p in FRONT + CHAPTERS], cwd=ROOT).stdout.strip()
     label = v + (' + uncommitted changes' if dirty else '')
     return label, when
 
@@ -138,12 +100,12 @@ def is_repo_href(href, src):
     return True
 
 
-def convert(key, path, n, numbers):
+def convert(key, path, n, numbers, front=False):
     src = ROOT / path
     md = src.read_text()
     md = re.sub(r'<!-- version -->.*?<!-- /version -->', '', md, flags=re.S)
     cmd = ['pandoc', '-f', 'gfm+footnotes', '-t', 'html5', '--id-prefix', f'{key}-', '--wrap=none']
-    if numbers:
+    if numbers and not front:
         cmd += ['--number-sections', f'--number-offset={n - 1}']
     out = run(cmd, input=md, cwd=src.parent).stdout
 
@@ -165,6 +127,10 @@ def convert(key, path, n, numbers):
             return m.group(0)
         return f'src="{(src.parent / s).resolve().as_uri()}"'
     out = re.sub(r'src="([^"]*)"', fix_src, out)
+    # Chart captions (paragraphs that open with a bold "Chart N.") get a class the stylesheet can target.
+    out = re.sub(r'<p>(?=<strong>Chart \d+[a-z]?\.)', '<p class="caption">', out)
+    if front:
+        return f'<section class="front" id="{key}-top">\n{out}\n</section>'
     return f'<section class="chapter" id="{key}-top"><div class="chapter-label">Chapter {n}</div>\n{out}\n</section>'
 
 
@@ -174,6 +140,8 @@ def toc(chapters_html, pages=None):
     for chunk in chapters_html:
         for m in re.finditer(r'<h([12])[^>]*id="([^"]+)"[^>]*>(.*?)</h\1>', chunk, re.S):
             level, hid, inner = m.groups()
+            if level == '2' and chunk.startswith('<section class="front"'):
+                continue  # front matter is listed by its title only
             num = re.search(r'<span class="header-section-number">([^<]*)</span>', inner)
             text = re.sub(r'<[^>]+>', '', re.sub(r'<span class="header-section-number">[^<]*</span>', '', inner)).strip()
             n = f'<span class="num">{num.group(1)}</span>' if num else ''
@@ -225,7 +193,8 @@ def main():
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     label, when = version_text()
-    chapters = [convert(k, p, i + 1, not a.no_numbers) for i, (k, p) in enumerate(CHAPTERS)]
+    front = [convert(k, p, 0, False, front=True) for k, p in FRONT if (ROOT / p).exists()]
+    chapters = front + [convert(k, p, i + 1, not a.no_numbers) for i, (k, p) in enumerate(CHAPTERS)]
     title = (f'<section class="title-page"><h1>{html.escape(TITLE)}</h1>'
              '<div class="sub">State tests in grades 3-8, Regents exams, AP, graduation and college, compared with similar districts and the state; '
              'the district\'s own claims about its results; and its spending, staffing and community wealth. From public data.</div>'
@@ -264,7 +233,8 @@ def main():
         flat = [norm(t.rstrip().rsplit('\n', 1)[0]) for t in texts]
         toc_pages = [i for i, t in enumerate(flat) if 'Contents' in t[:20]]
         start = (toc_pages[-1] if toc_pages else 0) + 1
-        while start < len(flat) and not flat[start].startswith(norm('Chapter')) and 'CHAPTER' not in flat[start][:12]:
+        firsts = [norm('Chapter')] + [norm(re.sub(r'<[^>]+>', '', m)) for f in front for m in re.findall(r'<h1[^>]*>(.*?)</h1>', f, re.S)[:1]]
+        while start < len(flat) and not any(flat[start].startswith(x) for x in firsts) and 'CHAPTER' not in flat[start][:12]:
             start += 1
         pages = {}
         for hid, text, num in heads:

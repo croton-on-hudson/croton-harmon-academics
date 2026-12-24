@@ -43,7 +43,7 @@ An ID never changes once given, even if a tag is later corrected. The fields and
 | `first_year`, `last_year` | First year, Last year | school years by their spring (2026 = 2025-26) |
 | `source`, `computed_in` | Source, Computed in | public source; repo file that computes it |
 | `topics` | `topic:` labels | several allowed, separated by `;`: covid, statewide-rise, test-changes, algebra-for-all, ap-scoring-change, wealth, staffing, ... |
-| `appears_in` | `in:` labels | report, catalog, initiatives, wealth, staffing, reappointment, sex, courses, spending, ap, disadvantaged, algebra, high-school, grades-3-8, national |
+| `appears_in` | `in:` labels | report, catalog, initiatives, wealth, staffing, reappointment, sex, courses, spending, ap, disadvantaged, algebra, high-school, grades-3-8, national, preface |
 | `related_claims` (facts) | links in the issue | claim numbers, separated by `;` |
 
 The catalog and report use a shorter verdict scale: *Holds* = Accurate, Accurate but missing context or Understated (true, and if anything too modest); *Partly true* = Partly true; *Overstated* = Overstated (the catalog lists it separately; the report groups it with Misleading); *Misleading* = Misleading; *False* = False; *Can't verify* = Not supported or Cannot verify. The report's count of claims that were "misleading or false" is the number of claims it discusses whose `verdict_category` is Misleading, Overstated or False (fact F-COMM-CLAIM-01).
