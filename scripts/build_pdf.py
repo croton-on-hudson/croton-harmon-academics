@@ -196,7 +196,7 @@ def main():
     front = [convert(k, p, 0, False, front=True) for k, p in FRONT if (ROOT / p).exists()]
     chapters = front + [convert(k, p, i + 1, not a.no_numbers) for i, (k, p) in enumerate(CHAPTERS)]
     title = (f'<section class="title-page"><h1>{html.escape(TITLE)}</h1>'
-             '<div class="sub">State tests in grades 3-8, Regents exams, AP, graduation and college, compared with similar districts and the state; '
+             '<div class="sub">State test results compared with similar districts and the state; '
              'the district\'s own claims about its results; and its spending, staffing and community wealth. From public data.</div>'
              f'<div class="author">{AUTHOR}</div>'
              f'<div class="meta">Version {html.escape(label)}<br>'
