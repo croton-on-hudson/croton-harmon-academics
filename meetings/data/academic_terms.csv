@@ -1,0 +1,45 @@
+,,mentions,per_10k_words
+subjects,math,440,2.488
+subjects,algebra,127,0.718
+subjects,geometry,41,0.232
+subjects,calculus,26,0.147
+subjects,statistics,22,0.124
+subjects,ELA,120,0.678
+subjects,English,79,0.447
+subjects,reading,285,1.611
+subjects,writing,155,0.876
+subjects,literacy,168,0.95
+subjects,science,395,2.233
+subjects,biology,39,0.22
+subjects,chemistry,53,0.3
+subjects,physics,39,0.22
+subjects,earth science,11,0.062
+subjects,environmental science,8,0.045
+subjects,history,29,0.164
+subjects,social studies,80,0.452
+subjects,global,3,0.017
+subjects,government,0,0.0
+subjects,economics,9,0.051
+subjects,world languages,34,0.192
+subjects,"Spanish, French, Latin",181,1.023
+subjects,art,273,1.543
+subjects,music,287,1.623
+subjects,computer science,26,0.147
+subjects,engineering,80,0.452
+tests,Regents,66,0.373
+tests,AP,308,1.741
+tests,state tests,20,0.113
+tests,"Star, Renaissance",23,0.13
+tests,i-Ready,0,0.0
+tests,"NWEA, MAP",0,0.0
+tests,"PSAT, SAT, ACT",23,0.13
+tests,NAEP,0,0.0
+tests,benchmark,1,0.006
+tests,report card,81,0.458
+achievement,proficiency,130,0.735
+achievement,achievement,138,0.78
+achievement,scores,146,0.825
+achievement,"grades, GPA",146,0.825
+achievement,graduation rate,3,0.017
+achievement,mastery,25,0.141
+achievement,"college readiness, acceptance",49,0.277

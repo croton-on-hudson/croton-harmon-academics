@@ -1,0 +1,355 @@
+phrase,n_school,n_village,meetings_school,meetings_village,per_10k_school,per_10k_village,log2_ratio
+motion carries,220,0,23,0,4.2,0.0,8.91
+education hereby,168,0,23,0,3.21,0.0,8.53
+recommended action,164,0,19,0,3.13,0.0,8.49
+opposed abstain,128,0,21,0,2.44,0.0,8.14
+education hereby approves,109,0,23,0,2.08,0.0,7.91
+abstain motion,106,0,19,0,2.02,0.0,7.86
+abstain motion carries,98,0,19,0,1.87,0.0,7.75
+opposed abstain motion,95,0,18,0,1.81,0.0,7.71
+policy committee,88,0,20,0,1.68,0.0,7.6
+administrative team,83,0,19,0,1.59,0.0,7.51
+carries item,66,0,16,0,1.26,0.0,7.19
+motion carries item,65,0,16,0,1.24,0.0,7.16
+assistant superintendent,61,0,19,0,1.16,0.0,7.07
+district goals,58,0,11,0,1.11,0.0,7.0
+instructional personnel,58,0,18,0,1.11,0.0,7.0
+community advisory,53,0,12,0,1.01,0.0,6.87
+board development,52,0,14,0,0.99,0.0,6.84
+vision map,50,0,15,0,0.95,0.0,6.79
+data privacy,49,0,9,0,0.94,0.0,6.76
+community advisory committee,48,0,12,0,0.92,0.0,6.73
+student experience,48,0,16,0,0.92,0.0,6.73
+grade level,47,0,11,0,0.9,0.0,6.7
+gratefully accepts,46,0,11,0,0.88,0.0,6.67
+carries moving,45,0,19,0,0.86,0.0,6.64
+motion carries moving,45,0,19,0,0.86,0.0,6.64
+children's space,44,0,6,0,0.84,0.0,6.61
+education gratefully,44,0,12,0,0.84,0.0,6.61
+education gratefully accepts,43,0,11,0,0.82,0.0,6.57
+harmon high,42,0,19,0,0.8,0.0,6.54
+harmon high school,41,0,18,0,0.78,0.0,6.51
+free school,40,0,21,0,0.76,0.0,6.47
+student achievement,39,0,13,0,0.74,0.0,6.43
+fourth grade,37,0,9,0,0.71,0.0,6.36
+union free,36,0,20,0,0.69,0.0,6.32
+union free school,36,0,20,0,0.69,0.0,6.32
+harmon union,35,0,17,0,0.67,0.0,6.28
+space north,35,0,6,0,0.67,0.0,6.28
+student athletes,35,0,12,0,0.67,0.0,6.28
+board governance,34,0,13,0,0.65,0.0,6.24
+board reports,34,0,20,0,0.65,0.0,6.24
+eighth grade,34,0,9,0,0.65,0.0,6.24
+technology committee,34,0,10,0,0.65,0.0,6.24
+children's space north,32,0,5,0,0.61,0.0,6.15
+special education,32,0,17,0,0.61,0.0,6.15
+class size,31,0,5,0,0.59,0.0,6.11
+croton harmon union,31,0,15,0,0.59,0.0,6.11
+harmon union free,31,0,16,0,0.59,0.0,6.11
+instructional coaches,31,0,8,0,0.59,0.0,6.11
+opposed abstained,31,0,8,0,0.59,0.0,6.11
+learning walks,30,0,7,0,0.57,0.0,6.06
+professional learning,30,0,14,0,0.57,0.0,6.06
+third grade,30,0,11,0,0.57,0.0,6.06
+district office,29,0,13,0,0.55,0.0,6.01
+school day,29,0,11,0,0.55,0.0,6.01
+student faculty,29,0,10,0,0.55,0.0,6.01
+free school district,28,0,15,0,0.53,0.0,5.96
+district wide,27,0,14,0,0.52,0.0,5.91
+faculty congress,27,0,9,0,0.52,0.0,5.91
+student faculty congress,27,0,9,0,0.52,0.0,5.91
+student trustees,27,0,10,0,0.52,0.0,5.91
+president's report,26,0,17,0,0.5,0.0,5.86
+student voice,26,0,10,0,0.5,0.0,5.86
+tech reset,26,0,7,0,0.5,0.0,5.86
+building leaders,25,0,11,0,0.48,0.0,5.8
+croton harmon high,25,0,11,0,0.48,0.0,5.8
+grade levels,25,0,8,0,0.48,0.0,5.8
+opposed abstaining,25,0,8,0,0.48,0.0,5.8
+p m,25,0,8,0,0.48,0.0,5.8
+school community,25,0,11,0,0.48,0.0,5.8
+student learning,25,0,8,0,0.48,0.0,5.8
+student trustee,25,0,8,0,0.48,0.0,5.8
+will turn,25,0,14,0,0.48,0.0,5.8
+abstained motion,24,0,7,0,0.46,0.0,5.74
+board goals,24,0,9,0,0.46,0.0,5.74
+opposed abstained motion,24,0,7,0,0.46,0.0,5.74
+tenure area,24,0,7,0,0.46,0.0,5.74
+universal pre,24,0,5,0,0.46,0.0,5.74
+upk program,24,0,5,0,0.46,0.0,5.74
+ap courses,23,0,8,0,0.44,0.0,5.68
+ex officio,23,0,10,0,0.44,0.0,5.68
+interdisciplinary courses,23,0,9,0,0.44,0.0,5.68
+social emotional,23,0,13,0,0.44,0.0,5.68
+abstained motion carries,22,0,7,0,0.42,0.0,5.62
+business office,22,0,13,0,0.42,0.0,5.62
+class sizes,22,0,6,0,0.42,0.0,5.62
+district clerk,22,0,10,0,0.42,0.0,5.62
+probationary term,22,0,7,0,0.42,0.0,5.62
+budget presentation,21,0,7,0,0.4,0.0,5.56
+building level,21,0,13,0,0.4,0.0,5.56
+repair reserve,21,0,5,0,0.4,0.0,5.56
+audit committee,20,0,11,0,0.38,0.0,5.49
+favor opposed,20,0,9,0,0.38,0.0,5.49
+fellow trustees,20,0,11,0,0.38,0.0,5.49
+students feel,20,0,8,0,0.38,0.0,5.49
+full board,46,1,16,1,0.88,0.02,5.08
+community members,64,2,19,2,1.22,0.03,4.82
+hereby approves,111,4,23,2,2.12,0.07,4.76
+school boards,32,1,14,1,0.61,0.02,4.57
+high school students,73,3,17,3,1.39,0.05,4.52
+school students,85,4,19,4,1.62,0.07,4.38
+education meeting,24,1,15,1,0.46,0.02,4.16
+professional development,51,3,16,1,0.97,0.05,4.01
+leadership team,21,1,11,1,0.4,0.02,3.97
+social studies,19,1,12,1,0.36,0.02,3.83
+high school,547,42,22,15,10.45,0.73,3.82
+tiger tuesday,25,2,6,2,0.48,0.03,3.48
+middle school,104,10,20,6,1.99,0.17,3.45
+croton harmon,93,9,18,7,1.78,0.16,3.43
+cell phones,24,2,6,1,0.46,0.03,3.42
+business meeting,33,3,15,2,0.63,0.05,3.39
+elementary school,42,4,19,3,0.8,0.07,3.37
+meeting will,23,2,15,2,0.44,0.03,3.36
+next board,22,2,16,2,0.42,0.03,3.3
+fifth grade,27,3,10,2,0.52,0.05,3.1
+will move,19,2,10,2,0.36,0.03,3.09
+executive session,101,14,21,10,1.93,0.24,2.94
+school board,57,8,16,7,1.09,0.14,2.89
+ad hoc committee,82,14,13,6,1.57,0.24,2.64
+hoc committee,82,14,13,6,1.57,0.24,2.64
+air conditioning,47,8,6,5,0.9,0.14,2.61
+cell phone,36,7,7,5,0.69,0.12,2.41
+committee will,20,4,9,4,0.38,0.07,2.32
+school districts,58,13,18,6,1.11,0.23,2.25
+state aid,22,5,4,2,0.42,0.09,2.16
+vice president,17,4,6,4,0.32,0.07,2.09
+board member,28,7,12,6,0.53,0.12,2.06
+organizational meeting,16,4,5,2,0.31,0.07,2.0
+school district,172,48,23,18,3.28,0.84,1.96
+ad hoc,100,29,13,8,1.91,0.51,1.9
+decision making,18,5,11,5,0.34,0.09,1.88
+six twenty,31,9,8,6,0.59,0.16,1.86
+twenty six twenty,29,9,8,6,0.55,0.16,1.76
+will continue,44,14,13,11,0.84,0.24,1.75
+school system,31,10,15,9,0.59,0.17,1.72
+twenty seven,44,15,11,9,0.84,0.26,1.65
+last month,15,5,8,4,0.29,0.09,1.63
+high level,17,6,11,6,0.32,0.1,1.56
+board will,33,12,18,10,0.63,0.21,1.55
+debt service,19,7,5,6,0.36,0.12,1.51
+board meetings,16,6,10,5,0.31,0.1,1.47
+tremendous amount,25,10,13,8,0.48,0.17,1.41
+work together,19,8,13,7,0.36,0.14,1.33
+next meeting,74,32,23,18,1.41,0.56,1.33
+board members,46,21,17,13,0.88,0.37,1.24
+social media,63,30,17,13,1.2,0.52,1.19
+mentioned earlier,17,8,13,8,0.32,0.14,1.17
+look forward,88,45,20,25,1.68,0.79,1.09
+state level,13,7,9,5,0.25,0.12,0.98
+next steps,27,15,11,9,0.52,0.26,0.96
+best practices,23,13,11,8,0.44,0.23,0.93
+will provide,16,9,10,7,0.31,0.16,0.93
+review process,19,11,11,7,0.36,0.19,0.89
+committee meeting,24,14,13,9,0.46,0.24,0.89
+con ed,15,9,4,6,0.29,0.16,0.84
+last year's,15,9,10,8,0.29,0.16,0.84
+taking place,15,9,9,5,0.29,0.16,0.84
+next slide,46,28,14,4,0.88,0.49,0.84
+last meeting,39,25,15,17,0.74,0.44,0.76
+six twenty twenty,14,9,5,6,0.27,0.16,0.74
+board meeting,42,28,17,17,0.8,0.49,0.71
+couple weeks,15,10,11,7,0.29,0.17,0.69
+short term,12,8,9,3,0.23,0.14,0.69
+health insurance,13,9,4,6,0.25,0.16,0.64
+twenty twenty seven,20,14,7,8,0.38,0.24,0.63
+twenty six,49,35,12,16,0.94,0.61,0.61
+hard work,25,18,13,13,0.48,0.31,0.59
+long term,30,22,13,10,0.57,0.38,0.57
+different ways,15,11,13,10,0.29,0.19,0.56
+feel comfortable,15,11,7,8,0.29,0.19,0.56
+consent agenda,63,47,22,18,1.2,0.82,0.55
+last couple,16,12,11,8,0.31,0.21,0.53
+twenty twenty six,36,29,10,14,0.69,0.51,0.44
+tax levy,27,23,6,8,0.52,0.4,0.36
+moving forward,38,33,16,19,0.73,0.58,0.33
+next week,48,44,18,23,0.92,0.77,0.25
+months ago,12,11,8,8,0.23,0.19,0.25
+weeks ago,16,15,10,10,0.31,0.26,0.22
+makes sense,47,45,17,19,0.9,0.79,0.19
+twenty twenty,67,65,12,19,1.28,1.13,0.17
+york city,21,21,10,13,0.4,0.37,0.13
+will start,11,11,10,9,0.21,0.19,0.13
+looking forward,58,59,15,24,1.11,1.03,0.11
+last week,55,60,18,24,1.05,1.05,0.01
+budget process,19,21,11,10,0.36,0.37,-0.01
+committee met,15,17,14,11,0.29,0.3,-0.04
+work sessions,15,17,8,11,0.29,0.3,-0.04
+agenda item,29,33,18,20,0.55,0.58,-0.05
+next item,21,24,11,17,0.4,0.42,-0.06
+next couple,10,12,8,8,0.19,0.21,-0.12
+set forth,10,12,7,8,0.19,0.21,-0.12
+year's budget,9,11,7,6,0.17,0.19,-0.15
+significant amount,11,14,9,9,0.21,0.24,-0.2
+capital project,21,27,8,7,0.4,0.47,-0.22
+past couple,11,15,8,12,0.21,0.26,-0.3
+fund balance,67,93,6,11,1.28,1.62,-0.34
+next step,12,17,6,10,0.23,0.3,-0.36
+will help,9,13,7,13,0.17,0.23,-0.38
+took place,8,12,6,12,0.15,0.21,-0.43
+put together,28,46,18,21,0.53,0.8,-0.58
+regular meeting,11,19,8,14,0.21,0.33,-0.63
+application process,10,18,8,8,0.19,0.31,-0.69
+everybody else,7,13,6,9,0.13,0.23,-0.72
+advisory committee,61,112,14,29,1.16,1.95,-0.74
+move forward,40,74,15,25,0.76,1.29,-0.75
+york state,100,185,22,31,1.91,3.23,-0.75
+property tax,15,30,6,11,0.29,0.52,-0.85
+tax cap,20,41,5,10,0.38,0.72,-0.89
+federal government,8,17,2,9,0.15,0.3,-0.91
+will will,8,17,7,9,0.15,0.3,-0.91
+state legislature,8,20,4,11,0.15,0.35,-1.14
+work session,67,165,22,33,1.28,2.88,-1.16
+additional information,6,16,6,11,0.11,0.28,-1.21
+pedestrian committee,9,24,6,16,0.17,0.42,-1.24
+state law,14,37,10,18,0.27,0.65,-1.24
+committee members,8,24,7,7,0.15,0.42,-1.4
+line item,5,17,5,5,0.1,0.3,-1.54
+whatever reason,5,17,4,12,0.1,0.3,-1.54
+last night,13,46,9,17,0.25,0.8,-1.65
+six months,5,19,4,13,0.1,0.33,-1.7
+united states,17,67,11,22,0.32,1.17,-1.82
+general fund,13,55,6,22,0.25,0.96,-1.91
+capital projects,7,32,5,10,0.13,0.56,-1.99
+van cortlandt,6,28,5,14,0.11,0.49,-2.0
+public works,7,36,4,16,0.13,0.63,-2.15
+task force,3,17,3,8,0.06,0.3,-2.19
+idea committee,10,55,3,17,0.19,0.96,-2.27
+health care,5,29,3,8,0.1,0.51,-2.29
+federal law,3,20,3,3,0.06,0.35,-2.42
+public service,4,26,3,9,0.08,0.45,-2.43
+hereby adopts,3,21,3,11,0.06,0.37,-2.49
+please join,3,21,3,17,0.06,0.37,-2.49
+state department,5,34,3,11,0.1,0.59,-2.52
+westchester county,16,115,11,24,0.31,2.01,-2.68
+public comment,9,68,4,22,0.17,1.19,-2.72
+agenda items,8,67,4,18,0.15,1.17,-2.86
+thirty days,2,21,1,11,0.04,0.37,-2.97
+via email,2,21,2,18,0.04,0.37,-2.97
+public hearing,17,159,5,25,0.32,2.77,-3.06
+advisory council,2,28,2,17,0.04,0.49,-3.38
+hudson valley,2,30,2,16,0.04,0.52,-3.48
+post road north,1,19,1,11,0.02,0.33,-3.57
+police department,5,74,5,22,0.1,1.29,-3.63
+local governments,1,20,1,8,0.02,0.35,-3.64
+road north,1,20,1,11,0.02,0.35,-3.64
+tax exemption,1,20,1,7,0.02,0.35,-3.64
+york state department,2,34,2,11,0.04,0.59,-3.66
+water main,2,35,1,11,0.04,0.61,-3.7
+please state,1,21,1,11,0.02,0.37,-3.71
+public safety,1,23,1,13,0.02,0.4,-3.84
+capital budget,1,24,1,10,0.02,0.42,-3.9
+environmental quality,1,27,1,4,0.02,0.47,-4.07
+environmental quality review,1,27,1,4,0.02,0.47,-4.07
+quality review,1,27,1,4,0.02,0.47,-4.07
+quality review act,1,27,1,4,0.02,0.47,-4.07
+review act,1,27,1,4,0.02,0.47,-4.07
+state environmental quality,1,27,1,4,0.02,0.47,-4.07
+south riverside,2,48,1,17,0.04,0.84,-4.15
+municipal building,1,29,1,15,0.02,0.51,-4.17
+state environmental,1,29,1,4,0.02,0.51,-4.17
+old post road,1,37,1,15,0.02,0.65,-4.51
+fire department,2,65,2,21,0.04,1.13,-4.58
+post road,1,42,1,16,0.02,0.73,-4.69
+project mover,1,44,1,15,0.02,0.77,-4.76
+train station,2,81,2,24,0.04,1.41,-4.9
+old post,1,50,1,16,0.02,0.87,-4.94
+historic hudson,0,20,0,13,0.0,0.35,-5.23
+affordable housing,0,21,0,8,0.0,0.37,-5.3
+building permit,0,21,0,9,0.0,0.37,-5.3
+policy standards,0,21,0,5,0.0,0.37,-5.3
+trustees hereby adopts,0,21,0,11,0.0,0.37,-5.3
+village attorney,0,21,0,11,0.0,0.37,-5.3
+village court,0,21,0,7,0.0,0.37,-5.3
+capital fund,0,22,0,19,0.0,0.38,-5.36
+gasoline powered,0,22,0,6,0.0,0.38,-5.36
+trustees hereby authorizes,0,22,0,15,0.0,0.38,-5.36
+village treasurer,0,22,0,10,0.0,0.38,-5.36
+alright seeing,0,23,0,14,0.0,0.4,-5.42
+battery energy storage,0,23,0,6,0.0,0.4,-5.42
+capital plan,0,23,0,10,0.0,0.4,-5.42
+code enforcement,0,23,0,8,0.0,0.4,-5.42
+conservation advisory council,0,23,0,14,0.0,0.4,-5.42
+energy storage,0,23,0,6,0.0,0.4,-5.42
+plan approval,0,23,0,5,0.0,0.4,-5.42
+ribbon cutting,0,23,0,10,0.0,0.4,-5.42
+site plan approval,0,23,0,5,0.0,0.4,-5.42
+square feet,0,23,0,6,0.0,0.4,-5.42
+action result,0,24,0,5,0.0,0.42,-5.48
+hudson board,0,24,0,21,0.0,0.42,-5.48
+police advisory committee,0,24,0,17,0.0,0.42,-5.48
+proposed action result,0,24,0,5,0.0,0.42,-5.48
+rec department,0,24,0,13,0.0,0.42,-5.48
+sewer fund,0,24,0,16,0.0,0.42,-5.48
+snow removal,0,24,0,9,0.0,0.42,-5.48
+village clerk,0,24,0,11,0.0,0.42,-5.48
+village engineer,0,24,0,13,0.0,0.42,-5.48
+amend chapter,0,25,0,11,0.0,0.44,-5.54
+battery energy,0,25,0,6,0.0,0.44,-5.54
+cortlandt hudson,0,25,0,9,0.0,0.44,-5.54
+non agenda,0,25,0,18,0.0,0.44,-5.54
+non agenda items,0,25,0,18,0.0,0.44,-5.54
+policy seven,0,25,0,5,0.0,0.44,-5.54
+master plan,0,26,0,9,0.0,0.45,-5.6
+police advisory,0,26,0,17,0.0,0.45,-5.6
+property owners,0,26,0,14,0.0,0.45,-5.6
+upper village,0,26,0,12,0.0,0.45,-5.6
+gas leaf blowers,0,28,0,8,0.0,0.49,-5.7
+local waterfront revitalization,0,28,0,10,0.0,0.49,-5.7
+proposed action,1,87,1,9,0.02,1.52,-5.74
+conservation advisory,0,29,0,14,0.0,0.51,-5.75
+humanities committee,0,29,0,12,0.0,0.51,-5.75
+local waterfront,0,29,0,10,0.0,0.51,-5.75
+quaker bridge,0,29,0,13,0.0,0.51,-5.75
+public health,0,31,0,11,0.0,0.54,-5.85
+village residents,0,31,0,11,0.0,0.54,-5.85
+heart committee,0,32,0,10,0.0,0.56,-5.89
+justice court,0,32,0,10,0.0,0.56,-5.89
+land use,0,32,0,14,0.0,0.56,-5.89
+recreation advisory committee,0,32,0,17,0.0,0.56,-5.89
+waterfront advisory,0,32,0,11,0.0,0.56,-5.89
+waterfront advisory committee,0,32,0,11,0.0,0.56,-5.89
+village manager,2,169,2,30,0.04,2.95,-5.95
+gas powered leaf,0,34,0,9,0.0,0.59,-5.98
+hereby authorizes,0,34,0,18,0.0,0.59,-5.98
+waterfront revitalization,0,35,0,10,0.0,0.61,-6.02
+introductory number,0,36,0,9,0.0,0.63,-6.06
+law introductory,0,36,0,9,0.0,0.63,-6.06
+law introductory number,0,36,0,9,0.0,0.63,-6.06
+local law introductory,0,36,0,9,0.0,0.63,-6.06
+north riverside,0,36,0,11,0.0,0.63,-6.06
+sustainability committee,0,36,0,19,0.0,0.63,-6.06
+home rule,0,37,0,9,0.0,0.65,-6.1
+recreation advisory,0,37,0,17,0.0,0.65,-6.1
+york forward,0,37,0,8,0.0,0.65,-6.1
+village code,0,38,0,14,0.0,0.66,-6.14
+village board,3,270,2,30,0.06,4.71,-6.14
+gas powered,0,41,0,9,0.0,0.72,-6.24
+else wishing,0,42,0,15,0.0,0.73,-6.28
+gas leaf,0,42,0,8,0.0,0.73,-6.28
+law number,0,42,0,16,0.0,0.73,-6.28
+local law number,0,42,0,16,0.0,0.73,-6.28
+leaf blower,0,43,0,12,0.0,0.75,-6.31
+powered leaf blowers,0,43,0,9,0.0,0.75,-6.31
+zoning code,0,46,0,11,0.0,0.8,-6.41
+water fund,0,50,0,25,0.0,0.87,-6.53
+powered leaf,0,52,0,9,0.0,0.91,-6.58
+special permit,0,55,0,16,0.0,0.96,-6.66
+engineering department,0,56,0,13,0.0,0.98,-6.69
+local law,1,182,1,22,0.02,3.18,-6.8
+trustees hereby,0,61,0,21,0.0,1.06,-6.81
+site plan,0,73,0,11,0.0,1.27,-7.07
+zoning board,0,94,0,22,0.0,1.64,-7.43
+leaf blowers,0,111,0,14,0.0,1.94,-7.67
+dog park,0,138,0,12,0.0,2.41,-7.98
+planning board,0,307,0,26,0.0,5.36,-9.13

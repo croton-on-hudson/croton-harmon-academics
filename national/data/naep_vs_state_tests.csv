@@ -1,0 +1,25 @@
+test,subject,grade,year,pct_proficient
+NAEP,mathematics,4,2019,36.9
+NAEP,mathematics,4,2022,28.4
+NAEP,mathematics,4,2024,36.6
+New York state test,mathematics,4,2019,50.4
+New York state test,mathematics,4,2022,42.9
+New York state test,mathematics,4,2024,58.0
+NAEP,mathematics,8,2019,33.5
+NAEP,mathematics,8,2022,28.4
+NAEP,mathematics,8,2024,26.2
+New York state test,mathematics,8,2019,33.2
+New York state test,mathematics,8,2022,23.8
+New York state test,mathematics,8,2024,40.7
+NAEP,reading,4,2019,34.3
+NAEP,reading,4,2022,29.6
+NAEP,reading,4,2024,30.9
+New York state test,reading,4,2019,47.7
+New York state test,reading,4,2022,41.5
+New York state test,reading,4,2024,47.0
+NAEP,reading,8,2019,32.5
+NAEP,reading,8,2022,32.3
+NAEP,reading,8,2024,30.9
+New York state test,reading,8,2019,47.6
+New York state test,reading,8,2022,49.8
+New York state test,reading,8,2024,51.9

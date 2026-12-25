@@ -13,7 +13,7 @@ The figures are computed in notebooks elsewhere in the repository, because the m
 - [`../trend-adjusted/algebra-attempt/`](../trend-adjusted/algebra-attempt/README.md): the grade 8 adjustment (`analysis_algebra.ipynb`) and Algebra I by economic status (`algebra1_by_income.ipynb`).
 - [`../trend-adjusted/algebra2-question/`](../trend-adjusted/algebra2-question/README.md): the share of 8th graders taking Algebra I in each PNW BOCES district (`grade8_algebra1_share.ipynb`).
 - [`../croton-data/croton_harmon_academic_data.ipynb`](../croton-data/croton_harmon_academic_data.ipynb), [`../sex/grades38_by_sex.ipynb`](../sex/grades38_by_sex.ipynb) and [`../reports/grade8_sensitivity.ipynb`](../reports/grade8_sensitivity.ipynb).
-- Charts: [`../reports/charts/charts.ipynb`](../reports/charts/charts.ipynb) and [`../initiatives/charts/charts.ipynb`](../initiatives/charts/charts.ipynb).
+- Charts: [`charts/charts.ipynb`](charts/charts.ipynb) draws the share of 8th graders taking Algebra I in each PNW BOCES district, 2023 and 2026 (`charts/images/grade8_algebra1_share_pnw.png`), from `../trend-adjusted/algebra2-question/grade8_algebra1_share_pnw.csv`. The other charts come from [`../reports/charts/charts.ipynb`](../reports/charts/charts.ipynb) and [`../initiatives/charts/charts.ipynb`](../initiatives/charts/charts.ipynb).
 
 **Limits**
 - The Algebra I exam changed to a new version in 2024, so years before and after compare only roughly.

@@ -28,8 +28,10 @@ VOTE = datetime.date(2025, 6, 12)
 VOTE_VIDEO, VOTE_SECONDS = "P-88M8ja7EA", 6200
 LEFT_OUT = {"SK5Pj-lvmAs"}  # candidate forum, May 2025
 # Videos whose titles carry no date. P-88M8ja7EA is the vote meeting. SaOauCiRia8 sits between the May 8 and
-# June 12, 2025 videos in the district's list, so it is before the vote; its exact day is assumed (a Thursday).
-DATES = {"P-88M8ja7EA": datetime.date(2025, 6, 12), "SaOauCiRia8": datetime.date(2025, 5, 22)}
+# June 12, 2025 videos in the district's list, so it is before the vote. Its
+# date is May 20, 2025: BoardDocs lists a Work Session and Ceremony that day, and the captions open with a volunteer
+# recognition and the results of the May 20, 2025 election.
+DATES = {"P-88M8ja7EA": datetime.date(2025, 6, 12), "SaOauCiRia8": datetime.date(2025, 5, 20)}
 MONTHS = {m: i for i, m in enumerate(
     "January February March April May June July August September October November December".split(), 1)}
 TIGER = re.compile(r"\btiger'?s?\b", re.I)

@@ -1,0 +1,13 @@
+panel,group,terms,mentions,per_10k_words
+subjects,reading and English,reading; writing; literacy; ELA; English,807,4.562
+subjects,math,math; algebra; geometry; calculus; statistics,656,3.709
+subjects,art and music,art; music,560,3.166
+subjects,science,science; biology; chemistry; physics; earth science; environmental science,545,3.081
+subjects,world languages,"world languages; Spanish, French, Latin",215,1.216
+subjects,social studies and history,social studies; history; global; government; economics,121,0.684
+subjects,computer science and engineering,computer science; engineering,106,0.599
+tests,AP,AP,308,1.741
+tests,Regents exams,Regents,66,0.373
+tests,report cards,report card,81,0.458
+tests,"SAT, PSAT, ACT","PSAT, SAT, ACT",23,0.13
+tests,other tests,"state tests; Star, Renaissance; i-Ready; NWEA, MAP; NAEP; benchmark",44,0.249

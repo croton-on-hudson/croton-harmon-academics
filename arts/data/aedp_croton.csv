@@ -1,0 +1,16 @@
+school,report_year,school_year,arts_students,any_arts_pct,enrollment,music_pct,visual_arts_pct,theater_pct,dance_pct,other_pct,teachers_music,teachers_visual_arts,teachers_theater,teachers_dance,teachers_other,screenshot,music_students_est,visual_arts_students_est
+Carrie E. Tompkins (K-4),2021,2020-21,549,100,,,,,,,,,,,,sources/aedp/cet_2025.png,,
+Carrie E. Tompkins (K-4),2022,2021-22,561,100,,,,,,,,,,,,sources/aedp/cet_2025.png,,
+Carrie E. Tompkins (K-4),2023,2022-23,579,100,,,,,,,,,,,,sources/aedp/cet_2025.png,,
+Carrie E. Tompkins (K-4),2024,2023-24,598,100,,,,,,,,,,,,sources/aedp/cet_2025.png,,
+Carrie E. Tompkins (K-4),2025,2024-25,593,100,585.0,100.0,100.0,0.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,sources/aedp/cet_2025.png,585.0,585.0
+Pierre Van Cortlandt (5-8),2021,2020-21,496,100,498.0,82.5,98.4,0.0,0.0,0.0,4.0,2.0,0.0,0.0,0.0,sources/aedp/pvc_2021.png,411.0,490.0
+Pierre Van Cortlandt (5-8),2022,2021-22,496,100,494.0,84.8,99.6,0.0,0.0,28.5,4.0,2.0,0.0,0.0,1.0,sources/aedp/pvc_2022.png,419.0,492.0
+Pierre Van Cortlandt (5-8),2023,2022-23,482,100,472.0,89.6,100.0,0.0,0.0,0.0,4.0,2.0,0.0,0.0,0.0,sources/aedp/pvc_2023.png,423.0,472.0
+Pierre Van Cortlandt (5-8),2024,2023-24,475,100,473.0,100.0,99.4,0.0,0.0,0.0,4.0,2.0,0.0,0.0,0.0,sources/aedp/pvc_2024.png,473.0,470.0
+Pierre Van Cortlandt (5-8),2025,2024-25,470,100,462.0,100.0,100.0,0.0,0.0,0.0,4.0,2.0,0.0,0.0,0.0,sources/aedp/pvc_2025.png,462.0,462.0
+Croton-Harmon High School (9-12),2021,2020-21,285,60,475.0,28.2,25.3,0.0,0.0,9.5,4.0,3.0,0.0,0.0,1.0,sources/aedp/chhs_2021.png,134.0,120.0
+Croton-Harmon High School (9-12),2022,2021-22,311,64,484.0,26.4,26.9,0.0,0.0,14.3,4.0,3.0,0.0,0.0,1.0,sources/aedp/chhs_2022.png,128.0,130.0
+Croton-Harmon High School (9-12),2023,2022-23,314,65,486.0,27.2,30.9,1.9,0.0,10.9,4.0,3.0,1.0,0.0,1.0,sources/aedp/chhs_2023.png,132.0,150.0
+Croton-Harmon High School (9-12),2024,2023-24,333,65,509.0,26.5,33.4,0.0,0.0,12.8,4.0,3.0,0.0,0.0,2.0,sources/aedp/chhs_2024.png,135.0,170.0
+Croton-Harmon High School (9-12),2025,2024-25,294,58,507.0,16.6,38.3,0.0,0.0,7.9,3.0,3.0,0.0,0.0,2.0,sources/aedp/chhs_2025.png,84.0,194.0

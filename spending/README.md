@@ -12,6 +12,8 @@ How Croton-Harmon's school spending and tax burden compare with other low-need d
 
 The salary schedules in the report's comparison with neighboring districts were read from the teachers' contracts on SeeThroughNY (Croton-Harmon's Schedule A1, and Bedford's, Briarcliff Manor's and Somers's contracts), linked in the report.
 
+[`charts/charts.ipynb`](charts/charts.ipynb) draws the spending gap by category, 2024-25, and the total gap by year (`charts/images/gap_by_category.png`) from `data/gap_by_category.csv` and `data/gap_by_category_trend.csv`, and writes its values to `charts/data/gap_by_category_2024_25.csv`.
+
 The rest of the analysis, tables and charts live with the main report, because the main report's spending section and its expected-score models share them:
 
 - [`../reports/expected_standing.ipynb`](../reports/expected_standing.ipynb), sections 2g, 3, 5c-5l, 7 and 8, computes every figure (section 5l writes `../reports/charts/data/benefits_by_type.csv` and `benefits_by_type_trend.csv`) and draws the three charts (`../reports/charts/images/f16_spending_vs_low_need.png`, `f17_spending_trend.png`, `f18_admin_vs_teachers.png`).

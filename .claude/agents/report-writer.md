@@ -11,7 +11,7 @@ You receive a list of approved changes. Each says what is wrong, where, the evid
 ## What you may edit
 
 - `reports/academic-performance-report.md`
-- `initiatives/initiatives-report.md`, `wealth/wealth-effect-report.md`, `staffing/staffing-report.md`, `spending/spending-report.md`, `ap/ap-report.md`, `disadvantaged/economically-disadvantaged-report.md`, `algebra/algebra-report.md`, `high-school/high-school-report.md`, `grades-3-8/grades-3-8-report.md`, `national/README.md`, `sex/girls-and-boys-report.md`, `reappointment/README.md`, `courses/README.md`, `vision-map/vision-map-report.md`
+- `initiatives/initiatives-report.md`, `wealth/wealth-effect-report.md`, `staffing/staffing-report.md`, `spending/spending-report.md`, `ap/ap-report.md`, `disadvantaged/economically-disadvantaged-report.md`, `algebra/algebra-report.md`, `high-school/high-school-report.md`, `grades-3-8/grades-3-8-report.md`, `national/README.md`, `sex/girls-and-boys-report.md`, `reappointment/README.md`, `courses/README.md`, `vision-map/vision-map-report.md`, `meetings/meeting-language-report.md`, `arts/arts-report.md`
 - `reports/how-to-read.md`: how to read the comparisons, and the glossary (moved out of the main report so links from the README land correctly). Held to the same rules as the main report.
 - `reports/preface.md`, the preface: front matter of the PDF, placed after the contents. Free-form, discursive prose in the author's voice: no footnotes or citations, no bold opening sentence, and not held to the sourcing or verification rules; it may speak about the study itself. Make the person's wording changes as asked; don't add sources or caveats.
 - `claims/positive-claims/catalog.md`

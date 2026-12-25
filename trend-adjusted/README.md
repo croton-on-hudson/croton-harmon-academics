@@ -26,7 +26,7 @@ The results are written up in [`../disadvantaged/economically-disadvantaged-repo
 | Grades 3-4, grades 5-8 math (grades 5-7 as a check), grades 5-8 reading, 2022-2026 | `../wealth/wealth_timing.ipynb` | `../wealth/data/gap_by_income_group.csv` |
 | Algebra I, and PVC under Algebra for All | `algebra-attempt/algebra1_by_income.ipynb` | saved outputs only |
 | Living Environment, Earth Science, Chemistry, English, Global History, graduation, AP | `high_school_by_income.ipynb` | saved outputs only |
-| Longer view from 2016, ranges for the 2022-2026 changes, grade 5 science, the group's growing share, who sits the tests and the participation bound, cohorts | `grades38_by_income.ipynb` | saved outputs; `../reports/charts/data/econ_gaps_grades38.csv` (report Chart 14) |
+| Longer view from 2016, ranges for the 2022-2026 changes, grade 5 science, the group's growing share, who sits the tests and the participation bound, cohorts | `grades38_by_income.ipynb` | saved outputs; `../reports/charts/data/econ_gaps_grades38.csv` (report Chart 15) |
 
 `grades38_by_income.ipynb` rebuilds withheld counts within bounds and uses a slightly different district set from `wealth_timing.ipynb`, so its 2022-2026 figures differ by up to about 0.7 points and in rank counts (for example, economically disadvantaged students' grades 5-8 math gap with the same group in low-need districts went from −1.3 points in 2022 to −31.7 in 2026 here, against −1.8 to −32.4 in the report).
 

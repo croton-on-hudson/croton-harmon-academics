@@ -24,7 +24,7 @@ The two analysis notebooks write no files; their results are in their saved outp
 **Sources** (all public, listed with checksums in [`../croton-data/csv/sources.csv`](../croton-data/csv/sources.csv)):
 - [NYSED School Report Card databases](https://data.nysed.gov/downloads.php), SRC2018-SRC2026 (grades 3-8 ELA, math and science; Annual Regents Exams)
 - NYSED grades 3-8 researcher files for 2015-16 and 2016-17 (ASSESS2016, ASSESS2017)
-- [NYSED graduation rate databases](https://data.nysed.gov/downloadgradrate.php), GRAD2016-GRAD2025
+- [NYSED graduation rate databases](https://data.nysed.gov/downloads.php), GRAD2016-GRAD2025
 - NYSED AP/IB databases, APIB2019-APIB2025
 
 **Reproduce.** After root steps 1 (croton-data) and 2 (`../trend-adjusted/build_data.ipynb` with `RUN_DOWNLOAD = True`), from this folder:

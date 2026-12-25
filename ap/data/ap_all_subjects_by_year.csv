@@ -1,0 +1,546 @@
+group,year,family,subject_nysed,subject_label,takers,exams_with_results,exams_3plus,hidden_takers,pct_3plus
+Croton-Harmon,2022,Arts,Studio Art 2d Design,2-D Art and Design,9.0,9.0,9.0,0.0,100.0
+Croton-Harmon,2023,Arts,Studio Art 2d Design,2-D Art and Design,6.0,6.0,6.0,0.0,100.0
+Croton-Harmon,2024,Arts,Studio Art 2d Design,2-D Art and Design,8.0,5.0,5.0,3.0,100.0
+Croton-Harmon,2025,Arts,Studio Art 2d Design,2-D Art and Design,10.0,6.0,6.0,4.0,100.0
+Croton-Harmon,2023,Arts,Studio Art 3d Design,3-D Art and Design,1.0,0.0,0.0,1.0,
+Croton-Harmon,2025,Arts,Studio Art 3d Design,3-D Art and Design,1.0,0.0,0.0,1.0,
+Croton-Harmon,2025,Arts,Art History,Art History,1.0,0.0,0.0,1.0,
+Croton-Harmon,2022,Arts,Studio Art Drawing,Drawing,3.0,0.0,0.0,3.0,
+Croton-Harmon,2023,Arts,Studio Art Drawing,Drawing,2.0,0.0,0.0,2.0,
+Croton-Harmon,2024,Arts,Studio Art Drawing,Drawing,3.0,0.0,0.0,3.0,
+Croton-Harmon,2025,Arts,Studio Art Drawing,Drawing,3.0,0.0,0.0,3.0,
+Croton-Harmon,2022,Computer science,Computer Science A,Computer Science A,4.0,0.0,0.0,4.0,
+Croton-Harmon,2023,Computer science,Computer Science A,Computer Science A,7.0,7.0,7.0,0.0,100.0
+Croton-Harmon,2024,Computer science,Computer Science A,Computer Science A,2.0,0.0,0.0,2.0,
+Croton-Harmon,2025,Computer science,Computer Science A,Computer Science A,20.0,19.0,18.0,1.0,94.7
+Croton-Harmon,2022,Computer science,Computer Science Principles,Computer Science Principles,1.0,0.0,0.0,1.0,
+Croton-Harmon,2022,English,Language and Comp,English Language,37.0,37.0,33.0,0.0,89.2
+Croton-Harmon,2023,English,Language and Comp,English Language,59.0,59.0,49.0,0.0,83.1
+Croton-Harmon,2024,English,Language and Comp,English Language,51.0,51.0,41.0,0.0,80.4
+Croton-Harmon,2025,English,Language and Comp,English Language,48.0,47.0,46.0,1.0,97.9
+Croton-Harmon,2022,English,Literature and Comp,English Literature,30.0,30.0,29.0,0.0,96.7
+Croton-Harmon,2023,English,Literature and Comp,English Literature,28.0,28.0,25.0,0.0,89.3
+Croton-Harmon,2024,English,Literature and Comp,English Literature,40.0,39.0,30.0,1.0,76.9
+Croton-Harmon,2025,English,Literature and Comp,English Literature,34.0,34.0,34.0,0.0,100.0
+Croton-Harmon,2022,History and social science,Comparative Government and Politics,Comparative Government and Politics,27.0,27.0,17.0,0.0,63.0
+Croton-Harmon,2023,History and social science,Comparative Government and Politics,Comparative Government and Politics,16.0,16.0,4.0,0.0,25.0
+Croton-Harmon,2024,History and social science,Comparative Government and Politics,Comparative Government and Politics,26.0,26.0,15.0,0.0,57.7
+Croton-Harmon,2025,History and social science,Human Geography,Human Geography,1.0,0.0,0.0,1.0,
+Croton-Harmon,2022,History and social science,Macroeconomics,Macroeconomics,47.0,47.0,22.0,0.0,46.8
+Croton-Harmon,2023,History and social science,Macroeconomics,Macroeconomics,37.0,37.0,22.0,0.0,59.5
+Croton-Harmon,2024,History and social science,Macroeconomics,Macroeconomics,52.0,51.0,19.0,1.0,37.3
+Croton-Harmon,2025,History and social science,Macroeconomics,Macroeconomics,66.0,66.0,35.0,0.0,53.0
+Croton-Harmon,2024,History and social science,Microeconomics,Microeconomics,2.0,0.0,0.0,2.0,
+Croton-Harmon,2025,History and social science,Microeconomics,Microeconomics,2.0,0.0,0.0,2.0,
+Croton-Harmon,2022,History and social science,Psychology,Psychology,5.0,5.0,1.0,0.0,20.0
+Croton-Harmon,2023,History and social science,Psychology,Psychology,5.0,5.0,4.0,0.0,80.0
+Croton-Harmon,2024,History and social science,Psychology,Psychology,10.0,10.0,6.0,0.0,60.0
+Croton-Harmon,2025,History and social science,Psychology,Psychology,5.0,0.0,0.0,5.0,
+Croton-Harmon,2022,History and social science,US History,US History,52.0,52.0,31.0,0.0,59.6
+Croton-Harmon,2023,History and social science,US History,US History,72.0,72.0,48.0,0.0,66.7
+Croton-Harmon,2024,History and social science,US History,US History,56.0,56.0,51.0,0.0,91.1
+Croton-Harmon,2025,History and social science,US History,US History,32.0,32.0,31.0,0.0,96.9
+Croton-Harmon,2022,History and social science,World History,World History,67.0,67.0,58.0,0.0,86.6
+Croton-Harmon,2023,History and social science,World History,World History,66.0,66.0,61.0,0.0,92.4
+Croton-Harmon,2024,History and social science,World History,World History,63.0,62.0,57.0,1.0,91.9
+Croton-Harmon,2025,History and social science,World History,World History,70.0,70.0,57.0,0.0,81.4
+Croton-Harmon,2022,Math,Calculus AB,Calculus AB,19.0,19.0,19.0,0.0,100.0
+Croton-Harmon,2023,Math,Calculus AB,Calculus AB,13.0,13.0,13.0,0.0,100.0
+Croton-Harmon,2024,Math,Calculus AB,Calculus AB,12.0,12.0,12.0,0.0,100.0
+Croton-Harmon,2025,Math,Calculus AB,Calculus AB,35.0,35.0,34.0,0.0,97.1
+Croton-Harmon,2022,Math,Calculus BC,Calculus BC,9.0,9.0,9.0,0.0,100.0
+Croton-Harmon,2023,Math,Calculus BC,Calculus BC,8.0,8.0,8.0,0.0,100.0
+Croton-Harmon,2024,Math,Calculus BC,Calculus BC,10.0,8.0,8.0,2.0,100.0
+Croton-Harmon,2025,Math,Calculus BC,Calculus BC,9.0,7.0,7.0,2.0,100.0
+Croton-Harmon,2022,Math,Statistics,Statistics,15.0,15.0,13.0,0.0,86.7
+Croton-Harmon,2023,Math,Statistics,Statistics,13.0,13.0,11.0,0.0,84.6
+Croton-Harmon,2024,Math,Statistics,Statistics,10.0,7.0,5.0,3.0,71.4
+Croton-Harmon,2025,Math,Statistics,Statistics,8.0,0.0,0.0,8.0,
+Croton-Harmon,2022,Science,Biology,Biology,30.0,30.0,21.0,0.0,70.0
+Croton-Harmon,2023,Science,Biology,Biology,44.0,44.0,29.0,0.0,65.9
+Croton-Harmon,2024,Science,Biology,Biology,43.0,43.0,27.0,0.0,62.8
+Croton-Harmon,2025,Science,Biology,Biology,58.0,58.0,41.0,0.0,70.7
+Croton-Harmon,2022,Science,Chemistry,Chemistry,25.0,25.0,7.0,0.0,28.0
+Croton-Harmon,2023,Science,Chemistry,Chemistry,32.0,32.0,18.0,0.0,56.2
+Croton-Harmon,2024,Science,Chemistry,Chemistry,25.0,25.0,19.0,0.0,76.0
+Croton-Harmon,2025,Science,Chemistry,Chemistry,10.0,6.0,6.0,4.0,100.0
+Croton-Harmon,2022,Science,Environmental Science,Environmental Science,37.0,37.0,21.0,0.0,56.8
+Croton-Harmon,2023,Science,Environmental Science,Environmental Science,45.0,45.0,26.0,0.0,57.8
+Croton-Harmon,2024,Science,Environmental Science,Environmental Science,48.0,48.0,26.0,0.0,54.2
+Croton-Harmon,2025,Science,Environmental Science,Environmental Science,70.0,67.0,60.0,3.0,89.6
+Croton-Harmon,2022,Science,Physics 1,Physics 1,24.0,24.0,15.0,0.0,62.5
+Croton-Harmon,2023,Science,Physics 1,Physics 1,34.0,34.0,22.0,0.0,64.7
+Croton-Harmon,2024,Science,Physics 1,Physics 1,41.0,41.0,19.0,0.0,46.3
+Croton-Harmon,2025,Science,Physics 1,Physics 1,27.0,23.0,20.0,4.0,87.0
+Croton-Harmon,2024,Science,Physics C: Electricity and Magnetism,Physics C: Electricity and Magnetism,1.0,0.0,0.0,1.0,
+Croton-Harmon,2022,Science,Physics C: Mechanics,Physics C: Mechanics,9.0,9.0,8.0,0.0,88.9
+Croton-Harmon,2023,Science,Physics C: Mechanics,Physics C: Mechanics,6.0,6.0,6.0,0.0,100.0
+Croton-Harmon,2024,Science,Physics C: Mechanics,Physics C: Mechanics,11.0,10.0,7.0,1.0,70.0
+Croton-Harmon,2025,Science,Physics C: Mechanics,Physics C: Mechanics,9.0,9.0,9.0,0.0,100.0
+Croton-Harmon,2022,World languages,Chinese Language and Culture,Chinese Language,1.0,0.0,0.0,1.0,
+Croton-Harmon,2022,World languages,French Language and Culture,French Language,5.0,5.0,4.0,0.0,80.0
+Croton-Harmon,2023,World languages,French Language and Culture,French Language,4.0,0.0,0.0,4.0,
+Croton-Harmon,2024,World languages,French Language and Culture,French Language,9.0,6.0,3.0,3.0,50.0
+Croton-Harmon,2025,World languages,French Language and Culture,French Language,6.0,6.0,5.0,0.0,83.3
+Croton-Harmon,2022,World languages,Spanish Language and Culture,Spanish Language,15.0,15.0,14.0,0.0,93.3
+Croton-Harmon,2023,World languages,Spanish Language and Culture,Spanish Language,14.0,14.0,14.0,0.0,100.0
+Croton-Harmon,2024,World languages,Spanish Language and Culture,Spanish Language,24.0,24.0,19.0,0.0,79.2
+Croton-Harmon,2025,World languages,Spanish Language and Culture,Spanish Language,19.0,18.0,16.0,1.0,88.9
+Low-need districts,2022,Arts,Studio Art 2d Design,2-D Art and Design,898.0,898.0,843.0,0.0,93.9
+Low-need districts,2023,Arts,Studio Art 2d Design,2-D Art and Design,857.0,857.0,798.0,0.0,93.1
+Low-need districts,2024,Arts,Studio Art 2d Design,2-D Art and Design,835.0,836.0,777.0,-1.0,92.9
+Low-need districts,2025,Arts,Studio Art 2d Design,2-D Art and Design,792.0,795.0,748.0,-3.0,94.1
+Low-need districts,2022,Arts,Studio Art 3d Design,3-D Art and Design,79.0,79.0,71.0,0.0,89.9
+Low-need districts,2023,Arts,Studio Art 3d Design,3-D Art and Design,108.0,109.0,84.0,-1.0,77.1
+Low-need districts,2024,Arts,Studio Art 3d Design,3-D Art and Design,149.0,148.0,115.0,1.0,77.7
+Low-need districts,2025,Arts,Studio Art 3d Design,3-D Art and Design,146.0,145.0,113.0,1.0,77.9
+Low-need districts,2022,Arts,Art History,Art History,348.0,348.0,242.0,0.0,69.5
+Low-need districts,2023,Arts,Art History,Art History,279.0,279.0,217.0,0.0,77.8
+Low-need districts,2024,Arts,Art History,Art History,406.0,403.0,310.0,3.0,76.9
+Low-need districts,2025,Arts,Art History,Art History,397.0,397.0,286.0,0.0,72.0
+Low-need districts,2022,Arts,Studio Art Drawing,Drawing,554.0,557.0,524.0,-3.0,94.1
+Low-need districts,2023,Arts,Studio Art Drawing,Drawing,708.0,710.0,654.0,-2.0,92.1
+Low-need districts,2024,Arts,Studio Art Drawing,Drawing,616.0,615.0,553.0,1.0,89.9
+Low-need districts,2025,Arts,Studio Art Drawing,Drawing,623.0,624.0,572.0,-1.0,91.7
+Low-need districts,2022,Arts,Music Theory,Music Theory,329.0,329.0,236.0,0.0,71.7
+Low-need districts,2023,Arts,Music Theory,Music Theory,400.0,400.0,283.0,0.0,70.8
+Low-need districts,2024,Arts,Music Theory,Music Theory,369.0,365.0,245.0,4.0,67.1
+Low-need districts,2025,Arts,Music Theory,Music Theory,438.0,438.0,307.0,0.0,70.1
+Low-need districts,2022,Computer science,Computer Science A,Computer Science A,1430.0,1434.0,1170.0,-4.0,81.6
+Low-need districts,2023,Computer science,Computer Science A,Computer Science A,1455.0,1455.0,1159.0,0.0,79.7
+Low-need districts,2024,Computer science,Computer Science A,Computer Science A,1658.0,1660.0,1339.0,-2.0,80.7
+Low-need districts,2025,Computer science,Computer Science A,Computer Science A,1398.0,1399.0,1171.0,-1.0,83.7
+Low-need districts,2022,Computer science,Computer Science Principles,Computer Science Principles,1770.0,1771.0,1355.0,-1.0,76.5
+Low-need districts,2023,Computer science,Computer Science Principles,Computer Science Principles,2420.0,2420.0,1900.0,0.0,78.5
+Low-need districts,2024,Computer science,Computer Science Principles,Computer Science Principles,2847.0,2847.0,2187.0,0.0,76.8
+Low-need districts,2025,Computer science,Computer Science Principles,Computer Science Principles,2788.0,2784.0,2065.0,4.0,74.2
+Low-need districts,2022,English,Language and Comp,English Language,7510.0,7510.0,5534.0,0.0,73.7
+Low-need districts,2023,English,Language and Comp,English Language,8363.0,8363.0,6140.0,0.0,73.4
+Low-need districts,2024,English,Language and Comp,English Language,8748.0,8743.0,6284.0,5.0,71.9
+Low-need districts,2025,English,Language and Comp,English Language,9056.0,9052.0,8143.0,4.0,90.0
+Low-need districts,2022,English,Literature and Comp,English Literature,4644.0,4644.0,4259.0,0.0,91.7
+Low-need districts,2023,English,Literature and Comp,English Literature,5252.0,5252.0,4792.0,0.0,91.2
+Low-need districts,2024,English,Literature and Comp,English Literature,5446.0,5446.0,4746.0,0.0,87.1
+Low-need districts,2025,English,Literature and Comp,English Literature,5956.0,5952.0,5323.0,4.0,89.4
+Low-need districts,2024,History and social science,African American Studies,African American Studies,49.0,47.0,41.0,2.0,87.2
+Low-need districts,2025,History and social science,African American Studies,African American Studies,131.0,127.0,118.0,4.0,92.9
+Low-need districts,2022,History and social science,Comparative Government and Politics,Comparative Government and Politics,377.0,377.0,290.0,0.0,76.9
+Low-need districts,2023,History and social science,Comparative Government and Politics,Comparative Government and Politics,302.0,302.0,244.0,0.0,80.8
+Low-need districts,2024,History and social science,Comparative Government and Politics,Comparative Government and Politics,514.0,513.0,417.0,1.0,81.3
+Low-need districts,2025,History and social science,Comparative Government and Politics,Comparative Government and Politics,452.0,449.0,353.0,3.0,78.6
+Low-need districts,2022,History and social science,European History,European History,1430.0,1430.0,973.0,0.0,68.0
+Low-need districts,2023,History and social science,European History,European History,1687.0,1687.0,1253.0,0.0,74.3
+Low-need districts,2024,History and social science,European History,European History,1674.0,1673.0,1400.0,1.0,83.7
+Low-need districts,2025,History and social science,European History,European History,1820.0,1817.0,1564.0,3.0,86.1
+Low-need districts,2022,History and social science,Human Geography,Human Geography,1324.0,1324.0,868.0,0.0,65.6
+Low-need districts,2023,History and social science,Human Geography,Human Geography,1818.0,1818.0,1215.0,0.0,66.8
+Low-need districts,2024,History and social science,Human Geography,Human Geography,1902.0,1902.0,1350.0,0.0,71.0
+Low-need districts,2025,History and social science,Human Geography,Human Geography,2097.0,2097.0,1713.0,0.0,81.7
+Low-need districts,2022,History and social science,Macroeconomics,Macroeconomics,3144.0,3144.0,1681.0,0.0,53.5
+Low-need districts,2023,History and social science,Macroeconomics,Macroeconomics,3140.0,3140.0,2336.0,0.0,74.4
+Low-need districts,2024,History and social science,Macroeconomics,Macroeconomics,3332.0,3333.0,2522.0,-1.0,75.7
+Low-need districts,2025,History and social science,Macroeconomics,Macroeconomics,3755.0,3752.0,2998.0,3.0,79.9
+Low-need districts,2022,History and social science,Microeconomics,Microeconomics,1678.0,1678.0,1057.0,0.0,63.0
+Low-need districts,2023,History and social science,Microeconomics,Microeconomics,1644.0,1644.0,1181.0,0.0,71.8
+Low-need districts,2024,History and social science,Microeconomics,Microeconomics,1773.0,1773.0,1322.0,0.0,74.6
+Low-need districts,2025,History and social science,Microeconomics,Microeconomics,2000.0,2002.0,1504.0,-2.0,75.1
+Low-need districts,2022,History and social science,Psychology,Psychology,4719.0,4719.0,3124.0,0.0,66.2
+Low-need districts,2023,History and social science,Psychology,Psychology,5014.0,5014.0,3562.0,0.0,71.0
+Low-need districts,2024,History and social science,Psychology,Psychology,5378.0,5377.0,3880.0,1.0,72.2
+Low-need districts,2025,History and social science,Psychology,Psychology,5577.0,5581.0,4483.0,-4.0,80.3
+Low-need districts,2022,History and social science,U.S. Government and Politics,US Government and Politics,5272.0,5272.0,3104.0,0.0,58.9
+Low-need districts,2023,History and social science,U.S. Government and Politics,US Government and Politics,5017.0,5017.0,3110.0,0.0,62.0
+Low-need districts,2024,History and social science,U.S. Government and Politics,US Government and Politics,5583.0,5576.0,4743.0,7.0,85.1
+Low-need districts,2025,History and social science,U.S. Government and Politics,US Government and Politics,6006.0,5997.0,5083.0,9.0,84.8
+Low-need districts,2022,History and social science,US History,US History,9008.0,9008.0,5911.0,0.0,65.6
+Low-need districts,2023,History and social science,US History,US History,9414.0,9414.0,6297.0,0.0,66.9
+Low-need districts,2024,History and social science,US History,US History,10156.0,10153.0,9064.0,3.0,89.3
+Low-need districts,2025,History and social science,US History,US History,10549.0,10547.0,9638.0,2.0,91.4
+Low-need districts,2022,History and social science,World History,World History,7117.0,7117.0,5927.0,0.0,83.3
+Low-need districts,2023,History and social science,World History,World History,7862.0,7862.0,6850.0,0.0,87.1
+Low-need districts,2024,History and social science,World History,World History,8299.0,8297.0,7175.0,2.0,86.5
+Low-need districts,2025,History and social science,World History,World History,8549.0,8547.0,7497.0,2.0,87.7
+Low-need districts,2022,Math,Calculus AB,Calculus AB,4096.0,4096.0,2624.0,0.0,64.1
+Low-need districts,2023,Math,Calculus AB,Calculus AB,3985.0,3985.0,2720.0,0.0,68.3
+Low-need districts,2024,Math,Calculus AB,Calculus AB,4154.0,4153.0,3098.0,1.0,74.6
+Low-need districts,2025,Math,Calculus AB,Calculus AB,3978.0,3973.0,2925.0,5.0,73.6
+Low-need districts,2022,Math,Calculus BC,Calculus BC,2643.0,2643.0,2083.0,0.0,78.8
+Low-need districts,2023,Math,Calculus BC,Calculus BC,2976.0,2976.0,2416.0,0.0,81.2
+Low-need districts,2024,Math,Calculus BC,Calculus BC,3013.0,3014.0,2475.0,-1.0,82.1
+Low-need districts,2025,Math,Calculus BC,Calculus BC,3168.0,3167.0,2667.0,1.0,84.2
+Low-need districts,2024,Math,Precalculus,Precalculus,1005.0,1001.0,971.0,4.0,97.0
+Low-need districts,2025,Math,Precalculus,Precalculus,1441.0,1440.0,1406.0,1.0,97.6
+Low-need districts,2022,Math,Statistics,Statistics,3313.0,3313.0,2436.0,0.0,73.5
+Low-need districts,2023,Math,Statistics,Statistics,3521.0,3521.0,2696.0,0.0,76.6
+Low-need districts,2024,Math,Statistics,Statistics,3724.0,3726.0,2868.0,-2.0,77.0
+Low-need districts,2025,Math,Statistics,Statistics,4161.0,4168.0,3195.0,-7.0,76.7
+Low-need districts,2022,Other (AP Capstone),Research,Research,801.0,801.0,719.0,0.0,89.8
+Low-need districts,2023,Other (AP Capstone),Research,Research,949.0,949.0,871.0,0.0,91.8
+Low-need districts,2024,Other (AP Capstone),Research,Research,1151.0,1147.0,1067.0,4.0,93.0
+Low-need districts,2025,Other (AP Capstone),Research,Research,1399.0,1398.0,1294.0,1.0,92.6
+Low-need districts,2022,Other (AP Capstone),Seminar,Seminar,1894.0,1894.0,1787.0,0.0,94.4
+Low-need districts,2023,Other (AP Capstone),Seminar,Seminar,2378.0,2378.0,2267.0,0.0,95.3
+Low-need districts,2024,Other (AP Capstone),Seminar,Seminar,2847.0,2846.0,2747.0,1.0,96.5
+Low-need districts,2025,Other (AP Capstone),Seminar,Seminar,3305.0,3304.0,3158.0,1.0,95.6
+Low-need districts,2022,Science,Biology,Biology,4832.0,4832.0,4078.0,0.0,84.4
+Low-need districts,2023,Science,Biology,Biology,4655.0,4655.0,3901.0,0.0,83.8
+Low-need districts,2024,Science,Biology,Biology,4952.0,4950.0,4272.0,2.0,86.3
+Low-need districts,2025,Science,Biology,Biology,5226.0,5225.0,4671.0,1.0,89.4
+Low-need districts,2022,Science,Chemistry,Chemistry,2005.0,2005.0,1440.0,0.0,71.8
+Low-need districts,2023,Science,Chemistry,Chemistry,2411.0,2411.0,2180.0,0.0,90.4
+Low-need districts,2024,Science,Chemistry,Chemistry,2608.0,2606.0,2375.0,2.0,91.1
+Low-need districts,2025,Science,Chemistry,Chemistry,2821.0,2822.0,2632.0,-1.0,93.3
+Low-need districts,2022,Science,Environmental Science,Environmental Science,3563.0,3563.0,2386.0,0.0,67.0
+Low-need districts,2023,Science,Environmental Science,Environmental Science,3618.0,3618.0,2484.0,0.0,68.7
+Low-need districts,2024,Science,Environmental Science,Environmental Science,3975.0,3975.0,2731.0,0.0,68.7
+Low-need districts,2025,Science,Environmental Science,Environmental Science,4173.0,4176.0,3412.0,-3.0,81.7
+Low-need districts,2022,Science,Physics 1,Physics 1,3518.0,3518.0,1988.0,0.0,56.5
+Low-need districts,2023,Science,Physics 1,Physics 1,3410.0,3410.0,2109.0,0.0,61.8
+Low-need districts,2024,Science,Physics 1,Physics 1,3668.0,3666.0,2272.0,2.0,62.0
+Low-need districts,2025,Science,Physics 1,Physics 1,3674.0,3675.0,3155.0,-1.0,85.9
+Low-need districts,2022,Science,Physics 2,Physics 2,530.0,530.0,372.0,0.0,70.2
+Low-need districts,2023,Science,Physics 2,Physics 2,592.0,592.0,405.0,0.0,68.4
+Low-need districts,2024,Science,Physics 2,Physics 2,615.0,615.0,422.0,0.0,68.6
+Low-need districts,2025,Science,Physics 2,Physics 2,598.0,597.0,444.0,1.0,74.4
+Low-need districts,2022,Science,Physics C: Electricity and Magnetism,Physics C: Electricity and Magnetism,635.0,635.0,406.0,0.0,63.9
+Low-need districts,2023,Science,Physics C: Electricity and Magnetism,Physics C: Electricity and Magnetism,653.0,653.0,464.0,0.0,71.1
+Low-need districts,2024,Science,Physics C: Electricity and Magnetism,Physics C: Electricity and Magnetism,769.0,769.0,524.0,0.0,68.1
+Low-need districts,2025,Science,Physics C: Electricity and Magnetism,Physics C: Electricity and Magnetism,830.0,827.0,589.0,3.0,71.2
+Low-need districts,2022,Science,Physics C: Mechanics,Physics C: Mechanics,916.0,916.0,748.0,0.0,81.7
+Low-need districts,2023,Science,Physics C: Mechanics,Physics C: Mechanics,1060.0,1060.0,889.0,0.0,83.9
+Low-need districts,2024,Science,Physics C: Mechanics,Physics C: Mechanics,1205.0,1205.0,1035.0,0.0,85.9
+Low-need districts,2025,Science,Physics C: Mechanics,Physics C: Mechanics,1173.0,1171.0,1003.0,2.0,85.7
+Low-need districts,2022,World languages,Chinese Language and Culture,Chinese Language,253.0,254.0,205.0,-1.0,80.7
+Low-need districts,2023,World languages,Chinese Language and Culture,Chinese Language,262.0,262.0,220.0,0.0,84.0
+Low-need districts,2024,World languages,Chinese Language and Culture,Chinese Language,286.0,283.0,247.0,3.0,87.3
+Low-need districts,2025,World languages,Chinese Language and Culture,Chinese Language,313.0,313.0,270.0,0.0,86.3
+Low-need districts,2022,World languages,French Language and Culture,French Language,641.0,641.0,466.0,0.0,72.7
+Low-need districts,2023,World languages,French Language and Culture,French Language,564.0,568.0,435.0,-4.0,76.6
+Low-need districts,2024,World languages,French Language and Culture,French Language,661.0,661.0,474.0,0.0,71.7
+Low-need districts,2025,World languages,French Language and Culture,French Language,595.0,590.0,436.0,5.0,73.9
+Low-need districts,2022,World languages,German Language and Culture,German Language,47.0,47.0,45.0,0.0,95.7
+Low-need districts,2023,World languages,German Language and Culture,German Language,52.0,52.0,43.0,0.0,82.7
+Low-need districts,2024,World languages,German Language and Culture,German Language,58.0,56.0,41.0,2.0,73.2
+Low-need districts,2025,World languages,German Language and Culture,German Language,60.0,60.0,50.0,0.0,83.3
+Low-need districts,2022,World languages,Italian Language and Culture,Italian Language,435.0,435.0,291.0,0.0,66.9
+Low-need districts,2023,World languages,Italian Language and Culture,Italian Language,356.0,356.0,274.0,0.0,77.0
+Low-need districts,2024,World languages,Italian Language and Culture,Italian Language,395.0,394.0,264.0,1.0,67.0
+Low-need districts,2025,World languages,Italian Language and Culture,Italian Language,374.0,373.0,268.0,1.0,71.8
+Low-need districts,2022,World languages,Japanese Language and Culture,Japanese Language,23.0,23.0,18.0,0.0,78.3
+Low-need districts,2023,World languages,Japanese Language and Culture,Japanese Language,38.0,15.0,12.0,23.0,80.0
+Low-need districts,2024,World languages,Japanese Language and Culture,Japanese Language,49.0,48.0,44.0,1.0,91.7
+Low-need districts,2025,World languages,Japanese Language and Culture,Japanese Language,38.0,38.0,33.0,0.0,86.8
+Low-need districts,2022,World languages,"Latin (Virgil, Catullus and Horace)",Latin,136.0,136.0,74.0,0.0,54.4
+Low-need districts,2023,World languages,"Latin (Virgil, Catullus and Horace)",Latin,187.0,187.0,95.0,0.0,50.8
+Low-need districts,2024,World languages,"Latin (Virgil, Catullus and Horace)",Latin,133.0,133.0,69.0,0.0,51.9
+Low-need districts,2025,World languages,"Latin (Virgil, Catullus and Horace)",Latin,135.0,135.0,77.0,0.0,57.0
+Low-need districts,2022,World languages,Spanish Language and Culture,Spanish Language,2200.0,2200.0,1829.0,0.0,83.1
+Low-need districts,2023,World languages,Spanish Language and Culture,Spanish Language,2024.0,2024.0,1718.0,0.0,84.9
+Low-need districts,2024,World languages,Spanish Language and Culture,Spanish Language,2369.0,2366.0,1977.0,3.0,83.6
+Low-need districts,2025,World languages,Spanish Language and Culture,Spanish Language,2306.0,2305.0,2023.0,1.0,87.8
+Low-need districts,2022,World languages,Spanish Literature and Culture,Spanish Literature,59.0,59.0,43.0,0.0,72.9
+Low-need districts,2023,World languages,Spanish Literature and Culture,Spanish Literature,83.0,83.0,71.0,0.0,85.5
+Low-need districts,2024,World languages,Spanish Literature and Culture,Spanish Literature,45.0,45.0,30.0,0.0,66.7
+Low-need districts,2025,World languages,Spanish Literature and Culture,Spanish Literature,72.0,72.0,66.0,0.0,91.7
+Low-need incl. Croton,2022,Arts,Studio Art 2d Design,2-D Art and Design,907.0,907.0,852.0,0.0,93.9
+Low-need incl. Croton,2023,Arts,Studio Art 2d Design,2-D Art and Design,863.0,863.0,804.0,0.0,93.2
+Low-need incl. Croton,2024,Arts,Studio Art 2d Design,2-D Art and Design,843.0,841.0,782.0,2.0,93.0
+Low-need incl. Croton,2025,Arts,Studio Art 2d Design,2-D Art and Design,802.0,801.0,754.0,1.0,94.1
+Low-need incl. Croton,2022,Arts,Studio Art 3d Design,3-D Art and Design,79.0,79.0,71.0,0.0,89.9
+Low-need incl. Croton,2023,Arts,Studio Art 3d Design,3-D Art and Design,109.0,109.0,84.0,0.0,77.1
+Low-need incl. Croton,2024,Arts,Studio Art 3d Design,3-D Art and Design,149.0,148.0,115.0,1.0,77.7
+Low-need incl. Croton,2025,Arts,Studio Art 3d Design,3-D Art and Design,147.0,145.0,113.0,2.0,77.9
+Low-need incl. Croton,2022,Arts,Art History,Art History,348.0,348.0,242.0,0.0,69.5
+Low-need incl. Croton,2023,Arts,Art History,Art History,279.0,279.0,217.0,0.0,77.8
+Low-need incl. Croton,2024,Arts,Art History,Art History,406.0,403.0,310.0,3.0,76.9
+Low-need incl. Croton,2025,Arts,Art History,Art History,398.0,397.0,286.0,1.0,72.0
+Low-need incl. Croton,2022,Arts,Studio Art Drawing,Drawing,557.0,557.0,524.0,0.0,94.1
+Low-need incl. Croton,2023,Arts,Studio Art Drawing,Drawing,710.0,710.0,654.0,0.0,92.1
+Low-need incl. Croton,2024,Arts,Studio Art Drawing,Drawing,619.0,615.0,553.0,4.0,89.9
+Low-need incl. Croton,2025,Arts,Studio Art Drawing,Drawing,626.0,624.0,572.0,2.0,91.7
+Low-need incl. Croton,2022,Arts,Music Theory,Music Theory,329.0,329.0,236.0,0.0,71.7
+Low-need incl. Croton,2023,Arts,Music Theory,Music Theory,400.0,400.0,283.0,0.0,70.8
+Low-need incl. Croton,2024,Arts,Music Theory,Music Theory,369.0,365.0,245.0,4.0,67.1
+Low-need incl. Croton,2025,Arts,Music Theory,Music Theory,438.0,438.0,307.0,0.0,70.1
+Low-need incl. Croton,2022,Computer science,Computer Science A,Computer Science A,1434.0,1434.0,1170.0,0.0,81.6
+Low-need incl. Croton,2023,Computer science,Computer Science A,Computer Science A,1462.0,1462.0,1166.0,0.0,79.8
+Low-need incl. Croton,2024,Computer science,Computer Science A,Computer Science A,1660.0,1660.0,1339.0,0.0,80.7
+Low-need incl. Croton,2025,Computer science,Computer Science A,Computer Science A,1418.0,1418.0,1189.0,0.0,83.9
+Low-need incl. Croton,2022,Computer science,Computer Science Principles,Computer Science Principles,1771.0,1771.0,1355.0,0.0,76.5
+Low-need incl. Croton,2023,Computer science,Computer Science Principles,Computer Science Principles,2420.0,2420.0,1900.0,0.0,78.5
+Low-need incl. Croton,2024,Computer science,Computer Science Principles,Computer Science Principles,2847.0,2847.0,2187.0,0.0,76.8
+Low-need incl. Croton,2025,Computer science,Computer Science Principles,Computer Science Principles,2788.0,2784.0,2065.0,4.0,74.2
+Low-need incl. Croton,2022,English,Language and Comp,English Language,7547.0,7547.0,5567.0,0.0,73.8
+Low-need incl. Croton,2023,English,Language and Comp,English Language,8422.0,8422.0,6189.0,0.0,73.5
+Low-need incl. Croton,2024,English,Language and Comp,English Language,8799.0,8794.0,6325.0,5.0,71.9
+Low-need incl. Croton,2025,English,Language and Comp,English Language,9104.0,9099.0,8189.0,5.0,90.0
+Low-need incl. Croton,2022,English,Literature and Comp,English Literature,4674.0,4674.0,4288.0,0.0,91.7
+Low-need incl. Croton,2023,English,Literature and Comp,English Literature,5280.0,5280.0,4817.0,0.0,91.2
+Low-need incl. Croton,2024,English,Literature and Comp,English Literature,5486.0,5485.0,4776.0,1.0,87.1
+Low-need incl. Croton,2025,English,Literature and Comp,English Literature,5990.0,5986.0,5357.0,4.0,89.5
+Low-need incl. Croton,2024,History and social science,African American Studies,African American Studies,49.0,47.0,41.0,2.0,87.2
+Low-need incl. Croton,2025,History and social science,African American Studies,African American Studies,131.0,127.0,118.0,4.0,92.9
+Low-need incl. Croton,2022,History and social science,Comparative Government and Politics,Comparative Government and Politics,404.0,404.0,307.0,0.0,76.0
+Low-need incl. Croton,2023,History and social science,Comparative Government and Politics,Comparative Government and Politics,318.0,318.0,248.0,0.0,78.0
+Low-need incl. Croton,2024,History and social science,Comparative Government and Politics,Comparative Government and Politics,540.0,539.0,432.0,1.0,80.1
+Low-need incl. Croton,2025,History and social science,Comparative Government and Politics,Comparative Government and Politics,452.0,449.0,353.0,3.0,78.6
+Low-need incl. Croton,2022,History and social science,European History,European History,1430.0,1430.0,973.0,0.0,68.0
+Low-need incl. Croton,2023,History and social science,European History,European History,1687.0,1687.0,1253.0,0.0,74.3
+Low-need incl. Croton,2024,History and social science,European History,European History,1674.0,1673.0,1400.0,1.0,83.7
+Low-need incl. Croton,2025,History and social science,European History,European History,1820.0,1817.0,1564.0,3.0,86.1
+Low-need incl. Croton,2022,History and social science,Human Geography,Human Geography,1324.0,1324.0,868.0,0.0,65.6
+Low-need incl. Croton,2023,History and social science,Human Geography,Human Geography,1818.0,1818.0,1215.0,0.0,66.8
+Low-need incl. Croton,2024,History and social science,Human Geography,Human Geography,1902.0,1902.0,1350.0,0.0,71.0
+Low-need incl. Croton,2025,History and social science,Human Geography,Human Geography,2098.0,2097.0,1713.0,1.0,81.7
+Low-need incl. Croton,2022,History and social science,Macroeconomics,Macroeconomics,3191.0,3191.0,1703.0,0.0,53.4
+Low-need incl. Croton,2023,History and social science,Macroeconomics,Macroeconomics,3177.0,3177.0,2358.0,0.0,74.2
+Low-need incl. Croton,2024,History and social science,Macroeconomics,Macroeconomics,3384.0,3384.0,2541.0,0.0,75.1
+Low-need incl. Croton,2025,History and social science,Macroeconomics,Macroeconomics,3821.0,3818.0,3033.0,3.0,79.4
+Low-need incl. Croton,2022,History and social science,Microeconomics,Microeconomics,1678.0,1678.0,1057.0,0.0,63.0
+Low-need incl. Croton,2023,History and social science,Microeconomics,Microeconomics,1644.0,1644.0,1181.0,0.0,71.8
+Low-need incl. Croton,2024,History and social science,Microeconomics,Microeconomics,1775.0,1773.0,1322.0,2.0,74.6
+Low-need incl. Croton,2025,History and social science,Microeconomics,Microeconomics,2002.0,2002.0,1504.0,0.0,75.1
+Low-need incl. Croton,2022,History and social science,Psychology,Psychology,4724.0,4724.0,3125.0,0.0,66.2
+Low-need incl. Croton,2023,History and social science,Psychology,Psychology,5019.0,5019.0,3566.0,0.0,71.1
+Low-need incl. Croton,2024,History and social science,Psychology,Psychology,5388.0,5387.0,3886.0,1.0,72.1
+Low-need incl. Croton,2025,History and social science,Psychology,Psychology,5582.0,5581.0,4483.0,1.0,80.3
+Low-need incl. Croton,2022,History and social science,U.S. Government and Politics,US Government and Politics,5272.0,5272.0,3104.0,0.0,58.9
+Low-need incl. Croton,2023,History and social science,U.S. Government and Politics,US Government and Politics,5017.0,5017.0,3110.0,0.0,62.0
+Low-need incl. Croton,2024,History and social science,U.S. Government and Politics,US Government and Politics,5583.0,5576.0,4743.0,7.0,85.1
+Low-need incl. Croton,2025,History and social science,U.S. Government and Politics,US Government and Politics,6006.0,5997.0,5083.0,9.0,84.8
+Low-need incl. Croton,2022,History and social science,US History,US History,9060.0,9060.0,5942.0,0.0,65.6
+Low-need incl. Croton,2023,History and social science,US History,US History,9486.0,9486.0,6345.0,0.0,66.9
+Low-need incl. Croton,2024,History and social science,US History,US History,10212.0,10209.0,9115.0,3.0,89.3
+Low-need incl. Croton,2025,History and social science,US History,US History,10581.0,10579.0,9669.0,2.0,91.4
+Low-need incl. Croton,2022,History and social science,World History,World History,7184.0,7184.0,5985.0,0.0,83.3
+Low-need incl. Croton,2023,History and social science,World History,World History,7928.0,7928.0,6911.0,0.0,87.2
+Low-need incl. Croton,2024,History and social science,World History,World History,8362.0,8359.0,7232.0,3.0,86.5
+Low-need incl. Croton,2025,History and social science,World History,World History,8619.0,8617.0,7554.0,2.0,87.7
+Low-need incl. Croton,2022,Math,Calculus AB,Calculus AB,4115.0,4115.0,2643.0,0.0,64.2
+Low-need incl. Croton,2023,Math,Calculus AB,Calculus AB,3998.0,3998.0,2733.0,0.0,68.4
+Low-need incl. Croton,2024,Math,Calculus AB,Calculus AB,4166.0,4165.0,3110.0,1.0,74.7
+Low-need incl. Croton,2025,Math,Calculus AB,Calculus AB,4013.0,4008.0,2959.0,5.0,73.8
+Low-need incl. Croton,2022,Math,Calculus BC,Calculus BC,2652.0,2652.0,2092.0,0.0,78.9
+Low-need incl. Croton,2023,Math,Calculus BC,Calculus BC,2984.0,2984.0,2424.0,0.0,81.2
+Low-need incl. Croton,2024,Math,Calculus BC,Calculus BC,3023.0,3022.0,2483.0,1.0,82.2
+Low-need incl. Croton,2025,Math,Calculus BC,Calculus BC,3177.0,3174.0,2674.0,3.0,84.2
+Low-need incl. Croton,2024,Math,Precalculus,Precalculus,1005.0,1001.0,971.0,4.0,97.0
+Low-need incl. Croton,2025,Math,Precalculus,Precalculus,1441.0,1440.0,1406.0,1.0,97.6
+Low-need incl. Croton,2022,Math,Statistics,Statistics,3328.0,3328.0,2449.0,0.0,73.6
+Low-need incl. Croton,2023,Math,Statistics,Statistics,3534.0,3534.0,2707.0,0.0,76.6
+Low-need incl. Croton,2024,Math,Statistics,Statistics,3734.0,3733.0,2873.0,1.0,77.0
+Low-need incl. Croton,2025,Math,Statistics,Statistics,4169.0,4168.0,3195.0,1.0,76.7
+Low-need incl. Croton,2022,Other (AP Capstone),Research,Research,801.0,801.0,719.0,0.0,89.8
+Low-need incl. Croton,2023,Other (AP Capstone),Research,Research,949.0,949.0,871.0,0.0,91.8
+Low-need incl. Croton,2024,Other (AP Capstone),Research,Research,1151.0,1147.0,1067.0,4.0,93.0
+Low-need incl. Croton,2025,Other (AP Capstone),Research,Research,1399.0,1398.0,1294.0,1.0,92.6
+Low-need incl. Croton,2022,Other (AP Capstone),Seminar,Seminar,1894.0,1894.0,1787.0,0.0,94.4
+Low-need incl. Croton,2023,Other (AP Capstone),Seminar,Seminar,2378.0,2378.0,2267.0,0.0,95.3
+Low-need incl. Croton,2024,Other (AP Capstone),Seminar,Seminar,2847.0,2846.0,2747.0,1.0,96.5
+Low-need incl. Croton,2025,Other (AP Capstone),Seminar,Seminar,3305.0,3304.0,3158.0,1.0,95.6
+Low-need incl. Croton,2022,Science,Biology,Biology,4862.0,4862.0,4099.0,0.0,84.3
+Low-need incl. Croton,2023,Science,Biology,Biology,4699.0,4699.0,3930.0,0.0,83.6
+Low-need incl. Croton,2024,Science,Biology,Biology,4995.0,4993.0,4299.0,2.0,86.1
+Low-need incl. Croton,2025,Science,Biology,Biology,5284.0,5283.0,4712.0,1.0,89.2
+Low-need incl. Croton,2022,Science,Chemistry,Chemistry,2030.0,2030.0,1447.0,0.0,71.3
+Low-need incl. Croton,2023,Science,Chemistry,Chemistry,2443.0,2443.0,2198.0,0.0,90.0
+Low-need incl. Croton,2024,Science,Chemistry,Chemistry,2633.0,2631.0,2394.0,2.0,91.0
+Low-need incl. Croton,2025,Science,Chemistry,Chemistry,2831.0,2828.0,2638.0,3.0,93.3
+Low-need incl. Croton,2022,Science,Environmental Science,Environmental Science,3600.0,3600.0,2407.0,0.0,66.9
+Low-need incl. Croton,2023,Science,Environmental Science,Environmental Science,3663.0,3663.0,2510.0,0.0,68.5
+Low-need incl. Croton,2024,Science,Environmental Science,Environmental Science,4023.0,4023.0,2757.0,0.0,68.5
+Low-need incl. Croton,2025,Science,Environmental Science,Environmental Science,4243.0,4243.0,3472.0,0.0,81.8
+Low-need incl. Croton,2022,Science,Physics 1,Physics 1,3542.0,3542.0,2003.0,0.0,56.5
+Low-need incl. Croton,2023,Science,Physics 1,Physics 1,3444.0,3444.0,2131.0,0.0,61.9
+Low-need incl. Croton,2024,Science,Physics 1,Physics 1,3709.0,3707.0,2291.0,2.0,61.8
+Low-need incl. Croton,2025,Science,Physics 1,Physics 1,3701.0,3698.0,3175.0,3.0,85.9
+Low-need incl. Croton,2022,Science,Physics 2,Physics 2,530.0,530.0,372.0,0.0,70.2
+Low-need incl. Croton,2023,Science,Physics 2,Physics 2,592.0,592.0,405.0,0.0,68.4
+Low-need incl. Croton,2024,Science,Physics 2,Physics 2,615.0,615.0,422.0,0.0,68.6
+Low-need incl. Croton,2025,Science,Physics 2,Physics 2,598.0,597.0,444.0,1.0,74.4
+Low-need incl. Croton,2022,Science,Physics C: Electricity and Magnetism,Physics C: Electricity and Magnetism,635.0,635.0,406.0,0.0,63.9
+Low-need incl. Croton,2023,Science,Physics C: Electricity and Magnetism,Physics C: Electricity and Magnetism,653.0,653.0,464.0,0.0,71.1
+Low-need incl. Croton,2024,Science,Physics C: Electricity and Magnetism,Physics C: Electricity and Magnetism,770.0,769.0,524.0,1.0,68.1
+Low-need incl. Croton,2025,Science,Physics C: Electricity and Magnetism,Physics C: Electricity and Magnetism,830.0,827.0,589.0,3.0,71.2
+Low-need incl. Croton,2022,Science,Physics C: Mechanics,Physics C: Mechanics,925.0,925.0,756.0,0.0,81.7
+Low-need incl. Croton,2023,Science,Physics C: Mechanics,Physics C: Mechanics,1066.0,1066.0,895.0,0.0,84.0
+Low-need incl. Croton,2024,Science,Physics C: Mechanics,Physics C: Mechanics,1216.0,1215.0,1042.0,1.0,85.8
+Low-need incl. Croton,2025,Science,Physics C: Mechanics,Physics C: Mechanics,1182.0,1180.0,1012.0,2.0,85.8
+Low-need incl. Croton,2022,World languages,Chinese Language and Culture,Chinese Language,254.0,254.0,205.0,0.0,80.7
+Low-need incl. Croton,2023,World languages,Chinese Language and Culture,Chinese Language,262.0,262.0,220.0,0.0,84.0
+Low-need incl. Croton,2024,World languages,Chinese Language and Culture,Chinese Language,286.0,283.0,247.0,3.0,87.3
+Low-need incl. Croton,2025,World languages,Chinese Language and Culture,Chinese Language,313.0,313.0,270.0,0.0,86.3
+Low-need incl. Croton,2022,World languages,French Language and Culture,French Language,646.0,646.0,470.0,0.0,72.8
+Low-need incl. Croton,2023,World languages,French Language and Culture,French Language,568.0,568.0,435.0,0.0,76.6
+Low-need incl. Croton,2024,World languages,French Language and Culture,French Language,670.0,667.0,477.0,3.0,71.5
+Low-need incl. Croton,2025,World languages,French Language and Culture,French Language,601.0,596.0,441.0,5.0,74.0
+Low-need incl. Croton,2022,World languages,German Language and Culture,German Language,47.0,47.0,45.0,0.0,95.7
+Low-need incl. Croton,2023,World languages,German Language and Culture,German Language,52.0,52.0,43.0,0.0,82.7
+Low-need incl. Croton,2024,World languages,German Language and Culture,German Language,58.0,56.0,41.0,2.0,73.2
+Low-need incl. Croton,2025,World languages,German Language and Culture,German Language,60.0,60.0,50.0,0.0,83.3
+Low-need incl. Croton,2022,World languages,Italian Language and Culture,Italian Language,435.0,435.0,291.0,0.0,66.9
+Low-need incl. Croton,2023,World languages,Italian Language and Culture,Italian Language,356.0,356.0,274.0,0.0,77.0
+Low-need incl. Croton,2024,World languages,Italian Language and Culture,Italian Language,395.0,394.0,264.0,1.0,67.0
+Low-need incl. Croton,2025,World languages,Italian Language and Culture,Italian Language,374.0,373.0,268.0,1.0,71.8
+Low-need incl. Croton,2022,World languages,Japanese Language and Culture,Japanese Language,23.0,23.0,18.0,0.0,78.3
+Low-need incl. Croton,2023,World languages,Japanese Language and Culture,Japanese Language,38.0,15.0,12.0,23.0,80.0
+Low-need incl. Croton,2024,World languages,Japanese Language and Culture,Japanese Language,49.0,48.0,44.0,1.0,91.7
+Low-need incl. Croton,2025,World languages,Japanese Language and Culture,Japanese Language,38.0,38.0,33.0,0.0,86.8
+Low-need incl. Croton,2022,World languages,"Latin (Virgil, Catullus and Horace)",Latin,136.0,136.0,74.0,0.0,54.4
+Low-need incl. Croton,2023,World languages,"Latin (Virgil, Catullus and Horace)",Latin,187.0,187.0,95.0,0.0,50.8
+Low-need incl. Croton,2024,World languages,"Latin (Virgil, Catullus and Horace)",Latin,133.0,133.0,69.0,0.0,51.9
+Low-need incl. Croton,2025,World languages,"Latin (Virgil, Catullus and Horace)",Latin,135.0,135.0,77.0,0.0,57.0
+Low-need incl. Croton,2022,World languages,Spanish Language and Culture,Spanish Language,2215.0,2215.0,1843.0,0.0,83.2
+Low-need incl. Croton,2023,World languages,Spanish Language and Culture,Spanish Language,2038.0,2038.0,1732.0,0.0,85.0
+Low-need incl. Croton,2024,World languages,Spanish Language and Culture,Spanish Language,2393.0,2390.0,1996.0,3.0,83.5
+Low-need incl. Croton,2025,World languages,Spanish Language and Culture,Spanish Language,2325.0,2323.0,2039.0,2.0,87.8
+Low-need incl. Croton,2022,World languages,Spanish Literature and Culture,Spanish Literature,59.0,59.0,43.0,0.0,72.9
+Low-need incl. Croton,2023,World languages,Spanish Literature and Culture,Spanish Literature,83.0,83.0,71.0,0.0,85.5
+Low-need incl. Croton,2024,World languages,Spanish Literature and Culture,Spanish Literature,45.0,45.0,30.0,0.0,66.7
+Low-need incl. Croton,2025,World languages,Spanish Literature and Culture,Spanish Literature,72.0,72.0,66.0,0.0,91.7
+PNW BOCES low-need peers,2022,Arts,Studio Art 2d Design,2-D Art and Design,58.0,57.0,52.0,1.0,91.2
+PNW BOCES low-need peers,2023,Arts,Studio Art 2d Design,2-D Art and Design,64.0,61.0,54.0,3.0,88.5
+PNW BOCES low-need peers,2024,Arts,Studio Art 2d Design,2-D Art and Design,64.0,32.0,30.0,32.0,93.8
+PNW BOCES low-need peers,2025,Arts,Studio Art 2d Design,2-D Art and Design,63.0,38.0,36.0,25.0,94.7
+PNW BOCES low-need peers,2022,Arts,Studio Art 3d Design,3-D Art and Design,15.0,13.0,11.0,2.0,84.6
+PNW BOCES low-need peers,2023,Arts,Studio Art 3d Design,3-D Art and Design,17.0,12.0,11.0,5.0,91.7
+PNW BOCES low-need peers,2024,Arts,Studio Art 3d Design,3-D Art and Design,27.0,21.0,18.0,6.0,85.7
+PNW BOCES low-need peers,2025,Arts,Studio Art 3d Design,3-D Art and Design,27.0,20.0,11.0,7.0,55.0
+PNW BOCES low-need peers,2022,Arts,Art History,Art History,14.0,14.0,10.0,0.0,71.4
+PNW BOCES low-need peers,2022,Arts,Studio Art Drawing,Drawing,41.0,25.0,22.0,16.0,88.0
+PNW BOCES low-need peers,2023,Arts,Studio Art Drawing,Drawing,24.0,11.0,9.0,13.0,81.8
+PNW BOCES low-need peers,2024,Arts,Studio Art Drawing,Drawing,22.0,6.0,5.0,16.0,83.3
+PNW BOCES low-need peers,2025,Arts,Studio Art Drawing,Drawing,29.0,16.0,13.0,13.0,81.2
+PNW BOCES low-need peers,2022,Arts,Music Theory,Music Theory,24.0,18.0,14.0,6.0,77.8
+PNW BOCES low-need peers,2023,Arts,Music Theory,Music Theory,23.0,19.0,10.0,4.0,52.6
+PNW BOCES low-need peers,2024,Arts,Music Theory,Music Theory,40.0,17.0,13.0,23.0,76.5
+PNW BOCES low-need peers,2025,Arts,Music Theory,Music Theory,21.0,0.0,0.0,21.0,
+PNW BOCES low-need peers,2022,Computer science,Computer Science A,Computer Science A,78.0,74.0,61.0,4.0,82.4
+PNW BOCES low-need peers,2023,Computer science,Computer Science A,Computer Science A,87.0,87.0,57.0,0.0,65.5
+PNW BOCES low-need peers,2024,Computer science,Computer Science A,Computer Science A,114.0,100.0,74.0,14.0,74.0
+PNW BOCES low-need peers,2025,Computer science,Computer Science A,Computer Science A,63.0,45.0,36.0,18.0,80.0
+PNW BOCES low-need peers,2022,Computer science,Computer Science Principles,Computer Science Principles,142.0,138.0,109.0,4.0,79.0
+PNW BOCES low-need peers,2023,Computer science,Computer Science Principles,Computer Science Principles,171.0,169.0,131.0,2.0,77.5
+PNW BOCES low-need peers,2024,Computer science,Computer Science Principles,Computer Science Principles,146.0,127.0,83.0,19.0,65.4
+PNW BOCES low-need peers,2025,Computer science,Computer Science Principles,Computer Science Principles,190.0,178.0,116.0,12.0,65.2
+PNW BOCES low-need peers,2022,English,Language and Comp,English Language,534.0,533.0,398.0,1.0,74.7
+PNW BOCES low-need peers,2023,English,Language and Comp,English Language,517.0,513.0,361.0,4.0,70.4
+PNW BOCES low-need peers,2024,English,Language and Comp,English Language,486.0,481.0,327.0,5.0,68.0
+PNW BOCES low-need peers,2025,English,Language and Comp,English Language,487.0,481.0,438.0,6.0,91.1
+PNW BOCES low-need peers,2022,English,Literature and Comp,English Literature,322.0,321.0,300.0,1.0,93.5
+PNW BOCES low-need peers,2023,English,Literature and Comp,English Literature,422.0,422.0,394.0,0.0,93.4
+PNW BOCES low-need peers,2024,English,Literature and Comp,English Literature,401.0,401.0,359.0,0.0,89.5
+PNW BOCES low-need peers,2025,English,Literature and Comp,English Literature,425.0,420.0,392.0,5.0,93.3
+PNW BOCES low-need peers,2023,History and social science,Comparative Government and Politics,Comparative Government and Politics,2.0,0.0,0.0,2.0,
+PNW BOCES low-need peers,2025,History and social science,Comparative Government and Politics,Comparative Government and Politics,1.0,0.0,0.0,1.0,
+PNW BOCES low-need peers,2022,History and social science,European History,European History,199.0,199.0,122.0,0.0,61.3
+PNW BOCES low-need peers,2023,History and social science,European History,European History,176.0,176.0,127.0,0.0,72.2
+PNW BOCES low-need peers,2024,History and social science,European History,European History,213.0,204.0,177.0,9.0,86.8
+PNW BOCES low-need peers,2025,History and social science,European History,European History,179.0,177.0,157.0,2.0,88.7
+PNW BOCES low-need peers,2022,History and social science,Human Geography,Human Geography,11.0,10.0,3.0,1.0,30.0
+PNW BOCES low-need peers,2023,History and social science,Human Geography,Human Geography,32.0,31.0,11.0,1.0,35.5
+PNW BOCES low-need peers,2024,History and social science,Human Geography,Human Geography,12.0,5.0,3.0,7.0,60.0
+PNW BOCES low-need peers,2025,History and social science,Human Geography,Human Geography,17.0,11.0,9.0,6.0,81.8
+PNW BOCES low-need peers,2022,History and social science,Macroeconomics,Macroeconomics,197.0,195.0,94.0,2.0,48.2
+PNW BOCES low-need peers,2023,History and social science,Macroeconomics,Macroeconomics,195.0,193.0,117.0,2.0,60.6
+PNW BOCES low-need peers,2024,History and social science,Macroeconomics,Macroeconomics,179.0,167.0,101.0,12.0,60.5
+PNW BOCES low-need peers,2025,History and social science,Macroeconomics,Macroeconomics,301.0,296.0,237.0,5.0,80.1
+PNW BOCES low-need peers,2022,History and social science,Microeconomics,Microeconomics,61.0,56.0,39.0,5.0,69.6
+PNW BOCES low-need peers,2023,History and social science,Microeconomics,Microeconomics,78.0,76.0,27.0,2.0,35.5
+PNW BOCES low-need peers,2024,History and social science,Microeconomics,Microeconomics,82.0,73.0,46.0,9.0,63.0
+PNW BOCES low-need peers,2025,History and social science,Microeconomics,Microeconomics,106.0,97.0,52.0,9.0,53.6
+PNW BOCES low-need peers,2022,History and social science,Psychology,Psychology,284.0,284.0,168.0,0.0,59.2
+PNW BOCES low-need peers,2023,History and social science,Psychology,Psychology,333.0,331.0,221.0,2.0,66.8
+PNW BOCES low-need peers,2024,History and social science,Psychology,Psychology,290.0,283.0,212.0,7.0,74.9
+PNW BOCES low-need peers,2025,History and social science,Psychology,Psychology,325.0,314.0,274.0,11.0,87.3
+PNW BOCES low-need peers,2022,History and social science,U.S. Government and Politics,US Government and Politics,372.0,372.0,263.0,0.0,70.7
+PNW BOCES low-need peers,2023,History and social science,U.S. Government and Politics,US Government and Politics,373.0,371.0,243.0,2.0,65.5
+PNW BOCES low-need peers,2024,History and social science,U.S. Government and Politics,US Government and Politics,400.0,400.0,334.0,0.0,83.5
+PNW BOCES low-need peers,2025,History and social science,U.S. Government and Politics,US Government and Politics,391.0,390.0,359.0,1.0,92.1
+PNW BOCES low-need peers,2022,History and social science,US History,US History,806.0,805.0,558.0,1.0,69.3
+PNW BOCES low-need peers,2023,History and social science,US History,US History,696.0,696.0,493.0,0.0,70.8
+PNW BOCES low-need peers,2024,History and social science,US History,US History,706.0,703.0,628.0,3.0,89.3
+PNW BOCES low-need peers,2025,History and social science,US History,US History,779.0,779.0,723.0,0.0,92.8
+PNW BOCES low-need peers,2022,History and social science,World History,World History,311.0,309.0,244.0,2.0,79.0
+PNW BOCES low-need peers,2023,History and social science,World History,World History,329.0,328.0,270.0,1.0,82.3
+PNW BOCES low-need peers,2024,History and social science,World History,World History,352.0,348.0,296.0,4.0,85.1
+PNW BOCES low-need peers,2025,History and social science,World History,World History,307.0,305.0,266.0,2.0,87.2
+PNW BOCES low-need peers,2022,Math,Calculus AB,Calculus AB,336.0,336.0,244.0,0.0,72.6
+PNW BOCES low-need peers,2023,Math,Calculus AB,Calculus AB,253.0,253.0,213.0,0.0,84.2
+PNW BOCES low-need peers,2024,Math,Calculus AB,Calculus AB,295.0,290.0,256.0,5.0,88.3
+PNW BOCES low-need peers,2025,Math,Calculus AB,Calculus AB,262.0,247.0,214.0,15.0,86.6
+PNW BOCES low-need peers,2022,Math,Calculus BC,Calculus BC,168.0,168.0,132.0,0.0,78.6
+PNW BOCES low-need peers,2023,Math,Calculus BC,Calculus BC,154.0,154.0,118.0,0.0,76.6
+PNW BOCES low-need peers,2024,Math,Calculus BC,Calculus BC,166.0,162.0,142.0,4.0,87.7
+PNW BOCES low-need peers,2025,Math,Calculus BC,Calculus BC,145.0,139.0,129.0,6.0,92.8
+PNW BOCES low-need peers,2024,Math,Precalculus,Precalculus,2.0,0.0,0.0,2.0,
+PNW BOCES low-need peers,2025,Math,Precalculus,Precalculus,9.0,5.0,5.0,4.0,100.0
+PNW BOCES low-need peers,2022,Math,Statistics,Statistics,216.0,212.0,164.0,4.0,77.4
+PNW BOCES low-need peers,2023,Math,Statistics,Statistics,221.0,220.0,182.0,1.0,82.7
+PNW BOCES low-need peers,2024,Math,Statistics,Statistics,217.0,196.0,132.0,21.0,67.3
+PNW BOCES low-need peers,2025,Math,Statistics,Statistics,261.0,251.0,196.0,10.0,78.1
+PNW BOCES low-need peers,2023,Other (AP Capstone),Research,Research,4.0,0.0,0.0,4.0,
+PNW BOCES low-need peers,2025,Other (AP Capstone),Research,Research,30.0,25.0,19.0,5.0,76.0
+PNW BOCES low-need peers,2022,Other (AP Capstone),Seminar,Seminar,5.0,5.0,5.0,0.0,100.0
+PNW BOCES low-need peers,2024,Other (AP Capstone),Seminar,Seminar,74.0,73.0,64.0,1.0,87.7
+PNW BOCES low-need peers,2025,Other (AP Capstone),Seminar,Seminar,99.0,99.0,86.0,0.0,86.9
+PNW BOCES low-need peers,2022,Science,Biology,Biology,484.0,484.0,370.0,0.0,76.4
+PNW BOCES low-need peers,2023,Science,Biology,Biology,402.0,402.0,321.0,0.0,79.9
+PNW BOCES low-need peers,2024,Science,Biology,Biology,454.0,445.0,386.0,9.0,86.7
+PNW BOCES low-need peers,2025,Science,Biology,Biology,468.0,455.0,411.0,13.0,90.3
+PNW BOCES low-need peers,2022,Science,Chemistry,Chemistry,144.0,144.0,111.0,0.0,77.1
+PNW BOCES low-need peers,2023,Science,Chemistry,Chemistry,208.0,208.0,193.0,0.0,92.8
+PNW BOCES low-need peers,2024,Science,Chemistry,Chemistry,198.0,186.0,166.0,12.0,89.2
+PNW BOCES low-need peers,2025,Science,Chemistry,Chemistry,222.0,201.0,185.0,21.0,92.0
+PNW BOCES low-need peers,2022,Science,Environmental Science,Environmental Science,337.0,337.0,195.0,0.0,57.9
+PNW BOCES low-need peers,2023,Science,Environmental Science,Environmental Science,341.0,341.0,209.0,0.0,61.3
+PNW BOCES low-need peers,2024,Science,Environmental Science,Environmental Science,327.0,321.0,204.0,6.0,63.6
+PNW BOCES low-need peers,2025,Science,Environmental Science,Environmental Science,325.0,313.0,230.0,12.0,73.5
+PNW BOCES low-need peers,2022,Science,Physics 1,Physics 1,276.0,274.0,137.0,2.0,50.0
+PNW BOCES low-need peers,2023,Science,Physics 1,Physics 1,298.0,298.0,122.0,0.0,40.9
+PNW BOCES low-need peers,2024,Science,Physics 1,Physics 1,291.0,285.0,135.0,6.0,47.4
+PNW BOCES low-need peers,2025,Science,Physics 1,Physics 1,295.0,292.0,236.0,3.0,80.8
+PNW BOCES low-need peers,2022,Science,Physics 2,Physics 2,27.0,27.0,22.0,0.0,81.5
+PNW BOCES low-need peers,2023,Science,Physics 2,Physics 2,31.0,30.0,16.0,1.0,53.3
+PNW BOCES low-need peers,2024,Science,Physics 2,Physics 2,33.0,26.0,22.0,7.0,84.6
+PNW BOCES low-need peers,2025,Science,Physics 2,Physics 2,27.0,17.0,15.0,10.0,88.2
+PNW BOCES low-need peers,2022,Science,Physics C: Electricity and Magnetism,Physics C: Electricity and Magnetism,64.0,63.0,36.0,1.0,57.1
+PNW BOCES low-need peers,2023,Science,Physics C: Electricity and Magnetism,Physics C: Electricity and Magnetism,65.0,63.0,32.0,2.0,50.8
+PNW BOCES low-need peers,2024,Science,Physics C: Electricity and Magnetism,Physics C: Electricity and Magnetism,86.0,85.0,37.0,1.0,43.5
+PNW BOCES low-need peers,2025,Science,Physics C: Electricity and Magnetism,Physics C: Electricity and Magnetism,64.0,62.0,39.0,2.0,62.9
+PNW BOCES low-need peers,2022,Science,Physics C: Mechanics,Physics C: Mechanics,112.0,112.0,79.0,0.0,70.5
+PNW BOCES low-need peers,2023,Science,Physics C: Mechanics,Physics C: Mechanics,128.0,127.0,101.0,1.0,79.5
+PNW BOCES low-need peers,2024,Science,Physics C: Mechanics,Physics C: Mechanics,130.0,122.0,94.0,8.0,77.0
+PNW BOCES low-need peers,2025,Science,Physics C: Mechanics,Physics C: Mechanics,122.0,119.0,93.0,3.0,78.2
+PNW BOCES low-need peers,2022,World languages,Chinese Language and Culture,Chinese Language,10.0,9.0,9.0,1.0,100.0
+PNW BOCES low-need peers,2023,World languages,Chinese Language and Culture,Chinese Language,10.0,6.0,6.0,4.0,100.0
+PNW BOCES low-need peers,2024,World languages,Chinese Language and Culture,Chinese Language,6.0,0.0,0.0,6.0,
+PNW BOCES low-need peers,2025,World languages,Chinese Language and Culture,Chinese Language,10.0,5.0,5.0,5.0,100.0
+PNW BOCES low-need peers,2022,World languages,French Language and Culture,French Language,72.0,71.0,54.0,1.0,76.1
+PNW BOCES low-need peers,2023,World languages,French Language and Culture,French Language,40.0,35.0,31.0,5.0,88.6
+PNW BOCES low-need peers,2024,World languages,French Language and Culture,French Language,50.0,38.0,27.0,12.0,71.1
+PNW BOCES low-need peers,2025,World languages,French Language and Culture,French Language,51.0,46.0,40.0,5.0,87.0
+PNW BOCES low-need peers,2022,World languages,German Language and Culture,German Language,6.0,5.0,5.0,1.0,100.0
+PNW BOCES low-need peers,2023,World languages,German Language and Culture,German Language,12.0,12.0,10.0,0.0,83.3
+PNW BOCES low-need peers,2024,World languages,German Language and Culture,German Language,8.0,0.0,0.0,8.0,
+PNW BOCES low-need peers,2025,World languages,German Language and Culture,German Language,14.0,11.0,9.0,3.0,81.8
+PNW BOCES low-need peers,2022,World languages,Italian Language and Culture,Italian Language,40.0,36.0,29.0,4.0,80.6
+PNW BOCES low-need peers,2023,World languages,Italian Language and Culture,Italian Language,37.0,30.0,26.0,7.0,86.7
+PNW BOCES low-need peers,2024,World languages,Italian Language and Culture,Italian Language,60.0,59.0,42.0,1.0,71.2
+PNW BOCES low-need peers,2025,World languages,Italian Language and Culture,Italian Language,52.0,52.0,37.0,0.0,71.2
+PNW BOCES low-need peers,2022,World languages,Japanese Language and Culture,Japanese Language,3.0,0.0,0.0,3.0,
+PNW BOCES low-need peers,2024,World languages,Japanese Language and Culture,Japanese Language,3.0,0.0,0.0,3.0,
+PNW BOCES low-need peers,2025,World languages,Japanese Language and Culture,Japanese Language,2.0,0.0,0.0,2.0,
+PNW BOCES low-need peers,2022,World languages,"Latin (Virgil, Catullus and Horace)",Latin,18.0,18.0,7.0,0.0,38.9
+PNW BOCES low-need peers,2023,World languages,"Latin (Virgil, Catullus and Horace)",Latin,21.0,17.0,14.0,4.0,82.4
+PNW BOCES low-need peers,2024,World languages,"Latin (Virgil, Catullus and Horace)",Latin,9.0,9.0,7.0,0.0,77.8
+PNW BOCES low-need peers,2025,World languages,"Latin (Virgil, Catullus and Horace)",Latin,18.0,18.0,10.0,0.0,55.6
+PNW BOCES low-need peers,2022,World languages,Spanish Language and Culture,Spanish Language,251.0,247.0,209.0,4.0,84.6
+PNW BOCES low-need peers,2023,World languages,Spanish Language and Culture,Spanish Language,228.0,226.0,200.0,2.0,88.5
+PNW BOCES low-need peers,2024,World languages,Spanish Language and Culture,Spanish Language,256.0,244.0,202.0,12.0,82.8
+PNW BOCES low-need peers,2025,World languages,Spanish Language and Culture,Spanish Language,262.0,243.0,211.0,19.0,86.8
+PNW BOCES low-need peers,2022,World languages,Spanish Literature and Culture,Spanish Literature,9.0,9.0,9.0,0.0,100.0
+PNW BOCES low-need peers,2023,World languages,Spanish Literature and Culture,Spanish Literature,8.0,8.0,8.0,0.0,100.0
+PNW BOCES low-need peers,2024,World languages,Spanish Literature and Culture,Spanish Literature,13.0,11.0,9.0,2.0,81.8
+PNW BOCES low-need peers,2025,World languages,Spanish Literature and Culture,Spanish Literature,10.0,9.0,9.0,1.0,100.0

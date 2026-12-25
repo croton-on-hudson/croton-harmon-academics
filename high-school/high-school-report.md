@@ -16,13 +16,19 @@ On Regents exams, passing is a score of 65 or higher, and mastery is the top lev
 
 ![In 2026 Croton led low-need districts in Geometry passing (+8) and was level in English (0) and Global History (−1), but trailed in US History (−10), Algebra I (−10), Chemistry (−21) and Earth and Space Sciences (−30). In mastery it trailed on every exam except Geometry (+1), by 6 to 30 points. Algebra II and biology are left out: Croton had no Algebra II results, and its 11 biology takers sat the old Living Environment exam.](../reports/charts/images/f5a_regents_gap_2026.png)
 
-- **Passing, level or ahead:** English 95% vs 95% in low-need districts, Global History 91% vs 92%, and Geometry 90% vs 83% (8 points ahead, 3rd of 11 PNW BOCES districts).
-- **Passing, behind:** Algebra I 77% vs 88% (122 of its 180 takers were PVC students), Chemistry 65% vs 86% (76th of 79 low-need districts and 10th of 11 PNW BOCES districts; state 73%) and Earth and Space Sciences 44% vs 74% (32 takers; state 50%). Chemistry has ranked 9th or 10th of 11 PNW BOCES districts every year since 2024. US History is also lower, 85% vs 95%, but with only 33 takers the gap could be chance. Its pass rate ranked last of 17 PNW BOCES districts in 2023 and 2024 and 12th in 2026, but only 14-33 Croton students a year sit the exam, so these ranks describe a small group.
-- **Mastery:** behind low-need districts on every exam except Geometry (38% vs 37%). The widest gap is US History, 12% vs 42% (107th of 108 low-need districts, 33 takers).
-- **How sure are the 2026 passing gaps:** the gaps with low-need districts in Algebra I, Chemistry and Earth and Space Sciences are more than chance would explain. The 10-point US History gap, with 33 takers, is within chance.
-- **Over 2023-2026 the picture is similar.** The longer check can’t reach back far for English, Global History, US History and Geometry mastery, which have only 1 or 2 years on the current exam (2026 alone for English and Global History).
+| Regents exam, 2026 | Passing: Croton vs low-need | Mastery: Croton vs low-need | How sure |
+| --- | --- | --- | --- |
+| Geometry | 90% vs 83% | 38% vs 37% | |
+| English (new exam) | 95% vs 95% | 52% vs 58% | Mastery gap within chance |
+| Global History | 91% vs 92% | 35% vs 50% | |
+| US History (33 takers) | 85% vs 95% | 12% vs 42% | Passing gap within chance |
+| Algebra I | 77% vs 88% | 19% vs 37% | Passing gap more than chance |
+| Chemistry (old exam) | 65% vs 86% | 14% vs 38% | Passing gap more than chance |
+| Earth and Space Sciences (new exam, 32 takers) | 44% vs 74% | 0% vs 14% | Passing gap more than chance |
 
-Ranks count from the top. The 2026 ranks count low-need districts with at least 30 takers and PNW BOCES districts with at least 20. The Chemistry and US History ranks among PNW BOCES districts, 2023-2026, count districts with at least 10 takers, with Chemistry’s old and new exams combined.
+Rows are sorted by the passing gap. Biology and Algebra II are left out, as in Chart 1. Each exam’s ranks and details are in [Pass rates since 2018](#pass-rates-since-2018-exam-by-exam). Those ranks count from the top: the 2026 ranks count low-need districts with at least 30 takers and PNW BOCES districts with at least 20, and the Chemistry and US History ranks among PNW BOCES districts, 2023-2026, count districts with at least 10 takers, with Chemistry’s old and new exams combined.
+
+- **Over 2023-2026 the picture is similar.** The longer check can’t reach back far for English, Global History, US History and Geometry mastery, which have only 1 or 2 years on the current exam (2026 alone for English and Global History).
 
 ## Pass rates since 2018: exam by exam
 
@@ -40,20 +46,22 @@ Croton’s pass rates on the two exams were 88-98% every year. On Global History
 
 Both exams changed in 2026: English moved to a new exam, and Global History became Global History and Geography. Where the old and new English exams overlapped in 2026, each group is compared on the version Croton’s students sat. Both exams have only 1 or 2 years on the current version. The English takers jumped from 139 in 2024 to 242 in 2025, probably two grades testing in one year, but that is not yet confirmed.
 
+In mastery, Croton’s English gap on the new exam in 2026 (52% vs 58%) is within chance; counting both versions, it is 50% vs 60%. Croton’s English mastery rate was 65% in 2022. Global History mastery has [its own section](#global-history-mastery-the-first-year-with-the-new-9th-grade-course).
+
 For economically disadvantaged students on these exams, see the [economically disadvantaged write-up](../disadvantaged/economically-disadvantaged-report.md#english-global-history-and-ap-close-over-several-years-behind-in-the-latest-years); for girls and boys, the [girls and boys write-up](../sex/girls-and-boys-report.md#regents-boys-trailed-boys-in-low-need-districts-on-global-history-and-living-environment).
 
 ### US History: up from 50% to 85% since 2023, still behind low-need districts, with few takers
 
 **Croton’s US History pass rate rose from 50% in 2023 to 85% in 2026, but still trailed low-need districts (95%), which stayed at 93-95% throughout. Only 14-33 Croton students a year sit the exam.**
 
-| US History pass rate | Croton | Croton takers | Low-need districts | Croton’s rank of 17 PNW BOCES districts |
+| US History pass rate | Croton | Croton takers | Low-need districts | Croton’s rank of 17 PNW BOCES districts with at least 10 takers |
 | --- | --- | --- | --- | --- |
 | 2023 | 50% | 14 | 94% | 17th |
 | 2024 | 61% | 23 | 94% | 17th |
 | 2025 | 77% | 26 | 93% | 13th |
 | 2026 | 85% | 33 | 95% | 12th |
 
-No Croton student took the exam in 2022, and the 2023 group is too small to chart. NYSED lists the 2025 and 2026 exam under a new name, so, like English and Global History, US History has only 1 or 2 years on the current exam as the state labels it. With 33 takers, the 10-point gap in 2026 is within chance, and one student moves Croton’s rate by about 3 points.
+No Croton student took the exam in 2022, and the 2023 group is too small to chart. NYSED lists the 2025 and 2026 exam under a new name, so, like English and Global History, US History has only 1 or 2 years on the current exam as the state labels it. With 33 takers, the 10-point gap in 2026 is within chance, and one student moves Croton’s rate by about 3 points. In mastery, US History has Croton’s widest 2026 gap: 12% vs 42%, 107th of 108 low-need districts.
 
 The takers are out of classes of about 100-140, so these rates describe a small group, not the whole class, and may not compare with districts where most juniors sit the exam ([how students move through their courses](../courses/README.md#what-the-exam-counts-show)).
 
@@ -81,13 +89,15 @@ The new exam began in 2024, when Croton was about 1 point behind low-need distri
 
 The 2026 gap is more than chance would explain, but it is one year: over 2024-2026 the gap was not consistent. Part of it reflects who took the exam, because in low-need districts mostly stronger 8th graders take Algebra I. The details, including how many PVC students passed and did not pass, are in the [Algebra I write-up](../algebra/algebra-report.md#about-20-more-students-passed-and-about-20-more-did-not).
 
+In mastery, Croton’s rate fell from 30% in 2022 to 19% in 2026, while low-need districts’ went from 33% to 37%. At PVC the number reaching mastery stayed within its usual range in 2026 as nearly the whole grade took the exam.
+
 ### Chemistry: from level with low-need districts to 21 points behind, as takers doubled
 
-**Croton’s Chemistry pass rate in 2026, 65%, was 21 points below low-need districts (86%) and 8 below the state (73%), on the same (old) exam. In 2022 it matched low-need districts at 80%. It has ranked 9th or 10th of 11 PNW BOCES districts every year since 2024.**
+**Croton’s Chemistry pass rate in 2026, 65%, was 21 points below low-need districts (86%) and 8 below the state (73%), on the same (old) exam. In 2022 it matched low-need districts at 80%. Among the 11 PNW BOCES districts with at least 10 takers, it has ranked 9th or 10th every year since 2024.**
 
-Croton passed 80% in 2022 and 2023, then 65-70% from 2024. In 2024 it was 66% against 85% in low-need districts. Among PNW BOCES districts it ranked 5th of 11 in 2022 and 8th of 10 in 2023, then 9th, 10th and 10th of 11 in 2024-2026. In 2026 it ranked 76th of 79 low-need districts. The 2026 gap with low-need districts is more than chance would explain.
+Croton passed 80% in 2022 and 79% in 2023, then 65-70% from 2024. In 2024 it was 66% against 85% in low-need districts. Among PNW BOCES districts with at least 10 takers it ranked 5th of 11 in 2022 and 8th of 10 in 2023, then 9th, 10th and 10th of 11 in 2024-2026. In 2026 it ranked 76th of 79 low-need districts. The 2026 gap with low-need districts is more than chance would explain.
 
-The new Chemistry exam began in 2026, but all of Croton’s 2026 takers sat the old one, so Croton is compared with low-need districts on the old exam (85% counting both versions).
+The new Chemistry exam began in 2026, but all of Croton’s 2026 takers sat the old one, so Croton is compared with low-need districts on the old exam (85% counting both versions). In mastery, Croton was 14% against 38% on the old exam (35% in low-need districts counting both versions).
 
 Takers doubled from about 50 in 2022 to about 100 in 2026 (40-44 a year in 2018-2019), so the 2026 group was broader than before. The number passing rose from 40 to 65 even as the rate fell. The shortfall showed up in every group: economically disadvantaged and other students, girls and boys ([economically disadvantaged students](../disadvantaged/economically-disadvantaged-report.md#economically-disadvantaged-students-trailed-on-three-science-regents-exams); [girls and boys](../sex/girls-and-boys-report.md#chemistry-and-ap-girls-and-boys-were-behind-by-similar-amounts)).
 
@@ -95,7 +105,7 @@ Takers doubled from about 50 in 2022 to about 100 in 2026 (40-44 a year in 2018-
 
 **On the new Earth and Space Sciences exam in 2026, 44% of Croton’s 32 takers passed, 30 points below low-need districts (74%) and 7 below the state (50%). With one year of results, there is no trend yet.**
 
-Of Croton’s 32 takers, 14 passed. The gap with low-need districts is more than chance would explain, though with 32 takers one student moves Croton’s rate by about 3 points. These results aren’t directly comparable with the old Earth Science exam’s. Fewer Croton students take the exam than before: Earth Science takers fell from 76-92 a year in 2018-2019 to 23-39 in 2024-2025.
+Of Croton’s 32 takers, 14 passed. The gap with low-need districts is more than chance would explain, though with 32 takers one student moves Croton’s rate by about 3 points. These results aren’t directly comparable with the old Earth Science exam’s. Fewer Croton students take the exam than before: Earth Science takers fell from 76-92 a year in 2018-2019 to 23-39 in 2024-2025. None of Croton’s 32 takers reached mastery, against 14% in low-need districts on the same exam (18% counting the old Earth Science exam too).
 
 ## Mastery: behind low-need districts on every exam except Geometry
 
@@ -105,23 +115,7 @@ Of Croton’s 32 takers, 14 passed. The gap with low-need districts is more than
 
 ![In 2026, Croton’s mastery rates trail low-need districts in English (52% vs 58%, new exam), Global History (35% vs 50%), US History (12% vs 42%), Algebra I (19% vs 37%), Chemistry (14% vs 38%, old exam) and Earth and Space Sciences (0% vs 14%, new exam). Geometry is level (38% vs 37%).](../reports/charts/images/f6_regents_mastery.png)
 
-| Mastery, 2026 | Croton | Low-need districts |
-| --- | --- | --- |
-| English (new exam) | 52% | 58% |
-| Global History | 35% | 50% |
-| US History | 12% | 42% |
-| Algebra I | 19% | 37% |
-| Geometry | 38% | 37% |
-| Chemistry (old exam) | 14% | 38% |
-| Earth and Space Sciences (new exam) | 0% | 14% |
-
-- **English:** the gap on the new exam is within chance. Counting both versions, it is 50% vs 60%. Croton’s English mastery rate was 65% in 2022.
-- **US History:** as with the pass rate, this covers only the 14-33 students a year who sit the exam, not the whole class ([how students move through their courses](../courses/README.md#what-the-exam-counts-show)).
-- **Algebra I:** Croton’s mastery rate fell from 30% in 2022 to 19% in 2026, while low-need districts’ went from 33% to 37%. At PVC the number reaching mastery stayed within its usual range in 2026 as nearly the whole grade took the exam ([Algebra I write-up](../algebra/algebra-report.md#about-20-more-students-passed-and-about-20-more-did-not)).
-- **Geometry, the exception:** roughly level in 2026 (38% vs 37%), but Croton’s lead over low-need districts in mastery went from 31 points in 2022 to about 1.
-- **Chemistry:** 14% vs 38% on the same (old) exam; 35% in low-need districts counting both versions.
-- **Earth and Space Sciences:** 0% vs 14% on the same exam (18% counting the old Earth Science exam too). None of Croton’s 32 takers reached the top level. The new Regents exams are scored in five levels, and Level 5 is mastery; older exams, such as the Chemistry exam Croton’s students took in 2026, use four, with mastery at Level 4.
-- **Biology:** Croton has no 2026 result. None of its students took the new exam, and too few (11) took the old Living Environment exam to show.
+The 2026 mastery rates for each exam are in the [table of 2026 results](#regents-exams-in-2026-level-or-ahead-on-three-behind-on-four-in-passing-behind-on-most-in-mastery), and each exam’s mastery record is in its section under [Pass rates since 2018](#pass-rates-since-2018-exam-by-exam). Geometry is the exception: roughly level in 2026, but Croton’s mastery lead over low-need districts went from 31 points in 2022 to about 1.
 
 ## Global History mastery: the first year with the new 9th-grade course
 
@@ -147,11 +141,25 @@ Since 2024-25 a team-taught 9th-grade course called “Connections” (renamed �
 
 ![Croton’s grade 5 science results are close to low-need districts’ and well above the state’s: 48%, 68% and 60% in 2024-2026, against 55%, 66% and 65% for low-need districts and 35%, 45% and 45% statewide.](../reports/charts/images/f7_science.png)
 
-- **Grade 5:** on the new grade 5 science test (from 2024), Croton went 48% → 68% → 60%, close to low-need districts (55% → 66% → 65%) and well above the state (35% → 45% → 45%). The 6-point gap with low-need districts in 2026 is within chance, and so is the gap over 2024-2026 pooled. Economically disadvantaged students were 26 points behind the same group in low-need districts over 2024-2026, though the group is tiny ([economically disadvantaged write-up](../disadvantaged/economically-disadvantaged-report.md#economically-disadvantaged-students-trailed-on-three-science-regents-exams)).
-- **Grade 8 science can’t be compared fairly.** In 2026, 79% of Croton’s 8th graders were proficient on the state grade 8 test. The state reports 83% for low-need districts. That figure also counts their 8th graders who took a Regents science exam instead of the grade 8 test, and most of their 8th graders took a Regents exam or weren’t tested. The two groups are scored against different passing bars, so this is the same problem as in grade 8 math (see the [Algebra I write-up](../algebra/algebra-report.md#other-districts-top-8th-graders-skip-the-grade-8-test)). Earlier years can’t be compared either: through 2025, Croton’s 8th graders took the Living Environment Regents instead of the state grade 8 test.
-- **The 8th-grade Regents ended.** Croton’s 8th graders, about 120 a year, took the Living Environment Regents through 2024-25 and stopped in 2025-26 ([November 21, 2024 work session, 21:16](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=1276s)). (Living Environment was replaced by the new Life Science: Biology Regents in 2025; they appear here as “Living Environment” and “the new Biology exam”.) Croton’s 8th graders took the state grade 8 science test instead, and Biology becomes the 9th-grade science course for all students (from 2026-27, the first class without 8th-grade Living Environment; [same session, 28:32](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=1712s)). Croton has no published results for the new Biology exam.
+### Grade 5: close to low-need districts
 
-**Where the science changes came from.** At the November 21, 2024 work session, John Griffiths, then assistant superintendent (see [Algebra for All](../algebra/algebra-report.md#algebra-for-all-nearly-all-8th-graders-98-now-take-algebra-i)), opened the science and math presentations, introducing “our plans for enhancing two Core Curriculum areas” and the team from PVC and the high school ([video, 1:16](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=76s)). He framed the science changes around the state’s newer science standards and the district’s strategic plan, the Vision Map ([video, 2:25](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=145s)). He told the board that 38% of grades 5-8 science instruction went to preparing for one Regents exam ([video, 9:15](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=555s)). The redesign called for revisiting big ideas in all four middle school years; he added that students should “develop the questions that … drive exploration” ([video, 18:11](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=1091s)). Dropping the 8th grade Living Environment Regents, and Biology for all 9th graders, came out of that redesign, but the PVC and high school principals and teachers presented those parts. The science courses before and after the change are in the [course guide](../courses/README.md#science).
+**On the new grade 5 science test (from 2024), Croton was close to low-need districts and well above the state.** The 6-point gap with low-need districts in 2026 is within chance, and so is the gap over 2024-2026 taken together.
+
+| Grade 5 science, % proficient | 2024 | 2025 | 2026 |
+| --- | --- | --- | --- |
+| Croton-Harmon | 48% | 68% | 60% |
+| Low-need districts | 55% | 66% | 65% |
+| State | 35% | 45% | 45% |
+
+- **Economically disadvantaged students** were 26 points behind the same group in low-need districts over 2024-2026, though the group is tiny ([economically disadvantaged write-up](../disadvantaged/economically-disadvantaged-report.md#economically-disadvantaged-students-trailed-on-three-science-regents-exams)).
+
+### Grade 8: can’t be compared, and the 8th-grade Regents ended
+
+**Croton’s 8th graders, about 120 a year, took the Living Environment Regents through 2024-25 and stopped in 2025-26, and their grade 8 science results can’t be compared fairly with low-need districts’** ([November 21, 2024 work session, 21:16](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=1276s)).
+
+In 2026, Croton’s 8th graders took the state grade 8 science test instead, and 79% were proficient. The state reports 83% for low-need districts, but that figure also counts their 8th graders who took a Regents science exam instead of the grade 8 test, and most of their 8th graders took a Regents exam or weren’t tested. The two groups are scored against different passing bars, the same problem as in grade 8 math (see the [Algebra I write-up](../algebra/algebra-report.md#grade-8-comparisons-overstate-croton-because-other-districts-top-8th-graders-skip-the-grade-8-test)). Earlier years can’t be compared either, because through 2025 Croton’s 8th graders took the Living Environment Regents instead of the state grade 8 test. (Living Environment was replaced by the new Life Science: Biology Regents in 2025; they appear here as “Living Environment” and “the new Biology exam”.) Biology becomes the 9th-grade science course for all students from 2026-27, the first class without 8th-grade Living Environment ([same session, 28:32](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=1712s)). Croton has no published results for the new Biology exam.
+
+**Where the science changes came from.** At the November 21, 2024 work session, John Griffiths, then assistant superintendent (see [Algebra for All](../algebra/algebra-report.md#algebra-for-all-nearly-all-8th-graders-98-now-take-algebra-i)), framed the science redesign around the state’s newer science standards and the district’s strategic plan, the Vision Map, and told the board that 38% of grades 5-8 science instruction went to preparing for one Regents exam ([video, 9:15](https://www.youtube.com/watch?v=HAT-jdNYwlY&t=555s)). Dropping the 8th-grade Living Environment Regents, and Biology for all 9th graders, came out of that redesign, which PVC and high school staff presented; the science courses before and after the change are in the [course guide](../courses/README.md#science).
 
 ## Graduation, college and other outcomes: level with low-need districts, except Advanced Designation
 
@@ -159,14 +167,20 @@ Since 2024-25 a team-taught 9th-grade course called “Connections” (renamed �
 
 **Chart 5. Croton graduates and sends students to college at about low-need districts’ rates, but almost none of its graduates earn Advanced Designation.** Graduation, Advanced Designation (with the other PNW BOCES districts), college, AP, absenteeism and opt-outs, by graduating class or school year, 2016-2026 where available, from NYSED report card, graduation rate and AP/IB data. It is Chart 12 in the main report.
 
-![Croton graduates 91-98% of students on time and sends about 84-88% to college, like low-need districts. Almost none of its graduates have earned Advanced Designation since 2017 (0-1.5%). Most other PNW BOCES districts with a high school are also near zero (10 of 16 at 0-1% in 2025). Their pooled rate fell from 39% to 10%, and it stays above zero because a few districts are far higher.](../reports/charts/images/f8_other_outcomes.png)
+![Croton graduates 91-98% of students on time and sends about 84-88% to college, like low-need districts. Almost none of its graduates have earned Advanced Designation since 2017 (0-1.5%). Most other PNW BOCES districts with a high school are also near zero (10 of 16 at 0-1% in 2025). Their combined rate fell from 39% to 10%, and it stays above zero because a few districts are far higher.](../reports/charts/images/f8_other_outcomes.png)
 
-- **Graduation:** 91-98% on time, at or above low-need districts except for the class of 2023 (91% vs 95%). For the class of 2025, 96% graduated in four years, against 83% statewide and 95% in low-need districts (level). Over the classes of 2022-2025 pooled, the gap with low-need districts can’t be told apart from chance. Economically disadvantaged students, girls and boys show no graduation gap with the same groups in low-need districts ([economically disadvantaged students](../disadvantaged/economically-disadvantaged-report.md#english-global-history-and-ap-close-over-several-years-behind-in-the-latest-years); [girls and boys](../sex/girls-and-boys-report.md#graduation-no-gap-for-either)).
-- **Advanced Designation diplomas:** 36% of the class of 2016, then 0-1.5% for every class since 2017; about 1% (1 of 135) in the class of 2025, against 31% statewide and 55% in low-need districts. Low-need districts statewide are at 55-62%, but most other PNW BOCES districts are near zero too (see [below](#why-almost-no-one-earns-advanced-designation)).
-- **College enrollment:** 84-88% of graduates, about the same as low-need districts.
-- **AP exams scored 3 or higher:** from 67% (2021) to 84.5% (2025) over 2019-2025. Croton was ahead of low-need districts in 2019 and 2020 (by 6 and 3 points), within 3 points in 2021-2023 and 2025, and 10 points lower in 2024. Over 2022-2025 pooled, the gap with low-need districts can’t be told apart from chance. The full AP results are in the [AP write-up](../ap/ap-report.md).
-- **Opt-outs:** Croton’s grades 3-8 reading test opt-out rate (4-7% since 2019, except 13% in 2021) is far below the state’s (15-20%, except 58% in 2021). In math it was 4-10%, except 11% in 2021, against 14-23% statewide (58% in 2021). Low-need districts’ opt-out rates were higher still: 23-30% in reading and 21-28% in math since 2022. So Croton’s results cover nearly all of its students. In low-need districts, they cover only the students who sat the test (see [How to read this report](../reports/how-to-read.md#how-to-read-this-report)).
-- **Chronic absenteeism:** in high school it was 2-11% from 2018 to 2025 (0.4% in 2021), far below the state’s 23-38%. In 2024-25 it was 5% at CHHS, against 31% statewide.
+| Outcome | Croton | Low-need districts | State | Years |
+| --- | --- | --- | --- | --- |
+| On-time graduation (within four years) | 96% | 95% | 83% | Class of 2025 |
+| Advanced Designation diploma | About 1% (1 of 135) | 55% | 31% | Class of 2025 |
+| College enrollment (graduates enrolled the fall after graduating) | 84-88% | About the same | | Classes of 2021-2024 |
+| AP exams scored 3 or higher | 84.5% | Within 3 points | | 2025 |
+| Chronic absenteeism, high school | 5% (2-11% in 2018-2025; 0.4% in 2021) | | 31% (23-38% in 2018-2025) | 2024-25 |
+
+- **Graduation shows no gap for any group.** Croton graduated 91-98% on time, at or above low-need districts except for the class of 2023 (91% vs 95%). Over the classes of 2022-2025 taken together, the gap with low-need districts can’t be told apart from chance. Economically disadvantaged students, girls and boys show no graduation gap with the same groups in low-need districts ([economically disadvantaged students](../disadvantaged/economically-disadvantaged-report.md#english-global-history-and-ap-close-over-several-years-behind-in-the-latest-years); [girls and boys](../sex/girls-and-boys-report.md#graduation-no-gap-for-either)).
+- **AP dipped in 2024.** The share of AP exams scored 3 or higher rose from 67% (2021) to 84.5% (2025) over 2019-2025. Croton was ahead of low-need districts in 2019 and 2020 (by 6 and 3 points), within 3 points in 2021-2023 and 2025, and 10 points lower in 2024. Over 2022-2025 taken together, the gap with low-need districts can’t be told apart from chance. The full AP results are in the [AP write-up](../ap/ap-report.md).
+
+Advanced Designation, 36% of the class of 2016 and 0-1.5% for every class since, is explained [below](#why-almost-no-one-earns-advanced-designation). Chart 5’s opt-out panel is about the grades 3-8 tests; it is discussed in the [grades 3-8 write-up](../grades-3-8/grades-3-8-report.md#what-limits-these-results).
 
 ## Why almost no one earns Advanced Designation
 
@@ -187,17 +201,9 @@ The Advanced Designation diploma requires passing three math exams: the Algebra 
 | 9-22% | Peekskill (9%), Brewster (14%), Mahopac (22%) |
 | 34-70% | Putnam Valley (34%), Yorktown (46%), Briarcliff Manor (70%) |
 
-Source: [NYSED graduation database 2024-25](https://data.nysed.gov/files/gradrate/24-25/gradrate.zip), 4-year outcome. Westchester as a whole was at 15% in the class of 2025. Pooled, the 16 other PNW BOCES districts with a high school fell from 39% (class of 2016) to 10% (class of 2025). Croton’s rate dropped all at once, with the class of 2017 (Chart 5).
+Source: [NYSED graduation database 2024-25](https://data.nysed.gov/files/gradrate/24-25/gradrate.zip), 4-year outcome. Westchester as a whole was at 15% in the class of 2025. Taken together, the 16 other PNW BOCES districts with a high school fell from 39% (class of 2016) to 10% (class of 2025). Croton’s rate dropped all at once, with the class of 2017 (Chart 5).
 
 **What this means:** comparing Croton with the 55-62% statewide low-need average makes it look like an outlier, but it is in line with most other PNW BOCES districts. Croton’s rate fell with the class of 2017, under earlier leadership. Why the high school stopped giving the Algebra II Regents, and whether that still serves students, is an open question for the board. The math courses students take instead are in the [course guide](../courses/README.md#math), and the Regents exams Croton gives and doesn’t give in its [exam counts](../courses/README.md#what-the-exam-counts-show).
-
-## Regents exams changed versions in 2024-2026
-
-**New York replaced most Regents exams between 2024 and 2026, so Croton’s own pass and mastery rates across those years can be compared only roughly. The gap with low-need districts on the same version is the fairer measure.**
-
-- **Which exams changed:** Algebra I (new exam from 2024); Geometry, Earth Science (now Earth and Space Sciences) and Living Environment (now Life Science: Biology) in 2025, when NYSED also began listing US History under a new name; Algebra II, English, Global History (now Global History and Geography), Chemistry and Physics in 2026. The main report’s [table of test changes](../reports/academic-performance-report.md#new-york-rebuilt-its-grades-3-8-tests-four-times-since-2013) lists them with the grades 3-8 changes. In years when old and new versions overlapped (Algebra I 2024; Geometry, Earth Science and Biology 2025; English, Chemistry and Earth Science 2026), each group is compared on the version Croton’s students sat. All of Croton’s 2026 Chemistry takers sat the old exam.
-- **Levels changed too.** The new exams are scored in five levels, with mastery at Level 5; older exams use four, with mastery at Level 4.
-- **Short records on the current exams.** The English, Global History and US History Regents and Geometry mastery have only 1 or 2 years on the current exam.
 
 ## From the class of 2028, students won’t need to pass Regents exams to graduate
 
@@ -210,22 +216,35 @@ On September 14, 2026, the Board of Regents (the state’s education policy boar
 
 ## AP, math beyond Geometry, and the school profile
 
-**Beyond Geometry and Algebra I, the only public comparison of Croton’s high school math with the state or low-need districts is NYSED’s AP results by course (through 2025). They show that Croton’s strongest math students still do well: over 2022-2025, nearly all of its AP calculus exams scored 3 or higher, against 82-84% in the other low-need PNW BOCES districts pooled.**
+**Beyond Geometry and Algebra I, the only public comparison of Croton’s high school math with the state or low-need districts is NYSED’s AP results by course (through 2025). They show that Croton’s strongest math students still do well: over 2022-2025, nearly all of its AP calculus exams scored 3 or higher, against 82-84% in the nearby low-need districts (the other low-need districts in PNW BOCES) taken together.**
 
 These students chose AP, so the results sit alongside the other math findings rather than offsetting them: Croton’s lead over the state in Level 4, the top score on the grades 3-8 math tests, fell from 20 points in 2022 to 8 in 2026 ([main report](../reports/academic-performance-report.md#crotons-lead-in-level-4-top-math-scores-shrank)), and in 2026 it trailed low-need districts in Regents mastery on every exam except Geometry. The high school has almost never given the Algebra II Regents exam: at most one student a year has taken it since 2022 ([above](#why-almost-no-one-earns-advanced-designation)).
 
 - **AP results** against low-need districts and worldwide and New York averages, subject by subject, are in the [AP write-up](../ap/ap-report.md), including [AP math](../ap/ap-report.md#ap-math-nearly-all-calculus-exams-score-3-or-higher-more-than-in-nearby-low-need-districts).
-- **The school profile,** the summary the high school sends colleges, is compared with the other low-need PNW BOCES high schools’ in the [course guide](../courses/README.md#can-a-college-pick-out-crotons-strongest-students), with the main report’s summary under [Croton’s school profile](../reports/academic-performance-report.md#crotons-school-profile-gives-colleges-the-fewest-ways-to-pick-out-its-strongest-students).
+- **The school profile,** the summary the high school sends colleges, is compared with the nearby low-need high schools’ in the [course guide](../courses/README.md#can-a-college-pick-out-crotons-strongest-students), with the main report’s summary under [Croton’s school profile](../reports/academic-performance-report.md#crotons-school-profile-gives-colleges-the-fewest-ways-to-pick-out-its-strongest-students).
 - **How students move through their courses,** which exams each course ends in and what changed in 2025 and 2026, are in the [course guide](../courses/README.md).
 
 ## What limits these results
 
 **Regents results count every exam taken, the groups of takers are small for some exams, and most exams changed versions, so single-year gaps on small exams can be chance and Croton’s own rates across years compare only roughly.**
 
+**Regents exams changed versions in 2024-2026.** New York replaced most Regents exams in those years, so Croton’s own pass and mastery rates across them can be compared only roughly. The gap with low-need districts on the same version is the fairer measure.
+
+| Year | Regents exams that changed |
+| --- | --- |
+| 2024 | Algebra I |
+| 2025 | Geometry, Earth Science (now Earth and Space Sciences) and Living Environment (now Life Science: Biology); NYSED also began listing US History under a new name |
+| 2026 | Algebra II, English, Global History (now Global History and Geography), Chemistry and Physics |
+
+- **Each group is compared on the version Croton’s students sat.** In years when old and new versions overlapped (Algebra I 2024; Geometry, Earth Science and Biology 2025; English, Chemistry and Earth Science 2026), every group is shown on that version. All of Croton’s 2026 Chemistry takers sat the old exam. The main report’s [table of test changes](../reports/academic-performance-report.md#new-york-rebuilt-its-grades-3-8-tests-four-times-since-2013) lists these changes with the grades 3-8 changes.
+- **Levels changed too.** The new exams are scored in five levels, with mastery at Level 5; older exams, such as the Chemistry exam Croton’s students took in 2026, use four, with mastery at Level 4.
+- **Short records on the current exams.** The English, Global History and US History Regents and Geometry mastery have only 1 or 2 years on the current exam.
+
+The other limits:
+
 - **Regents counts are annual.** They count every test taken that year, including 8th graders and retakes. They are not pass rates for a graduating class.
 - **Small groups.** Only 14-33 Croton students a year sit the US History Regents and 32 sat Earth and Space Sciences in 2026, so one student moves those rates by about 3-7 points.
 - **Who sits each exam differs.** Nearly all of Croton’s 8th graders now take Algebra I, while in low-need districts mostly stronger 8th graders do. Croton’s Chemistry takers doubled from 2022 to 2026. US History is taken by a small share of each class at Croton.
-- **Exam versions changed** in 2024-2026 (see [above](#regents-exams-changed-versions-in-2024-2026)).
 - **The English takers jumped** from 139 (2024) to 242 (2025). This was probably two grades testing in one year, but that’s a guess not yet confirmed.
 - **What we can’t tell:** why any of this happened. These are patterns, not proof of cause.
 

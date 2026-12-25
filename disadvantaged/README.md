@@ -14,7 +14,7 @@ The figures are computed in notebooks elsewhere in the repository, because the m
 - [`../trend-adjusted/grades38_by_income.ipynb`](../trend-adjusted/grades38_by_income.ipynb): the longer view from 2016 and grade 5 science (step 21). It rebuilds withheld counts within bounds, so its figures differ slightly from `wealth_timing.ipynb`; [`../trend-adjusted/README.md`](../trend-adjusted/README.md#where-the-economically-disadvantaged-results-are-computed) explains.
 - [`../trend-adjusted/algebra-attempt/algebra1_by_income.ipynb`](../trend-adjusted/algebra-attempt/algebra1_by_income.ipynb): Algebra I by income group.
 - [`../trend-adjusted/high_school_by_income.ipynb`](../trend-adjusted/high_school_by_income.ipynb): Regents, graduation and AP by income group (step 19).
-- Charts: [`../reports/charts/charts.ipynb`](../reports/charts/charts.ipynb) and [`../initiatives/charts/charts.ipynb`](../initiatives/charts/charts.ipynb).
+- Charts: [`charts/charts.ipynb`](charts/charts.ipynb) draws every area side by side for economically disadvantaged and other students (`charts/images/all_areas_by_income.png`, values in `charts/data/all_areas_by_income.csv`; it reads `../trend-adjusted/data/high_school_by_income.csv` and `grades38_by_income_pooled.csv`, which those notebooks write). The other charts come from [`../reports/charts/charts.ipynb`](../reports/charts/charts.ipynb) and [`../initiatives/charts/charts.ipynb`](../initiatives/charts/charts.ipynb).
 
 **Limits**
 - The groups are small (often a few dozen students a year), so single-year gaps are uncertain.

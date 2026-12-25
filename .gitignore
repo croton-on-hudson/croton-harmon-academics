@@ -35,3 +35,6 @@ reports/charts/grad_files/
 
 # Built PDF (scripts/build_pdf.py)
 pdf/
+
+# Meeting texts (may name teachers; see meetings/README.md)
+meetings/text/

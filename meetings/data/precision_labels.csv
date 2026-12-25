@@ -1,0 +1,1331 @@
+sample,key,start,match,genuine,note
+academics: subjects,tiyblN9sFRo,89019,Art,0,misheard place name
+academics: subjects,HAT-jdNYwlY,71436,engineering,1,engineering as course pathway
+academics: subjects,MqDUuLOvLbQ,13162,English,1,English teacher position
+academics: subjects,zpZPkR6V4yg,27098,art,1,art teacher/program
+academics: subjects,TzciddgWZcE,18915,math,1,kindergarten math curriculum
+academics: subjects,HAT-jdNYwlY,75213,algebra,1,linear algebra course
+academics: subjects,HAT-jdNYwlY,70214,algebra,1,algebra for all course
+academics: subjects,KowD7MxfTaw,45392,Spanish,1,Spanish FLES program
+academics: subjects,v0IqVG732zQ,92232,reading,1,students reading together in school
+academics: subjects,BilOVtaFHaw,38412,geometry,1,geometry course
+academics: subjects,eUDigHQncn8,80174,ELA,1,ELA proficiency
+academics: subjects,P87mPkILFtk,25880,English,1,English language learners
+academics: subjects,P87mPkILFtk,26002,English,1,learning English (ENL)
+academics: subjects,SqeNrOuImwo,13012,reading,1,AIS reading services
+academics: subjects,uSlP_QSKds0,17429,math,1,math standards
+academics: subjects,hcHLXD5_vtE,26364,music,1,music class
+academics: subjects,HAT-jdNYwlY,13210,science,1,science instruction
+academics: subjects,uSlP_QSKds0,119590,engineering,1,"engineering study interest, math sequence"
+academics: subjects,HAT-jdNYwlY,4172,science,1,science instruction
+academics: subjects,Y_KIyzHCnbs,118755,literacy,1,seal of biliteracy
+academics: tests,KowD7MxfTaw,122415,Regents,1,Regents exam grades
+academics: tests,v0IqVG732zQ,103037,report cards,1,report cards
+academics: tests,KowD7MxfTaw,94715,regents,1,Regents results presentation
+academics: tests,Y_KIyzHCnbs,127821,AP,1,AP classes
+academics: tests,zpZPkR6V4yg,10269,SAT,1,SAT test
+academics: tests,KowD7MxfTaw,105625,regents,1,Regents exams
+academics: tests,hcHLXD5_vtE,16478,report card,1,report card redesign
+academics: tests,waIUn3Mm3YM,8669,advanced placement,1,AP courses
+academics: tests,TzciddgWZcE,44073,AP,1,AP exams
+academics: tests,TzciddgWZcE,48595,AP,1,AP environmental curriculum
+academics: tests,uSlP_QSKds0,118386,AP,1,AP course for college admission
+academics: tests,J1-OB8UuQF8,41454,state exams,1,state exams
+academics: tests,v0IqVG732zQ,107692,report card,1,report card
+academics: tests,EEjvJ3ScJ-s,14512,AP,1,AP program
+academics: tests,https://croton.news/transcript/boarddocs-DUQP9H63692D,102343,report card,1,"report cards, teacher workload"
+academics: tests,gAnoJissRaQ,130079,benchmark,1,GPA threshold for admission
+academics: tests,Y_KIyzHCnbs,138039,regent,1,Regents exam requirements
+academics: tests,HAT-jdNYwlY,25516,AP,1,AP biology course
+academics: tests,EEjvJ3ScJ-s,29594,AP,1,AP classes
+academics: tests,https://croton.news/transcript/pan-97efb941-4ea7-4d87-a1a9-b43a00110948,8248,Regents,0,misheard name/title
+academics: achievement,KowD7MxfTaw,96801,scores,1,AP scores
+academics: achievement,0vvFtw4Pyuk,41320,college readiness,1,college readiness
+academics: achievement,Y_KIyzHCnbs,65073,achievement,1,student achievement
+academics: achievement,OCB-OCObhIA,21989,achievements,1,academic results from instructional changes
+academics: achievement,KowD7MxfTaw,121260,scores,1,assessment scores
+academics: achievement,uSlP_QSKds0,44465,grading,1,grading philosophy
+academics: achievement,KowD7MxfTaw,81179,proficiency,1,proficiency rates
+academics: achievement,TzciddgWZcE,52248,proficiency,1,English proficiency
+academics: achievement,_zp0ZXQwIt8,86204,achievement,1,student achievement
+academics: achievement,awSTEKQyTaU,93741,grading,1,yearlong grading
+academics: achievement,v0IqVG732zQ,101203,grading,1,grading and assessment goal
+academics: achievement,https://croton.news/transcript/boarddocs-DVLGRF450EBC,115930,achievement,1,measurable student achievement
+academics: achievement,OCB-OCObhIA,30305,scores,1,ELA scores comparison
+academics: achievement,v0IqVG732zQ,62234,grading,1,grading systems
+academics: achievement,W5r4TvoAzJY,19494,achievement,1,ELA achievement
+academics: achievement,BilOVtaFHaw,59601,grade book,1,rolling grade book
+academics: achievement,awSTEKQyTaU,18881,College admission,1,college admission counseling
+academics: achievement,KowD7MxfTaw,72514,proficiency,1,proficiency rate
+academics: achievement,v0IqVG732zQ,108963,grading,1,grading and reporting
+academics: achievement,https://croton.news/transcript/boarddocs-DVLGRF450EBC,119163,grading,1,assessment and grading
+academics term: reading,v0IqVG732zQ,92232,reading,1,students reading together in school
+academics term: reading,SqeNrOuImwo,13012,reading,1,AIS reading services
+academics term: reading,awSTEKQyTaU,82380,reading,0,"garbled, likely mishearing; unclear"
+academics term: reading,3JzGYFFFFFk,83942,reading,1,students' reading stamina; unclear
+academics term: reading,dH6Bg1ukVt8,50251,reading,0,blueprint reading staff training
+academics term: reading,URJKEYmqIfw,8621,reading,1,classroom reading assignments
+academics term: reading,VcEJrPb388Q,56893,reading,1,music sight reading
+academics term: reading,waIUn3Mm3YM,33033,reading,1,foundational reading skills
+academics term: reading,_zp0ZXQwIt8,97803,reading,1,reading curriculum materials
+academics term: reading,Y_KIyzHCnbs,194298,reading,0,policy reading
+academics term: art,tiyblN9sFRo,89019,Art,0,misheard place name
+academics term: art,zpZPkR6V4yg,27098,art,1,art teacher/program
+academics term: art,0vvFtw4Pyuk,22552,art,1,art teacher
+academics term: art,_zp0ZXQwIt8,21854,art,1,art department
+academics term: art,ORiC6Qr4XHs,68804,art,0,"likely mishearing, not art"
+academics term: art,P87mPkILFtk,94954,art,1,art club
+academics term: art,K46kzT15Cno,49393,arts,1,arts certification/tenure area
+academics term: art,rOm5ov-M1jU,24684,art,1,music or art teaching
+academics term: art,3JzGYFFFFFk,139286,art,1,art teachers and students
+academics term: art,53vV66enyG8,22171,Art,1,student art exhibition (museum name)
+academics term: music,hcHLXD5_vtE,26364,music,1,music class
+academics term: music,eUDigHQncn8,178650,music,1,music ensemble performance
+academics term: music,P-88M8ja7EA,41374,musical,0,figurative musical interlude
+academics term: music,80ebI973dlU,2673,Music,0,caption sound tag
+academics term: music,hcHLXD5_vtE,76721,music,1,music program
+academics term: music,6DBu2fCHQMo,50564,music,1,winter concert
+academics term: music,6DBu2fCHQMo,111432,music,1,music department
+academics term: music,KPmxBVoOaVo,128610,music,0,"break music, non-academic"
+academics term: music,r013iPHIz4M,54987,music,1,music class collaboration
+academics term: music,xBCca1hZhGs,15266,Music,0,caption sound tag
+academics term: engineering,HAT-jdNYwlY,71436,engineering,1,engineering as course pathway
+academics term: engineering,uSlP_QSKds0,119590,engineering,1,"engineering study interest, math sequence"
+academics term: engineering,HAT-jdNYwlY,46208,engineering,1,studying engineering
+academics term: engineering,HAT-jdNYwlY,28508,engineering,1,engineering pathway
+academics term: engineering,0B3e1RXr8S8,121429,engineering,0,building permit engineering comments
+academics term: engineering,HAT-jdNYwlY,28135,Engineering,1,STEM and engineering courses
+academics term: engineering,HAT-jdNYwlY,9519,engineering,1,science and engineering practices
+academics term: engineering,Y_KIyzHCnbs,150027,engineering,1,principles of engineering course
+academics term: engineering,HAT-jdNYwlY,21966,engineering,1,engineering science standards
+academics term: engineering,HAT-jdNYwlY,3834,engineering,1,engineering content area
+academics term: English,MqDUuLOvLbQ,13162,English,1,English teacher position
+academics term: English,P87mPkILFtk,25880,English,1,English language learners
+academics term: English,P87mPkILFtk,26002,English,1,learning English (ENL)
+academics term: English,HAT-jdNYwlY,25782,English,1,science and English course
+academics term: English,P87mPkILFtk,1749,english,1,English for adults program
+academics term: English,KowD7MxfTaw,113590,English,1,AP English teacher
+academics term: English,0B3e1RXr8S8,48311,english,0,families' home language
+academics term: English,zodeWX25CJ8,4427,English,0,registration language
+academics term: English,Y_KIyzHCnbs,169305,English,0,families' home language
+academics term: English,0B3e1RXr8S8,22292,English,1,Spanish lesson subtitles; unclear
+"academics term: Star, Renaissance",BilOVtaFHaw,155151,STAR assessment,1,STAR assessment
+"academics term: Star, Renaissance",J1-OB8UuQF8,46693,renaissance,1,Renaissance test scores
+"academics term: Star, Renaissance",2-4Ns3qUSeA,47571,star assessment,1,Star assessment data
+"academics term: Star, Renaissance",BilOVtaFHaw,158912,star reading,1,Star reading test
+"academics term: Star, Renaissance",BilOVtaFHaw,156420,STAR assessment,1,STAR assessment
+"academics term: Star, Renaissance",_zp0ZXQwIt8,110713,renaissance,1,Renaissance score
+"academics term: Star, Renaissance",BilOVtaFHaw,128536,STAR tests,1,STAR tests
+"academics term: Star, Renaissance",BilOVtaFHaw,159386,Renaissance,1,Renaissance assessments
+"academics term: Star, Renaissance",0vvFtw4Pyuk,6435,renaissance,0,renaissance man idiom
+"academics term: Star, Renaissance",BilOVtaFHaw,152428,STAR assessment,1,STAR assessment
+academics term: benchmark,gAnoJissRaQ,130079,benchmark,1,GPA threshold for admission
+academics term: benchmark,eUDigHQncn8,83809,benchmark,1,performance benchmark on results
+academics term: benchmark,_zp0ZXQwIt8,104828,benchmarks,1,academic improvement targets
+academics term: benchmark,nOQ29N6LlSk,14911,benchmark,0,figurative benchmark of excellence
+academics term: benchmark,v0IqVG732zQ,83658,benchmarks,1,skill mastery benchmarks
+academics term: benchmark,uSlP_QSKds0,40574,benchmarks,1,student skill benchmarks
+academics term: benchmark,_zp0ZXQwIt8,104625,benchmarking,1,academic improvement targets
+academics term: benchmark,Y_KIyzHCnbs,117759,benchmarks,1,assessment benchmarks
+academics term: benchmark,P-88M8ja7EA,104616,benchmarks,0,administrator evaluation criteria
+academics term: benchmark,P-88M8ja7EA,16849,benchmarks,0,administrator evaluation criteria
+academics term: achievement,Y_KIyzHCnbs,65073,achievement,1,student achievement
+academics term: achievement,OCB-OCObhIA,21989,achievements,1,academic results from instructional changes
+academics term: achievement,_zp0ZXQwIt8,86204,achievement,1,student achievement
+academics term: achievement,https://croton.news/transcript/boarddocs-DVLGRF450EBC,115930,achievement,1,measurable student achievement
+academics term: achievement,W5r4TvoAzJY,19494,achievement,1,ELA achievement
+academics term: achievement,tiyblN9sFRo,46868,achievements,0,sports team achievements
+academics term: achievement,OSzQOCgd-nA,15304,achievement,1,student achievement
+academics term: achievement,2-4Ns3qUSeA,45892,achievement,1,academic achievement
+academics term: achievement,OSzQOCgd-nA,29098,achievement,1,student achievement report
+academics term: achievement,KowD7MxfTaw,29131,achievement,1,student achievement data
+academics term: scores,KowD7MxfTaw,96801,scores,1,AP scores
+academics term: scores,KowD7MxfTaw,121260,scores,1,assessment scores
+academics term: scores,OCB-OCObhIA,30305,scores,1,ELA scores comparison
+academics term: scores,KowD7MxfTaw,66900,scores,1,reading test scores
+academics term: scores,uSlP_QSKds0,56991,scores,1,reading/Star scores
+academics term: scores,2-4Ns3qUSeA,49842,Regents scores,1,AP and Regents scores
+academics term: scores,BilOVtaFHaw,155903,test scores,1,test scores
+academics term: scores,nhy9LX-eaOo,54323,test scores,1,standardized test scores
+academics term: scores,TzciddgWZcE,42833,average scores,1,AP average scores
+academics term: scores,TzciddgWZcE,49115,scores,1,AP scores
+"academics term: grades, GPA",uSlP_QSKds0,44465,grading,1,grading / grade book
+"academics term: grades, GPA",awSTEKQyTaU,93741,grading,1,grading / grade book
+"academics term: grades, GPA",v0IqVG732zQ,101203,grading,1,grading / grade book
+"academics term: grades, GPA",v0IqVG732zQ,62234,grading,1,grading / grade book
+"academics term: grades, GPA",BilOVtaFHaw,59601,grade book,1,grading / grade book
+"academics term: grades, GPA",v0IqVG732zQ,108963,grading,1,grading / grade book
+"academics term: grades, GPA",https://croton.news/transcript/boarddocs-DVLGRF450EBC,119163,grading,1,grading / grade book
+"academics term: grades, GPA",BilOVtaFHaw,63512,grade books,1,grading / grade book
+"academics term: grades, GPA",awSTEKQyTaU,113084,grade book,1,grading / grade book
+"academics term: grades, GPA",cBTo3vCudiQ,19376,grading,1,grading / grade book
+"academics term: AP, in all caption files",uSlP_QSKds0,118386,AP,1,AP course/exam
+"academics term: AP, in all caption files",MqDUuLOvLbQ,35706,AP,1,AP course/exam
+"academics term: AP, in all caption files",HAT-jdNYwlY,33753,AP,1,AP course/exam
+"academics term: AP, in all caption files",80ebI973dlU,8631,AP,1,AP course/exam
+"academics term: AP, in all caption files",lxE06e6IiXQ,27993,AP,1,AP course/exam
+"academics term: AP, in all caption files",v0IqVG732zQ,40668,AP,1,AP course/exam
+"academics term: AP, in all caption files",HAT-jdNYwlY,73251,AP,1,AP course/exam
+"academics term: AP, in all caption files",v0IqVG732zQ,41319,AP,1,AP course/exam
+"academics term: AP, in all caption files",nOQ29N6LlSk,57860,AP,1,AP course/exam
+"academics term: AP, in all caption files",HAT-jdNYwlY,25786,AP,1,AP course/exam
+"academics term: AP, in all caption files",HAT-jdNYwlY,76370,AP,1,AP course/exam
+"academics term: AP, in all caption files",HAT-jdNYwlY,33568,AP,1,AP course/exam
+"academics term: AP, in all caption files",P87mPkILFtk,108708,AP,1,AP course/exam
+"academics term: AP, in all caption files",v0IqVG732zQ,39287,AP,1,AP course/exam
+"academics term: AP, in all caption files",awSTEKQyTaU,111504,AP,1,AP course/exam
+"academics term: AP, in all caption files",P-88M8ja7EA,98838,AP,1,AP course/exam
+"academics term: AP, in all caption files",lxE06e6IiXQ,27493,advanced placement,1,AP course/exam
+"academics term: AP, in all caption files",HAT-jdNYwlY,33774,AP,1,AP course/exam
+"academics term: AP, in all caption files",v0IqVG732zQ,39429,AP,1,AP course/exam
+"academics term: AP, in all caption files",v0IqVG732zQ,41261,AP,1,AP course/exam
+theme: school spirit and identity,2jkt6HayZek,58881,pride,1,theme sense
+theme: school spirit and identity,Y_KIyzHCnbs,62598,pride,1,pride in district results
+theme: school spirit and identity,W5r4TvoAzJY,12593,congratulations,1,theme sense
+theme: school spirit and identity,53vV66enyG8,106145,celebrate,1,theme sense
+theme: school spirit and identity,ZBtKXK1Astc,1603,spirit,1,theme sense
+theme: school spirit and identity,cBTo3vCudiQ,8227,congratulations,1,theme sense
+theme: school spirit and identity,_5VtZF_E6oo,26955,congratulate,1,theme sense
+theme: school spirit and identity,zpZPkR6V4yg,16857,Congratulations,1,theme sense
+theme: school spirit and identity,2-4Ns3qUSeA,85794,Tiger,1,Tiger-named programme
+theme: school spirit and identity,P-88M8ja7EA,39875,celebrated,1,theme sense
+theme: school spirit and identity,Y_KIyzHCnbs,51995,celebrate,1,theme sense
+theme: school spirit and identity,zpZPkR6V4yg,915,Tigers,1,theme sense
+theme: school spirit and identity,cBTo3vCudiQ,22480,Tiger,1,theme sense
+theme: school spirit and identity,0vvFtw4Pyuk,4674,congratulations,1,theme sense
+theme: school spirit and identity,https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,29449,Tiger,1,once a Tiger always a Tiger
+theme: school spirit and identity,3JzGYFFFFFk,2134,celebrates,1,theme sense
+theme: school spirit and identity,2-4Ns3qUSeA,12629,Tiger,1,Tiger club
+theme: school spirit and identity,6DBu2fCHQMo,16326,congratulations,1,theme sense
+theme: school spirit and identity,https://croton.news/transcript/boarddocs-DUQP9H63692D,82201,Congratulations,1,theme sense
+theme: school spirit and identity,uSlP_QSKds0,114034,Tiger,1,Tiger Tuesday schedule
+theme: physical safety and security,cBTo3vCudiQ,65760,security,1,theme sense
+theme: physical safety and security,ukph4lt6tBo,2893,security,1,theme sense
+theme: physical safety and security,WiKJF3I9b8g,10718,safety,1,"safety protocols, unclear"
+theme: physical safety and security,53vV66enyG8,121558,safety,1,theme sense
+theme: physical safety and security,eUDigHQncn8,116716,security,1,theme sense
+theme: physical safety and security,3JzGYFFFFFk,99734,safety,1,personal physical safety skills
+theme: physical safety and security,VbgEFwXamTo,76847,safety,1,theme sense
+theme: physical safety and security,p27Z1GdnRl8,38638,safety,1,theme sense
+theme: physical safety and security,W5r4TvoAzJY,140536,security,0,data security/privacy contract
+theme: physical safety and security,3JzGYFFFFFk,86795,security,0,cyber security
+theme: physical safety and security,Ti1UprE_RYI,29610,safety,1,theme sense
+theme: physical safety and security,URJKEYmqIfw,128361,Safety,1,theme sense
+theme: physical safety and security,https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,51217,safety,1,theme sense
+theme: physical safety and security,P-88M8ja7EA,91706,safety,0,"health and safety union membership, unclear"
+theme: physical safety and security,Y_KIyzHCnbs,124938,security,0,AP cyber security course
+theme: physical safety and security,6QwiN8psAdw,80886,security,1,security plan for threat
+theme: physical safety and security,VcEJrPb388Q,6205,safety,1,theme sense
+theme: physical safety and security,https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,51254,safety,1,theme sense
+theme: physical safety and security,We2uHv0MhBQ,73747,safety,1,theme sense
+theme: physical safety and security,rOm5ov-M1jU,73469,drill,0,drill sergeant figure of speech
+theme: strategy and innovation,VcEJrPb388Q,22882,passion,1,theme sense
+theme: strategy and innovation,r013iPHIz4M,110758,interdisciplinary,1,theme sense
+theme: strategy and innovation,WiKJF3I9b8g,15480,student voice,1,theme sense
+theme: strategy and innovation,tiyblN9sFRo,6007,North Star,1,theme sense
+theme: strategy and innovation,P-88M8ja7EA,40500,vision map,1,theme sense
+theme: strategy and innovation,yBgf-6v0tCE,1954,vision map,1,theme sense
+theme: strategy and innovation,0B3e1RXr8S8,12831,what school can be,1,theme sense
+theme: strategy and innovation,MqDUuLOvLbQ,11113,vision map,1,theme sense
+theme: strategy and innovation,uSlP_QSKds0,45735,passion,1,theme sense
+theme: strategy and innovation,eUDigHQncn8,172992,student voice,1,theme sense
+theme: strategy and innovation,RRwsK3F-BEQ,55803,innovative,1,theme sense
+theme: strategy and innovation,W5r4TvoAzJY,97210,student voice,1,theme sense
+theme: strategy and innovation,v0IqVG732zQ,99867,passion,0,staff members own interests at assembly
+theme: strategy and innovation,uSlP_QSKds0,86984,Innovative,1,theme sense
+theme: strategy and innovation,MqDUuLOvLbQ,11458,interdisciplinary,1,theme sense
+theme: strategy and innovation,6QwiN8psAdw,41348,passion,1,theme sense
+theme: strategy and innovation,3JzGYFFFFFk,21048,student voice,1,theme sense
+theme: strategy and innovation,r013iPHIz4M,101291,interdisciplinary,1,theme sense
+theme: strategy and innovation,OSzQOCgd-nA,74039,student voices,1,theme sense
+theme: strategy and innovation,https://croton.news/transcript/boarddocs-DVLGRF450EBC,118397,vision map,1,theme sense
+theme: budget and facilities,6QwiN8psAdw,16432,capital,1,theme sense
+theme: budget and facilities,https://croton.news/transcript/boarddocs-DUQP9H63692D,68368,facilities,1,theme sense
+theme: budget and facilities,https://croton.news/transcript/pan-97efb941-4ea7-4d87-a1a9-b43a00110948,42179,budget,1,theme sense
+theme: budget and facilities,80ebI973dlU,50056,capital,1,theme sense
+theme: budget and facilities,a1eC45PYcgw,18295,Facilities,1,facilities director appointment
+theme: budget and facilities,dH6Bg1ukVt8,17397,budget,1,theme sense
+theme: budget and facilities,Azk4gnaXsZo,3907,buses,1,theme sense
+theme: budget and facilities,eUDigHQncn8,179892,budget,1,state/BOCES budget for districts
+theme: budget and facilities,Y_KIyzHCnbs,166487,budget,1,theme sense
+theme: budget and facilities,dH6Bg1ukVt8,30617,buses,1,theme sense
+theme: budget and facilities,VcEJrPb388Q,75521,budget,1,theme sense
+theme: budget and facilities,2jkt6HayZek,50549,facilities,1,theme sense
+theme: budget and facilities,awSTEKQyTaU,88393,budget,1,theme sense
+theme: budget and facilities,Y_KIyzHCnbs,138708,budget,1,theme sense
+theme: budget and facilities,OSzQOCgd-nA,51192,facilities,1,"facilities audit, unclear"
+theme: budget and facilities,OSzQOCgd-nA,81671,budgets,1,theme sense
+theme: budget and facilities,p27Z1GdnRl8,37729,transportation,1,bus transportation incidents
+theme: budget and facilities,awSTEKQyTaU,94619,budget,1,theme sense
+theme: budget and facilities,nOQ29N6LlSk,54089,budget,1,theme sense
+theme: budget and facilities,K46kzT15Cno,11449,budget,1,theme sense
+theme: operations and policy,We2uHv0MhBQ,163617,tenure,1,theme sense
+theme: operations and policy,yC0HurvBcrg,42646,policy,1,theme sense
+theme: operations and policy,0vvFtw4Pyuk,48255,policy,1,theme sense
+theme: operations and policy,W5r4TvoAzJY,89021,policy,1,theme sense
+theme: operations and policy,53vV66enyG8,8807,policy,1,theme sense
+theme: operations and policy,URJKEYmqIfw,110378,policies,1,theme sense
+theme: operations and policy,OCB-OCObhIA,87348,contract,1,theme sense
+theme: operations and policy,rOm5ov-M1jU,5823,policy,1,theme sense
+theme: operations and policy,_zp0ZXQwIt8,55537,policy,1,theme sense
+theme: operations and policy,Ti1UprE_RYI,18451,policy,1,theme sense
+theme: operations and policy,0vvFtw4Pyuk,100699,personnel,1,district personnel
+theme: operations and policy,eUDigHQncn8,119267,policy,1,theme sense
+theme: operations and policy,W5r4TvoAzJY,151762,policy,1,policy services
+theme: operations and policy,Ti1UprE_RYI,141199,policies,1,theme sense
+theme: operations and policy,SqeNrOuImwo,13752,tenure,1,theme sense
+theme: operations and policy,TzciddgWZcE,186787,policy,1,theme sense
+theme: operations and policy,nOQ29N6LlSk,55053,policy,1,theme sense
+theme: operations and policy,nhy9LX-eaOo,69864,policy,1,theme sense
+theme: operations and policy,EEjvJ3ScJ-s,34283,tenure,1,theme sense
+theme: operations and policy,_5VtZF_E6oo,36268,contractual,1,theme sense
+wellbeing: SEL,HAT-jdNYwlY,37923,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,2-4Ns3qUSeA,73440,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,p27Z1GdnRl8,86706,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,awSTEKQyTaU,35237,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,hcHLXD5_vtE,63978,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,uSlP_QSKds0,61487,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,awSTEKQyTaU,36856,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,Ti1UprE_RYI,127914,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,awSTEKQyTaU,18925,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,uSlP_QSKds0,30548,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,hcHLXD5_vtE,54180,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,KPmxBVoOaVo,14289,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,W5r4TvoAzJY,108481,social emotional,1,social-emotional implications of apps
+wellbeing: SEL,J1-OB8UuQF8,19732,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,_zp0ZXQwIt8,111653,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,hcHLXD5_vtE,52205,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,awSTEKQyTaU,19348,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,tiyblN9sFRo,71707,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,p27Z1GdnRl8,12058,social emotional,1,social-emotional learning/needs
+wellbeing: SEL,53vV66enyG8,93419,social emotional,1,social-emotional learning/needs
+"wellbeing: anxiety, stress, depression",eUDigHQncn8,91857,stress,0,stress = emphasis on texts
+"wellbeing: anxiety, stress, depression",a1eC45PYcgw,10719,depressed,1,"emotional state, joking in lesson"
+"wellbeing: anxiety, stress, depression",yC0HurvBcrg,24923,anxiety,1,parent anxiety
+"wellbeing: anxiety, stress, depression",J1-OB8UuQF8,63208,stressful,1,"student stress, college apps"
+"wellbeing: anxiety, stress, depression",P87mPkILFtk,21433,anxious,0,anxious = eager
+"wellbeing: anxiety, stress, depression",p27Z1GdnRl8,46403,stressed,0,stressed = emphasized
+"wellbeing: anxiety, stress, depression",BilOVtaFHaw,69365,anxiety,1,student anxiety about grades
+"wellbeing: anxiety, stress, depression",eUDigHQncn8,20539,anxiety,1,anxiety from screens
+"wellbeing: anxiety, stress, depression",dH6Bg1ukVt8,47525,stress,1,staff stress
+"wellbeing: anxiety, stress, depression",6DBu2fCHQMo,19583,anxious,1,students nervous
+"wellbeing: anxiety, stress, depression",80ebI973dlU,43388,stressful,1,"staff stress, construction project"
+"wellbeing: anxiety, stress, depression",hcHLXD5_vtE,54436,anxiety,1,student anxiety
+"wellbeing: anxiety, stress, depression",KPmxBVoOaVo,77323,stress,0,stress = emphasize
+"wellbeing: anxiety, stress, depression",VbgEFwXamTo,49452,stressful,1,"staff stress, construction"
+"wellbeing: anxiety, stress, depression",eUDigHQncn8,92125,stress,0,stress = emphasis on texts
+"wellbeing: anxiety, stress, depression",URJKEYmqIfw,48123,stress,0,fiscal stress
+"wellbeing: anxiety, stress, depression",rOm5ov-M1jU,53189,stress,0,stress = emphasize
+"wellbeing: anxiety, stress, depression",uSlP_QSKds0,56024,stressful,1,"student stress, testing"
+"wellbeing: anxiety, stress, depression",hcHLXD5_vtE,72555,anxiety,1,student anxiety diagnoses
+"wellbeing: anxiety, stress, depression",nhy9LX-eaOo,20761,anxiety,1,anxiety about finishing project
+"wellbeing: belonging, connection",Xz_xPdxZobI,74140,connection,1,connection and belonging
+"wellbeing: belonging, connection",RsiQIof4ZBs,53747,connection,0,"communication resonance, not social bond"
+"wellbeing: belonging, connection",r013iPHIz4M,58323,connections,1,students connecting with community
+"wellbeing: belonging, connection",https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,30111,connections,1,connections with students
+"wellbeing: belonging, connection",zodeWX25CJ8,124069,connection,0,link between events
+"wellbeing: belonging, connection",eUDigHQncn8,93508,connections,0,curricular link ELA/social studies
+"wellbeing: belonging, connection",awSTEKQyTaU,7042,connection,0,"professional link, unclear"
+"wellbeing: belonging, connection",tiyblN9sFRo,17409,connections,0,"thematic links, unclear"
+"wellbeing: belonging, connection",p27Z1GdnRl8,11411,belonging,1,sense of belonging
+"wellbeing: belonging, connection",rOm5ov-M1jU,28901,connections,0,connecting ideas to class
+"wellbeing: belonging, connection",https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,19131,belonging,1,belonging
+"wellbeing: belonging, connection",EEjvJ3ScJ-s,102468,connection,0,conceptual link
+"wellbeing: belonging, connection",https://croton.news/transcript/pan-97efb941-4ea7-4d87-a1a9-b43a00110948,13469,connection,0,personal connection with job candidates
+"wellbeing: belonging, connection",tiyblN9sFRo,83591,connection,0,connecting cultures as ideas
+"wellbeing: belonging, connection",zpZPkR6V4yg,25752,belonging,1,sense of belonging
+"wellbeing: belonging, connection",p27Z1GdnRl8,88134,connectedness,1,student connectedness
+"wellbeing: belonging, connection",Y_KIyzHCnbs,185400,connection,0,link between event and participation
+"wellbeing: belonging, connection",awSTEKQyTaU,82823,belonging,1,feeling of belonging
+"wellbeing: belonging, connection",P-88M8ja7EA,50978,connections,1,faculty-student connections
+"wellbeing: belonging, connection",Y_KIyzHCnbs,167060,connections,1,relationships with students/families
+wellbeing: climate and culture,zodeWX25CJ8,15743,culture,1,professional school culture
+wellbeing: climate and culture,Azk4gnaXsZo,6379,culture,1,culture of support
+wellbeing: climate and culture,hcHLXD5_vtE,97785,School climate,1,school climate
+wellbeing: climate and culture,r013iPHIz4M,37101,culture,1,district culture
+wellbeing: climate and culture,p27Z1GdnRl8,34908,culture,0,ethnic culture
+wellbeing: climate and culture,0B3e1RXr8S8,72888,culture,0,ethnic/heritage culture in books
+wellbeing: climate and culture,awSTEKQyTaU,80902,culture,1,culture of wellbeing
+wellbeing: climate and culture,r013iPHIz4M,38623,culture,1,collaboration and culture
+wellbeing: climate and culture,p27Z1GdnRl8,72104,culture,1,inclusive building culture
+wellbeing: climate and culture,p27Z1GdnRl8,10951,school climate,1,school climate survey
+wellbeing: climate and culture,https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,6554,culture,1,school culture
+wellbeing: climate and culture,eUDigHQncn8,93890,culture,0,"shared reading curriculum, borderline"
+wellbeing: climate and culture,awSTEKQyTaU,15946,culture,0,heritage event name
+wellbeing: climate and culture,r013iPHIz4M,39028,culture,1,culture and climate of system
+wellbeing: climate and culture,Xz_xPdxZobI,61082,culture,1,district culture
+wellbeing: climate and culture,tiyblN9sFRo,83610,cultures,0,ethnic cultures
+wellbeing: climate and culture,KPmxBVoOaVo,109225,culture,1,innovative organizational culture
+wellbeing: climate and culture,P-88M8ja7EA,42125,culture,1,culture of support
+wellbeing: climate and culture,awSTEKQyTaU,80886,culture,1,culture of wellbeing
+wellbeing: climate and culture,hcHLXD5_vtE,98378,climate survey,1,climate survey
+wellbeing: counseling and support staff,3JzGYFFFFFk,7880,social workers,1,school counseling/support staff
+wellbeing: counseling and support staff,BilOVtaFHaw,83399,counseling,1,school counseling/support staff
+wellbeing: counseling and support staff,r013iPHIz4M,85312,counselor,1,school counseling/support staff
+wellbeing: counseling and support staff,hcHLXD5_vtE,61492,social worker,1,school counseling/support staff
+wellbeing: counseling and support staff,0B3e1RXr8S8,55641,counselors,1,school counseling/support staff
+wellbeing: counseling and support staff,p27Z1GdnRl8,87928,counseling,1,school counseling/support staff
+wellbeing: counseling and support staff,HAT-jdNYwlY,79255,counselor,1,school counseling/support staff
+wellbeing: counseling and support staff,https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,20070,counseling,1,school counseling/support staff
+wellbeing: counseling and support staff,hcHLXD5_vtE,63352,social workers,1,school counseling/support staff
+wellbeing: counseling and support staff,awSTEKQyTaU,67540,psychologist,1,school counseling/support staff
+wellbeing: counseling and support staff,hcHLXD5_vtE,56320,social worker,1,school counseling/support staff
+wellbeing: counseling and support staff,p27Z1GdnRl8,47731,counseling,1,school counseling/support staff
+wellbeing: counseling and support staff,awSTEKQyTaU,100652,counseling,1,school counseling/support staff
+wellbeing: counseling and support staff,hcHLXD5_vtE,60652,social worker,1,school counseling/support staff
+wellbeing: counseling and support staff,hcHLXD5_vtE,61777,social worker,1,school counseling/support staff
+wellbeing: counseling and support staff,awSTEKQyTaU,46380,psychologist,1,school counseling/support staff
+wellbeing: counseling and support staff,tiyblN9sFRo,99749,counselors,1,school counseling/support staff
+wellbeing: counseling and support staff,awSTEKQyTaU,99817,counseling,1,school counseling/support staff
+wellbeing: counseling and support staff,awSTEKQyTaU,36835,counselor,1,school counseling/support staff
+wellbeing: counseling and support staff,yBgf-6v0tCE,14717,counseling,1,school counseling/support staff
+"wellbeing: bullying, DASA",hcHLXD5_vtE,98256,bullying,1,bullying/DASA
+"wellbeing: bullying, DASA",RsiQIof4ZBs,8620,bullied,1,bullying/DASA
+"wellbeing: bullying, DASA",p27Z1GdnRl8,67130,DASA,1,bullying/DASA
+"wellbeing: bullying, DASA",yBgf-6v0tCE,20897,bully,0,"transcription error, likely 'busy'"
+"wellbeing: bullying, DASA",a1eC45PYcgw,14146,bully,1,"bullying via reporting, policy"
+"wellbeing: bullying, DASA",p27Z1GdnRl8,33386,DASA,1,bullying/DASA
+"wellbeing: bullying, DASA",W5r4TvoAzJY,112330,bullying,1,bullying/DASA
+"wellbeing: bullying, DASA",p27Z1GdnRl8,67238,DASA,1,bullying/DASA
+"wellbeing: bullying, DASA",uSlP_QSKds0,65396,bullying,1,bullying/DASA
+"wellbeing: bullying, DASA",J1-OB8UuQF8,11469,bullying,1,bullying/DASA
+"wellbeing: bullying, DASA",uSlP_QSKds0,65694,bullying,1,bullying/DASA
+"wellbeing: bullying, DASA",_5VtZF_E6oo,17837,bullying,1,bullying/DASA
+"wellbeing: bullying, DASA",53vV66enyG8,101701,bullying,1,"bullying sense, adult organization in public comment"
+"wellbeing: bullying, DASA",p27Z1GdnRl8,58241,bullying,1,bullying/DASA
+"wellbeing: bullying, DASA",EEjvJ3ScJ-s,66334,bullying,1,bullying/DASA
+"wellbeing: bullying, DASA",RsiQIof4ZBs,14485,Bullying,1,bullying/DASA
+"wellbeing: bullying, DASA",p27Z1GdnRl8,50993,bullying,1,bullying/DASA
+"wellbeing: bullying, DASA",_5VtZF_E6oo,11697,bullying,1,bullying/DASA
+"wellbeing: bullying, DASA",uSlP_QSKds0,65950,bullying,1,bullying/DASA
+"wellbeing: bullying, DASA",P-88M8ja7EA,85191,bullying,1,bullying/DASA
+wellbeing term: stress,eUDigHQncn8,91857,stress,0,stress = emphasis on texts
+wellbeing term: stress,J1-OB8UuQF8,63208,stressful,1,"student stress, college apps"
+wellbeing term: stress,p27Z1GdnRl8,46403,stressed,0,stressed = emphasized
+wellbeing term: stress,dH6Bg1ukVt8,47525,stress,1,staff stress
+wellbeing term: stress,80ebI973dlU,43388,stressful,1,"staff stress, construction project"
+wellbeing term: stress,KPmxBVoOaVo,77323,stress,0,stress = emphasize
+wellbeing term: stress,VbgEFwXamTo,49452,stressful,1,"staff stress, construction"
+wellbeing term: stress,eUDigHQncn8,92125,stress,0,stress = emphasis on texts
+wellbeing term: stress,URJKEYmqIfw,48123,stress,0,fiscal stress
+wellbeing term: stress,rOm5ov-M1jU,53189,stress,0,stress = emphasize
+wellbeing term: stress,uSlP_QSKds0,56024,stressful,1,"student stress, testing"
+wellbeing term: stress,gAnoJissRaQ,34519,stress,1,reduces student stress
+wellbeing term: stress,J1-OB8UuQF8,62274,stressed,1,seniors stressed
+wellbeing term: stress,eUDigHQncn8,57610,stressed,1,stress about family economics
+wellbeing term: stress,yC0HurvBcrg,44686,stress,0,stress = emphasize
+wellbeing term: connection,Xz_xPdxZobI,74140,connection,1,connection and belonging
+wellbeing term: connection,RsiQIof4ZBs,53747,connection,0,"communication resonance, not social bond"
+wellbeing term: connection,r013iPHIz4M,58323,connections,1,students connecting with community
+wellbeing term: connection,https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,30111,connections,1,connections with students
+wellbeing term: connection,zodeWX25CJ8,124069,connection,0,link between events
+wellbeing term: connection,eUDigHQncn8,93508,connections,0,curricular link ELA/social studies
+wellbeing term: connection,awSTEKQyTaU,7042,connection,0,"professional link, unclear"
+wellbeing term: connection,tiyblN9sFRo,17409,connections,0,"thematic links, unclear"
+wellbeing term: connection,rOm5ov-M1jU,28901,connections,0,connecting ideas to class
+wellbeing term: connection,EEjvJ3ScJ-s,102468,connection,0,conceptual link
+wellbeing term: connection,https://croton.news/transcript/pan-97efb941-4ea7-4d87-a1a9-b43a00110948,13469,connection,0,personal connection with job candidates
+wellbeing term: connection,tiyblN9sFRo,83591,connection,0,connecting cultures as ideas
+wellbeing term: connection,Y_KIyzHCnbs,185400,connection,0,link between event and participation
+wellbeing term: connection,P-88M8ja7EA,50978,connections,1,faculty-student connections
+wellbeing term: connection,Y_KIyzHCnbs,167060,connections,1,relationships with students/families
+wellbeing term: culture,zodeWX25CJ8,15743,culture,1,professional school culture
+wellbeing term: culture,Azk4gnaXsZo,6379,culture,1,culture of support
+wellbeing term: culture,r013iPHIz4M,37101,culture,1,district culture
+wellbeing term: culture,p27Z1GdnRl8,34908,culture,0,ethnic culture
+wellbeing term: culture,0B3e1RXr8S8,72888,culture,0,ethnic/heritage culture in books
+wellbeing term: culture,awSTEKQyTaU,80902,culture,1,culture of wellbeing
+wellbeing term: culture,r013iPHIz4M,38623,culture,1,collaboration and culture
+wellbeing term: culture,p27Z1GdnRl8,72104,culture,1,inclusive building culture
+wellbeing term: culture,https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,6554,culture,1,school culture
+wellbeing term: culture,eUDigHQncn8,93890,culture,0,"shared reading curriculum, borderline"
+wellbeing term: culture,awSTEKQyTaU,15946,culture,0,heritage event name
+wellbeing term: culture,r013iPHIz4M,39028,culture,1,culture and climate of system
+wellbeing term: culture,Xz_xPdxZobI,61082,culture,1,district culture
+wellbeing term: culture,tiyblN9sFRo,83610,cultures,0,ethnic cultures
+wellbeing term: culture,KPmxBVoOaVo,109225,culture,1,innovative organizational culture
+wellbeing: wellbeing,nOQ29N6LlSk,14324,well-being,1,genuine wellbeing
+wellbeing: wellbeing,waIUn3Mm3YM,3350,well-being,1,genuine wellbeing
+wellbeing: wellbeing,hcHLXD5_vtE,94514,wellbeing,1,genuine wellbeing
+wellbeing: wellbeing,yC0HurvBcrg,8724,well-being,1,genuine wellbeing
+wellbeing: wellbeing,_zp0ZXQwIt8,40734,well-being,1,genuine wellbeing
+wellbeing: wellbeing,Ti1UprE_RYI,167181,well-being,1,genuine wellbeing
+wellbeing: wellbeing,3JzGYFFFFFk,116565,wellness,1,genuine wellbeing
+wellbeing: wellbeing,P-88M8ja7EA,22829,well-being,1,genuine wellbeing
+wellbeing: wellbeing,yBgf-6v0tCE,2167,Wellness,1,genuine wellbeing
+wellbeing: wellbeing,Azk4gnaXsZo,16778,wellness,1,"wellness policy, unclear"
+wellbeing: wellbeing,_zp0ZXQwIt8,45611,well-being,1,genuine wellbeing
+wellbeing: wellbeing,cBTo3vCudiQ,18308,well-being,0,"well-being of society, mission text"
+wellbeing: wellbeing,yC0HurvBcrg,61052,well-being,0,food-supply worker well-being
+wellbeing: wellbeing,2-4Ns3qUSeA,88864,Wellness,0,company name
+wellbeing: wellbeing,Y_KIyzHCnbs,206739,wellness,1,health and wellness dept title
+wellbeing: wellbeing,53vV66enyG8,69848,wellness,1,genuine wellbeing
+wellbeing: wellbeing,hcHLXD5_vtE,91487,well-being,1,genuine wellbeing
+wellbeing: wellbeing,_zp0ZXQwIt8,40492,well-being,1,genuine wellbeing
+wellbeing: wellbeing,3JzGYFFFFFk,106855,wellness,1,genuine wellbeing
+wellbeing: wellbeing,3JzGYFFFFFk,134287,wellness,1,genuine wellbeing
+wellbeing: mental health,6DBu2fCHQMo,14634,mental health,1,mental health
+wellbeing: mental health,0B3e1RXr8S8,33655,mental health,1,genuine mental health
+wellbeing: mental health,53vV66enyG8,68650,mental health,1,genuine mental health
+wellbeing: mental health,VcEJrPb388Q,43812,mental health,1,genuine mental health
+wellbeing: mental health,awSTEKQyTaU,99918,mental health,1,genuine mental health
+wellbeing: mental health,hcHLXD5_vtE,74479,Mental Health,1,genuine mental health
+wellbeing: mental health,3JzGYFFFFFk,114930,mental health,1,genuine mental health
+wellbeing: mental health,2jkt6HayZek,7642,mental health,1,genuine mental health
+wellbeing: mental health,_zp0ZXQwIt8,47417,mental health,1,genuine mental health
+wellbeing: mental health,53vV66enyG8,69830,mental health,1,genuine mental health
+wellbeing: mental health,_5VtZF_E6oo,11369,mental health,1,mental health framing
+wellbeing: mental health,J1-OB8UuQF8,19562,mental health,1,genuine mental health
+wellbeing: mental health,hcHLXD5_vtE,67505,Mental Health,1,genuine mental health
+wellbeing: mental health,J1-OB8UuQF8,18938,mental health,1,genuine mental health
+wellbeing: mental health,hcHLXD5_vtE,75925,mental health,1,genuine mental health
+wellbeing: mental health,awSTEKQyTaU,9599,mental health,1,genuine mental health
+wellbeing: mental health,eUDigHQncn8,20386,mental health,1,genuine mental health
+wellbeing: mental health,RsiQIof4ZBs,19192,mental health,1,genuine mental health
+wellbeing: mental health,RRwsK3F-BEQ,44661,mental health,1,mental health
+wellbeing: mental health,W5r4TvoAzJY,53505,mental health,1,genuine mental health
+wellbeing: emotional safety,p27Z1GdnRl8,84975,Emotional safety,1,genuine emotional safety
+wellbeing: emotional safety,p27Z1GdnRl8,41463,emotionally safe,1,genuine emotional safety
+wellbeing: emotional safety,p27Z1GdnRl8,61130,emotionally safe,1,genuine emotional safety
+wellbeing: emotional safety,rOm5ov-M1jU,68185,feel safe,1,genuine emotional safety
+wellbeing: emotional safety,p27Z1GdnRl8,46856,feeling safe,1,genuine emotional safety
+wellbeing: emotional safety,p27Z1GdnRl8,44561,feel safe,1,genuine emotional safety
+wellbeing: emotional safety,Y_KIyzHCnbs,64599,feel safe,1,genuine emotional safety
+wellbeing: emotional safety,p27Z1GdnRl8,27827,feel safe,1,survey feel-safe item
+wellbeing: emotional safety,MqDUuLOvLbQ,80609,feels safe,1,genuine emotional safety
+wellbeing: emotional safety,p27Z1GdnRl8,80417,emotional safety,1,genuine emotional safety
+wellbeing: emotional safety,awSTEKQyTaU,48444,feel safe,1,genuine emotional safety
+wellbeing: emotional safety,Y_KIyzHCnbs,63998,emotionally safe,1,genuine emotional safety
+wellbeing: emotional safety,53vV66enyG8,12467,feel safe,1,genuine emotional safety
+wellbeing: emotional safety,p27Z1GdnRl8,10218,feel safe,1,genuine emotional safety
+wellbeing: emotional safety,p27Z1GdnRl8,47145,emotional safety,1,genuine emotional safety
+wellbeing: emotional safety,p27Z1GdnRl8,83813,emotional safety,1,genuine emotional safety
+wellbeing: emotional safety,p27Z1GdnRl8,79856,emotional safety,1,genuine emotional safety
+wellbeing: emotional safety,rOm5ov-M1jU,17316,feel safe,1,genuine emotional safety
+wellbeing: emotional safety,yBgf-6v0tCE,6624,emotional safety,1,genuine emotional safety
+wellbeing: emotional safety,Y_KIyzHCnbs,133657,feel safe,1,genuine emotional safety
+"wellbeing: kindness, empathy, resilience, mindfulness",yBgf-6v0tCE,20833,mindfulness,1,genuine kindness
+"wellbeing: kindness, empathy, resilience, mindfulness",https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,4694,empathy,1,genuine kindness
+"wellbeing: kindness, empathy, resilience, mindfulness",yBgf-6v0tCE,19935,mindfulness,1,genuine kindness
+"wellbeing: kindness, empathy, resilience, mindfulness",_5VtZF_E6oo,41513,mindful,0,mindful of health care costs
+"wellbeing: kindness, empathy, resilience, mindfulness",tiyblN9sFRo,75417,mindfulness,1,genuine kindness
+"wellbeing: kindness, empathy, resilience, mindfulness",yBgf-6v0tCE,19697,mindful,1,genuine kindness
+"wellbeing: kindness, empathy, resilience, mindfulness",0vvFtw4Pyuk,66007,empathy,0,"colloquial empathy, not SEL"
+"wellbeing: kindness, empathy, resilience, mindfulness",Y_KIyzHCnbs,207654,kindness,1,genuine kindness
+"wellbeing: kindness, empathy, resilience, mindfulness",3JzGYFFFFFk,121157,mindful,0,mindful = attentive
+"wellbeing: kindness, empathy, resilience, mindfulness",yBgf-6v0tCE,20697,mindfulness,1,genuine kindness
+"wellbeing: kindness, empathy, resilience, mindfulness",TzciddgWZcE,27910,empathetic,1,genuine kindness
+"wellbeing: kindness, empathy, resilience, mindfulness",Y_KIyzHCnbs,4220,resilient,1,resilient person
+"wellbeing: kindness, empathy, resilience, mindfulness",2jkt6HayZek,11575,Kindness,1,genuine kindness
+"wellbeing: kindness, empathy, resilience, mindfulness",hcHLXD5_vtE,55301,mindfulness,1,genuine kindness
+"wellbeing: kindness, empathy, resilience, mindfulness",v0IqVG732zQ,94031,empathy,1,genuine kindness
+"wellbeing: kindness, empathy, resilience, mindfulness",2-4Ns3qUSeA,9319,resiliency,0,community resiliency grant
+"wellbeing: kindness, empathy, resilience, mindfulness",a1eC45PYcgw,4049,empathy,1,"empathy, unclear"
+"wellbeing: kindness, empathy, resilience, mindfulness",TzciddgWZcE,143797,empathy,0,"colloquial empathy, not SEL"
+"wellbeing: kindness, empathy, resilience, mindfulness",gAnoJissRaQ,47862,mindful,0,mindful = attentive
+"wellbeing: kindness, empathy, resilience, mindfulness",p27Z1GdnRl8,58794,resilience,1,genuine kindness
+wellbeing: restorative,0B3e1RXr8S8,78092,restorative,1,genuine restorative
+wellbeing: restorative,0B3e1RXr8S8,35309,restorative,1,genuine restorative
+wellbeing: restorative,p27Z1GdnRl8,29502,restorative,1,genuine restorative
+wellbeing: restorative,Y_KIyzHCnbs,101416,restorative,1,genuine restorative
+wellbeing: restorative,p27Z1GdnRl8,45586,restorative,1,genuine restorative
+wellbeing: restorative,0B3e1RXr8S8,34705,restorative,1,genuine restorative
+wellbeing: restorative,0B3e1RXr8S8,78039,restorative,1,genuine restorative
+wellbeing: restorative,0B3e1RXr8S8,36348,restorative,1,genuine restorative
+wellbeing: restorative,p27Z1GdnRl8,20610,restorative,1,genuine restorative
+wellbeing: restorative,awSTEKQyTaU,81108,restorative,1,genuine restorative
+wellbeing: restorative,Y_KIyzHCnbs,101751,restorative,1,genuine restorative
+wellbeing: restorative,0B3e1RXr8S8,82577,restorative,1,genuine restorative
+wellbeing: restorative,W5r4TvoAzJY,152296,restorative,0,unclear service reference
+wellbeing: restorative,0B3e1RXr8S8,36564,restorative,1,genuine restorative
+wellbeing: restorative,W5r4TvoAzJY,1987,restorative,0,restful summer sense
+wellbeing: restorative,Ti1UprE_RYI,3212,restorative,0,restful break sense
+wellbeing: restorative,53vV66enyG8,16791,restorative,1,"restorative recommendations, unclear"
+wellbeing: restorative,0B3e1RXr8S8,34618,restorative,1,genuine restorative
+wellbeing: restorative,p27Z1GdnRl8,47673,restorative,1,genuine restorative
+wellbeing: restorative,0B3e1RXr8S8,81732,restorative,1,genuine restorative
+"wellbeing: whole child, joy, balance",hcHLXD5_vtE,37839,balance,0,balancing experience and money
+"wellbeing: whole child, joy, balance",nOQ29N6LlSk,23440,balance,0,fund balance
+"wellbeing: whole child, joy, balance",_5VtZF_E6oo,834,joyful,1,joyful class
+"wellbeing: whole child, joy, balance",W5r4TvoAzJY,159463,balanced,0,balanced = fair direction
+"wellbeing: whole child, joy, balance",W5r4TvoAzJY,102847,balance,0,"balancing focus/policy, unclear"
+"wellbeing: whole child, joy, balance",cBTo3vCudiQ,32025,balance,0,remainder of amount
+"wellbeing: whole child, joy, balance",https://croton.news/transcript/boarddocs-DUWH7Y472F57,5386,balance,0,fund balance
+"wellbeing: whole child, joy, balance",TzciddgWZcE,157959,balanced,0,balanced with elements
+"wellbeing: whole child, joy, balance",yC0HurvBcrg,32588,balance,0,right balance of feedback
+"wellbeing: whole child, joy, balance",KowD7MxfTaw,11768,balance,0,fund balance
+"wellbeing: whole child, joy, balance",ukph4lt6tBo,6664,balance,0,balance costs
+"wellbeing: whole child, joy, balance",https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,19652,joy,1,joy in student success
+"wellbeing: whole child, joy, balance",KPmxBVoOaVo,110128,whole child,1,whole child
+"wellbeing: whole child, joy, balance",6QwiN8psAdw,17650,balance,0,fund balance
+"wellbeing: whole child, joy, balance",KowD7MxfTaw,16799,balance,0,fund balance
+"wellbeing: whole child, joy, balance",https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,36094,joy,1,joy in student success
+"wellbeing: whole child, joy, balance",uSlP_QSKds0,61466,whole child,1,whole child
+"wellbeing: whole child, joy, balance",ORiC6Qr4XHs,4435,joy,1,joy in school life
+"wellbeing: whole child, joy, balance",URJKEYmqIfw,15740,joy,1,joy in learning
+"wellbeing: whole child, joy, balance",URJKEYmqIfw,55237,balanced,0,balanced budget
+wellbeing term: balance,hcHLXD5_vtE,37839,balance,0,balancing experience and money
+wellbeing term: balance,nOQ29N6LlSk,23440,balance,0,fund/budget balance or other non-SEL
+wellbeing term: balance,W5r4TvoAzJY,159463,balanced,0,balanced = fair direction
+wellbeing term: balance,W5r4TvoAzJY,102847,balance,0,"balancing focus/policy, unclear"
+wellbeing term: balance,cBTo3vCudiQ,32025,balance,0,remainder of amount
+wellbeing term: balance,https://croton.news/transcript/boarddocs-DUWH7Y472F57,5386,balance,0,fund/budget balance or other non-SEL
+wellbeing term: balance,TzciddgWZcE,157959,balanced,0,balanced with elements
+wellbeing term: balance,yC0HurvBcrg,32588,balance,0,right balance of feedback
+wellbeing term: balance,KowD7MxfTaw,11768,balance,0,fund/budget balance or other non-SEL
+wellbeing term: balance,ukph4lt6tBo,6664,balance,0,balance costs
+wellbeing term: balance,6QwiN8psAdw,17650,balance,0,fund/budget balance or other non-SEL
+wellbeing term: balance,KowD7MxfTaw,16799,balance,0,fund/budget balance or other non-SEL
+wellbeing term: balance,URJKEYmqIfw,55237,balanced,0,fund/budget balance or other non-SEL
+wellbeing term: balance,https://croton.news/transcript/boarddocs-DVLGRF450EBC,53766,balanced,0,"balanced system, solar"
+wellbeing term: balance,KowD7MxfTaw,8096,balance,0,fund/budget balance or other non-SEL
+academics: subjects,dJIuN7Nu4R0,108832,music,1,music teacher
+academics: tests,2-4Ns3qUSeA,49842,Regents,1,Regents scores
+academics term: reading,dJIuN7Nu4R0,74272,reading,1,science of reading
+academics term: music,dJIuN7Nu4R0,108832,music,1,music teacher
+academics term: music,msCnU7wCTZ8,97827,music,1,sheet music for classes; unclear
+academics term: music,msCnU7wCTZ8,97498,music,1,music classrooms
+academics term: English,hcHLXD5_vtE,126702,English,1,English course
+academics term: English,eUDigHQncn8,78210,English,1,ELA assessment
+academics term: English,OCB-OCObhIA,17115,English,1,ELA results
+academics term: English,dJIuN7Nu4R0,39690,English,1,English credits
+academics term: English,https://croton.news/transcript/pan-97efb941-4ea7-4d87-a1a9-b43a00110948,52534,English,1,English teacher post
+wellbeing: wellbeing,dJIuN7Nu4R0,67216,well-being,1,student well-being
+wellbeing: wellbeing,dJIuN7Nu4R0,66692,well-being,1,student well-being
+"wellbeing: anxiety, stress, depression",msCnU7wCTZ8,78253,depression,1,student depression
+"wellbeing: anxiety, stress, depression",msCnU7wCTZ8,67501,depression,1,mood/anxiety disorders
+"wellbeing: anxiety, stress, depression",msCnU7wCTZ8,79851,anxious,1,students anxious
+"wellbeing: anxiety, stress, depression",msCnU7wCTZ8,78241,anxiety,1,student anxiety
+"wellbeing: anxiety, stress, depression",yC0HurvBcrg,24688,anxious,1,families anxious
+"wellbeing: anxiety, stress, depression",2jkt6HayZek,17515,lot of stress,1,"staff stress, passing"
+"wellbeing: anxiety, stress, depression",msCnU7wCTZ8,67478,anxiety,1,anxiety disorders
+"wellbeing: anxiety, stress, depression",yBgf-6v0tCE,19532,stressor,1,student stressor
+"wellbeing: belonging, connection",tiyblN9sFRo,50979,strong connections,1,student-coach connections
+"wellbeing: belonging, connection",yBgf-6v0tCE,7006,belonging,1,belonging survey item
+"wellbeing: belonging, connection",We2uHv0MhBQ,2865,belonging,1,book on belonging
+"wellbeing: belonging, connection",Y_KIyzHCnbs,133757,sense of connection,1,sense of connection
+"wellbeing: belonging, connection",dJIuN7Nu4R0,58120,meaningful connection,0,"connection to future, not people"
+"wellbeing: belonging, connection",Xz_xPdxZobI,81675,belonging,1,belonging value
+"wellbeing: belonging, connection",P87mPkILFtk,18559,belonging,1,belonging night
+"wellbeing: belonging, connection",p27Z1GdnRl8,50033,belonging,1,belonging survey
+"wellbeing: belonging, connection",Y_KIyzHCnbs,166972,meaningful connections,1,relationships with students
+"wellbeing: belonging, connection",2jkt6HayZek,8566,belonging,1,belonging of students
+"wellbeing: belonging, connection",p27Z1GdnRl8,74641,connections with students,1,counselor connections
+"wellbeing: belonging, connection",eUDigHQncn8,84742,belonging,1,belonging priority
+"wellbeing: belonging, connection",Y_KIyzHCnbs,100911,belonging,1,belonging middle school
+"wellbeing: belonging, connection",lxE06e6IiXQ,11935,belonging,1,safety and belonging
+"wellbeing: belonging, connection",dJIuN7Nu4R0,54555,meaningful connections,1,connections among community
+"wellbeing: kindness, empathy, resilience, mindfulness",msCnU7wCTZ8,20816,Kindness,1,Kindness Club
+"wellbeing: kindness, empathy, resilience, mindfulness",msCnU7wCTZ8,20797,Kindness,1,Kindness Club
+"wellbeing: kindness, empathy, resilience, mindfulness",a1eC45PYcgw,3733,empathetic,0,"commenter rant, not school wellbeing"
+"wellbeing: kindness, empathy, resilience, mindfulness",yBgf-6v0tCE,20845,mindfulness,1,mindfulness activity
+"wellbeing: kindness, empathy, resilience, mindfulness",We2uHv0MhBQ,2892,kindness,1,kindness theme
+wellbeing: climate and culture,hcHLXD5_vtE,95440,School culture,1,school culture
+wellbeing: climate and culture,v0IqVG732zQ,89697,school culture,1,school culture; unclear
+wellbeing: climate and culture,hcHLXD5_vtE,100394,School climate,1,climate survey
+wellbeing: climate and culture,BilOVtaFHaw,90808,school culture,1,school culture
+wellbeing: climate and culture,Y_KIyzHCnbs,102115,school climate,1,climate data
+wellbeing: climate and culture,nhy9LX-eaOo,38433,culture of respect,1,culture of respect committee
+wellbeing: climate and culture,OCB-OCObhIA,80023,climate survey,1,student climate survey
+wellbeing: climate and culture,hcHLXD5_vtE,119933,school culture,1,school culture
+wellbeing: climate and culture,Y_KIyzHCnbs,104609,school culture,1,school culture
+wellbeing: climate and culture,ORiC6Qr4XHs,66503,culture of respect,1,culture of respect task force
+wellbeing: climate and culture,0B3e1RXr8S8,107573,culture of trust,1,staff culture of trust
+wellbeing: climate and culture,EEjvJ3ScJ-s,68599,positive culture,1,positive culture for students
+wellbeing: climate and culture,p27Z1GdnRl8,46765,school culture,1,supportive school culture
+wellbeing: climate and culture,Y_KIyzHCnbs,134160,school climate,1,school climate
+wellbeing: climate and culture,p27Z1GdnRl8,14638,school climate,1,school climate ratings
+wellbeing: counseling and support staff,msCnU7wCTZ8,73864,psychologists,1,psychologists
+wellbeing: counseling and support staff,msCnU7wCTZ8,8955,counselors,1,counselors
+wellbeing: restorative,lxE06e6IiXQ,12789,restorative,1,restorative response
+wellbeing: restorative,awSTEKQyTaU,81151,restorative,1,restorative practices
+"wellbeing: whole child, joy, balance",gAnoJissRaQ,19349,joy,1,joy at school
+"wellbeing: whole child, joy, balance",J1-OB8UuQF8,56570,whole child,1,whole child
+"wellbeing: whole child, joy, balance",https://croton.news/transcript/pan-97efb941-4ea7-4d87-a1a9-b43a00110948,5886,joyful,0,describes a performance
+"wellbeing: whole child, joy, balance",gAnoJissRaQ,19358,joy,1,joy at school
+"wellbeing: whole child, joy, balance",53vV66enyG8,31765,Joy,1,"joy photo, vision map; unclear"
+"wellbeing: whole child, joy, balance",RRwsK3F-BEQ,54708,joy,1,joy of learning
+"wellbeing: whole child, joy, balance",6QwiN8psAdw,35926,joyful,1,joyful schools
+"wellbeing: whole child, joy, balance",RRwsK3F-BEQ,51913,joy,1,student joy
+"wellbeing: whole child, joy, balance",dJIuN7Nu4R0,27277,joy,0,idiom about budget work
+"wellbeing: whole child, joy, balance",v0IqVG732zQ,4815,whole child,1,whole child
+"wellbeing: whole child, joy, balance",ORiC6Qr4XHs,5859,joyful,0,casual adjective for a day
+"wellbeing: whole child, joy, balance",gAnoJissRaQ,19806,joy,1,joy in classrooms
+"wellbeing: whole child, joy, balance",awSTEKQyTaU,113910,joyful,1,joyful experience
+wellbeing term: stress,2jkt6HayZek,17515,lot of stress,1,"staff stress, passing"
+wellbeing term: stress,yBgf-6v0tCE,19532,stressor,1,student stressor
+wellbeing term: stress,VbgEFwXamTo,48608,so much stress,1,mechanics stress
+wellbeing term: stress,RRwsK3F-BEQ,34004,stressful,1,families stress
+wellbeing term: stress,VbgEFwXamTo,48959,stressful,1,staff stress
+wellbeing term: stress,HAT-jdNYwlY,82060,stress levels,1,student stress levels
+wellbeing term: stress,dH6Bg1ukVt8,47518,lot of stress,1,drivers stress
+wellbeing term: stress,VbgEFwXamTo,49462,stressful,1,staff stress
+wellbeing term: stress,VbgEFwXamTo,48975,stressful,1,staff stress
+wellbeing term: stress,https://croton.news/transcript/boarddocs-DUQP9H63692D,102416,stress level,1,teacher stress
+wellbeing term: stress,KowD7MxfTaw,1536,stressful,1,staff stress over audits
+wellbeing term: connection,tiyblN9sFRo,50979,strong connections,1,student-coach connections
+wellbeing term: connection,Y_KIyzHCnbs,133757,sense of connection,1,sense of connection
+wellbeing term: connection,dJIuN7Nu4R0,58120,meaningful connection,0,"connection to future, not people"
+wellbeing term: connection,Y_KIyzHCnbs,166972,meaningful connections,1,relationships
+wellbeing term: connection,p27Z1GdnRl8,74641,connections with students,1,counselor connections
+wellbeing term: connection,dJIuN7Nu4R0,54555,meaningful connections,1,connections among community
+wellbeing term: connection,dJIuN7Nu4R0,53532,strong connections,0,"links to goals, not people"
+wellbeing term: connection,0B3e1RXr8S8,37896,connections between students,1,students-adults connections
+wellbeing term: connection,awSTEKQyTaU,2853,meaningful connections,1,relationships
+wellbeing term: connection,https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,30100,meaningful connections,1,connections with students
+wellbeing term: connection,RsiQIof4ZBs,49440,connection between staff,1,staff-parent connection
+wellbeing term: connection,URJKEYmqIfw,19469,connections with each other,1,staff connections
+wellbeing term: connection,yC0HurvBcrg,9276,connections with one another,1,community connections
+wellbeing term: connection,BilOVtaFHaw,88492,connection with teachers,0,feedback/communication; unclear
+wellbeing term: connection,J1-OB8UuQF8,16542,human connection,1,human connection
+wellbeing term: culture,hcHLXD5_vtE,95440,School culture,1,school culture
+wellbeing term: culture,v0IqVG732zQ,89697,school culture,1,school culture; unclear
+wellbeing term: culture,P-88M8ja7EA,42125,culture of support,1,athletics culture of support
+wellbeing term: culture,BilOVtaFHaw,90808,school culture,1,school culture
+wellbeing term: culture,nhy9LX-eaOo,38433,culture of respect,1,culture of respect
+wellbeing term: culture,hcHLXD5_vtE,119933,school culture,1,school culture
+wellbeing term: culture,Y_KIyzHCnbs,104609,school culture,1,school culture
+wellbeing term: culture,ORiC6Qr4XHs,66503,culture of respect,1,culture of respect
+wellbeing term: culture,0B3e1RXr8S8,107573,culture of trust,1,staff culture of trust
+wellbeing term: culture,EEjvJ3ScJ-s,68599,positive culture,1,positive culture
+wellbeing term: culture,p27Z1GdnRl8,46765,school culture,1,supportive culture
+wellbeing term: culture,yBgf-6v0tCE,2156,culture of Wellness,1,culture of wellness
+wellbeing term: culture,msCnU7wCTZ8,65796,culture of caring,1,culture of caring
+wellbeing term: culture,W5r4TvoAzJY,106447,culture of respect,1,culture of respect
+wellbeing term: balance,3JzGYFFFFFk,116954,work life balance,1,staff work-life balance
+theme: physical safety and security,p27Z1GdnRl8,113054,safety,1,bus safety
+theme: physical safety and security,Ti1UprE_RYI,54101,safety,1,sidewalk safety
+theme: physical safety and security,z7FgousACwc,20770,safety,1,health and safety committee
+academics: subjects,MwrbOjFfr_w,48114,math,1,genuine use
+academics: tests,ewf4jfPmiTE,27490,ACT,1,genuine use
+academics: achievement,azFXJhYI1lk,18821,test score,1,genuine use
+academics term: reading,UKXeJTgTzl8,29110,reading,0,reading out a vote at the meeting
+academics term: English,azFXJhYI1lk,21881,English,0,family's home language
+"academics term: Star, Renaissance",MwrbOjFfr_w,104883,STAR test,1,genuine use
+academics term: scores,azFXJhYI1lk,18821,test score,1,genuine use
+wellbeing: wellbeing,WgWnUeRfPHE,73144,well-being,1,genuine use
+wellbeing: wellbeing,WgWnUeRfPHE,80382,well-being,1,genuine use
+wellbeing: wellbeing,WgWnUeRfPHE,73966,well-being,1,genuine use
+wellbeing: wellbeing,WgWnUeRfPHE,94669,well-being,1,genuine use
+"wellbeing: belonging, connection",WgWnUeRfPHE,88347,connectedness,1,genuine use
+"wellbeing: belonging, connection",MwrbOjFfr_w,23574,connections with each other,1,genuine use
+"wellbeing: belonging, connection",WgWnUeRfPHE,82745,connection to each other,1,genuine use
+wellbeing: counseling and support staff,WgWnUeRfPHE,69090,counselors,1,genuine use
+wellbeing: restorative,ewf4jfPmiTE,87285,restorative,1,genuine use
+wellbeing: restorative,ewf4jfPmiTE,87545,restorative,1,genuine use
+"wellbeing: bullying, DASA",ewf4jfPmiTE,9550,bullying,1,genuine use
+"wellbeing: bullying, DASA",UKXeJTgTzl8,23364,bullying,1,genuine use
+"wellbeing: bullying, DASA",UKXeJTgTzl8,7681,bullying,1,"bullying at a public meeting, bullying sense"
+"wellbeing: whole child, joy, balance",WgWnUeRfPHE,98499,joy,1,genuine use
+"wellbeing: whole child, joy, balance",WgWnUeRfPHE,50776,whole child,1,genuine use
+"wellbeing: whole child, joy, balance",azFXJhYI1lk,68828,joy,1,genuine use
+wellbeing term: stress,UKXeJTgTzl8,26000,stressed out,1,genuine use
+wellbeing term: stress,UKXeJTgTzl8,26038,stressed out,1,genuine use
+wellbeing term: connection,MwrbOjFfr_w,23574,connections with each other,1,genuine use
+wellbeing term: connection,WgWnUeRfPHE,82745,connection to each other,1,genuine use
+wellbeing term: connection,azFXJhYI1lk,19808,meaningful connection,1,genuine use
+theme: school spirit and identity,ewf4jfPmiTE,16513,celebratory,1,genuine use
+theme: physical safety and security,ewf4jfPmiTE,53798,safety,1,genuine use
+theme: physical safety and security,UKXeJTgTzl8,56376,security,1,"workplace security of staff, unclear"
+theme: physical safety and security,azFXJhYI1lk,7037,safety,1,genuine use
+theme: physical safety and security,zZcQT7FZ-aQ,90418,safety,1,genuine use
+theme: physical safety and security,MwrbOjFfr_w,51929,security,1,genuine use
+theme: physical safety and security,zZcQT7FZ-aQ,74394,Security,1,genuine use
+theme: strategy and innovation,zZcQT7FZ-aQ,93202,innovate,1,genuine use
+theme: strategy and innovation,azFXJhYI1lk,39775,passion,1,genuine use
+theme: strategy and innovation,azFXJhYI1lk,68843,passion,1,genuine use
+theme: budget and facilities,MwrbOjFfr_w,76038,facilities,1,genuine use
+theme: operations and policy,zZcQT7FZ-aQ,67073,contract,1,genuine use
+academics term: reading,eUDigHQncn8,50280,reading,1,reading teacher
+academics term: art,CNdXQbF0ono,74509,arts,1,supporter of the arts programme
+wellbeing: wellbeing,Od598J7lt9U,120193,well-being,1,genuine use
+wellbeing: emotional safety,Od598J7lt9U,58960,feel safe,1,"feel safe questioning, psychological safety, unclear"
+wellbeing: climate and culture,CNdXQbF0ono,36859,school climate,1,genuine use
+wellbeing: climate and culture,CNdXQbF0ono,110225,climate survey,1,genuine use
+wellbeing: climate and culture,Od598J7lt9U,119659,culture of respect,1,culture of respect committee
+wellbeing: restorative,Od598J7lt9U,101733,restorative,1,genuine use
+wellbeing: restorative,Od598J7lt9U,98958,restorative,1,genuine use
+wellbeing term: culture,Od598J7lt9U,119659,culture of respect,1,culture of respect committee
+theme: physical safety and security,Od598J7lt9U,9646,safety,1,facilities safety issue
+theme: strategy and innovation,Od598J7lt9U,29872,passionate,0,"passionate faculty, not strategy language"
+theme: budget and facilities,Od598J7lt9U,23555,bond,1,genuine use
+wellbeing: mental health,IyPY1cz6MUU,46355,mental health,1,graduates mental health
+"wellbeing: kindness, empathy, resilience, mindfulness",IyPY1cz6MUU,68051,empathy,1,
+"wellbeing: kindness, empathy, resilience, mindfulness",IyPY1cz6MUU,65864,empathy,1,
+wellbeing: restorative,IyPY1cz6MUU,37851,restorative,1,
+wellbeing: restorative,IyPY1cz6MUU,71769,restorative,1,
+wellbeing: restorative,IyPY1cz6MUU,54742,restorative,1,
+wellbeing: restorative,IyPY1cz6MUU,41517,restorative,1,
+wellbeing: restorative,IyPY1cz6MUU,46773,restorative,1,
+wellbeing: restorative,IyPY1cz6MUU,35119,restorative,1,
+wellbeing: restorative,IyPY1cz6MUU,42319,restorative,1,
+wellbeing: restorative,IyPY1cz6MUU,33892,restorative,1,
+wellbeing: restorative,IyPY1cz6MUU,40637,restorative,1,
+wellbeing: restorative,IyPY1cz6MUU,64747,restorative,1,
+wellbeing: restorative,IyPY1cz6MUU,71887,restorative,1,
+wellbeing: restorative,IyPY1cz6MUU,72834,restorative,1,
+wellbeing: restorative,IyPY1cz6MUU,55215,restorative,1,
+wellbeing: restorative,IyPY1cz6MUU,47231,restorative,1,
+wellbeing: restorative,IyPY1cz6MUU,44670,restorative,1,
+"academics term: Star, Renaissance",P5i6yDS7XPs,41648,Renaissance,1,
+"academics term: Star, Renaissance",P5i6yDS7XPs,41774,star assessment,1,
+academics term: benchmark,P5i6yDS7XPs,41298,ELA benchmarks,1,
+wellbeing: wellbeing,P5i6yDS7XPs,18056,well-being,1,
+wellbeing: mental health,BiSDBe-K8dM,30555,mental health,1,
+"wellbeing: anxiety, stress, depression",P5i6yDS7XPs,169353,stressful,0,"personal stress buying a vehicle, not school wellbeing"
+"wellbeing: anxiety, stress, depression",P5i6yDS7XPs,50560,anxiety,1,
+"wellbeing: kindness, empathy, resilience, mindfulness",KNxwXsUH6tE,11442,Kindness,1,
+wellbeing: climate and culture,BiSDBe-K8dM,29177,school culture,1,
+"wellbeing: whole child, joy, balance",BiSDBe-K8dM,8186,whole child,1,
+wellbeing term: stress,P5i6yDS7XPs,169353,stressful,0,"personal stress buying a vehicle, not school wellbeing"
+wellbeing term: culture,BiSDBe-K8dM,29177,school culture,1,
+theme: budget and facilities,BiSDBe-K8dM,82779,budget,1,
+theme: operations and policy,P5i6yDS7XPs,1900,personnel,1,
+academics: subjects,bO8TmFJpEf4,18252,American history,1,
+academics: subjects,bO8TmFJpEf4,98500,Spanish,0,language of a translated email
+academics: tests,bO8TmFJpEf4,60255,state assessments,1,
+academics term: reading,bO8TmFJpEf4,62347,reading,0,reading a document
+academics term: English,bO8TmFJpEf4,97975,English,0,language of a translated email
+"wellbeing: belonging, connection",bO8TmFJpEf4,57484,belonging,1,
+"wellbeing: belonging, connection",bO8TmFJpEf4,58512,belonging,1,
+theme: operations and policy,bO8TmFJpEf4,48983,contract,1,
+academics term: English,e1dMc1P7zss,34047,English,1,
+academics term: English,e1dMc1P7zss,34254,English,1,
+wellbeing: SEL,e1dMc1P7zss,2997,social emotional,1,
+"wellbeing: kindness, empathy, resilience, mindfulness",e1dMc1P7zss,7470,empathy,1,
+"academics term: grades, GPA",_6mQ5TOAw0U,52038,grading,1,
+wellbeing: SEL,ViGebwcmanE,24565,social-emotional,1,
+wellbeing: mental health,ViGebwcmanE,64015,mental health,1,
+wellbeing term: stress,_6mQ5TOAw0U,52196,anxiety and stress,1,
+academics term: reading,dClgACR2ajw,115827,reading,1,
+academics term: music,dClgACR2ajw,15347,music,1,
+academics term: English,dClgACR2ajw,70159,English,1,
+wellbeing: counseling and support staff,dClgACR2ajw,54142,counselors,1,
+academics: subjects,BilOVtaFHaw,99614,social studies,1,
+academics: subjects,waIUn3Mm3YM,47546,arts,1,
+academics: subjects,HAT-jdNYwlY,22242,physics,1,
+academics: subjects,KowD7MxfTaw,96269,math,1,
+academics: subjects,KowD7MxfTaw,83605,math,1,
+academics: subjects,yC0HurvBcrg,23024,literacy,1,
+academics: subjects,yC0HurvBcrg,32639,math,0,"colloquial ""my math"", arithmetic"
+academics: subjects,HAT-jdNYwlY,55126,statistics,1,
+academics: subjects,BilOVtaFHaw,144747,math,1,
+academics: tests,HAT-jdNYwlY,73205,ap,1,
+academics: tests,KowD7MxfTaw,117536,AP,1,
+academics: tests,e1dMc1P7zss,78444,ap,1,
+academics: tests,KowD7MxfTaw,97150,AP,1,
+academics: tests,KowD7MxfTaw,96505,AP,1,
+academics: tests,KowD7MxfTaw,117686,Regents,1,
+academics: achievement,BilOVtaFHaw,59505,grade books,1,
+academics: achievement,DsKZMvf7Hb8,84393,grading,1,
+academics: achievement,KowD7MxfTaw,78400,proficiency,1,
+academics: achievement,nOQ29N6LlSk,50553,test scores,1,
+academics: achievement,KowD7MxfTaw,74249,proficiency,1,
+academics: achievement,W5r4TvoAzJY,19916,proficiency,1,
+academics term: reading,waIUn3Mm3YM,27818,reading,1,
+academics term: art,waIUn3Mm3YM,47546,arts,1,
+academics term: art,9wHmgjY2t4Q,89186,arts,1,
+academics term: art,BilOVtaFHaw,124317,Arts,1,
+academics term: music,waIUn3Mm3YM,6657,musical,1,
+academics term: engineering,HAT-jdNYwlY,3945,engineering,1,
+academics term: engineering,HAT-jdNYwlY,16874,engineering,1,
+academics term: engineering,URJKEYmqIfw,58895,engineering,0,engineering services for building work
+academics term: engineering,https://croton.news/transcript/boarddocs-DVLGRF450EBC,31413,engineering,0,energy contractor engineering work
+academics term: engineering,9wHmgjY2t4Q,28379,engineering,1,
+academics term: engineering,r013iPHIz4M,77394,engineering,1,
+academics term: engineering,9wHmgjY2t4Q,28459,engineering,1,
+"academics term: Star, Renaissance",BilOVtaFHaw,129454,Star assessments,1,
+"academics term: Star, Renaissance",BilOVtaFHaw,155545,star math,1,
+"academics term: Star, Renaissance",BilOVtaFHaw,149173,STAR assessment,1,
+"academics term: Star, Renaissance",BilOVtaFHaw,151800,star assessment,1,
+"academics term: Star, Renaissance",BilOVtaFHaw,155984,Renaissance,1,
+academics term: achievement,KowD7MxfTaw,71167,achievement,1,
+academics term: achievement,waIUn3Mm3YM,54397,achievement,1,
+academics term: scores,nOQ29N6LlSk,50553,test scores,1,
+academics term: scores,KowD7MxfTaw,93181,AP scores,1,
+academics term: scores,TzciddgWZcE,49331,scores,1,
+academics term: scores,W5r4TvoAzJY,22512,scores,1,
+"academics term: grades, GPA",BilOVtaFHaw,59505,grade books,1,
+"academics term: grades, GPA",DsKZMvf7Hb8,84393,grading,1,
+"academics term: AP, in all Whisper text",HAT-jdNYwlY,73205,ap,1,
+"academics term: AP, in all Whisper text",KowD7MxfTaw,117536,AP,1,
+"academics term: AP, in all Whisper text",e1dMc1P7zss,78444,ap,1,
+"academics term: AP, in all Whisper text",KowD7MxfTaw,97150,AP,1,
+"academics term: AP, in all Whisper text",KowD7MxfTaw,96505,AP,1,
+"academics term: AP, in all Whisper text",KowD7MxfTaw,93340,AP,1,
+"academics term: AP, in all Whisper text",KowD7MxfTaw,108570,AP,1,
+"academics term: AP, in all Whisper text",KowD7MxfTaw,115224,AP,1,
+"academics term: AP, in all Whisper text",KowD7MxfTaw,98000,AP,1,
+"academics term: AP, in all Whisper text",KowD7MxfTaw,100499,ap,1,
+"academics term: AP, in all Whisper text",KowD7MxfTaw,93181,AP,1,
+"academics term: AP, in all Whisper text",KowD7MxfTaw,116391,AP,1,
+"academics term: AP, in all Whisper text",KowD7MxfTaw,103380,AP,1,
+"academics term: AP, in all Whisper text",KowD7MxfTaw,97252,AP,1,
+"academics term: AP, in all Whisper text",KowD7MxfTaw,97456,AP,1,
+"academics term: AP, in all Whisper text",KowD7MxfTaw,98347,AP,1,
+"academics term: AP, in all Whisper text",KowD7MxfTaw,109626,AP,1,
+"academics term: AP, in all Whisper text",HAT-jdNYwlY,35305,AP,1,
+"academics term: AP, in all Whisper text",KowD7MxfTaw,94154,AP,1,
+"academics term: AP, in all Whisper text",HAT-jdNYwlY,33730,AP,1,
+"academics term: lower-case ap, in all Whisper text",HAT-jdNYwlY,73205,ap,1,
+"academics term: lower-case ap, in all Whisper text",e1dMc1P7zss,78444,ap,1,
+"academics term: lower-case ap, in all Whisper text",KowD7MxfTaw,100499,ap,1,
+"academics term: lower-case ap, in all Whisper text",HAT-jdNYwlY,73312,ap,1,
+"academics term: lower-case ap, in all Whisper text",K46kzT15Cno,33070,ap,1,
+"academics term: PSAT, SAT, ACT, in all Whisper text",zpZPkR6V4yg,10269,SAT,1,
+"academics term: PSAT, SAT, ACT, in all Whisper text",ewf4jfPmiTE,27490,ACT,1,
+"academics term: PSAT, SAT, ACT, in all Whisper text",ewf4jfPmiTE,4429,SAT,1,
+"academics term: PSAT, SAT, ACT, in all Whisper text",msCnU7wCTZ8,15287,PSAT,1,
+"academics term: PSAT, SAT, ACT, in all Whisper text",zpZPkR6V4yg,10281,PSAT,1,
+"academics term: PSAT, SAT, ACT, in all Whisper text",6QwiN8psAdw,31135,SAT,1,
+"academics term: PSAT, SAT, ACT, in all Whisper text",ewf4jfPmiTE,27434,SAT,1,
+"academics term: PSAT, SAT, ACT, in all Whisper text",UKXeJTgTzl8,24277,PSAT,1,
+"academics term: PSAT, SAT, ACT, in all Whisper text",OCB-OCObhIA,4210,ACT,1,
+"academics term: PSAT, SAT, ACT, in all Whisper text",ewf4jfPmiTE,27248,ACT,1,
+"academics term: PSAT, SAT, ACT, in all Whisper text",6QwiN8psAdw,31127,ACT,1,
+"academics term: PSAT, SAT, ACT, in all Whisper text",ewf4jfPmiTE,27240,SAT,1,
+"academics term: PSAT, SAT, ACT, in all Whisper text",zpZPkR6V4yg,10141,SAT,1,
+"academics term: PSAT, SAT, ACT, in all Whisper text",zpZPkR6V4yg,83261,SAT,1,
+"wellbeing term: SEL, in all Whisper text",e1dMc1P7zss,2997,social emotional,1,
+"wellbeing term: SEL, in all Whisper text",ViGebwcmanE,24565,social-emotional,1,
+"wellbeing term: SEL, in all Whisper text",OCB-OCObhIA,24356,social emotional,1,
+"wellbeing term: SEL, in all Whisper text",tiyblN9sFRo,71707,social emotional,1,
+"wellbeing term: SEL, in all Whisper text",ViGebwcmanE,22791,social emotional,1,
+"wellbeing term: SEL, in all Whisper text",e1dMc1P7zss,2798,social emotional,1,
+"wellbeing term: SEL, in all Whisper text",p27Z1GdnRl8,86913,social-emotional,1,
+"wellbeing term: SEL, in all Whisper text",WgWnUeRfPHE,50827,social emotional,1,
+"wellbeing term: SEL, in all Whisper text",9wHmgjY2t4Q,40693,social emotional,1,
+"wellbeing term: SEL, in all Whisper text",IyPY1cz6MUU,62364,social-emotional,1,
+"wellbeing term: SEL, in all Whisper text",9wHmgjY2t4Q,40299,social emotional,1,
+"wellbeing term: SEL, in all Whisper text",p27Z1GdnRl8,85709,SEL,1,
+"wellbeing term: SEL, in all Whisper text",tiyblN9sFRo,29369,social emotional,1,
+"wellbeing term: SEL, in all Whisper text",IyPY1cz6MUU,69287,social emotional,1,
+"wellbeing term: SEL, in all Whisper text",2jkt6HayZek,44785,social emotional,1,
+wellbeing: wellbeing,yC0HurvBcrg,8792,well-being,1,
+wellbeing: wellbeing,XOkG1h0ChuI,34478,wellness,0,building health and wellness (mechanical systems)
+wellbeing: wellbeing,9wHmgjY2t4Q,61595,Wellness,0,"job title, physical education department"
+wellbeing: wellbeing,3JzGYFFFFFk,108774,wellness,1,
+wellbeing: wellbeing,3JzGYFFFFFk,115175,wellness,0,physical education wellness
+wellbeing: wellbeing,3JzGYFFFFFk,109201,wellness,0,physical education course
+wellbeing: SEL,OCB-OCObhIA,24356,social emotional,1,
+wellbeing: SEL,ViGebwcmanE,22791,social emotional,1,
+wellbeing: mental health,p27Z1GdnRl8,85762,mental health,1,
+"wellbeing: anxiety, stress, depression",yC0HurvBcrg,28062,anxious,0,parents anxious about daycare deposits
+"wellbeing: anxiety, stress, depression",HAT-jdNYwlY,83669,stress levels,1,
+"wellbeing: anxiety, stress, depression",BilOVtaFHaw,68198,anxiety,1,
+"wellbeing: anxiety, stress, depression",KowD7MxfTaw,1661,stressful,0,"audits stressful, not school wellbeing"
+"wellbeing: belonging, connection",p27Z1GdnRl8,11078,belonging,1,
+"wellbeing: belonging, connection",p27Z1GdnRl8,83893,belonging,1,
+"wellbeing: belonging, connection",p27Z1GdnRl8,85106,belonging,1,
+"wellbeing: belonging, connection",p27Z1GdnRl8,86947,connectedness,1,
+"wellbeing: belonging, connection",HAT-jdNYwlY,76825,connectedness,0,connectedness of course ideas
+wellbeing: emotional safety,p27Z1GdnRl8,83844,Emotional safety,1,
+wellbeing: emotional safety,p27Z1GdnRl8,27619,emotional safety,1,
+wellbeing: emotional safety,p27Z1GdnRl8,15778,emotionally safe,1,
+wellbeing: emotional safety,p27Z1GdnRl8,46467,emotional safety,1,
+wellbeing: emotional safety,p27Z1GdnRl8,11853,feel safe,1,
+wellbeing: emotional safety,p27Z1GdnRl8,85132,emotional safety,1,
+wellbeing: emotional safety,p27Z1GdnRl8,60023,emotionally safe,1,
+wellbeing: emotional safety,9wHmgjY2t4Q,40779,feel safe,1,
+wellbeing: emotional safety,p27Z1GdnRl8,40838,emotionally safe,1,
+wellbeing: emotional safety,p27Z1GdnRl8,79115,emotional safety,1,
+"wellbeing: kindness, empathy, resilience, mindfulness",OCB-OCObhIA,3296,Kindness,1,
+wellbeing: climate and culture,p27Z1GdnRl8,68542,school climate,1,
+wellbeing: climate and culture,OCB-OCObhIA,76680,climate survey,1,
+wellbeing: climate and culture,p27Z1GdnRl8,9217,School Climate,1,
+wellbeing: climate and culture,p27Z1GdnRl8,11475,school climate,1,
+wellbeing: counseling and support staff,yC0HurvBcrg,5492,counselors,1,
+wellbeing: counseling and support staff,BilOVtaFHaw,81873,counseling,1,
+wellbeing: counseling and support staff,OCB-OCObhIA,4870,Counseling,1,
+wellbeing: counseling and support staff,Ti1UprE_RYI,25105,counseling,1,
+wellbeing: counseling and support staff,HAT-jdNYwlY,80264,counselors,1,
+wellbeing: counseling and support staff,p27Z1GdnRl8,73354,counselor,1,
+wellbeing: counseling and support staff,BilOVtaFHaw,82135,counseling,1,
+wellbeing: restorative,p27Z1GdnRl8,20267,restorative,1,
+wellbeing: restorative,p27Z1GdnRl8,44918,restorative,1,
+"wellbeing: bullying, DASA",p27Z1GdnRl8,32803,DASA,1,
+"wellbeing: bullying, DASA",p27Z1GdnRl8,33207,DASA,1,
+"wellbeing: bullying, DASA",p27Z1GdnRl8,66085,DASA,1,
+"wellbeing: bullying, DASA",p27Z1GdnRl8,50199,bullying,1,
+"wellbeing: whole child, joy, balance",RaddEkRi7T4,1947,whole child,1,
+"wellbeing: whole child, joy, balance",waIUn3Mm3YM,2090,joy,1,
+"wellbeing: whole child, joy, balance",BilOVtaFHaw,98128,joyful,1,
+"wellbeing: whole child, joy, balance",waIUn3Mm3YM,3115,joy,1,
+wellbeing term: stress,HAT-jdNYwlY,83669,stress levels,1,
+wellbeing term: stress,KowD7MxfTaw,1661,stressful,0,"audits stressful, not school wellbeing"
+wellbeing term: connection,ViGebwcmanE,49474,connection with students,1,
+wellbeing term: culture,OCB-OCObhIA,9551,school culture,1,
+wellbeing term: balance,3JzGYFFFFFk,115772,work-life balance,1,
+theme: school spirit and identity,nOQ29N6LlSk,45525,celebrate,1,
+theme: school spirit and identity,9wHmgjY2t4Q,104927,pride,1,
+theme: physical safety and security,3JzGYFFFFFk,98659,safety,1,
+theme: physical safety and security,Ti1UprE_RYI,129459,safety,1,
+theme: physical safety and security,RaddEkRi7T4,15504,safety,1,
+theme: physical safety and security,Ti1UprE_RYI,26645,safety,1,
+theme: strategy and innovation,waIUn3Mm3YM,12298,innovative,0,room name (innovative learning center)
+theme: budget and facilities,XOkG1h0ChuI,12451,budget,1,
+theme: budget and facilities,Ti1UprE_RYI,32286,facilities,1,
+theme: budget and facilities,9wHmgjY2t4Q,52314,turf field,1,
+theme: operations and policy,RaddEkRi7T4,25276,contract,1,
+theme: operations and policy,Ti1UprE_RYI,146860,policy,1,
+theme: operations and policy,Ti1UprE_RYI,18553,policy,1,
+theme: operations and policy,bO8TmFJpEf4,75709,contract,1,
+academics term: engineering,P5i6yDS7XPs,40935,engineering,1,
+academics term: engineering,zpZPkR6V4yg,26810,engineering,1,
+academics term: engineering,URJKEYmqIfw,13979,engineering,0,university school of engineering
+wellbeing: wellbeing,bO8TmFJpEf4,10374,well-being,1,
+wellbeing: wellbeing,BilOVtaFHaw,99911,wellness,1,
+"theme: results and test scores, reappointment pattern (TERMS)",MwrbOjFfr_w,103285,student achievement,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",eUDigHQncn8,80174,ELA proficiency,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",KowD7MxfTaw,92683,ranking,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",bO8TmFJpEf4,60255,state assessments,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",EEjvJ3ScJ-s,27429,US News,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",OCB-OCObhIA,44899,student performance,0,a student performance at an event (photo policy)
+"theme: results and test scores, reappointment pattern (TERMS)",KowD7MxfTaw,78400,proficiency,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",W5r4TvoAzJY,20043,State assessments,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",nOQ29N6LlSk,50553,test scores,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",KowD7MxfTaw,57664,ranking,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",gAnoJissRaQ,117279,academic performance,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",W5r4TvoAzJY,24365,3 through 8,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",awSTEKQyTaU,37896,at grade level,0,"""that grade level"" (no word boundary)"
+"theme: results and test scores, reappointment pattern (TERMS)",_5VtZF_E6oo,148046,high performing,0,"students in a court case, not results"
+"theme: results and test scores, reappointment pattern (TERMS)",J1-OB8UuQF8,41454,state exams,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",azFXJhYI1lk,18821,test score,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",TzciddgWZcE,55339,student achievement,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",Y_KIyzHCnbs,63484,ELA proficiency,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",Y_KIyzHCnbs,138039,regent exam,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",W5r4TvoAzJY,19916,proficiency,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",eUDigHQncn8,81330,State average,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",https://croton.news/transcript/boarddocs-DUQP9H63692D,85020,year over year,0,class sizes year over year
+"theme: results and test scores, reappointment pattern (TERMS)",W5r4TvoAzJY,24194,3 through 8,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",EEjvJ3ScJ-s,22373,ranking,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",2-4Ns3qUSeA,49842,Regents scores,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",2-4Ns3qUSeA,49583,annual report,0,district annual report in general
+"theme: results and test scores, reappointment pattern (TERMS)",EEjvJ3ScJ-s,16906,US News,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",W5r4TvoAzJY,24935,math proficiency,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",nhy9LX-eaOo,54323,test scores,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",uSlP_QSKds0,33428,student performance,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",EEjvJ3ScJ-s,13536,ranking,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",EEjvJ3ScJ-s,29878,US News,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",OCB-OCObhIA,31223,student achievement,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",KowD7MxfTaw,79350,proficiency,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",https://croton.news/transcript/boarddocs-DVLGRF450EBC,118925,Blue Ribbon,0,New York's Blue Ribbon Commission
+"theme: results and test scores, reappointment pattern (TERMS)",dClgACR2ajw,72775,regents exam,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",J1-OB8UuQF8,46583,annual report,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",2-4Ns3qUSeA,46888,state assessments,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",bO8TmFJpEf4,58976,student outcomes,1,test scores or results
+"theme: results and test scores, reappointment pattern (TERMS)",OCB-OCObhIA,18216,proficiency,1,test scores or results
+results part: Blue Ribbon,https://croton.news/transcript/boarddocs-DVLGRF450EBC,118925,Blue Ribbon,0,Blue Ribbon Commission (graduation measures)
+results part: Blue Ribbon,https://croton.news/transcript/boarddocs-DVLGRF450EBC,119364,Blue Ribbon,0,Blue Ribbon Commission (graduation measures)
+results part: Blue Ribbon,MwrbOjFfr_w,16344,Blue Ribbon,1,Blue Ribbon School award
+results part: Blue Ribbon,MqDUuLOvLbQ,78369,blue ribbon,0,Blue Ribbon Commission (graduation measures)
+results part: Blue Ribbon,cBTo3vCudiQ,18811,blue ribbon,0,Blue Ribbon Commission (graduation measures)
+results part: Blue Ribbon,2jkt6HayZek,60248,Blue Ribbon,0,Blue Ribbon Commission (graduation measures)
+results part: Blue Ribbon,UKXeJTgTzl8,3484,Blue Ribbon,1,Blue Ribbon School award
+results part: Blue Ribbon,2jkt6HayZek,60685,Blue Ribbon,0,Blue Ribbon Commission (graduation measures)
+results part: Blue Ribbon,MwrbOjFfr_w,22033,Blue Ribbon,1,Blue Ribbon School award
+results part: Blue Ribbon,UKXeJTgTzl8,10598,Blue Ribbon,1,Blue Ribbon School award
+results part: high-performing,_5VtZF_E6oo,148046,high performing,0,other districts or students in general
+results part: high-performing,VcEJrPb388Q,2192,highest performance,0,other districts or students in general
+results part: high-performing,e1dMc1P7zss,77064,high-performing,0,other districts or students in general
+results part: high-performing,P-88M8ja7EA,66920,high-performing,0,other districts or students in general
+results part: high-performing,6DBu2fCHQMo,33490,high performing,0,other districts or students in general
+results part: high-performing,p27Z1GdnRl8,44165,high-performing,1,high-performing results or districts in a results presentation
+results part: high-performing,eUDigHQncn8,80987,high performing,1,high-performing results or districts in a results presentation
+results part: high-performing,OCB-OCObhIA,19293,high-performing,1,high-performing results or districts in a results presentation
+results part: high-performing,waIUn3Mm3YM,52927,high-performing,0,other districts or students in general
+results part: high-performing,TzciddgWZcE,46894,high performance,1,high-performing results or districts in a results presentation
+results part: academic rigor,https://croton.news/transcript/boarddocs-DVLGRF450EBC,157298,academic rigor,0,"how demanding courses are, not results"
+results part: academic rigor,P-88M8ja7EA,100841,academic rigor,0,"how demanding courses are, not results"
+results part: academic rigor,https://croton.news/transcript/boarddocs-DVLGRF450EBC,144563,academic rigor,0,"how demanding courses are, not results"
+results part: academic rigor,_zp0ZXQwIt8,17550,academic rigor,0,"how demanding courses are, not results"
+results part: academic rigor,P-88M8ja7EA,105937,academic rigor,0,"how demanding courses are, not results"
+results part: academic rigor,https://croton.news/transcript/boarddocs-DVLGRF450EBC,144151,academic rigor,0,"how demanding courses are, not results"
+results part: academic rigor,BilOVtaFHaw,113002,academic rigor,0,"how demanding courses are, not results"
+results part: academic rigor,P-88M8ja7EA,100935,academic rigor,0,"how demanding courses are, not results"
+results part: academic rigor,https://croton.news/transcript/boarddocs-DVLGRF450EBC,143713,academic rigor,0,"how demanding courses are, not results"
+results part: academic rigor,P-88M8ja7EA,99558,academic rigor,0,"how demanding courses are, not results"
+"results part: student performance, outcomes",OCB-OCObhIA,44899,student performance,0,"a student performance (show, concert)"
+"results part: student performance, outcomes",uSlP_QSKds0,33428,student performance,1,student performance or outcomes
+"results part: student performance, outcomes",bO8TmFJpEf4,58976,student outcomes,1,student performance or outcomes
+"results part: student performance, outcomes",3JzGYFFFFFk,40540,student outcomes,1,student performance or outcomes
+"results part: student performance, outcomes",eUDigHQncn8,139229,student performance,1,student performance or outcomes
+"results part: student performance, outcomes",9wHmgjY2t4Q,55435,student performance,0,"a student performance (show, concert)"
+"results part: student performance, outcomes",https://croton.news/transcript/boarddocs-DVLGRF450EBC,135752,student outcomes,1,student performance or outcomes
+"results part: student performance, outcomes",gAnoJissRaQ,116184,student outcomes,1,student performance or outcomes
+"results part: student performance, outcomes",OSzQOCgd-nA,26824,student performance,1,student performance or outcomes
+"results part: student performance, outcomes",J1-OB8UuQF8,36930,student performance,1,student performance or outcomes
+results part: year over year,https://croton.news/transcript/boarddocs-DUQP9H63692D,85020,year over year,0,"class size, pay, goals or projections"
+results part: year over year,e1dMc1P7zss,100733,Year over year,0,"class size, pay, goals or projections"
+results part: year over year,KowD7MxfTaw,59534,year over year,1,results year over year
+results part: year over year,_zp0ZXQwIt8,111232,year over year,0,"class size, pay, goals or projections"
+results part: year over year,_zp0ZXQwIt8,105806,year over year,0,"class size, pay, goals or projections"
+results part: year over year,https://croton.news/transcript/boarddocs-DUQP9H63692D,87862,year over year,1,results year over year
+results part: year over year,e1dMc1P7zss,102127,year over year,0,"class size, pay, goals or projections"
+results part: year over year,https://croton.news/transcript/boarddocs-DUWH7Y472F57,24630,year over year,0,"class size, pay, goals or projections"
+results part: year over year,KowD7MxfTaw,63128,year over year,1,results year over year
+results part: year over year,BiSDBe-K8dM,26772,year over year,0,"class size, pay, goals or projections"
+results part: annual report,2-4Ns3qUSeA,49583,annual report,0,other annual reports or the report in general
+results part: annual report,J1-OB8UuQF8,46583,annual report,1,annual report on student achievement
+results part: annual report,XOkG1h0ChuI,62492,annual report,1,annual report on student achievement
+results part: annual report,CNdXQbF0ono,111037,annual report,1,annual report on student achievement
+results part: annual report,_6mQ5TOAw0U,62462,Annual report,1,annual report on student achievement
+results part: annual report,OSzQOCgd-nA,29073,annual report,1,annual report on student achievement
+results part: annual report,K46kzT15Cno,9977,annual report,0,other annual reports or the report in general
+results part: annual report,_zp0ZXQwIt8,100945,annual report,0,other annual reports or the report in general
+results part: annual report,UKXeJTgTzl8,86022,annual report,1,annual report on student achievement
+results part: annual report,CNdXQbF0ono,110681,annual report,1,annual report on student achievement
+results part: ranking,KowD7MxfTaw,92683,ranking,1,test-score or US News rankings
+results part: ranking,KowD7MxfTaw,57664,ranking,1,test-score or US News rankings
+results part: ranking,EEjvJ3ScJ-s,22373,ranking,1,test-score or US News rankings
+results part: ranking,EEjvJ3ScJ-s,13536,ranking,1,test-score or US News rankings
+results part: ranking,EEjvJ3ScJ-s,13016,ranking,1,test-score or US News rankings
+results part: ranking,eUDigHQncn8,81366,ranking,1,test-score or US News rankings
+results part: ranking,OCB-OCObhIA,19722,ranking,1,test-score or US News rankings
+results part: ranking,KowD7MxfTaw,92209,ranking,1,test-score or US News rankings
+results part: ranking,_zp0ZXQwIt8,41440,ranking,0,ranking of survey priorities
+results part: ranking,KowD7MxfTaw,91909,ranking,1,test-score or US News rankings
+results part: niche,r013iPHIz4M,21984,niche,0,"""more niche things"""
+theme: results and test scores,eUDigHQncn8,80174,ELA proficiency,1,test scores or results
+theme: results and test scores,KowD7MxfTaw,92683,ranking,1,test scores or results
+theme: results and test scores,bO8TmFJpEf4,60255,state assessments,1,test scores or results
+theme: results and test scores,EEjvJ3ScJ-s,27429,US News,1,test scores or results
+theme: results and test scores,KowD7MxfTaw,78400,proficiency,1,test scores or results
+theme: results and test scores,W5r4TvoAzJY,20043,State assessments,1,test scores or results
+theme: results and test scores,nOQ29N6LlSk,50553,test scores,1,test scores or results
+theme: results and test scores,KowD7MxfTaw,57664,ranking,1,test scores or results
+theme: results and test scores,gAnoJissRaQ,117279,academic performance,1,test scores or results
+theme: results and test scores,W5r4TvoAzJY,24365,3 through 8,1,test scores or results
+theme: results and test scores,J1-OB8UuQF8,41454,state exams,1,test scores or results
+theme: results and test scores,azFXJhYI1lk,18821,test score,1,test scores or results
+theme: results and test scores,TzciddgWZcE,55339,student achievement,1,test scores or results
+theme: results and test scores,Y_KIyzHCnbs,63484,ELA proficiency,1,test scores or results
+theme: results and test scores,Y_KIyzHCnbs,138039,regent exam,1,test scores or results
+theme: results and test scores,W5r4TvoAzJY,19916,proficiency,1,test scores or results
+theme: results and test scores,eUDigHQncn8,81330,State average,1,test scores or results
+theme: results and test scores,W5r4TvoAzJY,24194,3 through 8,1,test scores or results
+theme: results and test scores,EEjvJ3ScJ-s,22373,ranking,1,test scores or results
+theme: results and test scores,2-4Ns3qUSeA,49842,Regents scores,1,test scores or results
+theme: results and test scores,EEjvJ3ScJ-s,16906,US News,1,test scores or results
+theme: results and test scores,W5r4TvoAzJY,24935,math proficiency,1,test scores or results
+theme: results and test scores,nhy9LX-eaOo,54323,test scores,1,test scores or results
+theme: results and test scores,uSlP_QSKds0,33428,student performance,1,test scores or results
+theme: results and test scores,EEjvJ3ScJ-s,13536,ranking,1,test scores or results
+theme: results and test scores,EEjvJ3ScJ-s,29878,US News,1,test scores or results
+theme: results and test scores,OCB-OCObhIA,31223,student achievement,1,test scores or results
+theme: results and test scores,KowD7MxfTaw,79350,proficiency,1,test scores or results
+theme: results and test scores,dClgACR2ajw,72775,regents exam,1,test scores or results
+theme: results and test scores,2-4Ns3qUSeA,46888,state assessments,1,test scores or results
+theme: results and test scores,bO8TmFJpEf4,58976,student outcomes,1,test scores or results
+theme: results and test scores,OCB-OCObhIA,18216,proficiency,1,test scores or results
+theme: results and test scores,2-4Ns3qUSeA,47342,student achievement,1,report on student achievement
+theme: results and test scores,KowD7MxfTaw,93181,AP scores,1,AP scores
+theme: results and test scores,Y_KIyzHCnbs,65845,student achievement,1,focus on student achievement
+theme: results and test scores,3JzGYFFFFFk,135457,academic achievement,0,"a scholarship criterion, not results"
+theme: results and test scores,eUDigHQncn8,79088,proficiency,1,proficiency percentages
+theme: results and test scores,Y_KIyzHCnbs,117744,AP data,1,AP data
+theme: results and test scores,P5i6yDS7XPs,11293,proficient,0,proficient use of technology
+theme: results and test scores,KowD7MxfTaw,89495,State tests,1,state tests
+"term: vision map, caption pattern",P-88M8ja7EA,40500,vision map,1,the Vision Map
+"term: vision map, caption pattern",yBgf-6v0tCE,1954,vision map,1,the Vision Map
+"term: vision map, caption pattern",MqDUuLOvLbQ,11113,vision map,1,the Vision Map
+"term: vision map, caption pattern",dH6Bg1ukVt8,68674,Vision mat,1,"misheard ""Vision Map"" (budget session)"
+"term: vision map, caption pattern",https://croton.news/transcript/boarddocs-DVLGRF450EBC,118397,vision map,1,the Vision Map
+"term: vision map, caption pattern",MqDUuLOvLbQ,12009,vision map,1,the Vision Map
+"term: vision map, caption pattern",zodeWX25CJ8,17892,vision map,1,the Vision Map
+"term: vision map, caption pattern",hcHLXD5_vtE,79838,vision map,1,the Vision Map
+"term: vision map, caption pattern",nhy9LX-eaOo,40844,vision map,1,the Vision Map
+"term: vision map, caption pattern",awSTEKQyTaU,74695,vision map,1,the Vision Map
+"term: vision map, caption pattern",ORiC6Qr4XHs,9424,vision map,1,the Vision Map
+"term: vision map, caption pattern",6DBu2fCHQMo,30677,vision map,1,the Vision Map
+"term: vision map, caption pattern",Xz_xPdxZobI,81483,vision map,1,the Vision Map
+"term: vision map, caption pattern",BilOVtaFHaw,92030,vision map,1,the Vision Map
+"term: vision map, caption pattern",0B3e1RXr8S8,16822,vision map,1,the Vision Map
+"term: vision map, caption pattern",v0IqVG732zQ,44584,Vision maap,1,"misheard ""Vision Map"" (budget session)"
+"term: vision map, caption pattern",lxE06e6IiXQ,27874,vision map,1,the Vision Map
+"term: vision map, caption pattern",Azk4gnaXsZo,32179,vision map,1,the Vision Map
+"term: vision map, caption pattern",VbgEFwXamTo,19640,vision map,1,the Vision Map
+"term: vision map, caption pattern",nhy9LX-eaOo,39080,vision map,1,the Vision Map
+validation: academics term: reading,hcHLXD5_vtE,8810,reading,1,reading intervention
+validation: academics term: reading,TzciddgWZcE,3923,reading,0,reading a quote aloud
+validation: academics term: reading,waIUn3Mm3YM,36174,reading,1,reading level
+validation: academics term: reading,0vvFtw4Pyuk,53993,reading,0,reading documents
+validation: academics term: reading,6DBu2fCHQMo,86079,reading,0,reading a figure
+validation: academics term: reading,_zp0ZXQwIt8,124086,reading,1,silent reading
+validation: academics term: reading,waIUn3Mm3YM,49039,reading,1,science of reading
+validation: academics term: reading,gAnoJissRaQ,81922,reading,1,reading programme change
+validation: academics term: reading,dJIuN7Nu4R0,76280,reading,1,reading as a subject
+validation: academics term: reading,P-88M8ja7EA,23311,reading,1,reading levels
+validation: academics term: music,dJIuN7Nu4R0,109440,music,1,general music
+validation: academics term: music,2-4Ns3qUSeA,8095,musician,1,all-state musicians
+validation: academics term: music,P87mPkILFtk,86376,music,1,music performance
+validation: academics term: music,dJIuN7Nu4R0,111852,music,1,music courses
+validation: academics term: music,zZcQT7FZ-aQ,15314,music,1,music honor society
+validation: academics term: music,MwrbOjFfr_w,36125,musical,1,school musical
+validation: academics term: music,zodeWX25CJ8,102684,musical,1,musical instruments
+validation: academics term: music,dJIuN7Nu4R0,105069,music,1,general music
+validation: academics term: music,We2uHv0MhBQ,70173,music,1,music suite renovation
+validation: academics term: music,r013iPHIz4M,59470,music,1,music and dance programme
+validation: academics term: English,dClgACR2ajw,107651,English,0,language spoken at home
+validation: academics term: English,0B3e1RXr8S8,23070,English,0,language of instruction
+validation: academics term: English,OCB-OCObhIA,17026,English,1,English language arts
+validation: academics term: English,TzciddgWZcE,52240,English,1,English proficiency
+validation: academics term: English,P-88M8ja7EA,45557,English,0,language of instruction
+validation: academics term: English,zodeWX25CJ8,3939,English,0,documents in English and Spanish
+validation: academics term: English,0B3e1RXr8S8,24069,English,0,speaking English in class
+validation: academics term: English,dClgACR2ajw,63612,English,0,English language learners
+validation: academics term: English,_5VtZF_E6oo,26087,English,0,English as a second language
+validation: academics term: English,MqDUuLOvLbQ,46857,English,1,English teacher
+validation: academics term: engineering,9wHmgjY2t4Q,33813,engineering,1,engineering in a project
+validation: academics term: engineering,WiKJF3I9b8g,97723,engineering,1,engineering course
+validation: academics term: engineering,WgWnUeRfPHE,27722,engineering,0,value engineering (construction)
+validation: academics term: engineering,msCnU7wCTZ8,96261,engineering,1,engineering programme
+validation: academics term: engineering,MqDUuLOvLbQ,26340,engineering,1,to study engineering
+validation: academics term: engineering,HAT-jdNYwlY,28545,engineering,1,engineering courses
+validation: academics term: engineering,HAT-jdNYwlY,23654,engineering,1,science and engineering practices
+validation: academics term: engineering,HAT-jdNYwlY,9781,engineering,1,science and engineering practices
+validation: academics term: engineering,dJIuN7Nu4R0,51277,Engineering,1,engineering course
+validation: academics term: engineering,HAT-jdNYwlY,28930,engineering,1,engineering pathway
+validation: wellbeing term: stress,https://croton.news/transcript/boarddocs-DUQP9H63692D,102416,stress level,1,teacher stress
+validation: wellbeing term: stress,VbgEFwXamTo,48975,stressful,1,stressful for staff
+validation: wellbeing term: stress,VbgEFwXamTo,49462,stressful,1,stressful for staff
+validation: wellbeing term: stress,UKXeJTgTzl8,26038,stressed out,1,students stressed out
+validation: wellbeing term: connection,3JzGYFFFFFk,60551,human connections,1,human connections
+validation: wellbeing term: connection,p27Z1GdnRl8,73428,connections with students,1,connections with students
+validation: wellbeing term: connection,azFXJhYI1lk,21663,meaningful connection,1,meaningful connection
+validation: wellbeing term: connection,gAnoJissRaQ,114169,human connection,0,connection to AI
+validation: wellbeing term: connection,WgWnUeRfPHE,81821,meaningful connection,1,meaningful connection
+validation: wellbeing term: connection,p27Z1GdnRl8,42997,emotional connection,1,emotional connection
+validation: wellbeing term: connection,J1-OB8UuQF8,16542,human connection,1,human connection
+validation: wellbeing term: connection,URJKEYmqIfw,135942,connections with children,1,connections with children
+validation: wellbeing term: connection,MwrbOjFfr_w,1114,connection with each other,1,connection with each other
+validation: wellbeing term: connection,eUDigHQncn8,17711,human connection,1,human connection
+validation: wellbeing term: culture,r013iPHIz4M,74647,culture of wellness,1,culture of wellness
+validation: wellbeing term: culture,msCnU7wCTZ8,69559,culture of acceptance,1,culture of acceptance
+validation: wellbeing term: culture,lxE06e6IiXQ,13644,culture of belonging,1,culture of belonging
+validation: wellbeing term: culture,2jkt6HayZek,44829,school culture,1,school culture
+validation: wellbeing term: culture,SV6qLVv43tc,65879,Culture of Respect,1,Culture of Respect group
+validation: wellbeing term: culture,BilOVtaFHaw,89417,school culture,1,school culture
+validation: wellbeing term: culture,Od598J7lt9U,44280,Culture of Respect,1,Culture of Respect group
+validation: wellbeing term: culture,IyPY1cz6MUU,40684,culture of support,1,culture of support
+validation: wellbeing term: culture,p27Z1GdnRl8,69252,school culture,1,school culture
+validation: wellbeing term: culture,Y_KIyzHCnbs,164387,culture of wellness,1,culture of wellness
+"validation: wellbeing term: wellbeing, wellness",2jkt6HayZek,6642,well-being,1,culture of well-being
+"validation: wellbeing term: wellbeing, wellness",K46kzT15Cno,18626,well-being,1,well-being of students
+"validation: wellbeing term: wellbeing, wellness",_zp0ZXQwIt8,40572,well-being,1,student well-being
+"validation: wellbeing term: wellbeing, wellness",3JzGYFFFFFk,132106,wellness,0,wellness as nutrition
+"validation: wellbeing term: wellbeing, wellness",r013iPHIz4M,74623,well-being,1,well-being
+"validation: wellbeing term: wellbeing, wellness",zpZPkR6V4yg,74961,well-being,0,"garbled, not wellbeing"
+"validation: wellbeing term: wellbeing, wellness",Y_KIyzHCnbs,70072,well-being,1,culture of well-being
+"validation: wellbeing term: wellbeing, wellness",3JzGYFFFFFk,132859,wellness,0,wellness as nutrition
+"validation: wellbeing term: wellbeing, wellness",nOQ29N6LlSk,14476,well-being,1,well-being
+"validation: wellbeing term: wellbeing, wellness",yC0HurvBcrg,72011,well-being,0,worker well-being in purchasing
+"validation: wellbeing: anxiety, stress, depression",msCnU7wCTZ8,67478,anxiety,1,anxiety disorders
+"validation: wellbeing: anxiety, stress, depression",53vV66enyG8,9516,anxiety,1,anxiety
+"validation: wellbeing: anxiety, stress, depression",gAnoJissRaQ,86768,anxiety,1,anxiety disorder
+"validation: wellbeing: anxiety, stress, depression",HAT-jdNYwlY,57578,anxiety,1,source of anxiety
+"validation: wellbeing: anxiety, stress, depression",https://croton.news/transcript/boarddocs-DUQP9H63692D,102416,stress level,1,teacher stress
+"validation: wellbeing: anxiety, stress, depression",yC0HurvBcrg,28294,anxiety,1,reduce anxiety
+"validation: wellbeing: anxiety, stress, depression",TzciddgWZcE,16855,depression,0,depression of home values
+"validation: wellbeing: anxiety, stress, depression",6DBu2fCHQMo,19553,anxious,1,anxious students
+"validation: wellbeing: anxiety, stress, depression",VbgEFwXamTo,48975,stressful,1,stressful for staff
+"validation: wellbeing: anxiety, stress, depression",msCnU7wCTZ8,64554,anxiety,1,social anxiety
+"validation: wellbeing: belonging, connection",3JzGYFFFFFk,60551,human connections,1,human connections
+"validation: wellbeing: belonging, connection",BilOVtaFHaw,90376,belonging,1,belonging
+"validation: wellbeing: belonging, connection",MwrbOjFfr_w,1071,belonging,1,belonging
+"validation: wellbeing: belonging, connection",Y_KIyzHCnbs,133736,belonging,1,belonging
+"validation: wellbeing: belonging, connection",p27Z1GdnRl8,78580,belonging,1,belonging
+"validation: wellbeing: belonging, connection",awSTEKQyTaU,31002,belonging,1,culture of belonging
+"validation: wellbeing: belonging, connection",Y_KIyzHCnbs,64073,belonging,1,belonging
+"validation: wellbeing: belonging, connection",lxE06e6IiXQ,11935,belonging,1,safety and belonging
+"validation: wellbeing: belonging, connection",Y_KIyzHCnbs,100911,belonging,1,belonging
+"validation: wellbeing: belonging, connection",Y_KIyzHCnbs,94060,belonging,1,belonging
+validation: wellbeing: climate and culture,r013iPHIz4M,74647,culture of wellness,1,culture of wellness
+validation: wellbeing: climate and culture,msCnU7wCTZ8,69559,culture of acceptance,1,culture of acceptance
+validation: wellbeing: climate and culture,lxE06e6IiXQ,13644,culture of belonging,1,culture of belonging
+validation: wellbeing: climate and culture,2jkt6HayZek,44829,school culture,1,school culture
+validation: wellbeing: climate and culture,2-4Ns3qUSeA,57554,climate surveys,1,climate surveys
+validation: wellbeing: climate and culture,6DBu2fCHQMo,5982,climate survey,1,climate survey
+validation: wellbeing: climate and culture,uSlP_QSKds0,64084,climate survey,1,climate survey
+validation: wellbeing: climate and culture,p27Z1GdnRl8,14340,school climate,1,school climate
+validation: wellbeing: climate and culture,SV6qLVv43tc,65879,Culture of Respect,1,Culture of Respect group
+validation: wellbeing: climate and culture,Y_KIyzHCnbs,165399,school climate,1,school climate survey
+"validation: wellbeing: kindness, empathy, resilience, mindfulness",_6mQ5TOAw0U,13298,Kindness,1,Kindness Club
+"validation: wellbeing: kindness, empathy, resilience, mindfulness",P87mPkILFtk,25962,resilience,1,resilience
+"validation: wellbeing: kindness, empathy, resilience, mindfulness",2jkt6HayZek,58830,Kindness,1,Kindness Day
+"validation: wellbeing: kindness, empathy, resilience, mindfulness",Y_KIyzHCnbs,188446,empathy,1,empathy
+"validation: wellbeing: kindness, empathy, resilience, mindfulness",zZcQT7FZ-aQ,1451,Kindness,1,Kindness Club
+"validation: wellbeing: kindness, empathy, resilience, mindfulness",yBgf-6v0tCE,20845,mindfulness,1,mindfulness activity
+"validation: wellbeing: kindness, empathy, resilience, mindfulness",TzciddgWZcE,27885,resilient,1,resilient kids
+"validation: wellbeing: kindness, empathy, resilience, mindfulness",bO8TmFJpEf4,4651,resilience,1,resilience of staff
+"validation: wellbeing: kindness, empathy, resilience, mindfulness",p27Z1GdnRl8,41520,empathy,1,empathy
+"validation: wellbeing: kindness, empathy, resilience, mindfulness",hcHLXD5_vtE,21743,empathy,1,empathy
+validation: wellbeing: restorative,Od598J7lt9U,100546,restorative,1,restorative
+validation: wellbeing: restorative,IyPY1cz6MUU,36315,restorative,1,restorative practices
+validation: wellbeing: restorative,0B3e1RXr8S8,34618,restorative,1,restorative practices
+validation: wellbeing: restorative,IyPY1cz6MUU,30618,restorative,1,restorative practices
+validation: wellbeing: restorative,IyPY1cz6MUU,53300,restorative,1,restorative practices
+validation: wellbeing: restorative,IyPY1cz6MUU,54526,restorative,1,restorative practice
+validation: wellbeing: restorative,IyPY1cz6MUU,60811,restorative,1,restorative circle
+validation: wellbeing: restorative,IyPY1cz6MUU,57673,restorative,1,restorative practices
+validation: wellbeing: restorative,IyPY1cz6MUU,44458,restorative,1,restorative work
+validation: wellbeing: restorative,awSTEKQyTaU,81108,restorative,1,restorative practices
+"validation: wellbeing: whole child, joy, balance",ORiC6Qr4XHs,5859,joyful,1,joyful day
+"validation: wellbeing: whole child, joy, balance",WgWnUeRfPHE,67835,joyful,1,joyful
+"validation: wellbeing: whole child, joy, balance",dJIuN7Nu4R0,82045,joy,0,"""pride and joy"" (idiom)"
+"validation: wellbeing: whole child, joy, balance",ORiC6Qr4XHs,6447,joyful,1,joyful day
+"validation: wellbeing: whole child, joy, balance",gAnoJissRaQ,70032,whole child,1,whole child
+"validation: wellbeing: whole child, joy, balance",https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,13070,joyfully,1,joyfully
+"validation: wellbeing: whole child, joy, balance",azFXJhYI1lk,69600,joy,1,joy
+"validation: wellbeing: whole child, joy, balance",Od598J7lt9U,19689,whole child,1,whole child
+"validation: wellbeing: whole child, joy, balance",53vV66enyG8,31537,joy,1,joy
+"validation: wellbeing: whole child, joy, balance",rOm5ov-M1jU,65586,joy,1,joy in teaching
+validation: theme: physical safety and security,We2uHv0MhBQ,12899,security,1,safety and security
+validation: theme: physical safety and security,P5i6yDS7XPs,80176,safety,1,bus safety
+validation: theme: physical safety and security,_zp0ZXQwIt8,43397,safety,0,online privacy and safety
+validation: theme: physical safety and security,9wHmgjY2t4Q,25158,security,1,safety and security
+validation: theme: physical safety and security,K46kzT15Cno,75920,safety,0,internet safety
+validation: theme: physical safety and security,We2uHv0MhBQ,26217,security,1,security
+validation: theme: physical safety and security,rOm5ov-M1jU,73469,drill,0,"""drill Sant"" (drill sergeant)"
+validation: theme: physical safety and security,zZcQT7FZ-aQ,74394,Security,1,physical security
+validation: theme: physical safety and security,9wHmgjY2t4Q,106060,safety,1,fire safety
+validation: theme: physical safety and security,zZcQT7FZ-aQ,62886,safety,1,personal safety
+validation: theme: results and test scores,eUDigHQncn8,79624,ELA proficiency,1,ELA proficiency
+validation: theme: results and test scores,v0IqVG732zQ,66752,proficient,1,proficient in standards
+validation: theme: results and test scores,_zp0ZXQwIt8,4867,student outcomes,1,student outcomes
+validation: theme: results and test scores,KowD7MxfTaw,70369,proficient,1,proficiency ranking
+validation: theme: results and test scores,eUDigHQncn8,38413,graduation rates,1,graduation rates
+validation: theme: results and test scores,DsKZMvf7Hb8,30514,proficiency,0,language proficiency
+validation: theme: results and test scores,EEjvJ3ScJ-s,29893,ranking,1,US News rankings
+validation: theme: results and test scores,KowD7MxfTaw,78886,proficiency,1,proficiency in algebra
+validation: theme: results and test scores,W5r4TvoAzJY,16683,academic excellence,1,academic excellence
+validation: theme: results and test scores,OCB-OCObhIA,18598,proficiency,1,ELA proficiency
+academics term: reading,dJIuN7Nu4R0,76500,reading,1,first experience with reading
+wellbeing: wellbeing,WgWnUeRfPHE,65004,well-being,1,social emotional well-being
+validation: academics term: reading,dJIuN7Nu4R0,77206,reading,1,science of reading
+validation: academics term: reading,3JzGYFFFFFk,81953,reading,1,reading a text (literacy)
+validation: academics term: reading,3JzGYFFFFFk,59535,reading,1,reading physical text
+validation: academics term: English,UKXeJTgTzl8,21060,English,0,languages other than English
+validation: academics term: English,P87mPkILFtk,95288,English,1,the English wing (department)
+validation: academics term: English,UKXeJTgTzl8,20524,English,0,languages other than English
+validation: academics term: English,https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,13521,English,1,English tenure area
+validation: academics term: English,cBTo3vCudiQ,22133,English,1,English teacher
+validation: academics term: English,DsKZMvf7Hb8,58643,English,0,English as a language (AI discussion)
+"validation: wellbeing term: wellbeing, wellness",r013iPHIz4M,74647,culture of wellness,1,culture of wellness
+"validation: wellbeing term: wellbeing, wellness",BiSDBe-K8dM,7339,emotional wellness,1,emotional wellness
+"validation: wellbeing term: wellbeing, wellness",dJIuN7Nu4R0,61943,well-being,1,well-being
+validation: theme: physical safety and security,9wHmgjY2t4Q,107186,safety,1,fire safety
+validation: theme: physical safety and security,53vV66enyG8,28320,security,1,security devices
+validation: theme: physical safety and security,gAnoJissRaQ,112326,security,1,safety and security
+validation: theme: physical safety and security,_5VtZF_E6oo,61734,safety,1,general safety oversight
+validation: academics term: English,bO8TmFJpEf4,98332,English,0,English as a language (translation)
+validation: academics term: English,gAnoJissRaQ,56629,English,0,English as a language (translation)
+academics term: English,KowD7MxfTaw,93340,AP English,1,English as a subject or course
+academics term: English,KowD7MxfTaw,51136,English language arts,1,English as a subject or course
+academics term: English,v0IqVG732zQ,64338,English teacher,1,English as a subject or course
+academics term: English,https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,40521,AP English,1,English as a subject or course
+academics term: English,r013iPHIz4M,104465,English 10,1,English as a subject or course
+validation: academics term: English,e1dMc1P7zss,32674,ninth grade English,1,English as a subject or course
+validation: academics term: English,https://croton.news/transcript/pan-fb5a583c-8a97-42c2-b6d0-b4520158513c,14249,AP English,1,English as a subject or course
+validation: academics term: English,OCB-OCObhIA,18987,English language arts,1,English as a subject or course
+validation: academics term: English,rOm5ov-M1jU,39302,English class,1,English as a subject or course

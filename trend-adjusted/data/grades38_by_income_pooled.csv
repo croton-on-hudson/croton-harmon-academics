@@ -1,0 +1,19 @@
+band,group,years,tested,prof,expected,gap,rank,similar,share_at_or_below
+Reading 3-4 (CET),Economically Disadvantaged,"2022, 2023, 2024, 2025, 2026",138,35.0,58.6,-17.086,6 of 96,55,0.073
+Reading 3-4 (CET),Not Economically Disadvantaged,"2022, 2023, 2024, 2025, 2026",954,659.0,661.0,-0.208,68 of 121,71,0.592
+Math 3-4 (CET),Economically Disadvantaged,"2022, 2023, 2024, 2025, 2026",139,43.0,74.1,-22.388,4 of 98,56,0.054
+Math 3-4 (CET),Not Economically Disadvantaged,"2022, 2023, 2024, 2025, 2026",952,696.0,752.7,-5.951,43 of 121,70,0.386
+Reading 5-8 (PVC),Economically Disadvantaged,"2022, 2023, 2024, 2025, 2026",310,109.0,142.6,-10.828,12 of 98,56,0.089
+Reading 5-8 (PVC),Not Economically Disadvantaged,"2022, 2023, 2024, 2025, 2026",1935,1529.0,1378.2,7.795,86 of 112,67,0.761
+Math 5-7 (PVC),Economically Disadvantaged,"2022, 2023, 2024, 2025, 2026",216,66.0,109.0,-19.885,6 of 93,55,0.055
+Math 5-7 (PVC),Not Economically Disadvantaged,"2022, 2023, 2024, 2025, 2026",1426,1099.0,1091.6,0.517,70 of 113,67,0.612
+Science 5 (PVC),Economically Disadvantaged,"2024, 2025, 2026",53,9.0,22.6,-25.691,1 of 42,62,0.0
+Science 5 (PVC),Not Economically Disadvantaged,"2024, 2025, 2026",270,181.0,179.3,0.612,71 of 111,73,0.658
+Reading 3-8,Economically Disadvantaged,"2022, 2023, 2024, 2025, 2026",448,144.0,200.4,-12.586,9 of 96,54,0.111
+Reading 3-8,Not Economically Disadvantaged,"2022, 2023, 2024, 2025, 2026",2889,2188.0,2038.3,5.18,82 of 112,67,0.716
+Math 3-7,Economically Disadvantaged,"2022, 2023, 2024, 2025, 2026",355,109.0,183.4,-20.96,3 of 96,52,0.058
+Math 3-7,Not Economically Disadvantaged,"2022, 2023, 2024, 2025, 2026",2378,1795.0,1845.1,-2.106,60 of 113,66,0.561
+Math 5-8 (PVC),Economically Disadvantaged,"2022, 2023, 2024, 2025, 2026",299,96.0,146.2,-16.787,9 of 87,50,0.1
+Math 5-8 (PVC),Not Economically Disadvantaged,"2022, 2023, 2024, 2025, 2026",1919,1470.0,1444.3,1.339,61 of 101,63,0.587
+Math 3-8,Economically Disadvantaged,"2022, 2023, 2024, 2025, 2026",438,139.0,221.5,-18.828,6 of 88,49,0.102
+Math 3-8,Not Economically Disadvantaged,"2022, 2023, 2024, 2025, 2026",2871,2166.0,2202.8,-1.281,57 of 101,63,0.556

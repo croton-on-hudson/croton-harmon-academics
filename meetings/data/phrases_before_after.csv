@@ -1,0 +1,467 @@
+phrase,n_before,n_after,meetings_before,meetings_after,per_10k_before,per_10k_after,log2_ratio
+oppose abstain,98,0,32,0,1.4,0.0,5.66
+oppose abstain motion,93,0,32,0,1.33,0.0,5.59
+aye oppose,92,0,32,0,1.31,0.0,5.57
+aye oppose abstain,91,0,32,0,1.3,0.0,5.56
+carries recommended,86,0,31,0,1.23,0.0,5.48
+carries recommended action,86,0,31,0,1.23,0.0,5.48
+motion carries recommended,86,0,31,0,1.23,0.0,5.48
+future facilities,77,0,21,0,1.1,0.0,5.32
+favor aye oppose,60,0,28,0,0.86,0.0,4.96
+guiding questions,55,0,13,0,0.79,0.0,4.84
+innovation team,55,0,9,0,0.79,0.0,4.84
+strategic plan,55,0,20,0,0.79,0.0,4.84
+co curricular,54,0,16,0,0.77,0.0,4.81
+future driven,54,0,13,0,0.77,0.0,4.81
+foundation aid,47,0,11,0,0.67,0.0,4.61
+planning team,46,0,8,0,0.66,0.0,4.58
+risk taking,42,0,11,0,0.6,0.0,4.45
+electric vehicles,41,0,14,0,0.59,0.0,4.42
+strategic planning,41,0,17,0,0.59,0.0,4.42
+coherence plan,39,0,10,0,0.56,0.0,4.34
+growth factor,39,0,8,0,0.56,0.0,4.34
+strategic coherence,39,0,10,0,0.56,0.0,4.34
+strategic coherence plan,38,0,10,0,0.54,0.0,4.31
+budget hearing,37,0,15,0,0.53,0.0,4.27
+public budget,37,0,14,0,0.53,0.0,4.27
+probationary term,35,0,10,0,0.5,0.0,4.19
+school bus,35,0,15,0,0.5,0.0,4.19
+future facilities planning,34,0,7,0,0.49,0.0,4.15
+public budget hearing,34,0,14,0,0.49,0.0,4.15
+budget saturday,33,0,7,0,0.47,0.0,4.11
+facilities planning team,31,0,7,0,0.44,0.0,4.02
+state aid,89,1,18,1,1.27,0.06,3.94
+aye aye oppose,28,0,16,0,0.4,0.0,3.87
+business recommended,27,0,23,0,0.39,0.0,3.82
+business recommended action,27,0,23,0,0.39,0.0,3.82
+electric school,27,0,10,0,0.39,0.0,3.82
+food service,27,0,10,0,0.39,0.0,3.82
+future focused,25,0,9,0,0.36,0.0,3.71
+facilities project,24,0,14,0,0.34,0.0,3.66
+may 16th,24,0,9,0,0.34,0.0,3.66
+core team,23,0,3,0,0.33,0.0,3.6
+electric vehicle,23,0,7,0,0.33,0.0,3.6
+task force,23,0,12,0,0.33,0.0,3.6
+tiger welcome,23,0,16,0,0.33,0.0,3.6
+parent university,22,0,5,0,0.31,0.0,3.53
+retirement system,22,0,9,0,0.31,0.0,3.53
+tax warrant,22,0,3,0,0.31,0.0,3.53
+tenure area,22,0,8,0,0.31,0.0,3.53
+driven school,21,0,9,0,0.3,0.0,3.47
+facilities plan,21,0,11,0,0.3,0.0,3.47
+future driven school,21,0,9,0,0.3,0.0,3.47
+instructional personnel recommended,21,0,20,0,0.3,0.0,3.47
+ongoing business,21,0,21,0,0.3,0.0,3.47
+personnel recommended,21,0,20,0,0.3,0.0,3.47
+thoughtful risk taking,21,0,9,0,0.3,0.0,3.47
+turf field,21,0,10,0,0.3,0.0,3.47
+electric school bus,20,0,9,0,0.29,0.0,3.4
+future facilities project,20,0,12,0,0.29,0.0,3.4
+personnel recommended action,20,0,20,0,0.29,0.0,3.4
+sales tax,20,0,7,0,0.29,0.0,3.4
+wide safety,20,0,5,0,0.29,0.0,3.4
+favor aye aye,99,2,34,2,1.41,0.11,3.36
+allowable tax,19,0,8,0,0.27,0.0,3.33
+allowable tax levy,19,0,8,0,0.27,0.0,3.33
+board association,19,0,8,0,0.27,0.0,3.33
+equity stakeholder,19,0,7,0,0.27,0.0,3.33
+problem solving,19,0,13,0,0.27,0.0,3.33
+school board association,19,0,8,0,0.27,0.0,3.33
+spanish speaking,19,0,8,0,0.27,0.0,3.33
+collective bargaining,18,0,10,0,0.26,0.0,3.25
+district wide safety,18,0,5,0,0.26,0.0,3.25
+hereby appoints,18,0,14,0,0.26,0.0,3.25
+school buses,18,0,10,0,0.26,0.0,3.25
+self evaluation,18,0,11,0,0.26,0.0,3.25
+transdisciplinary learning,18,0,5,0,0.26,0.0,3.25
+board service,17,0,10,0,0.24,0.0,3.17
+guiding question,17,0,8,0,0.24,0.0,3.17
+passion projects,17,0,6,0,0.24,0.0,3.17
+condition survey,50,1,14,1,0.71,0.06,3.11
+building condition,49,1,14,1,0.7,0.06,3.09
+district website,16,0,10,0,0.23,0.0,3.09
+electric bus,16,0,4,0,0.23,0.0,3.09
+february 1st,16,0,5,0,0.23,0.0,3.09
+internal combustion,16,0,7,0,0.23,0.0,3.09
+left hand,16,0,9,0,0.23,0.0,3.09
+transportation aid,16,0,6,0,0.23,0.0,3.09
+aye aye,112,3,34,2,1.6,0.17,3.05
+building condition survey,47,1,14,1,0.67,0.06,3.03
+based growth,15,0,8,0,0.21,0.0,3.0
+black cow,15,0,8,0,0.21,0.0,3.0
+computer science,15,0,6,0,0.21,0.0,3.0
+driven school system,15,0,6,0,0.21,0.0,3.0
+ice vehicle,15,0,3,0,0.21,0.0,3.0
+primary language,15,0,6,0,0.21,0.0,3.0
+proposed budget,15,0,8,0,0.21,0.0,3.0
+special ed,15,0,13,0,0.21,0.0,3.0
+tax based,15,0,8,0,0.21,0.0,3.0
+tax based growth,15,0,8,0,0.21,0.0,3.0
+aye aye opposed,67,2,30,2,0.96,0.11,2.8
+facilities planning,40,1,9,1,0.57,0.06,2.8
+abstain motion,339,14,42,5,4.84,0.78,2.59
+harmon board,34,1,25,1,0.49,0.06,2.56
+recommended action,371,16,44,5,5.3,0.89,2.53
+interest rates,33,1,9,1,0.47,0.06,2.52
+abstain motion carries,317,14,42,5,4.53,0.78,2.49
+board members,181,8,33,5,2.58,0.44,2.46
+consent agenda recommended,30,1,30,1,0.43,0.06,2.39
+goal setting,29,1,9,1,0.41,0.06,2.34
+harmon school,29,1,15,1,0.41,0.06,2.34
+school lunch,28,1,9,1,0.4,0.06,2.29
+tax levy,85,4,19,1,1.21,0.22,2.29
+opposed abstain motion,240,13,41,5,3.43,0.72,2.2
+croton harmon board,26,1,22,1,0.37,0.06,2.18
+croton harmon school,26,1,15,1,0.37,0.06,2.18
+board member,78,4,26,3,1.11,0.22,2.17
+school board,95,5,25,2,1.36,0.28,2.16
+thoughtful risk,25,1,11,1,0.36,0.06,2.13
+et cetera,107,6,33,3,1.53,0.33,2.09
+harmon school district,24,1,13,1,0.34,0.06,2.07
+pupil personnel,24,1,11,1,0.34,0.06,2.07
+critical thinking,39,2,13,2,0.56,0.11,2.02
+building use,23,1,8,1,0.33,0.06,2.01
+items needed,23,1,23,1,0.33,0.06,2.01
+english speaking,22,1,3,1,0.31,0.06,1.95
+student faculty,65,4,17,4,0.93,0.22,1.9
+donations recommended,21,1,21,1,0.3,0.06,1.88
+donations recommended action,21,1,21,1,0.3,0.06,1.88
+non english,21,1,4,1,0.3,0.06,1.88
+aye opposed abstain,247,17,42,6,3.53,0.94,1.86
+board development,76,5,26,3,1.09,0.28,1.84
+learning spaces,34,2,14,2,0.49,0.11,1.83
+speaking families,20,1,4,1,0.29,0.06,1.81
+kg d,33,2,13,2,0.47,0.11,1.79
+will move,73,5,33,4,1.04,0.28,1.78
+district clerk,46,3,23,3,0.66,0.17,1.77
+budget vote,19,1,13,1,0.27,0.06,1.74
+lunch program,19,1,9,1,0.27,0.06,1.74
+vice president,19,1,9,1,0.27,0.06,1.74
+will tell,19,1,13,1,0.27,0.06,1.74
+agenda recommended,32,2,30,1,0.46,0.11,1.74
+faculty congress,57,4,15,4,0.81,0.22,1.72
+school community,44,3,20,3,0.63,0.17,1.71
+agenda recommended action,31,2,29,1,0.44,0.11,1.7
+anybody else,18,1,15,1,0.26,0.06,1.67
+media policy,18,1,6,1,0.26,0.06,1.67
+motion carried,18,1,13,1,0.26,0.06,1.67
+next slide please,18,1,7,1,0.26,0.06,1.67
+non english speaking,18,1,3,1,0.26,0.06,1.67
+pupil personnel services,18,1,10,1,0.26,0.06,1.67
+school budget,18,1,12,1,0.26,0.06,1.67
+slide please,18,1,7,1,0.26,0.06,1.67
+social media policy,18,1,6,1,0.26,0.06,1.67
+student faculty congress,55,4,15,4,0.79,0.22,1.67
+contact information,17,1,12,1,0.24,0.06,1.59
+video production,17,1,6,1,0.24,0.06,1.59
+charter schools,52,4,3,1,0.74,0.22,1.59
+opposed abstain,248,21,42,6,3.54,1.17,1.57
+restorative practices,28,2,3,1,0.4,0.11,1.55
+united states,73,6,27,4,1.04,0.33,1.54
+will help,39,3,18,3,0.56,0.17,1.54
+debt service,49,4,12,1,0.7,0.22,1.5
+faculty staff,16,1,10,1,0.23,0.06,1.5
+student council,16,1,8,1,0.23,0.06,1.5
+student body,26,2,17,2,0.37,0.11,1.45
+will allow,26,2,16,2,0.37,0.11,1.45
+advocacy committee,47,4,22,3,0.67,0.22,1.44
+greatly accepts,15,1,12,1,0.21,0.06,1.41
+met since,15,1,9,1,0.21,0.06,1.41
+please rise,15,1,15,1,0.21,0.06,1.41
+charter school,25,2,2,1,0.36,0.11,1.39
+capital reserve,84,8,14,2,1.2,0.44,1.35
+real world,44,4,10,3,0.63,0.22,1.35
+information regarding,24,2,14,2,0.34,0.11,1.33
+annual meeting,14,1,6,1,0.2,0.06,1.31
+december 13th,14,1,8,1,0.2,0.06,1.31
+learning experience,14,1,9,1,0.2,0.06,1.31
+school lunch program,14,1,6,1,0.2,0.06,1.31
+team members,14,1,11,1,0.2,0.06,1.31
+fee waiver,23,2,4,1,0.33,0.11,1.27
+fee waivers,23,2,5,1,0.33,0.11,1.27
+public hearing,41,4,13,1,0.59,0.22,1.25
+e l,22,2,6,2,0.31,0.11,1.21
+house system,31,3,7,2,0.44,0.17,1.21
+working together,22,2,13,2,0.31,0.11,1.21
+favor aye,395,44,44,8,5.64,2.44,1.19
+building aid,38,4,10,1,0.54,0.22,1.14
+communications committee,29,3,15,3,0.41,0.17,1.12
+business meeting,78,9,29,5,1.11,0.5,1.09
+athletic director,20,2,12,2,0.29,0.11,1.08
+boys volleyball,27,3,8,1,0.39,0.17,1.02
+board officers,19,2,11,1,0.27,0.11,1.0
+coming together,19,2,13,2,0.27,0.11,1.0
+high schools,19,2,9,1,0.27,0.11,1.0
+operating budget,19,2,10,2,0.27,0.11,1.0
+regular basis,19,2,14,2,0.27,0.11,1.0
+will hear,19,2,12,2,0.27,0.11,1.0
+school district,335,43,42,8,4.78,2.39,0.99
+board meetings,34,4,18,4,0.49,0.22,0.98
+staff member,18,2,11,2,0.26,0.11,0.93
+aye opposed,304,41,43,8,4.34,2.28,0.92
+appreciation week,17,2,4,1,0.24,0.11,0.85
+capital reserves,17,2,6,2,0.24,0.11,0.85
+free library,17,2,7,2,0.24,0.11,0.85
+last month,17,2,10,2,0.24,0.11,0.85
+pledge allegiance,17,2,16,2,0.24,0.11,0.85
+quick question,17,2,13,2,0.24,0.11,0.85
+motion carries,380,55,44,8,5.43,3.05,0.82
+moving forward,37,5,20,3,0.53,0.28,0.81
+p m,111,16,33,6,1.59,0.89,0.8
+budget development,23,3,11,2,0.33,0.17,0.79
+free school district,43,6,22,4,0.61,0.33,0.78
+district wide,63,9,23,5,0.9,0.5,0.78
+harmon high school,56,8,29,2,0.8,0.44,0.77
+work session,174,26,40,8,2.48,1.44,0.76
+planning council,55,8,19,2,0.79,0.44,0.75
+learning space,22,3,9,1,0.31,0.17,0.73
+mental health,22,3,16,3,0.31,0.17,0.73
+weeks ago,22,3,16,3,0.31,0.17,0.73
+district community,34,5,21,5,0.49,0.28,0.69
+croton harmon high,46,7,24,3,0.66,0.39,0.67
+energy performance,15,2,9,2,0.21,0.11,0.67
+fellow board,15,2,13,1,0.21,0.11,0.67
+gratefully accepts,58,9,28,1,0.83,0.5,0.66
+school district community,33,5,20,5,0.47,0.28,0.65
+croton harmon,183,30,41,7,2.61,1.67,0.63
+harmon high,56,9,29,3,0.8,0.5,0.61
+personnel services,32,5,17,3,0.46,0.28,0.6
+feel free,26,4,14,3,0.37,0.22,0.6
+instructional personnel,49,8,26,5,0.7,0.44,0.58
+community member,14,2,9,1,0.2,0.11,0.58
+evening everybody,14,2,10,2,0.2,0.11,0.58
+vision statement,14,2,5,1,0.2,0.11,0.58
+will add,14,2,10,2,0.2,0.11,0.58
+school buildings,31,5,12,4,0.44,0.28,0.56
+tax cap,31,5,8,1,0.44,0.28,0.56
+favor aye opposed,225,39,43,8,3.21,2.17,0.55
+will turn,48,8,29,6,0.69,0.44,0.55
+putting together,25,4,19,4,0.36,0.22,0.54
+work together,36,6,19,5,0.51,0.33,0.53
+building planning council,47,8,19,2,0.67,0.44,0.52
+infinite campus,19,3,6,2,0.27,0.17,0.52
+june 30th,19,3,12,2,0.27,0.17,0.52
+will give,19,3,15,2,0.27,0.17,0.52
+york state school,19,3,8,3,0.27,0.17,0.52
+public schools,30,5,9,2,0.43,0.28,0.51
+put together,52,9,30,5,0.74,0.5,0.51
+look forward,145,26,39,8,2.07,1.44,0.5
+agenda items,13,2,10,2,0.19,0.11,0.47
+friday night,13,2,10,2,0.19,0.11,0.47
+report card,13,2,10,2,0.19,0.11,0.47
+wonderful job,13,2,10,1,0.19,0.11,0.47
+work done,13,2,8,2,0.19,0.11,0.47
+general fund,29,5,18,1,0.41,0.28,0.46
+building planning,55,10,21,3,0.79,0.56,0.44
+entire team,18,3,13,2,0.26,0.17,0.44
+god indivisible,18,3,18,3,0.26,0.17,0.44
+public school,18,3,8,3,0.26,0.17,0.44
+state school,23,4,8,3,0.33,0.22,0.43
+consent agenda,100,19,41,8,1.43,1.05,0.41
+building level,43,8,22,6,0.61,0.44,0.4
+different ways,32,6,21,6,0.46,0.33,0.36
+live stream,27,5,23,5,0.39,0.28,0.36
+staff members,42,8,24,4,0.6,0.44,0.36
+board goals,36,7,11,3,0.51,0.39,0.32
+budget process,26,5,14,3,0.37,0.28,0.31
+will look,21,4,16,3,0.3,0.22,0.3
+innovative learning,16,3,8,3,0.23,0.17,0.28
+took place,16,3,12,2,0.23,0.17,0.28
+will open,16,3,15,3,0.23,0.17,0.28
+policy committee,94,20,22,6,1.34,1.11,0.25
+high level,29,6,15,3,0.41,0.33,0.22
+public comment,15,3,8,2,0.21,0.17,0.19
+will start,15,3,12,3,0.21,0.17,0.19
+westchester county,28,6,14,5,0.4,0.33,0.17
+months ago,19,4,16,3,0.27,0.22,0.16
+meeting will,32,7,20,5,0.46,0.39,0.16
+school system,49,11,21,5,0.7,0.61,0.15
+school boards,36,8,15,5,0.51,0.44,0.14
+e tompkins elementary,23,5,16,4,0.33,0.28,0.14
+tompkins elementary,23,5,16,4,0.33,0.28,0.14
+tompkins elementary school,23,5,16,4,0.33,0.28,0.14
+social studies,27,6,16,4,0.39,0.33,0.12
+next week,48,11,24,6,0.69,0.61,0.12
+school building,31,7,19,5,0.44,0.39,0.11
+elementary school,68,16,29,7,0.97,0.89,0.09
+next board,43,10,26,7,0.61,0.56,0.09
+field hockey,14,3,6,3,0.2,0.17,0.09
+next meeting will,14,3,11,3,0.2,0.17,0.09
+per pupil,14,3,4,1,0.2,0.17,0.09
+school student,14,3,10,3,0.2,0.17,0.09
+social emotional learning,14,3,9,2,0.2,0.17,0.09
+school level,18,4,10,3,0.26,0.22,0.08
+district office,67,16,27,4,0.96,0.89,0.07
+e tompkins,26,6,18,4,0.37,0.33,0.07
+students will,34,8,14,6,0.49,0.44,0.06
+harmon union,42,10,22,6,0.6,0.56,0.06
+york state,114,28,33,8,1.63,1.55,0.05
+high school,708,178,43,8,10.11,9.88,0.03
+move forward,49,12,24,6,0.7,0.67,0.03
+croton harmon union,37,9,20,6,0.53,0.5,0.02
+seventh grade,25,6,7,3,0.36,0.33,0.01
+assistant principal,13,3,7,2,0.19,0.17,-0.01
+important part,13,3,7,2,0.19,0.17,-0.01
+police department,13,3,6,3,0.19,0.17,-0.01
+school night,13,3,7,1,0.19,0.17,-0.01
+small group,13,3,7,3,0.19,0.17,-0.01
+long term,50,13,19,5,0.71,0.72,-0.06
+last meeting,35,9,20,6,0.5,0.5,-0.06
+union free,46,12,21,8,0.66,0.67,-0.06
+union free school,46,12,21,8,0.66,0.67,-0.06
+anticipation notes,16,4,9,1,0.23,0.22,-0.08
+faculty members,27,7,13,4,0.39,0.39,-0.08
+set forth,16,4,11,3,0.23,0.22,-0.08
+short term,23,6,13,3,0.33,0.33,-0.1
+work sessions,23,6,14,3,0.33,0.33,-0.1
+social media,109,30,23,7,1.56,1.67,-0.11
+capital project,30,8,16,4,0.43,0.44,-0.12
+fifth graders,12,3,5,3,0.17,0.17,-0.12
+innovative learning center,12,3,7,3,0.17,0.17,-0.12
+maximum cost,12,3,7,1,0.17,0.17,-0.12
+native language,12,3,5,2,0.17,0.17,-0.12
+past couple,12,3,9,2,0.17,0.17,-0.12
+robust discussion,12,3,7,2,0.17,0.17,-0.12
+transportation department,12,3,8,2,0.17,0.17,-0.12
+upcoming events,12,3,9,2,0.17,0.17,-0.12
+will provide,19,5,14,3,0.27,0.28,-0.13
+free school,47,13,22,8,0.67,0.72,-0.14
+middle school,190,54,35,7,2.71,3.0,-0.15
+school districts,85,24,31,8,1.21,1.33,-0.16
+emotional learning,15,4,10,3,0.21,0.22,-0.17
+help students,15,4,8,3,0.21,0.22,-0.17
+professional development,45,13,17,6,0.64,0.72,-0.21
+next slide,78,23,20,4,1.11,1.28,-0.22
+next step,21,6,12,2,0.3,0.33,-0.23
+community members,67,20,26,7,0.96,1.11,-0.24
+harmon union free,34,10,18,6,0.49,0.56,-0.24
+abstained motion carries,14,4,13,2,0.2,0.22,-0.27
+bond anticipation,14,4,9,1,0.2,0.22,-0.27
+building administrators,14,4,10,3,0.2,0.22,-0.27
+croton harman,14,4,13,3,0.2,0.22,-0.27
+high quality,14,4,11,2,0.2,0.22,-0.27
+learning center,14,4,7,4,0.2,0.22,-0.27
+outdoor learning,14,4,6,1,0.2,0.22,-0.27
+makes sense,43,13,20,7,0.61,0.72,-0.27
+aye opposed abstained,17,5,15,2,0.24,0.28,-0.29
+boards association,17,5,8,4,0.24,0.28,-0.29
+school boards association,17,5,8,4,0.24,0.28,-0.29
+decision making,20,6,14,3,0.29,0.33,-0.3
+next steps,38,12,20,4,0.54,0.67,-0.34
+next year's,19,6,12,4,0.27,0.33,-0.37
+year's budget,19,6,11,4,0.27,0.33,-0.37
+committee will,16,5,13,3,0.23,0.28,-0.37
+different types,16,5,7,3,0.23,0.28,-0.37
+financial statements,16,5,2,1,0.23,0.28,-0.37
+grade class,13,4,12,3,0.19,0.22,-0.37
+reserve fund,13,4,5,2,0.19,0.22,-0.37
+looking forward,60,20,28,5,0.86,1.11,-0.4
+vision map,39,13,11,4,0.56,0.72,-0.41
+parent teacher,27,9,12,3,0.39,0.5,-0.43
+social emotional,32,11,15,6,0.46,0.61,-0.46
+abstained motion,15,5,13,2,0.21,0.28,-0.46
+opposed abstained motion,15,5,13,2,0.21,0.28,-0.46
+another question,12,4,11,2,0.17,0.22,-0.48
+state school boards,12,4,4,3,0.17,0.22,-0.48
+fund balance,100,36,14,1,1.43,2.0,-0.5
+board reports,36,13,25,8,0.51,0.72,-0.52
+opposed abstained,17,6,15,3,0.24,0.33,-0.53
+leadership team,25,9,14,3,0.36,0.5,-0.53
+corrective action,14,5,4,2,0.2,0.28,-0.56
+next month,14,5,11,3,0.2,0.28,-0.56
+parent teacher conferences,14,5,9,2,0.2,0.28,-0.56
+state budget,14,5,7,2,0.2,0.28,-0.56
+teacher conferences,14,5,9,2,0.2,0.28,-0.56
+upcoming school,14,5,5,2,0.2,0.28,-0.56
+president's report,24,9,15,7,0.34,0.5,-0.59
+coming months,11,4,9,2,0.16,0.22,-0.61
+development process,11,4,8,2,0.16,0.22,-0.61
+mentioned earlier,11,4,7,4,0.16,0.22,-0.61
+next couple,11,4,10,3,0.16,0.22,-0.61
+please feel,11,4,5,3,0.16,0.22,-0.61
+please feel free,11,4,5,3,0.16,0.22,-0.61
+state law,11,4,9,4,0.16,0.22,-0.61
+repair reserve,21,8,4,2,0.3,0.44,-0.62
+full board,31,12,15,5,0.44,0.67,-0.63
+entire school,13,5,11,5,0.19,0.28,-0.66
+side letter,13,5,9,3,0.19,0.28,-0.66
+superintendent's report,13,5,11,5,0.19,0.28,-0.66
+board meeting,37,15,21,6,0.53,0.83,-0.68
+feel comfortable,19,8,11,3,0.27,0.44,-0.76
+entire community,12,5,8,3,0.17,0.28,-0.77
+will note,12,5,11,3,0.17,0.28,-0.77
+student athletes,34,15,16,6,0.49,0.83,-0.8
+committee met,16,7,12,6,0.23,0.39,-0.82
+last couple,18,8,13,5,0.26,0.44,-0.84
+assistant superintendent,33,15,19,7,0.47,0.83,-0.85
+hard work,24,11,16,6,0.34,0.61,-0.87
+grade students,11,5,8,3,0.16,0.28,-0.89
+health insurance,11,5,6,1,0.16,0.28,-0.89
+nothing else,13,6,9,5,0.19,0.33,-0.9
+budget presentation,17,8,10,2,0.24,0.44,-0.92
+million dollars,35,17,12,3,0.5,0.94,-0.94
+tax neutral,16,8,8,1,0.23,0.44,-1.0
+last week,58,30,30,7,0.83,1.67,-1.02
+parent square,10,5,5,2,0.14,0.28,-1.03
+fifth grade,38,20,12,5,0.54,1.11,-1.05
+ninth grade,21,11,10,4,0.3,0.61,-1.06
+last year's,19,10,13,7,0.27,0.56,-1.07
+learning experiences,17,9,10,3,0.24,0.5,-1.08
+building leaders,26,14,12,5,0.37,0.78,-1.09
+teachers association,15,8,12,4,0.21,0.44,-1.09
+district goals,55,30,12,5,0.79,1.67,-1.1
+pre k,42,23,13,3,0.6,1.28,-1.1
+west putt,13,7,6,3,0.19,0.39,-1.11
+school day,20,11,10,5,0.29,0.61,-1.12
+civil service,11,6,7,1,0.16,0.33,-1.14
+sixth grade,25,14,7,5,0.36,0.78,-1.14
+eighth grade,35,20,13,5,0.5,1.11,-1.17
+audit committee,21,12,9,4,0.3,0.67,-1.18
+next meeting,55,32,24,8,0.79,1.78,-1.19
+board will,24,14,17,7,0.34,0.78,-1.2
+will continue,33,20,23,5,0.47,1.11,-1.25
+best practices,13,8,9,4,0.19,0.44,-1.29
+district goal,11,7,5,2,0.16,0.39,-1.34
+last night,11,7,8,4,0.16,0.39,-1.34
+eighth graders,9,6,8,3,0.13,0.33,-1.41
+grade teachers,9,6,3,2,0.13,0.33,-1.41
+incredibly important,9,6,6,4,0.13,0.33,-1.41
+ad hoc,28,20,7,5,0.4,1.11,-1.48
+fourth grade,40,29,18,6,0.57,1.61,-1.5
+grade levels,18,13,11,4,0.26,0.72,-1.5
+student voice,11,8,6,4,0.16,0.44,-1.52
+english language,13,10,7,5,0.19,0.56,-1.6
+taking place,13,10,10,5,0.19,0.56,-1.6
+tennis courts,13,10,4,2,0.19,0.56,-1.6
+administrative team,36,29,18,7,0.51,1.61,-1.65
+ad hoc committee,21,18,5,5,0.3,1.0,-1.74
+hoc committee,21,18,5,5,0.3,1.0,-1.74
+executive session,36,31,19,7,0.51,1.72,-1.75
+student experience,22,19,13,7,0.31,1.05,-1.75
+third grade,25,22,10,7,0.36,1.22,-1.78
+universal pre k,18,16,6,3,0.26,0.89,-1.79
+business office,10,9,7,5,0.14,0.5,-1.81
+york city,10,9,7,3,0.14,0.5,-1.81
+air conditioning,26,24,9,2,0.37,1.33,-1.85
+professional learning,18,17,12,5,0.26,0.94,-1.88
+board governance,8,8,3,5,0.11,0.44,-1.96
+tremendous amount,8,8,6,4,0.11,0.44,-1.96
+school students,28,31,18,5,0.4,1.72,-2.1
+student ex,8,9,8,5,0.11,0.5,-2.12
+world language,8,9,6,1,0.11,0.5,-2.12
+grade team,7,8,5,2,0.1,0.44,-2.14
+universal pre,18,23,6,4,0.26,1.28,-2.3
+learning walks,15,21,5,2,0.21,1.17,-2.43
+grade level,23,33,10,7,0.33,1.83,-2.47
+common experience,8,12,2,3,0.11,0.67,-2.52
+ex officio,8,12,6,6,0.11,0.67,-2.52
+high school students,17,29,11,5,0.24,1.61,-2.71
+class sizes,5,13,4,1,0.07,0.72,-3.25
+data privacy,5,15,1,3,0.07,0.83,-3.45
+hereby approves,9,28,6,8,0.13,1.55,-3.54
+instructional coaches,6,19,4,5,0.09,1.05,-3.54
+class size,4,16,4,2,0.06,0.89,-3.83
+technology committee,3,16,3,4,0.04,0.89,-4.2
+student achievement,2,16,1,5,0.03,0.89,-4.68
+rising star,1,14,1,2,0.01,0.78,-5.23
+opposed abstaining,0,17,0,4,0.0,0.94,-7.09
