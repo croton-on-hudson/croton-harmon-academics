@@ -195,4 +195,63 @@ add(meeting_date='2025-11-06',meeting='BOE business meeting Nov 6, 2025 (CET dat
     comparison_to='demographically similar PNW BOCES schools',video_link=YT+'OCB-OCObhIA&t=2053s',
     notes_and_flags='Quote from YouTube automatic captions. CHECKED Dec 24, 2026: cannot be verified. Results by question type come from a regional data tool, not from NYSED\'s public files, and the comparison schools were not named.',
     slide_source='none (spoken only)')
+# December 24, 2026: claims in the positive-claims catalog that had no row here (slide takeaways and two spoken statements).
+CET='https://resources.finalsite.net/images/v1768418291/chufsdorg/ugj17zszsmhayq4vdgpl/SuperintendentsReport-CETDataPresentationNovember6th2025.pdf'
+JAN='https://resources.finalsite.net/images/v1770059307/chufsdorg/qv7yy6srkklwmydl4a5d/SuperintendentReport-January8th2026.pdf'
+FALL='https://resources.finalsite.net/images/v1793037278/chufsdorg/bmql97skcorxt8q2dhfv/CHUFSDDataReport-Fall2026_v10262026.pdf'
+OCTV=YT+'KowD7MxfTaw'
+add(meeting_date='2025-11-06',meeting="Superintendent's Report: CET data (slides)",speaker='Stephen Walker / CET (deck)',role="Superintendent's report deck",
+    metric='Grades 3-4 ELA proficiency trend, 2023-2025',stated_value='"Trend of increased proficiency in Grades 3 & 4 over the past 3 years"',
+    exact_quote='Takeaway: "Trend of increased proficiency in Grades 3 & 4 over the past 3 years." (slide text, CET deck, Nov 6, 2025, p.10)',
+    comparison_to='None',video_link=YT+'OCB-OCObhIA&t=1345s',
+    slide_value='as stated',transcript_vs_slide='MATCHES SLIDE (spoken: "we see a trend clearly of increased proficiency in grades three and four over the past 3 years", YouTube automatic captions)',
+    slide_source=CET+' p.10',
+    notes_and_flags='CHECKED Dec 24, 2026: grades 3-4 ELA rose 58% to 60% to 74% (2023-2025), and the lead over the state grew from 11 to 20 points. Holds. The Apr 9, 2026 spoken version (claim 21, "steady increase" in both grades) is partly true because grade 4 was not steady.')
+add(meeting_date='2026-01-08',meeting="Superintendent's Report: CHHS data (slides)",speaker='Stephen Walker / CHHS (deck)',role="Superintendent's report deck",
+    metric='AP scores, general trend',stated_value='"General trend of consistently strong performance on many AP exams and increasing average performance on many AP exams"',
+    exact_quote='Takeaway: "General trend of consistently strong performance on many AP exams and increasing average performance on many AP exams." (slide text, CHHS deck, Jan 8, 2026, p.18)',
+    comparison_to='None',video_link=YT+'TzciddgWZcE&t=3289s',transcript_link='https://croton.news/transcript/yt-TzciddgWZcE#t=3289',
+    slide_value='as stated',transcript_vs_slide='MATCHES SLIDE (spoken by Dr. Laura Dubak: "We have a general trend of consistently strong performance on many of our AP exams and increasing average performance on many other AP exams. So, we\'re on a strong upward trend.")',
+    slide_source=JAN+' p.18',
+    notes_and_flags='CHECKED Dec 24, 2026: in 2025, 15 of 17 subjects gained ground on the worldwide average and 15 of 17 were above it. Holds when said. In 2026, 16 of 17 lost ground (positive_claims_checks.ipynb).')
+add(meeting_date='2026-04-09',meeting='Work Session (budget)',speaker='Laura Dubak',role='HS principal',
+    metric='Vision and budget as the cause of results',stated_value='vision and budget "translating into measurable results"',
+    exact_quote='"So this slide highlights how our vision and the supporting budget is translating into measurable results for our students. So we have always believed that the instructional practices and programs that have sprung from our vision would naturally lead to these excellent results."',
+    comparison_to='None',video_link=YT+'Y_KIyzHCnbs&t=8635s',transcript_link='https://croton.news/transcript/yt-Y_KIyzHCnbs#t=8635',
+    transcript_vs_slide='SPOKEN; introduces the slide with the English Regents rank (claim 23) and AP Platinum (claim 24)',
+    notes_and_flags='Quote from the croton.news AI transcript (her turn starts at t=8630). CHECKED Dec 24, 2026: cannot be verified. No public data could show that the vision and budget caused these results; the English Regents rank and AP Platinum she cited show levels, not a cause.')
+add(meeting_date='2026-10-15',meeting='BOE meeting Oct 15, 2026 (Fall 2026 data report)',speaker='District (deck)',role='District data report',
+    metric='Grades 3-8 ELA cohort growth from grade 3 to 2026',stated_value='"each cohort demonstrates an increase in proficiency"',
+    exact_quote='"Consistent growth in cohorts\' achievement - each cohort demonstrates an increase in proficiency from first time testing in 3rd grade to their Spring 2026 test results." (slide text, Fall 2026 data report, p.3)',
+    comparison_to='own cohorts',video_link=OCTV+'&t=3837s',transcript_link=OCT+'#t=3837',
+    transcript_vs_slide='MATCHES SLIDE (spoken by Stephen Walker, transcript label "Speaker 6": "each cohort\'s proficiency increased from the time they first took the New York State ELA assessment in grade three up through spring of twenty twenty six")',
+    slide_source=FALL+' p.3',
+    notes_and_flags='CHECKED Dec 24, 2026: every cohort rose. Against the same cohort statewide, 4 of 5 gained 2 to 17 points more; the grade 8 cohort (from grade 4 in 2022) matched the state (-1). Holds. Each grade takes a different test (positive_claims_checks.ipynb).')
+add(meeting_date='2026-10-15',meeting='BOE meeting Oct 15, 2026 (Fall 2026 data report)',speaker='District (deck)',role='District data report',
+    metric='Grades 3-8 math cohort growth from grade 3 to 2026',stated_value='cohorts "remained the same or slightly better"',
+    exact_quote='"Cohorts remained the same or slightly better from their first time testing in 3rd grade to their Spring 2026 test results." (slide text, Fall 2026 data report, p.11)',
+    comparison_to='own cohorts',video_link=OCTV+'&t=5050s',transcript_link=OCT+'#t=5050',
+    transcript_vs_slide='MATCHES SLIDE (spoken by Dr. Laura Dubak: "each cohort remained the same or slightly better from their first time testing in third grade to their spring twenty twenty six test results")',
+    slide_source=FALL+' p.11',
+    notes_and_flags='CHECKED Dec 24, 2026: true in raw numbers (changes of 10, 0, 24, 0 and 3 points). Against the state, the 2026 7th graders lost 11 points of ground; the 2026 6th graders gained 25, from an unusually low start (47% in 2023). In grade 8 the state figure leaves out the 38% of its 8th graders who took only the Algebra I Regents. Partly true.')
+add(meeting_date='2026-10-15',meeting='BOE meeting Oct 15, 2026 (Fall 2026 data report)',speaker='District (deck)',role='District data report',
+    metric='Grades 3-4 math proficiency',stated_value='"Grades 3-4 math proficiency has increased"',
+    exact_quote='"Grades 3-4 math proficiency has increased." (slide text, Fall 2026 data report, p.11)',
+    comparison_to='None',video_link=OCTV+'&t=5085s',transcript_link=OCT+'#t=5085',
+    transcript_vs_slide='MATCHES SLIDE (spoken by Dr. Laura Dubak: "grades three to four math proficiency has increased")',
+    slide_source=FALL+' p.11',
+    notes_and_flags='CHECKED Dec 24, 2026: 67.6% (2024) to 75.5% (2026), while the state went from 56.0% to 59.8%, so about half the rise was statewide. Holds.')
+add(meeting_date='2026-10-15',meeting='BOE meeting Oct 15, 2026 (Fall 2026 data report)',speaker='District (deck)',role='District data report',
+    metric='AP English, Math and Art scores',stated_value='"Consistently strong AP English, Math, and Art scores"',
+    exact_quote='"Consistently strong AP English, Math, and, Art scores." (slide text, Fall 2026 data report, p.20)',
+    comparison_to='None',video_link=OCTV+'&t=6297s',transcript_link=OCT+'#t=6297',
+    transcript_vs_slide='MATCHES SLIDE (spoken by Dr. Laura Dubak: "very consistently high AP English, math, and art scores")',
+    slide_source=FALL+' p.20',
+    notes_and_flags='CHECKED Dec 24, 2026: English Language, English Literature, Calculus AB, Calculus BC, Statistics and 2-D Art and Design were above the worldwide average in each year, 2024-2026 (positive_claims_checks.ipynb). Holds.')
+add(meeting_date='2026-10-15',meeting='BOE meeting Oct 15, 2026 (Fall 2026 data report)',speaker='Stephen Walker',role='Superintendent',
+    metric='Added intervention and support staffing, ELA vs math',stated_value='less of the added staffing has gone to math than to ELA',
+    exact_quote='The the majority of that staffing has gone in the direction of English language arts intervention and support, Less of it, by percentage and by FTE has gone toward math intervention and support. So as we get into the budget cycle, I think that\'s something that we\'ll wanna take a look at.',
+    comparison_to='ELA staffing',video_link=OCTV+'&t=5986s',transcript_link=OCT+'#t=5986',
+    transcript_vs_slide='SPOKEN ONLY ("I just wanna add one other consideration that we didn\'t put on a slide")',
+    notes_and_flags='Quote from the croton.news AI transcript (his turn starts at t=5955). Fact F-DIST-OTHR-01. Not a claim of good results: offered as one possible factor behind weaker math, to be weighed in the next budget. CHECKED Dec 24, 2026: cannot be verified. Public staffing data do not split the added intervention staff by subject.')
 w=csv.DictWriter(open(OUT,'w',newline=''),fieldnames=F); w.writeheader(); w.writerows(rows); print(len(rows))
