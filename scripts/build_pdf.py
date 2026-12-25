@@ -33,6 +33,7 @@ TITLE = 'Croton-Harmon academic performance 2022-2026: what public data show'
 # Chapter order: the overview, then results by level, by group, context and explanations, the district's account.
 CHAPTERS = [
     ('report', 'reports/academic-performance-report.md'),
+    ('howto', 'reports/how-to-read.md'),
     ('grades38', 'grades-3-8/grades-3-8-report.md'),
     ('algebra', 'algebra/algebra-report.md'),
     ('highschool', 'high-school/high-school-report.md'),

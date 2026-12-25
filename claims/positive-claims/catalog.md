@@ -8,7 +8,7 @@ The superintendent’s reports and data presentations are how the district repor
 
 A claim is included whenever a superintendent’s report, school data presentation or board-meeting statement described results as high or improving. The review covers every board meeting from January 2022, when Superintendent Walker started, to December 3, 2026, some only through their minutes (see [Caveats](#caveats)): every Superintendent’s Report deck, the other data presentations, the Fall 2026 data report (presented October 15, 2026) and all meeting transcripts that exist. Almost all claims date from November 2025 on, because the superintendent’s reports from 2022 to September 2025 are photo slideshows with no test data.
 
-Numbers in brackets are the claim numbers in the project’s claims list. Terms and verdict labels are defined in the main report’s [glossary](../../reports/academic-performance-report.md#glossary).
+Numbers in brackets are the claim numbers in the project’s claims list. Terms and verdict labels are defined in the [glossary](../../reports/how-to-read.md#glossary) that goes with the main report.
 
 ## Catalog, by date
 

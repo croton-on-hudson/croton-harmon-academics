@@ -2,7 +2,7 @@
 
 This repository looks at how Croton-Harmon UFSD students performed academically from 2022 to 2026, the years of Superintendent Walker's tenure, using only public data, mainly from NYSED, NAEP, College Board and the Census. It covers state tests in grades 3-8, Regents exams, AP results and graduation, broken down by school and grade and compared with New York State, low-need districts and the other districts in the Putnam/Northern Westchester BOCES region.
 
-As one part of that, it checks the claims made in the superintendent's reports to the Board of Education against the same data. It compares Croton's change with other districts' change over the same years; the report's [How to read this report](reports/academic-performance-report.md#how-to-read-this-report) section explains the method, and its [Glossary](reports/academic-performance-report.md#glossary) defines the terms.
+As one part of that, it checks the claims made in the superintendent's reports to the Board of Education against the same data. It compares Croton's change with other districts' change over the same years; the report's [How to read this report](reports/how-to-read.md#how-to-read-this-report) section explains the method, and its [Glossary](reports/how-to-read.md#glossary) defines the terms.
 
 ## Start here
 
@@ -147,6 +147,6 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-As of December 25, 2026, 1:53 AM New York time, the person had sent about 576 messages over about 93 hours: about 158 probing questions, 337 instructions on scope, methods, content and presentation, and 33 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
+As of December 25, 2026, 2:20 AM New York time, the person had sent about 584 messages over about 94 hours: about 160 probing questions, 342 instructions on scope, methods, content and presentation, and 34 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
 
 AI can make mistakes. Because every step is in the notebooks and scripts, anyone can re-run the work and check it. If you find an error, please open an issue.

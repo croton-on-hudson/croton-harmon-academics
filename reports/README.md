@@ -9,6 +9,7 @@ The main write-up and the notebooks that check its numbers and draw its charts.
 | File | What it is |
 |---|---|
 | [`academic-performance-report.md`](academic-performance-report.md) | The main report: grades 3-8, Regents, AP, test changes, national (NAEP) results, district claims, income and wealth, economically disadvantaged students, girls and boys, staffing, school spending, and the superintendent's reappointment |
+| [`how-to-read.md`](how-to-read.md) | How to read the comparisons, and the glossary of terms. Follows the main report in the PDF. |
 | [`preface.md`](preface.md) | The preface: how the study was made, its dependence on public data, and the outlook for public data as Regents exams stop being required. Front matter of the PDF. |
 | [`number_checks.ipynb`](number_checks.ipynb) | Recomputes the report's grades 3-8 gaps, Level 4 rates, PNW BOCES ranks (with the margin in students for near-ties), national comparisons and poverty share |
 | [`current_state.ipynb`](current_state.ipynb) | A static picture of the latest year by school (CET, PVC, CHHS) against the state, low-need districts and PNW BOCES districts, with ranks and chance ranges; draws Chart 1 (`charts/images/f0_current_state.png`) |

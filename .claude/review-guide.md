@@ -65,7 +65,7 @@ These rules come from the existing reports. Where a file already follows a diffe
 - Findings first, method later. Method and caveats go in the appendix or in footnotes.
 - Headings are sentence case and say what the section finds or asks, not just its topic, when possible.
 - The root `README.md` is about the project (what it covers, where to start, how to check a number, how it was made). It links to the report and does not repeat its findings, numbers or term definitions.
-- The report stands on its own: every term, abbreviation and comparison group is explained in the report (at first use and in its appendix), with no reliance on the README. It still drives readers to the key sub-reports: each section with a matching sub-report links to it.
+- The report stands on its own: every term, abbreviation and comparison group is explained in the report (at first use, and in the glossary in `reports/how-to-read.md`, which follows the main report in the PDF), with no reliance on the README. It still drives readers to the key sub-reports: each section with a matching sub-report links to it.
 - The Bottom line and opening sections state findings without chance labels, error margins or small-group caveats; those go in the detailed sections.
 
 **Words**
