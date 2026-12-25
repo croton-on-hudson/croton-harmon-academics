@@ -75,7 +75,7 @@ COLORS = {  # colors for options that carry meaning; everything else is gray
 APPEARS_IN = {'report': 'reports/academic-performance-report.md', 'catalog': 'claims/positive-claims/catalog.md',
               'initiatives': 'initiatives/initiatives-report.md', 'wealth': 'wealth/wealth-effect-report.md',
               'staffing': 'staffing/staffing-report.md', 'spending': 'spending/spending-report.md', 'ap': 'ap/ap-report.md', 'disadvantaged': 'disadvantaged/economically-disadvantaged-report.md', 'algebra': 'algebra/algebra-report.md', 'high-school': 'high-school/high-school-report.md', 'grades-3-8': 'grades-3-8/grades-3-8-report.md', 'national': 'national/README.md', 'preface': 'reports/preface.md', 'reappointment': 'reappointment/README.md',
-              'sex': 'sex/girls-and-boys-report.md', 'courses': 'courses/README.md'}
+              'sex': 'sex/girls-and-boys-report.md', 'courses': 'courses/README.md', 'vision-map': 'vision-map/vision-map-report.md'}
 TOPICS = ['covid', 'statewide-rise', 'test-changes', 'algebra-for-all', 'ap-scoring-change', 'wealth', 'staffing',
           'awards', 'college', 'cohort', 'students-with-disabilities', 'economically-disadvantaged', 'initiatives',
           'reappointment', 'sex']

@@ -12,6 +12,7 @@ Also:
 
 - [Positive claims made to the board](claims/positive-claims/catalog.md): every positive claim about scores that the superintendent and other administrators made to the board, each checked against public data, rated and corrected where needed, and what the district itself acknowledged.
 - [District initiatives, 2022-2026](initiatives/initiatives-report.md): what the district did to raise performance, and whether results changed.
+- [The Vision Map](vision-map/vision-map-report.md): the district's strategic plan, what it sets out, how the district uses it, the results credited to it, the 2024 Tri-State review and what followed, and how it compares with neighboring districts' plans.
 - [Preface](reports/preface.md): how the study was made, why it depends on public data, and why that data is becoming harder to come by.
 - [Rising wealth and scores](wealth/wealth-effect-report.md): how rising local wealth relates to scores.
 - [Girls and boys](sex/girls-and-boys-report.md): how girls and boys did against the same sex in low-need districts, by grade, school, subject and class. 
@@ -25,7 +26,7 @@ Also:
 - [School spending](spending/spending-report.md): spending per pupil and tax burden against low-need districts, where the money goes, what the debt pays for, administration against districts of a similar size and by office, and whether spending is linked to results.
 - [How students move through their courses](courses/README.md): Regents, local and AP courses at Croton, the usual order, what changed from 2025-26, and three example students. It also compares Croton's school profile with the current public profiles of 10 of the 12 other low-need PNW BOCES high schools (the other 2 have no current public profile), and asks whether a college can pick out Croton's strongest students from it.
 - [2025 reappointment](reappointment/README.md): what trustees praised when they extended the superintendent's contract, and whether results came up.
-- [Claims list](claims/claims_v3.csv): all 83 claims, with quotes, video links and slide sources. [Verdicts](trend-adjusted/claims_verdicts.csv) for each are in a separate table.
+- [Claims list](claims/claims_v3.csv): all 84 claims, with quotes, video links and slide sources. [Verdicts](trend-adjusted/claims_verdicts.csv) for each are in a separate table.
 - [Facts and claims board](https://github.com/orgs/croton-on-hudson/projects/3): every key data point and every district claim as one issue, filterable by school, test, grade, comparison, verdict and check status. It is generated from the CSVs in [`facts/`](facts/README.md).
 
 This repository is the source of truth for the report and every write-up.
@@ -46,6 +47,7 @@ This repository is the source of truth for the report and every write-up.
 | `trend-adjusted/` | The main analysis: the tidy NYSED tables, Croton against the state, low-need districts and the PNW BOCES districts year by year, the claim verdicts, the Algebra I adjustment, results for economically disadvantaged and other students (Algebra I, Regents, graduation and AP, plus the longer grades 3-8 view; the report's grades 3-8 income figures come from `wealth/wealth_timing.ipynb`) and `algebra2-question/` (how many 8th graders take Algebra I, and why almost no one earns Advanced Designation) |
 | `sex/`            | Girls' and boys' results on state tests, Regents, graduation and AP against the same sex in low-need districts, with a written report (`girls-and-boys-report.md`)                                     |
 | `initiatives/`    | The district's academic initiatives since 2022 and what changed after each, with the data and scripts behind it                                                                                         |
+| `vision-map/`     | The district's strategic plan (the Vision Map): what it sets out, how it is used, the results credited to it, the 2024 Tri-State review, and neighbors' plans, with a written report (`vision-map-report.md`) |
 | `national/`       | NAEP comparison of New York with other states and a rough national position for Croton, with a written report (`README.md`) |
 | `wealth/`         | How district income and wealth changed, and the test-score change that would be expected from it, with a written report (`wealth-effect-report.md`)                |
 | `staffing/`       | Whether hirings, departures or other staffing changes could explain the change in math results, with a written report (`staffing-report.md`)                                                                      |
@@ -145,6 +147,6 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-As of December 24, 2026, 9:37 PM New York time, the person had sent about 567 messages over about 89 hours: about 154 probing questions, 335 instructions on scope, methods, content and presentation, and 32 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
+As of December 24, 2026, 11:23 PM New York time, the person had sent about 571 messages over about 91 hours: about 154 probing questions, 336 instructions on scope, methods, content and presentation, and 33 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
 
 AI can make mistakes. Because every step is in the notebooks and scripts, anyone can re-run the work and check it. If you find an error, please open an issue.

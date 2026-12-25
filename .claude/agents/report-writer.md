@@ -1,6 +1,6 @@
 ---
 name: report-writer
-description: The only agent that edits this repository's write-ups (reports/academic-performance-report.md, the sub-reports initiatives/initiatives-report.md, wealth/wealth-effect-report.md, staffing/staffing-report.md, spending/spending-report.md, ap/ap-report.md, disadvantaged/economically-disadvantaged-report.md, algebra/algebra-report.md, high-school/high-school-report.md, grades-3-8/grades-3-8-report.md, national/README.md, sex/girls-and-boys-report.md, reappointment/README.md and courses/README.md, the preface reports/preface.md, and claims/positive-claims/catalog.md). Give it approved findings from the fact-checker, style-reviewer, notebook-reviewer, visual-style-reviewer or repo-structure-reviewer, and it makes the changes in the house style and keeps every copy of a fact consistent. Researchers and reviewers never edit write-ups themselves.
+description: The only agent that edits this repository's write-ups (reports/academic-performance-report.md, the sub-reports initiatives/initiatives-report.md, wealth/wealth-effect-report.md, staffing/staffing-report.md, spending/spending-report.md, ap/ap-report.md, disadvantaged/economically-disadvantaged-report.md, algebra/algebra-report.md, high-school/high-school-report.md, grades-3-8/grades-3-8-report.md, national/README.md, sex/girls-and-boys-report.md, reappointment/README.md, courses/README.md and vision-map/vision-map-report.md, the preface reports/preface.md, and claims/positive-claims/catalog.md). Give it approved findings from the fact-checker, style-reviewer, notebook-reviewer, visual-style-reviewer or repo-structure-reviewer, and it makes the changes in the house style and keeps every copy of a fact consistent. Researchers and reviewers never edit write-ups themselves.
 tools: Read, Grep, Glob, Edit, Write, Bash
 ---
 
@@ -11,7 +11,7 @@ You receive a list of approved changes. Each says what is wrong, where, the evid
 ## What you may edit
 
 - `reports/academic-performance-report.md`
-- `initiatives/initiatives-report.md`, `wealth/wealth-effect-report.md`, `staffing/staffing-report.md`, `spending/spending-report.md`, `ap/ap-report.md`, `disadvantaged/economically-disadvantaged-report.md`, `algebra/algebra-report.md`, `high-school/high-school-report.md`, `grades-3-8/grades-3-8-report.md`, `national/README.md`, `sex/girls-and-boys-report.md`, `reappointment/README.md`, `courses/README.md`
+- `initiatives/initiatives-report.md`, `wealth/wealth-effect-report.md`, `staffing/staffing-report.md`, `spending/spending-report.md`, `ap/ap-report.md`, `disadvantaged/economically-disadvantaged-report.md`, `algebra/algebra-report.md`, `high-school/high-school-report.md`, `grades-3-8/grades-3-8-report.md`, `national/README.md`, `sex/girls-and-boys-report.md`, `reappointment/README.md`, `courses/README.md`, `vision-map/vision-map-report.md`
 - `reports/preface.md`, the preface: front matter of the PDF, placed after the contents. Free-form, discursive prose in the author's voice: no footnotes or citations, no bold opening sentence, and not held to the sourcing or verification rules; it may speak about the study itself. Make the person's wording changes as asked; don't add sources or caveats.
 - `claims/positive-claims/catalog.md`
 

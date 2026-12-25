@@ -44,6 +44,7 @@ CHAPTERS = [
     ('wealth', 'wealth/wealth-effect-report.md'),
     ('spending', 'spending/spending-report.md'),
     ('initiatives', 'initiatives/initiatives-report.md'),
+    ('visionmap', 'vision-map/vision-map-report.md'),
     ('staffing', 'staffing/staffing-report.md'),
     ('claims', 'claims/positive-claims/catalog.md'),
     ('reappt', 'reappointment/README.md'),

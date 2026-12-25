@@ -254,4 +254,13 @@ add(meeting_date='2026-10-15',meeting='BOE meeting Oct 15, 2026 (Fall 2026 data 
     comparison_to='ELA staffing',video_link=OCTV+'&t=5986s',transcript_link=OCT+'#t=5986',
     transcript_vs_slide='SPOKEN ONLY ("I just wanna add one other consideration that we didn\'t put on a slide")',
     notes_and_flags='Quote from the croton.news AI transcript (his turn starts at t=5955). Fact F-DIST-OTHR-01. Not a claim of good results: offered as one possible factor behind weaker math, to be weighed in the next budget. CHECKED Dec 24, 2026: cannot be verified. Public staffing data do not split the added intervention staff by subject.')
+# December 24, 2026: the May 2026 budget newsletter's credit to the Vision Map (Vision Map chapter). A district
+# publication mailed to residents, not a claim made to the board.
+BUDGET='https://resources.finalsite.net/images/v1778611108/chufsdorg/vat2icnugtc8ja5ymbmu/_ProposedBudgetStatement2026-27.pdf'
+add(meeting_date='2026-05-12',meeting='Proposed budget statement 2026-27 (budget newsletter, May 2026)',speaker='District (newsletter)',role='District publication',
+    metric='Grades 3-8 ELA proficiency credited to the Vision Map',stated_value='"sustained growth in student performance"; 76% in 2024-25, "highest in over a decade"',
+    exact_quote='"Croton-Harmon\'s ELA success is rooted in the district\'s Vision Map, which has guided teaching and learning for the past three years through its focus on an innovative professional culture, genuine interdisciplinary learning, and faculty-to-faculty collaboration. ... The result is sustained growth in student performance, evidence of a system where collaboration, creativity, and coherence drive meaningful achievement." Chart beside it: "76% ELA proficiency (Grades 3-8), highest in over a decade." (newsletter p.3, PDF p.6)',
+    comparison_to="own past",slide_value='67% (2018-19), 69% (2021-22), 67% (2022-23), 68% (2023-24), 76% (2024-25)',
+    transcript_vs_slide='PRINTED ONLY (district newsletter; PDF uploaded May 12, 2026)',slide_source=BUDGET+' p.6',
+    notes_and_flags='CHECKED Dec 24, 2026: grades 3-8 ELA 75.9% in 2025; the lead over the state was 22.7 points, the same as in 2022 (22.6), so the rise was statewide. In 2026 it fell to 68.9% (lead 21.0). The "decade" comparison crosses the 2023 test change. Misleading. Same 2025 high as claims 31, 39 and 43.')
 w=csv.DictWriter(open(OUT,'w',newline=''),fieldnames=F); w.writeheader(); w.writerows(rows); print(len(rows))
