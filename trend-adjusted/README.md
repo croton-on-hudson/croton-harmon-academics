@@ -6,7 +6,7 @@
 
 ## Files
 - `analysis.ipynb` - the analysis, executed, with all tables and the chart.
-- `claims_verdicts.csv` - verdict for every checkable claim, 55 rows; some rows cover several claims (for example 2/3/4). Claim numbers match `../claims/claims_v3.csv`; claims 28, 36, 59 and 68 have no row because they make no performance claim or give no value to check. Written by hand from the results here, the report and the positive claims catalog.
+- `claims_verdicts.csv` - verdict for every checkable claim, 57 rows; some rows cover several claims (for example 2/3/4). Claim numbers match `../claims/claims_v3.csv`; claims 28, 36, 59 and 68 have no row because they make no performance claim or give no value to check. Written by hand from the results here, the report and the positive claims catalog.
 - `did_windows.csv`, `gaps_by_group.csv`, `grouping_levels.csv`, `grouping_trends.csv` - output tables.
 - `gap_vs_state.png` - chart of district minus state, by school.
 - `build_data.ipynb` - rebuilds every data table from NYSED's public downloads (download step optional).

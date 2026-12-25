@@ -14,7 +14,7 @@ The salary schedules in the report's comparison with neighboring districts were 
 
 The rest of the analysis, tables and charts live with the main report, because the main report's spending section and its expected-score models share them:
 
-- [`../reports/expected_standing.ipynb`](../reports/expected_standing.ipynb), sections 2g, 5c-5k, 7 and 8, computes every figure and draws the three charts (`../reports/charts/images/f16_spending_vs_low_need.png`, `f17_spending_trend.png`, `f18_admin_vs_teachers.png`).
+- [`../reports/expected_standing.ipynb`](../reports/expected_standing.ipynb), sections 2g, 3, 5c-5l, 7 and 8, computes every figure (section 5l writes `../reports/charts/data/benefits_by_type.csv` and `benefits_by_type_trend.csv`) and draws the three charts (`../reports/charts/images/f16_spending_vs_low_need.png`, `f17_spending_trend.png`, `f18_admin_vs_teachers.png`).
 - Its tables are in [`../reports/charts/data/`](../reports/charts/data/): `district_fiscal.csv`, `spending_trend.csv`, `spending_by_category.csv`, `property_and_aid.csv`, `tax_levy_vs_limit.csv`, `admin_pay.csv`, `admin_vs_teachers.csv`, `admin_by_size.csv` and `admin_by_office.csv` (described in [`../reports/README.md`](../reports/README.md)).
 - The district's financial statements and note official statement used for its debt are in [`../croton-data/debt_docs/`](../croton-data/debt_docs/README.md).
 

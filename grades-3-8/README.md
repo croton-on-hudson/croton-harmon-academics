@@ -10,7 +10,7 @@ How Croton-Harmon's grades 3-8 state test results in reading and math compare wi
 
 The figures are computed in notebooks elsewhere in the repository, because the main report and other write-ups share them. The report's "Where the numbers come from" lists each one, among them:
 
-- [`../trend-adjusted/analysis.ipynb`](../trend-adjusted/analysis.ipynb): grade-by-grade and school-by-school gaps (root README step 3 onward).
+- [`../trend-adjusted/analysis.ipynb`](../trend-adjusted/analysis.ipynb): grade-by-grade and school-by-school gaps (root README step 5 onward).
 - [`../croton-data/croton_harmon_academic_data.ipynb`](../croton-data/croton_harmon_academic_data.ipynb): Croton's, low-need districts' and the state's results (step 1).
 - [`../reports/number_checks.ipynb`](../reports/number_checks.ipynb), [`../reports/current_state.ipynb`](../reports/current_state.ipynb) and [`../reports/grade8_sensitivity.ipynb`](../reports/grade8_sensitivity.ipynb).
 - [`../initiatives/scripts/test_initiatives.py`](../initiatives/scripts/test_initiatives.py) and [`../sex/grades38_by_sex.ipynb`](../sex/grades38_by_sex.ipynb).

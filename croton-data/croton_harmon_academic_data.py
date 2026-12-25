@@ -292,7 +292,19 @@ src = plain.groupby(["year", "ENTITY_CD", "subject", "subgroup"]).agg(source_fil
                                                                      source_table=("source_table", "first")).reset_index()
 gt = gt.merge(src, on=["year", "ENTITY_CD", "subject", "subgroup"])
 gt["grade"], gt["assessment"] = "3-8 (grade tests)", "computed: sum of grade 3-8 tests"
-gt["note"] = "Excludes grade 7-8 students who took a Regents math exam instead (matches NYSED press-release totals)"
+# Opt-out share: NYSED counts 8th graders who sat only a Regents math exam as "not tested" on the grade 8 math
+# test. They were tested, so for math take grade 8's not-tested count from the combined grade 8 row (grade test
+# or Regents) instead. Reading has no Regents alternative and is unchanged.
+_k = ["year", "ENTITY_CD", "subgroup"]
+_c8 = g38[(g38.subject == "Math") & (g38.assessment == "Combined8Math")].groupby(_k).not_tested.first()
+_m8 = plain[(plain.subject == "Math") & (plain.grade == "8")].groupby(_k).not_tested.first()
+_adj = (_c8 - _m8).dropna()
+_mi = gt.subject == "Math"
+_idx = pd.MultiIndex.from_frame(gt.loc[_mi, _k])
+_d = _adj.reindex(_idx).values
+gt.loc[_mi, "not_tested"] = gt.loc[_mi, "not_tested"] + pd.Series(_d, index=gt.index[_mi]).fillna(0)
+assert (_adj <= 0).all(), "combined grade 8 not-tested should never exceed the grade-test count"
+gt["note"] = "Excludes grade 7-8 students who took a Regents math exam instead (matches NYSED press-release totals); math not-tested counts grade 8 Regents-only takers as tested"
 g38.loc[(g38.grade == "3-8") & (g38.subject == "Math") & (g38.year >= 2018), "note"] = (
     g38.loc[(g38.grade == "3-8") & (g38.subject == "Math") & (g38.year >= 2018), "note"].replace("", "NYSED report-card total; includes grade 7-8 Regents math takers"))
 g38 = pd.concat([g38, gt], ignore_index=True)
@@ -342,9 +354,9 @@ for y, k in SRC_FOR_YEAR.items():
     reg.append(out)
 reg = pd.concat(reg, ignore_index=True)
 reg["pct_proficient"] = 100 * reg.prof_count / reg.tested         # Level 3+ (scale score 65+)
-# "mastery": Level 5 on Common Core 5-level exams, Level 4 on 4-level science exams
-# NYSED fills PER_LEVEL5 with 0 on 4-level exams, so an exam counts as 5-level when any school or district had
-# students at Level 5 that year. (Testing each row would wrongly fall back to Level 4 where no one reached Level 5.)
+# "mastery": Level 5 on 5-level exams, Level 4 on 4-level science exams. NYSED fills PER_LEVEL5 with 0 on 4-level
+# exams, so an exam counts as 5-level when any school or district had students at Level 5 that year. (Testing each
+# row instead would wrongly fall back to Level 4 wherever no one reached Level 5 on a 5-level exam.)
 five_level = reg.groupby(["year", "exam"]).pct_L5.transform(lambda s: (s.fillna(0) > 0).any())
 reg["pct_mastery"] = np.where(five_level, reg.pct_L5, reg.pct_L4)
 reg = label(reg)
@@ -663,17 +675,74 @@ summary[summary.metric.str.contains("grade 3-8 \\(grade tests\\)")][["metric", "
 # ## 13. Write outputs
 
 # %%
+# Figures quoted in the data notes below, computed here and pinned with asserts so that a rebuild which changes
+# them fails instead of leaving the typed-in text stale.
+# (a) Advanced Designation: share of the 4-year (June) cohort, as in the summary sheet (gg from section 12).
+_ad = gg.pivot_table(index="year", columns="entity_role", values="pct_regents_adv", aggfunc="first")
+AD_2016, AD_LO, AD_HI = _ad.loc[2016, "district"], _ad.loc[2017:, "district"].min(), _ad.loc[2017:, "district"].max()
+AD_NYS_LO, AD_NYS_HI = _ad["NYS"].min(), _ad["NYS"].max()
+assert (round(AD_2016, 1), round(AD_LO, 1), round(AD_HI, 1)) == (35.8, 0.0, 1.5), (AD_2016, AD_LO, AD_HI)
+assert (round(AD_NYS_LO), round(AD_NYS_HI)) == (31, 42), (AD_NYS_LO, AD_NYS_HI)
+# (b) PNW BOCES districts with a high school, class of 2025. This extract keeps only Croton and comparator rows, so
+# the 17 districts come from ../trend-adjusted/algebra2-question/pnw_advanced_designation_class2025.csv, filtered by
+# hand from NYSED's GRAD2025 graduation database (4-year cohort, All Students). Croton's row is checked against gg.
+HERE = Path(__file__).parent if "__file__" in globals() else Path.cwd()
+_pnw = pd.read_csv(HERE.parent / "trend-adjusted/algebra2-question/pnw_advanced_designation_class2025.csv", dtype=str)
+_pnw_pct = 100 * num(_pnw.REG_ADV_CNT).values / num(_pnw.ENROLL_CNT).values
+PNW_HS, PNW_LOW_AD = len(_pnw), int((_pnw_pct < 1.5).sum())
+_cr = _pnw[_pnw.AGGREGATION_CODE == "660202030000"].iloc[0]
+assert (int(_cr.ENROLL_CNT), int(_cr.REG_ADV_CNT)) == tuple(
+    gg.query("year == 2025 and entity_role == 'district'")[["cohort_count", "regents_adv_count"]].iloc[0].astype(int))
+assert (PNW_LOW_AD, PNW_HS) == (11, 17), (PNW_LOW_AD, PNW_HS)
+# (c) 2021 tests taken: share of enrolled students tested, grades 3-8 grade tests (math counts grade 8 Regents-only
+# takers as tested, as in section 4).
+_t21 = 100 - g38.query("year == 2021 and grade == '3-8 (grade tests)' and subgroup == 'All Students'").pivot_table(
+    index="entity_role", columns="subject", values="pct_not_tested", aggfunc="first")
+T21_CR_LO, T21_CR_HI = _t21.loc["district"].min(), _t21.loc["district"].max()
+T21_NYS_LO, T21_NYS_HI = _t21.loc["NYS"].min(), _t21.loc["NYS"].max()
+assert (round(T21_CR_LO), round(T21_CR_HI), round(T21_NYS_LO), round(T21_NYS_HI)) == (87, 89, 42, 42), _t21
+# (d) AP exams hidden in Croton's 2024-2025 course-by-grade rows (levels shown as "-"), and the range of its share
+# scoring 3+ if every hidden exam scored below 3 or every one scored 3+.
+def ap_hidden(year):
+    key = f"APIB{year}"
+    d = table(key, r".*(Assessment|ASSESMENT|Perf Lvl).*")
+    d = d[(d.ENTITY_CD == "660202030000") & (d.SUBGROUP_NAME == "All Students") & (d.APIB_IND == "AP")]
+    lv = np.column_stack([num(d[f"LEVEL{i}_CNT"]).values for i in range(1, 6)])
+    hid = np.isnan(lv).any(axis=1)
+    shown, passed = lv[~hid].sum(), lv[~hid][:, 2:].sum()
+    h = num(d.TESTED_STUDENT_CNT).values[hid].sum()
+    assert shown == ap.query("year == @year and entity_role == 'district'").exams.iloc[0]
+    return int(h), 100 * passed / shown, 100 * passed / (shown + h), 100 * (passed + h) / (shown + h)
+APH = {y: ap_hidden(y) for y in (2024, 2025)}
+assert {y: (h, round(s, 1), round(lo, 1), round(hi, 1)) for y, (h, s, lo, hi) in APH.items()} == {
+    2024: (23, 70.4, 67.5, 71.7), 2025: (41, 84.5, 78.1, 85.7)}, APH
+# (e) Double counting in Regents transition years: the exam family's takers in the year both versions ran, against the
+# year before (one version), as a rough measure of students counted twice.
+def excess(ent, fam, y):
+    t = reg[(reg.ENTITY_CD == ent) & (reg.subgroup == "All Students") & (reg.family == fam)].groupby("year").tested.sum()
+    return 100 * (t[y] / t[y - 1] - 1)
+DUP = {(e, f): excess(e, f, y) for e in ("111111111111", "000000000006", "660202030000")
+       for f, y in (("ELA", 2026), ("Biology / Living Environment", 2025))}
+DUP_NYS = [DUP[("111111111111", f)] for f in ("ELA", "Biology / Living Environment")]
+DUP_LN = [DUP[("000000000006", f)] for f in ("ELA", "Biology / Living Environment")]
+assert (round(min(DUP_NYS)), round(max(DUP_NYS)), round(min(DUP_LN)), round(max(DUP_LN))) == (12, 14, 2, 3), DUP
+assert max(DUP[("660202030000", f)] for f in ("ELA", "Biology / Living Environment")) <= 0, DUP
+
 NOTES = pd.DataFrame([
-    ("Advanced Designation diplomas", "Croton's share of graduates earning a Regents diploma with Advanced Designation fell from 35.8% (class of 2016) to about 0-1.5% for every class since 2017, while the NYS share is 31-42%. Croton's Regents data show almost no Algebra II Regents takers (1-2 a year) and only 14-33 US History takers a year; Advanced Designation requires Algebra II, so this looks like a local exam policy rather than lower achievement. The high school still teaches the course but does not give the state exam, and most neighboring districts do the same (11 of the 17 with a high school had 0-1% in the class of 2025). The district has not said why.", "graduation, regents_annual sheets"),
+    ("Advanced Designation diplomas", f"Croton's share of its 4-year cohort earning a Regents diploma with Advanced Designation fell from {AD_2016:.1f}% (class of 2016) to about {AD_LO:.0f}-{AD_HI:.1f}% for every class since 2017, while the NYS share is {AD_NYS_LO:.0f}-{AD_NYS_HI:.0f}%. "
+     "Croton's Regents data show almost no Algebra II Regents takers (1-2 a year) and only 14-33 US History takers a year; Advanced Designation requires Algebra II, so this looks like a local exam policy rather than lower achievement. The high school still teaches the course but does not give the state exam, and most neighboring districts do the same "
+     f"({PNW_LOW_AD} of the {PNW_HS} PNW BOCES districts with a high school had 0-1% of the class of 2025). The district has not said why.", "graduation, regents_annual sheets"),
     ("New Biology Regents", "Croton has no 'Life Science: Biology' Regents rows in the 2025 or 2026 data because no class took it yet. PVC 8th graders (about 120 a year) took the Living Environment Regents through 2025 and the state grade 8 science test in 2026. Biology becomes a 9th grade course in 2026-27 (Nov 21, 2024 board meeting). So Croton's grade 8 science results before 2026 are Regents results and 2026 is a different test; don't read the change as a trend.", "regents_annual"),
     ("Suppressed totals", "NYSED suppressed Croton's grades 3-8 math total in 2023 and 2024 and the grade 8 combined math figure in 2023-2024 (small Regents group). The 3-8 total is rebuilt here from grade-level counts and labelled in the 'note' column.", "grades3_8_ela_math"),
     ("Regents annual results", "Annual Regents results count every test taken that year, including grade 8 students at PVC (Algebra I, Living Environment, Earth Science) and retakes, so they are not cohort pass rates. See regents_cohort for 4-year cohort results.", "regents_annual"),
     ("Mastery rates", "Regents mastery shares for exam families combine rounded published level percentages, so they can be off by about 1 point.", "summary"),
     ("Low Need comparison", "NYSED's Low Need/Resource group is the closest published peer group for Croton (which NYSED classifies as Low Need). Westchester County totals are only published in the newer report card files.", "summary"),
-    ("2021 results", "2021 tests were optional; Croton tested 87-89% of students vs 42% statewide, so the state average that year reflects a self-selected group.", "summary"),
+    ("2021 results", f"2021 tests were optional; Croton tested {T21_CR_LO:.0f}-{T21_CR_HI:.0f}% of students vs {T21_NYS_LO:.0f}% statewide, so the state average that year reflects a self-selected group.", "summary"),
     ("AP student counts", "The ap_exams 'students' column is filled only where NYSED publishes an 'All AP Assessments' total row (2019-2022 files). From 2023 the files give course rows only, which count a student once per exam, so no student count is given; 'exams' and 'pct_exams_3plus' are right in every year.", "ap_exams"),
-    ("AP hidden small groups", "In the 2024-2025 AP files NYSED hides course-by-grade cells for small groups. For Croton that hides about 23 exams in 2024 and 41 in 2025, so its share scoring 3+ could differ by a few points (2024: 67.5-71.7% vs 70.4% shown; 2025: 78.1-85.7% vs 84.5%). Low-need and state figures are barely affected.", "ap_exams"),
-    ("Regents transition years", "When old and new versions of a Regents exam run in the same year, exam families add both versions' counts. A student who sat both is counted twice; NYSED publishes no unduplicated count. Statewide this adds up to about 12-14% to English (2026) and Biology/Living Environment (2025) takers; in low-need districts about 2-3%; no overlap is visible for Croton.", "regents_by_family, summary"),
+    ("AP hidden small groups", f"In the 2024-2025 AP files NYSED hides course-by-grade cells for small groups. For Croton that hides about {APH[2024][0]} exams in 2024 and {APH[2025][0]} in 2025, so its share scoring 3+ could differ by a few points "
+     f"(2024: {APH[2024][2]:.1f}-{APH[2024][3]:.1f}% vs {APH[2024][1]:.1f}% shown; 2025: {APH[2025][2]:.1f}-{APH[2025][3]:.1f}% vs {APH[2025][1]:.1f}%). Low-need and state figures are barely affected.", "ap_exams"),
+    ("Regents transition years", "When old and new versions of a Regents exam run in the same year, exam families add both versions' counts. A student who sat both is counted twice; NYSED publishes no unduplicated count. Statewide this adds up to about "
+     f"{min(DUP_NYS):.0f}-{max(DUP_NYS):.0f}% to English (2026) and Biology/Living Environment (2025) takers (against the year before); in low-need districts about {min(DUP_LN):.0f}-{max(DUP_LN):.0f}%; no overlap is visible for Croton.", "regents_by_family, summary"),
     ("Small groups", "Each Croton grade has about 100-130 test takers, so one student is about 1 point. School-level and subgroup figures are noisier still.", "all"),
     ("NAEP", "NAEP samples states, not districts. Croton has no NAEP score; NY and national figures are context for the statewide trend. 2026 NAEP results are not yet released.", "naep"),
     ("Not yet released", "2025-26 graduation, college enrollment, chronic absenteeism and AP data are not yet in NYSED's downloads (as of Dec 21, 2026).", "all"),
