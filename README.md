@@ -147,6 +147,6 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-As of December 24, 2026, 11:23 PM New York time, the person had sent about 571 messages over about 91 hours: about 154 probing questions, 336 instructions on scope, methods, content and presentation, and 33 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
+As of December 25, 2026, 1:53 AM New York time, the person had sent about 576 messages over about 93 hours: about 158 probing questions, 337 instructions on scope, methods, content and presentation, and 33 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
 
 AI can make mistakes. Because every step is in the notebooks and scripts, anyone can re-run the work and check it. If you find an error, please open an issue.
