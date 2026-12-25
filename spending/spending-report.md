@@ -308,7 +308,7 @@ The spending, tax and score figures are computed in `reports/expected_standing.i
 - Section 5j: administration against low-need districts of a similar size, in `reports/charts/data/admin_by_size.csv`, and the size-adjusted check (central administration spending per pupil against the log of each district’s pupil count, across all 135 low-need districts).
 - Section 5k: administration by office, from the comptroller’s data, in `reports/charts/data/admin_by_office.csv`.
 - Section 5l: benefits by type (health insurance, teacher retirement and other benefits as a share of salaries and per pupil), in `reports/charts/data/benefits_by_type.csv` for 2024-25 and `reports/charts/data/benefits_by_type_trend.csv` for 2014-15 to 2024-25.
-- Section 8: draws Chart 1 from `reports/charts/data/district_fiscal.csv`, Chart 2 from `reports/charts/data/spending_trend.csv` and Chart 4 from `reports/charts/data/admin_vs_teachers.csv` (Charts 21 and 22 of the main report are Charts 1 and 2).
+- Section 8: draws Chart 1 from `reports/charts/data/district_fiscal.csv`, Chart 2 from `reports/charts/data/spending_trend.csv` and Chart 4 from `reports/charts/data/admin_vs_teachers.csv` (Charts 22 and 23 of the main report are Charts 1 and 2).
 
 The comparison with nearby low-need districts ([Why spending is lower than in nearby low-need districts](#why-spending-is-lower-than-in-nearby-low-need-districts-health-insurance-and-teacher-salaries)) is computed in `spending/spending_sources.ipynb`, from the NYSED fiscal profiles, Personnel Master File, Student and Educator database and School Report Card database. Its tables are in `spending/data/`:
 

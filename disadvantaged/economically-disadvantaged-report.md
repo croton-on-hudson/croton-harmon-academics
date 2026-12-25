@@ -173,8 +173,8 @@ The [wealth write-up](../wealth/wealth-effect-report.md#economically-disadvantag
 - `trend-adjusted/grades38_by_income.ipynb`: grades 3-8 gaps before the pandemic, grade 5 science, the other ranges and trends, who sat the tests, and the group’s share of students tested; written to `reports/charts/data/econ_gaps_grades38.csv` for Chart 1. `trend-adjusted/README.md` (section “Where the economically disadvantaged results are computed”) lists which result comes from which notebook.
 - `trend-adjusted/algebra-attempt/algebra1_by_income.ipynb`: Algebra I by income group, and PVC under Algebra for All (section 4a).
 - `trend-adjusted/high_school_by_income.ipynb`: Living Environment, Earth Science, Chemistry, English and Global History Regents, graduation and AP by income group.
-- `reports/charts/charts.ipynb`: Chart 1 (Chart 15 in the main report).
-- `initiatives/charts/charts.ipynb`: Chart 3 (Chart 16 in the main report).
+- `reports/charts/charts.ipynb`: Chart 1 (Chart 16 in the main report).
+- `initiatives/charts/charts.ipynb`: Chart 3 (Chart 17 in the main report).
 - `disadvantaged/charts/charts.ipynb`: Chart 2 (`disadvantaged/charts/images/all_areas_by_income.png`), which reads `trend-adjusted/data/high_school_by_income.csv` (written by `high_school_by_income.ipynb`) and `trend-adjusted/data/grades38_by_income_pooled.csv` (written by `grades38_by_income.ipynb`); its plotted values are in `disadvantaged/charts/data/all_areas_by_income.csv`. Its “within chance” markers use the same test as the main report’s 2026 snapshot.
 
 The “two calculations” under [What limits these results](#what-limits-these-results) are `wealth_timing.ipynb` (the tables, and the wealth write-up’s results by income group) and `grades38_by_income.ipynb` (Chart 1 and the other figures listed there).
