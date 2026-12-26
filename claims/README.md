@@ -32,10 +32,10 @@ Three more 2026 decks are not on the district site but were read later from Boar
 
 ## Scope
 - Superintendent Stephen Walker's tenure began January 4, 2022 (Patch, November 8, 2021: https://patch.com/new-york/ossining/croton-harmon-names-new-schools-superintendent).
-- Board meeting videos come from the YouTube channel @streamchs1645 (streams tab). The full list is in board_videos_list.txt (id|title|seconds).
+- Board meeting videos come from the YouTube channel @streamchs1645 (streams tab). The full list is in board_videos_list.txt, one video per line: YouTube id, title, length in seconds and the video's address, separated by `|`. The address is `https://www.youtube.com/watch?v=` followed by the id; adding `&t=SECONDS` opens the video at that point, which is how the write-ups link their quotes.
 
 ## Data sources and how they were retrieved
-1. Video list: yt-dlp 2026.x, `yt-dlp --flat-playlist --print "%(id)s|%(title)s|%(duration)s" https://www.youtube.com/@streamchs1645/streams`
+1. Video list: yt-dlp 2026.x, `yt-dlp --flat-playlist --print "%(id)s|%(title)s|%(duration)s|https://www.youtube.com/watch?v=%(id)s" https://www.youtube.com/@streamchs1645/streams` (the address column was added on December 26, 2026)
 2. Transcripts: https://croton.news/transcript/yt-<VIDEO_ID>. This is a third-party, AI-generated transcript site with speaker labels. **Speaker names can be wrong**, and the generic "Speaker N" labels are unidentified. Retrieved December 21, 2026 with `claims_list.ipynb` (section 1). Quotes are as transcribed. Those the report relies on were checked against the video at the cited timestamp where noted.
 3. BoardDocs (go.boarddocs.com), chufsd.org and YouTube captions block this project's cloud computer. YouTube captions of 64 meetings were later saved and searched (see "Known gaps" and `../reappointment/search_captions.py`). BoardDocs was later read through a desktop browser (see "v3 all-meetings pass"), and the main decks were downloaded from resources.finalsite.net into `slides/`.
 

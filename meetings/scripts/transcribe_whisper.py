@@ -5,7 +5,7 @@ Usage (from the repository root or anywhere):
     python meetings/scripts/transcribe_whisper.py VIDEO_LIST [--out DIR] [--audio DIR] [--yt-dlp PATH]
 
 VIDEO_LIST is a text file with one video per line; the YouTube id is the first field, so
-claims/board_videos_list.txt ("id|title|seconds") works as it is, as does a plain list of ids.
+claims/board_videos_list.txt ("id|title|seconds|url") works as it is, as does a plain list of ids.
 
 For each video the script downloads the best audio stream with yt-dlp (using node as its JavaScript runtime),
 transcribes it with mlx-whisper and writes OUT/VIDEO_ID.txt, one segment per line as "[seconds] text" (the same

@@ -35,7 +35,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 CACHE = ROOT / "vision-map" / "cache" / "croton-news"
-VIDEO_LIST = ROOT / "claims" / "board_videos_list.txt"  # VIDEO_ID|title|seconds
+VIDEO_LIST = ROOT / "claims" / "board_videos_list.txt"  # VIDEO_ID|title|seconds|url
 SITEMAP = "https://croton.news/sitemap.xml"
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 

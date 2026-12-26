@@ -3,7 +3,8 @@
 Usage: python3 -I search_captions.py CAPTIONS_DIR [VIDEO_ID ...]
 
 CAPTIONS_DIR holds one file per video, named VIDEO_ID.txt, with lines like "[1261] caption text" (seconds, text).
-The caption files are not in the repository. README.md explains how they were collected.
+The caption files are not in the repository (they may name teachers). ../meetings/scripts/download_captions.py
+downloads them from YouTube in this format.
 """
 import re
 import sys
