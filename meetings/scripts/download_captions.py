@@ -15,8 +15,9 @@ vision-map/scripts/count_mentions.py and meetings/meeting_language.ipynb. A vide
 skipped, so the script can be stopped and restarted. Output goes to meetings/text/captions by default, which is
 not committed (the texts may name teachers).
 
-The saved caption files in meetings/text/captions/ were downloaded earlier in December 2026, before this
-script was written. On December 26, 2026 it downloaded three of them again (0B3e1RXr8S8, 53vV66enyG8,
+The caption files of 2024-2026 in meetings/text/captions/ were saved earlier in December 2026, before this
+script was written; those of the 41 meetings of 2022-2023 were downloaded with it on December 26, 2026. That
+day it also downloaded three of the earlier files again (0B3e1RXr8S8, 53vV66enyG8,
 J1-OB8UuQF8) and wrote files byte for byte identical to the saved ones, with the SHA-256 checksums in
 meetings/data/input_manifest.csv. YouTube can regenerate captions, so a later download may differ; the notebook
 reports any file whose checksum doesn't match the manifest.
