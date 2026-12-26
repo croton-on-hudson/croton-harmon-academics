@@ -55,7 +55,7 @@ period,theme,meetings,words,minutes,mentions,per_10k_words,per_min,median_per_10
 2023-24,strategy and innovation,18,317203,2155.0,323.0,10.183,0.15,4.711
 2023-24,academics,18,317203,2155.0,472.0,14.88,0.219,9.518
 2023-24,results and test scores,18,317203,2155.0,18.0,0.567,0.008,0.527
-2023-24,budget and facilities,18,317203,2155.0,849.0,26.765,0.394,21.658
+2023-24,budget and facilities,18,317203,2155.0,874.5,27.569,0.406,22.493
 2023-24,operations and policy,18,317203,2155.0,762.0,24.022,0.354,17.94
 2023-24,academics: subjects,18,317203,2155.0,398.0,12.547,0.185,8.351
 2023-24,academics: tests,18,317203,2155.0,47.0,1.482,0.022,0.382
@@ -80,7 +80,7 @@ period,theme,meetings,words,minutes,mentions,per_10k_words,per_min,median_per_10
 2024-25,strategy and innovation,15,239489,1846.8,320.0,13.362,0.173,11.357
 2024-25,academics,15,239489,1846.8,856.0,35.743,0.463,17.579
 2024-25,results and test scores,15,239489,1846.8,40.0,1.67,0.022,1.36
-2024-25,budget and facilities,15,239489,1846.8,796.0,33.237,0.431,27.46
+2024-25,budget and facilities,15,239489,1846.8,801.5,33.465,0.434,27.46
 2024-25,operations and policy,15,239489,1846.8,598.0,24.97,0.324,22.294
 2024-25,academics: subjects,15,239489,1846.8,647.0,27.016,0.35,9.687
 2024-25,academics: tests,15,239489,1846.8,107.0,4.468,0.058,1.453
@@ -105,7 +105,7 @@ period,theme,meetings,words,minutes,mentions,per_10k_words,per_min,median_per_10
 2025-26,strategy and innovation,20,441628,3017.5,312.0,7.065,0.103,4.424
 2025-26,academics,20,441628,3017.5,1045.0,23.662,0.346,19.276
 2025-26,results and test scores,20,441628,3017.5,185.0,4.189,0.061,1.671
-2025-26,budget and facilities,20,441628,3017.5,1010.0,22.87,0.335,19.312
+2025-26,budget and facilities,20,441628,3017.5,1022.5,23.153,0.339,19.897
 2025-26,operations and policy,20,441628,3017.5,982.0,22.236,0.325,21.38
 2025-26,academics: subjects,20,441628,3017.5,663.0,15.013,0.22,14.233
 2025-26,academics: tests,20,441628,3017.5,148.0,3.351,0.049,1.233
@@ -155,7 +155,7 @@ all,physical safety and security,96,1768815,12150.3,580.0,3.279,0.048,2.94
 all,strategy and innovation,96,1768815,12150.3,1418.0,8.017,0.117,4.738
 all,academics,96,1768815,12150.3,4169.0,23.569,0.343,12.976
 all,results and test scores,96,1768815,12150.3,504.0,2.849,0.041,0.793
-all,budget and facilities,96,1768815,12150.3,5018.0,28.369,0.413,21.698
+all,budget and facilities,96,1768815,12150.3,5061.5,28.615,0.417,21.698
 all,operations and policy,96,1768815,12150.3,3582.0,20.251,0.295,17.94
 all,academics: subjects,96,1768815,12150.3,3010.0,17.017,0.248,9.7
 all,academics: tests,96,1768815,12150.3,522.0,2.951,0.043,0.957
@@ -180,7 +180,7 @@ before vote,physical safety and security,64,1052010,7471.6,337.0,3.203,0.045,3.1
 before vote,strategy and innovation,64,1052010,7471.6,953.0,9.059,0.128,4.85
 before vote,academics,64,1052010,7471.6,2161.0,20.542,0.289,12.176
 before vote,results and test scores,64,1052010,7471.6,95.0,0.903,0.013,0.48
-before vote,budget and facilities,64,1052010,7471.6,3632.0,34.524,0.486,25.863
+before vote,budget and facilities,64,1052010,7471.6,3661.8,34.808,0.49,26.26
 before vote,operations and policy,64,1052010,7471.6,2035.0,19.344,0.272,16.017
 before vote,academics: subjects,64,1052010,7471.6,1786.0,16.977,0.239,9.268
 before vote,academics: tests,64,1052010,7471.6,205.0,1.949,0.027,0.74
@@ -205,7 +205,7 @@ after vote,physical safety and security,31,692875,4494.9,236.0,3.406,0.053,2.925
 after vote,strategy and innovation,31,692875,4494.9,440.0,6.35,0.098,4.163
 after vote,academics,31,692875,4494.9,1950.0,28.144,0.434,21.554
 after vote,results and test scores,31,692875,4494.9,405.0,5.845,0.09,2.532
-after vote,budget and facilities,31,692875,4494.9,1369.0,19.758,0.305,13.658
+after vote,budget and facilities,31,692875,4494.9,1381.5,19.939,0.307,13.658
 after vote,operations and policy,31,692875,4494.9,1426.0,20.581,0.317,19.781
 after vote,academics: subjects,31,692875,4494.9,1185.0,17.103,0.264,13.382
 after vote,academics: tests,31,692875,4494.9,311.0,4.489,0.069,1.727

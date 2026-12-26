@@ -18,7 +18,7 @@ Rates are given as mentions per 10,000 words, about 70 minutes of meeting. “Wo
 
 | Mentions per 10,000 words | Whole period, 2022-2026 | Before the vote, season for season | After the vote, season for season | Change |
 | --- | --- | --- | --- | --- |
-| Budget and building words | 28 | 31.6 | 21.5 | Down by about a third |
+| Budget and building words | 29 | 31.9 | 21.6 | Down by about a third |
 | Academic subject words | 24 | 22.5 | 27.2 | Up by about a fifth |
 | Policy and operations words | 20 | 18.0 | 21.3 | Up by about a fifth |
 | Strategy and innovation words | 8 | 9.1 | 6.2 | Down by about a third |
@@ -35,7 +35,7 @@ Rates are given as mentions per 10,000 words, about 70 minutes of meeting. “Wo
 
 **Chart 1. Season for season, words about test scores came up about four to five times as often after mid-2025 as before; budget and strategy words fell by about a third.** Mentions per 10,000 words of each group of words, and of the phrase “vision map”, in 64 board meetings from January 2022 to before the June 12, 2025 vote, and in 31 from July 2025 to December 2026 (the vote meeting is in neither). Each rate is the average of the autumn (July-December) and spring (January-June) rates, so the mix of seasons doesn’t tip the comparison. The scale is logarithmic, so equal ratios look equal. From the board’s meeting videos, YouTube captions and croton.news transcripts, 2022-2026.
 
-![A dot chart on a logarithmic scale of mentions per 10,000 words before and after the June 12, 2025 vote, each the average of autumn and spring. Hollow dots are before the vote, filled dots after, with an arrow between them and the ratio at the right. Words about test scores: 1.1 before, 5.4 after, times 4.9. Academic subject words: 22.5 to 27.2, times 1.2. Policy and operations words: 18.0 to 21.3, times 1.2. School spirit words: 6.6 to 6.5, times 0.98. Safety and security words: 3.3 to 3.2, times 0.96. Wellbeing words: 7.0 to 6.2, times 0.88. The phrase “vision map”: 1.3 to 1.1, times 0.86. Strategy and innovation words: 9.1 to 6.2, times 0.68. Budget and building words: 31.6 to 21.5, times 0.68. A note says that without the October 15, 2026 work session, words about test scores rose 3.9 times.](charts/themes_before_after.png)
+![A dot chart on a logarithmic scale of mentions per 10,000 words before and after the June 12, 2025 vote, each the average of autumn and spring. Hollow dots are before the vote, filled dots after, with an arrow between them and the ratio at the right. Words about test scores: 1.1 before, 5.4 after, times 4.9. Academic subject words: 22.5 to 27.2, times 1.2. Policy and operations words: 18.0 to 21.3, times 1.2. School spirit words: 6.6 to 6.5, times 0.98. Safety and security words: 3.3 to 3.2, times 0.96. Wellbeing words: 7.0 to 6.2, times 0.88. The phrase “vision map”: 1.3 to 1.1, times 0.86. Strategy and innovation words: 9.1 to 6.2, times 0.68. Budget and building words: 31.9 to 21.6, times 0.68. A note says that without the October 15, 2026 work session, words about test scores rose 3.9 times.](charts/themes_before_after.png)
 
 Source: board meeting videos, YouTube automatic captions and croton.news transcripts, January 2022 to December 2026 (see [How the counting was done](#how-the-counting-was-done)).
 
@@ -72,9 +72,9 @@ Source: as for Chart 1.
 | --- | --- | --- | --- | --- | --- |
 | 2021-22 (January-June only) | 12.3 | 38.7 | 4.1 | 6.8 | 8.4 |
 | 2022-23 | 20.0 | 38.5 | 7.8 | 6.1 | 5.8 |
-| 2023-24 | 14.9 | 26.8 | 10.2 | 6.1 | 7.1 |
-| 2024-25 | 35.7 | 33.2 | 13.4 | 9.1 | 7.6 |
-| 2025-26 | 23.7 | 22.9 | 7.1 | 6.7 | 7.1 |
+| 2023-24 | 14.9 | 27.6 | 10.2 | 6.1 | 7.1 |
+| 2024-25 | 35.7 | 33.5 | 13.4 | 9.1 | 7.6 |
+| 2025-26 | 23.7 | 23.2 | 7.1 | 6.7 | 7.1 |
 | 2026-27 (July-December only) | 36.0 | 14.3 | 5.1 | 5.5 | 3.6 |
 
 Mentions per 10,000 words. The budget is built and voted on in spring, so the autumn-only 2026-27 row is lower for budget words partly for that reason.
@@ -116,7 +116,7 @@ The four events, from the board’s records:
 | --- | --- | --- | --- | --- |
 | Words about test scores | 0.6 | 5.8 | 3.2 | 9.5 |
 | Academic subject words | 15 | 28 | 23 | 39 |
-| Budget and building words | 51 | 14 | 30 | 15 |
+| Budget and building words | 51 | 15 | 30 | 15 |
 | School spirit words | 11.3 | 5.2 | 7.3 | 5.3 |
 | Wellbeing words | 8.1 | 5.2 | 8.0 | 3.7 |
 | “Tiger” | 4.6 | 2.0 | 2.6 | 2.1 |
@@ -167,13 +167,13 @@ Whether trustees weighed test results in private, in their individual ratings or
 - **Seasons and partial years:** the budget is discussed in spring and test results in autumn. The period starts in January 2022 and ends in December 2026, so 2021-22 has only its spring and 2026-27 only its autumn.
 - **Automatic transcripts:** all the text is made by speech-recognition software, which mishears some words. Counts are of words recognized, not words said.
 - **Every use counts:** “Tiger” includes the mascot, greetings and program names such as Tiger Day and Tiger Tuesday (58 of the 259 before the vote, 68 of the 165 after). Every speaker counts, including residents in public comment.
-- **Different from the reappointment count:** the [reappointment chapter](../reappointment/README.md#how-the-search-was-done) counted “Tiger” 114 times against 62 terms for results in 23 meetings from January 2024 to the vote. That count used YouTube captions and a wider list of terms, so its numbers differ from these; both find “Tiger” ahead before the vote.
+- **Different from the reappointment count:** the [reappointment chapter](../reappointment/README.md#how-the-search-was-done) counted “Tiger” 264 times against 134 terms for results in 64 meetings from January 2022 to the vote. That count used YouTube captions and a wider list of terms, so its numbers differ from these; both find “Tiger” ahead before the vote.
 - **Cause:** the events marked fall in pairs too close together to separate, and the rise in talk about test scores began before the first pair. The counts can’t say why the talk changed.
 
 ## How the counting was done
 
 - **Meetings:** every Board of Education meeting from January 2022 to December 2026 with a video or a transcript, 96 in all. Three candidate forums (May 2025, April 23, 2026 and May 12, 2026) are left out, because they are not board meetings, and so is a 25-second fragment of one video. The June 12, 2025 vote meeting is in neither the before nor the after period.
-- **One transcription where possible:** for consistency, 52 meetings were transcribed from their videos with the same speech-recognition program, OpenAI’s Whisper. YouTube blocked the audio of the other videos, so 44 meetings use croton.news transcripts or YouTube’s automatic captions instead. A check on 10 meetings that have both showed close agreement (for example, in the 7 meetings with croton.news transcripts, 150 words about test scores against 149), so those texts were used without adjustment.
+- **One transcription where possible:** for consistency, 52 meetings were transcribed from their videos with the same speech-recognition program, OpenAI’s Whisper. YouTube blocked the audio of the other videos, so 44 meetings use croton.news transcripts or YouTube’s automatic captions instead. A check on the 52 meetings that have both Whisper text and another source (44 with YouTube captions, 8 with croton.news transcripts) showed close agreement. For example, in the 7 meetings with croton.news transcripts, words about test scores came up 150 times in the Whisper text against 149 in the transcripts, and in the 44 caption meetings “Tiger” came up 160 times in the Whisper text against 161 in the captions. The only clear difference was that captions recorded slightly fewer budget and building words, so in the meetings that use captions those words are raised by about 7%. All other counts are used without adjustment.
 - **Groups of words:** each group is a list of words and short phrases. Academic subject words are names of subjects, courses and tests and words for achievement, such as math, reading, art, music, AP and grades. School spirit words are Tiger, pride, spirit, celebrate and congratulate. Wellbeing words include wellbeing, social-emotional, mental health, belonging, school climate and counseling. Strategy and innovation words include vision map, north star, innovation, passion, student voice and interdisciplinary. Budget and building words include budget, tax levy, bond, facilities, roofs and buses. Policy and operations words are policy, contract, negotiation, personnel and tenure. A word can count in two groups.
 - **Word lists were checked by reading samples.** For each list, up to 40 matches (20 for most lists) were drawn at random and read in context. Lists that caught other senses, such as “stress” in “I want to stress”, were narrowed and checked again. In the final lists, at least 8 of every 10 matches read were in the intended sense; for words about test scores, 38 of 40.
 - **Rates:** mentions are divided by the number of words, so long meetings don’t count for more. 10,000 words is about 70 minutes of meeting.
@@ -181,7 +181,7 @@ Whether trustees weighed test results in private, in their individual ratings or
 
 ## Where the numbers come from
 
-- **The analysis:** `meetings/meeting_language.ipynb` lists the meetings, loads the text, counts each group of words, compares the text sources (calibration factors, all set to 1), checks the word lists against hand-labelled samples, and writes every figure in this chapter to `meetings/data/`. `meetings/README.md` describes each file and how to rerun it. The meeting texts are in `meetings/text/`, which is not committed, because the texts may name teachers; `meetings/data/input_manifest.csv` lists them with checksums.
+- **The analysis:** `meetings/meeting_language.ipynb` lists the meetings, loads the text, counts each group of words, compares the text sources (calibration factors, all 1 except budget and building words in YouTube captions, 1.07), checks the word lists against hand-labelled samples, and writes every figure in this chapter to `meetings/data/`. `meetings/README.md` describes each file and how to rerun it. The meeting texts are in `meetings/text/`, which is not committed, because the texts may name teachers; `meetings/data/input_manifest.csv` lists them with checksums.
 - **Transcription:** `meetings/scripts/transcribe_whisper.py` (mlx-whisper with OpenAI’s Whisper large-v3-turbo).
 - **Rates by school year, before and after the vote, and “Tiger” against words about test scores:** `meeting_language_summary.csv`, `theme_summary.csv` and `theme_ratios.csv`. “Words about test scores” is the notebook’s narrower results pattern (`RESULTS_THEME`, the “results and test scores” theme), not the reappointment chapter’s `TERMS`.
 - **Half-years:** `ratios_by_half_year.csv` and `themes_by_half_year.csv`.

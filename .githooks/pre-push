@@ -1,0 +1,8 @@
+#!/bin/sh
+# Refuse a push when the committed PDF is older than the write-ups it is built from.
+# Turn on once per clone with: git config core.hooksPath .githooks
+cd "$(git rev-parse --show-toplevel)" || exit 0
+python3 scripts/build_pdf.py --check || {
+  echo "Push refused: rebuild the PDF (python3 scripts/build_pdf.py), commit pdf/, then push." >&2
+  exit 1
+}

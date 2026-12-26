@@ -36,6 +36,7 @@ reports/charts/grad_files/
 # Built PDF (scripts/build_pdf.py): the PDF is committed, its intermediate HTML is not
 pdf/*
 !pdf/croton-harmon-academic-performance.pdf
+!pdf/croton-harmon-academic-performance.sources.json
 
 # Meeting texts (may name teachers; see meetings/README.md)
 meetings/text/

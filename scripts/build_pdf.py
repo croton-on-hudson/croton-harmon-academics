@@ -3,6 +3,13 @@
     python3 scripts/build_pdf.py                 # writes pdf/croton-harmon-academic-performance.pdf
     python3 scripts/build_pdf.py --html-only     # stop after the HTML (pdf/book.html), for checking
     python3 scripts/build_pdf.py --no-numbers    # don't number sections (once the markdown carries its own numbers)
+    python3 scripts/build_pdf.py --check         # exit 1 if the committed PDF is older than its sources
+
+Each build also writes pdf/croton-harmon-academic-performance.sources.json: a fingerprint of everything the PDF is
+made from (the write-ups, without their version lines; the images they show; this script and pdf-style.css) and the
+version it was built at. Both files are committed. --check compares the fingerprint with the current files, so the
+git pre-push hook (.githooks/pre-push) and the Claude Code hook (.claude/hooks/require-current-pdf.sh) can refuse a
+push whose write-ups changed without a rebuilt PDF.
 
 Needs pandoc (3.x) and Google Chrome or Chromium (headless printing). Each write-up is converted
 by pandoc to HTML with its own id prefix, so anchors can't collide. Links between write-ups (relative
@@ -132,6 +139,42 @@ def split_appendix(md):
     return ''.join(keep), [''.join(m) for m in moved]
 
 
+SOURCES = ROOT / 'pdf' / 'croton-harmon-academic-performance.sources.json'
+IMAGE = re.compile(r'!\[[^\]]*\]\(([^)\s]+)|<img[^>]*src="([^"]+)"')
+
+
+def fingerprint():
+    """SHA-256 of everything the PDF is made from, in a fixed order."""
+    h = hashlib.sha256()
+    files = [ROOT / p for _, p in FRONT + CHAPTERS if (ROOT / p).exists()]
+    for f in files:
+        h.update(f'{f.relative_to(ROOT)}\n'.encode())
+        h.update(chapter_md(f.relative_to(ROOT)).encode())
+        imgs = sorted({m[0] or m[1] for m in IMAGE.findall(f.read_text())})
+        for src in imgs:
+            img = (f.parent / src).resolve()
+            if '://' not in src and img.is_file():
+                h.update(f'{img.relative_to(ROOT)}\n'.encode())
+                h.update(img.read_bytes())
+    for f in (Path(__file__).resolve(), Path(__file__).with_name('pdf-style.css')):
+        h.update(f.name.encode())
+        h.update(f.read_bytes())
+    return h.hexdigest()
+
+
+def check():
+    if not SOURCES.exists():
+        print(f'No {SOURCES.relative_to(ROOT)}: build the PDF with python3 scripts/build_pdf.py')
+        return 1
+    built = json.loads(SOURCES.read_text())
+    if built.get('fingerprint') == fingerprint():
+        print(f"PDF is current (built at version {built.get('version')}).")
+        return 0
+    print(f"PDF is out of date: the write-ups, their images or the build files changed since version {built.get('version')}.\n"
+          'Rebuild with python3 scripts/build_pdf.py and commit pdf/ before pushing.')
+    return 1
+
+
 def chapter_md(path):
     md = (ROOT / path).read_text()
     return re.sub(r'<!-- version -->.*?<!-- /version -->', '', md, flags=re.S)
@@ -228,7 +271,10 @@ def main():
     ap.add_argument('--out', default=str(ROOT / 'pdf' / 'croton-harmon-academic-performance.pdf'))
     ap.add_argument('--html-only', action='store_true')
     ap.add_argument('--no-numbers', action='store_true')
+    ap.add_argument('--check', action='store_true', help='exit 1 if the PDF is older than its sources')
     a = ap.parse_args()
+    if a.check:
+        sys.exit(check())
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     label, when = version_text()
@@ -313,6 +359,8 @@ def main():
     else:
         print('pdftotext not found: the contents have no page numbers.')
     set_author(out)
+    if out.resolve() == (ROOT / 'pdf' / 'croton-harmon-academic-performance.pdf').resolve():
+        SOURCES.write_text(json.dumps({'version': label, 'fingerprint': fingerprint()}, indent=1) + '\n')
     print(f'PDF:  {out}  (version {label})')
 
 
