@@ -16,8 +16,10 @@ Usage (from the repository root):
 
 2. YouTube automatic captions (optional). CAPTIONS_DIR holds one file per video, VIDEO_ID.txt, with lines like
    "[1261] caption text" (seconds, text): the same saved captions that reappointment/search_captions.py reads
-   (32 board meetings from January 2024 to December 2025). They are not in the repository and YouTube now
-   blocks caption downloads, so this part runs only where those files are kept. Captions mishear the phrase,
+   (32 board meetings from January 2024 to December 2025). They are not in the repository, so this part runs
+   only where those files are kept; ../../meetings/scripts/download_captions.py downloads them. Only captions
+   dated from CAPTIONS_FROM to CAPTIONS_TO are counted, the period of the published count: the 2022-2023
+   captions downloaded on December 26, 2026 are left out until a wider count is reviewed. Captions mishear the phrase,
    so the caption search also counts "vision maap", "division map", "vision mat" and "vision math". The script
    prints the count for all captioned meetings and for those with no croton.news transcript, which is the
    count that adds to the transcript count (about 70 in December 2026: 69 in the 21 captioned meetings with no
@@ -26,6 +28,8 @@ Usage (from the repository root):
 
 Prints one line per meeting with a mention, then the totals. Writes nothing else.
 """
+import csv
+import datetime
 import html
 import re
 import sys
@@ -36,6 +40,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 CACHE = ROOT / "vision-map" / "cache" / "croton-news"
 VIDEO_LIST = ROOT / "claims" / "board_videos_list.txt"  # VIDEO_ID|title|seconds|url
+CAPTIONS_FROM, CAPTIONS_TO = datetime.date(2024, 1, 1), datetime.date(2025, 12, 31)
 SITEMAP = "https://croton.news/sitemap.xml"
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 
@@ -96,7 +101,11 @@ def caption_text(path):
 
 def count_captions(folder, youtube_ids):
     titles = dict(line.split("|")[:2] for line in VIDEO_LIST.read_text().splitlines() if "|" in line)
-    files = sorted(folder.glob("*.txt"))
+    # meeting dates, including those of videos whose titles carry none, from the board meetings analysis
+    with open(ROOT / "meetings" / "data" / "meeting_language.csv", newline="") as f:
+        dates = {r["video"]: datetime.date.fromisoformat(r["date"]) for r in csv.DictReader(f) if r["video"]}
+    files = [p for p in sorted(folder.glob("*.txt"))
+             if CAPTIONS_FROM <= dates.get(p.stem, datetime.date.min) <= CAPTIONS_TO]
     all_total, extra_total, extra_meetings, extra_with = 0, 0, 0, 0
     for path in files:
         video = path.stem

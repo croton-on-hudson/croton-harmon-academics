@@ -6,7 +6,9 @@ As one part of that, it checks the claims made in the superintendent's reports t
 
 ## Start here
 
-**[Read the report.](reports/academic-performance-report.md)** Croton-Harmon's academic performance from 2022 to 2026, what public data show and how the superintendent's reports compare, with charts. Its [Bottom line](reports/academic-performance-report.md#bottom-line) summarizes the findings.
+**[Download the full report (PDF).](pdf/croton-harmon-academic-performance.pdf)** Croton-Harmon's academic performance from 2022 to 2026, what public data show and how the superintendent's reports compare, with charts. The PDF holds the main report and every chapter below in one document. Its Bottom line summarizes the findings.
+
+If you prefer the source documents, [read the main report](reports/academic-performance-report.md) and its [Bottom line](reports/academic-performance-report.md#bottom-line) online, and follow the links below to each chapter.
 
 Also:
 
@@ -64,7 +66,7 @@ This repository is the source of truth for the report and every write-up.
 | `arts/`           | Arts results, staffing, courses and enrollment, with a written report (`arts-report.md`) |
 | `reappointment/`  | What each board member praised when extending the superintendent's contract on June 12, 2025, whether academic results came up, and how trustees asked for a yearly performance report that had stopped |
 | `facts/`          | Every key fact and the tags for every claim, as CSVs that generate the [project board](https://github.com/orgs/croton-on-hudson/projects/3) (`scripts/sync_board.py`)                                   |
-| `scripts/`, `.github/` | The script and GitHub Action that build the project board from `facts/`; `stamp_version.py` and its Action, which stamp the report's version; `build_pdf.py`, which builds the whole study as one PDF in `pdf/` (styled by `pdf-style.css`, following `pdf-design-system.md`) |
+| `scripts/`, `.github/` | The script and GitHub Action that build the project board from `facts/`; `stamp_version.py` and its Action, which stamp the report's version; `build_pdf.py`, which builds the whole study as one PDF, `pdf/croton-harmon-academic-performance.pdf`, which is committed (styled by `pdf-style.css`, following `pdf-design-system.md`) |
 | `.claude/`        | Instructions for the AI review and writing agents, and the shared review guide |
 
 Each folder has its own README with sources and steps to reproduce its results ([`reports/`](reports/README.md) covers the main report, its charts and its number checks).
@@ -156,6 +158,6 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-As of December 26, 2026, 4:50 AM New York time, the person had sent about 659 messages over about 120 hours: about 179 probing questions, 387 instructions on scope, methods, content and presentation, and 35 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
+As of December 26, 2026, 5:15 AM New York time, the person had sent about 667 messages over about 120 hours: about 183 probing questions, 390 instructions on scope, methods, content and presentation, and 36 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
 
 AI can make mistakes. Because every step is in the notebooks and scripts, anyone can re-run the work and check it. If you find an error, please open an issue.

@@ -33,8 +33,9 @@ reports/charts/grad_files/
 .idea/
 *.swp
 
-# Built PDF (scripts/build_pdf.py)
-pdf/
+# Built PDF (scripts/build_pdf.py): the PDF is committed, its intermediate HTML is not
+pdf/*
+!pdf/croton-harmon-academic-performance.pdf
 
 # Meeting texts (may name teachers; see meetings/README.md)
 meetings/text/

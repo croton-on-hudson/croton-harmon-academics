@@ -4,7 +4,10 @@ Usage: python3 -I count_mentions.py CAPTIONS_DIR
 
 Reads the saved YouTube captions (see search_captions.py; the files are not in the repository) of every board
 meeting up to the June 12, 2025 vote, and stops that meeting's captions at the vote (6,200 seconds in).
-The May 2025 candidate forum is left out because it is not a board meeting.
+The May 2025 candidate forum is left out because it is not a board meeting. Only meetings from FIRST (January 1,
+2024) are counted: the published count covers the 23 meetings from January 11, 2024, because the 2022-2023 captions
+could not be downloaded when it was made. They were downloaded on December 26, 2026
+(../meetings/scripts/download_captions.py) and are left out here until a wider count is reviewed.
 
 "Results" are the score terms that search_captions.py uses to find talk about test scores and results
 (proficiency, test scores, Regents exams, AP scores, graduation rates, rankings, Blue Ribbon and so on).
@@ -25,6 +28,7 @@ sys.path.insert(0, str(HERE))  # python3 -I leaves the script folder off the pat
 from search_captions import TERMS, VIDEO_LIST, load  # noqa: E402
 
 VOTE = datetime.date(2025, 6, 12)
+FIRST = datetime.date(2024, 1, 1)  # see the docstring
 VOTE_VIDEO, VOTE_SECONDS = "P-88M8ja7EA", 6200
 LEFT_OUT = {"SK5Pj-lvmAs"}  # candidate forum, May 2025
 # Videos whose titles carry no date. P-88M8ja7EA is the vote meeting. SaOauCiRia8 sits between the May 8 and
@@ -55,7 +59,7 @@ def main():
         video, title = line.split("|")[:2]
         path = folder / f"{video}.txt"
         when = meeting_date(video, title)
-        if video in LEFT_OUT or not path.exists() or when is None or when > VOTE:
+        if video in LEFT_OUT or not path.exists() or when is None or when > VOTE or when < FIRST:
             continue
         text, starts = load(path)
         if video == VOTE_VIDEO:
