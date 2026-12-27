@@ -2,7 +2,7 @@
 
 December 24, 2026.
 
-<!-- version -->Version 2026.12.27-1636+bedb3de (December 27, 2026, 4:36 PM New York time; commit bedb3de)<!-- /version -->
+<!-- version -->Version 2026.12.27-1638+d25f78a (December 27, 2026, 4:38 PM New York time; commit d25f78a)<!-- /version -->
 
 ## Bottom line
 
