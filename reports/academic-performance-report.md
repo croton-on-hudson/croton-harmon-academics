@@ -49,7 +49,7 @@ Points are percentage points of students proficient (at grade level: Level 3 or 
 
 **What the district has said and done**
 
-- **Claims:** claims made to the Board often presented a statewide rise as the district’s own gain; “highest ever” claims compared across state test changes ([claims](#superintendents-report-claims-accurate-numbers-misleading-story)).
+- **Claims:** claims made to the Board often presented a statewide rise as the district’s own gain, and four “highest ever” or “highest in a decade” claims compared scores from before and after New York changed its tests, a comparison the state explicitly says should not be made ([claims](#superintendents-report-claims-accurate-numbers-misleading-story)).
 - **Initiatives:** only one of nine academic initiatives was followed by a clear improvement, elementary reading ([initiatives](#one-of-nine-district-initiatives-was-followed-by-a-clear-improvement)).
 - **Strategic plan:** the Vision Map sets no measures and contains no numeric targets and offers no accountability ([the Vision Map](#the-vision-map-sets-no-measures-and-the-results-credited-to-it-were-mostly-statewide-rises-or-levels-croton-already-had)).
 - **Reappointment:** trustees cited no academic results when they gave the superintendent a new term in June 2025, after test scores had come up rarely at board meetings ([reappointment](#the-2025-reappointment-no-trustee-cited-academic-results)).
