@@ -45,7 +45,7 @@ In most years, both schools score well above the state and within about 8 points
 
 The rows, and the CET and PVC lines in Chart 2, are the district’s results for those grades. They differ from the schools’ own reported results by up to 0.4 points.
 
-Against low-need districts, the pattern is the same. CET reading moved from 7.6 points behind them (2023) to 4.9 ahead (2026). PVC math moved from 2.5 ahead (2023) to 5.8 behind (2026).
+Against low-need districts, the pattern is the same. CET reading moved from 7.6 points behind them (2023) to 4.9 ahead (2026), a lead within chance, so about level. PVC math moved from 2.5 ahead (2023) to 5.8 behind (2026).
 
 ## The slide began after the pandemic, not during it
 
