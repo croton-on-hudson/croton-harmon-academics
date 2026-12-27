@@ -1,0 +1,77 @@
+name: Release the PDF
+
+# Publishes a GitHub release, tagged with the report version, whenever main holds a rebuilt PDF
+# whose version has no release yet. The PDF is committed in a "Stamp report version ... [skip ci]"
+# commit, and GitHub skips push-triggered workflows for such commits, so this also runs hourly.
+# It releases only when all of these hold:
+#   - pdf/croton-harmon-academic-performance.sources.json names the version the PDF was built at;
+#   - the main report's version line carries the same version (the PDF matches the stamped report);
+#   - python3 scripts/build_pdf.py --check passes (the PDF is not older than its sources);
+#   - no release with that tag exists yet.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - pdf/croton-harmon-academic-performance.pdf
+      - pdf/croton-harmon-academic-performance.sources.json
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: release-pdf
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PDF: pdf/croton-harmon-academic-performance.pdf
+      SOURCES: pdf/croton-harmon-academic-performance.sources.json
+      REPORT: reports/academic-performance-report.md
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Decide whether to release
+        id: decide
+        run: |
+          version=$(python3 -c "import json; print(json.load(open('$SOURCES'))['version'])")
+          stamped=$(python3 -c "import re; m=re.search(r'<!-- version -->Version (\S+)', open('$REPORT').read()); print(m.group(1) if m else '')")
+          echo "PDF built at $version; report stamped $stamped"
+          if [ "$version" != "$stamped" ]; then
+            echo "The PDF and the report's version line differ: not releasing."; echo "release=no" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if ! python3 scripts/build_pdf.py --check; then
+            echo "The PDF is out of date: not releasing."; echo "release=no" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if gh release view "$version" >/dev/null 2>&1; then
+            echo "Release $version already exists."; echo "release=no" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          echo "release=yes" >> "$GITHUB_OUTPUT"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "target=$(git log -1 --format=%H -- "$SOURCES")" >> "$GITHUB_OUTPUT"
+
+      - name: Release
+        if: steps.decide.outputs.release == 'yes'
+        run: |
+          version="${{ steps.decide.outputs.version }}"
+          target="${{ steps.decide.outputs.target }}"
+          content="${version##*+}"
+          previous=$(gh release list --limit 1 --json tagName --jq '.[0].tagName // ""')
+          {
+            echo "PDF of the report at version $version."
+            echo
+            if [ -n "$previous" ] && git rev-parse -q --verify "refs/tags/$previous" >/dev/null; then
+              echo "Changes since $previous:"
+              echo
+              git log --format='- %s' "$previous..$content" | grep -v '^- Stamp report version' || true
+            fi
+          } > notes.md
+          gh release create "$version" "$PDF" --target "$target" --title "$version" --latest --notes-file notes.md
