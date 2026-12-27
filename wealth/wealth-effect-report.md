@@ -224,7 +224,7 @@ The prediction is the level typical for districts with Croton’s income. Readin
 
 ![Two line charts of Croton-Harmon’s grades 3-8 scores minus the score predicted from its income, 2019 to 2026, one line for each income source. Croton’s grades 3-8 math went from 2 to 5 points above what its income predicts in 2019 and 2022 to 6 to 8 points below in 2026. Reading stays 0 to 6 points above in every year shown, 2019 and 2022 to 2026. A solid line with circles uses Census household income; a dashed line with squares uses tax-return income and property value.](charts/images/score_given_income.png)
 
-Most of the math drop appears in 2023, the year New York introduced new tests and passing scores. Every district took the new tests, so the change doesn’t explain why Croton fell further that year.
+The sharpest math drop came in 2023, the year New York introduced new tests and passing scores, and by 2026 math had dropped another 2 to 3 points below the prediction. Every district took the new tests, so the change doesn’t explain why Croton fell further that year.
 
 ## Questions for the district
 

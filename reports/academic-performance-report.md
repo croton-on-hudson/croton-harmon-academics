@@ -6,13 +6,15 @@ December 24, 2026.
 
 ## Bottom line
 
-**Croton-Harmon has the advantages that usually go with high test scores, and it still scores well above the New York average on most measures. But it falls short of what those advantages predict, most clearly in math.** Croton is one of the 135 low-need districts, those the New York State Education Department (NYSED) counts as having few students in poverty relative to their resources. Its families earn more and are more educated than those in most low-need districts, so it would be expected to score about 9 to 10 percentage points above them in grades 3-8 (see [what to expect](#what-to-expect-from-croton)). In 2026 its reading, about 4 points ahead of them, fell short of that, and its math, about 4 points behind, fell well short.
+**Croton-Harmon has the socioeconomic advantages that usually go with high test scores, and it still scores well above the New York average on most measures. But it falls short of what those advantages predict, most clearly in math.** Croton is one of the 135 low-need districts, those the New York State Education Department (NYSED) counts as having few students in poverty relative to their resources. Its families earn more and are more educated than those in most low-need districts, so it would be expected to score about 9 to 10 percentage points above them in grades 3-8 (see [what to expect](#what-to-expect-from-croton)). In 2026 its reading fell short of that, and its math, about 4 points behind them, fell well short.
 
-**Reading is holding its own, and elementary reading has improved. Math and most other measures have lost ground since 2022, most of all at the middle school and among economically disadvantaged students.**
+**Reading is holding steady against the state, but is only a little ahead of low-need districts, short of what Croton’s advantages predict.** Croton’s grades 3-8 reading stayed 19 to 23 points ahead of the state from 2022 to 2026. In 2026 it was about 4 points ahead of low-need districts, against the 9 to 10 points expected in grades 3-8. Elementary reading improved: at Carrie E. Tompkins (CET, grades 3-4), it went from about 8 points behind low-need districts in 2023 to about 5 ahead in 2026, the one clear improvement that followed a district initiative. That brought it level with them, but no further.
+
+**Math and most other measures have lost ground since 2022, most of all at the middle school and among economically disadvantaged students.** In grades 3-8, Croton’s math lead over the state shrank every year, from 26 points in 2022 to 15 in 2026, most sharply in 2023. Against low-need districts, it fell from slightly ahead to 3 to 4 points behind in 2023 and has stayed there. At the middle school, Pierre Van Cortlandt (PVC, grades 5-8), math went from about 5 points ahead of low-need districts in 2022 to about 6 behind in 2026, and in math its economically disadvantaged students went from about level with the same group in low-need districts to 32 points behind over the same years.
 
 **Some students still come out well prepared, but at the top end Croton no longer stands out.** Its lead over the state in top (Level 4) math scores fell from 20 points in 2022 to 8 in 2026, and a smaller share of its students reach mastery (the top score level) than in low-need districts on every Regents exam except Geometry. Its strongest math students still do well: nearly all of Croton’s AP (Advanced Placement) calculus exams score 3 or higher (on the 1-5 scale), more often than in nearby low-need districts (the other low-need districts in its region, Putnam/Northern Westchester), and its graduation and college-going rates match low-need districts’.
 
-**The district’s presentations to the Board of Education gave a more favorable picture. Their numbers are mostly accurate, but 17 of the 35 claims checked were misleading or false.**
+**The district’s presentations to the Board of Education gave a misleadingly favorable picture. Their numbers are mostly accurate, but 17 of the 35 claims checked were misleading or false.**
 
 The tables below sum up how Croton compares with the state and with low-need districts on each measure, and how each has changed, grouped into good, bad and mixed news.
 
@@ -21,14 +23,14 @@ The tables below sum up how Croton compares with the state and with low-need dis
 | Measure | Against the state | Against low-need districts | Trend |
 | --- | --- | --- | --- |
 | [Reading, grades 3-8](#grades-3-8-cet-gained-on-the-state-pvc-lost-ground-in-math) | 19-23 points ahead, 2022-2026 | Level or ahead | Held its lead |
-| [Elementary (Carrie E. Tompkins, CET, grades 3-4) reading](#grades-3-8-cet-gained-on-the-state-pvc-lost-ground-in-math) | Lead grew about 9 points, 2023-2026 | From about 8 behind (2023) to about 5 ahead (2026) | Improved |
+| [CET reading, grades 3-4](#grades-3-8-cet-gained-on-the-state-pvc-lost-ground-in-math) | Lead grew about 9 points, 2023-2026 | From about 8 behind (2023) to about 5 ahead (2026) | Improved |
 
 **Bad news**
 
 | Measure | Against the state | Against low-need districts | Trend |
 | --- | --- | --- | --- |
-| [Math, grades 3-8](#grades-3-8-cet-gained-on-the-state-pvc-lost-ground-in-math) | Lead shrank from 26 points (2022) to 15 (2026) | From slightly ahead to about 4 behind | Lost ground, mostly in 2023 |
-| [Middle school (Pierre Van Cortlandt, PVC, grades 5-8) math](#by-school-the-middle-school-lost-most-of-its-ground-after-2023) | Lead fell from 27 points (2023, the first year of the new tests) to 14 (2026) | From about 5 ahead (2022) to about 6 behind (2026) | Kept falling after 2023 |
+| [Math, grades 3-8](#grades-3-8-cet-gained-on-the-state-pvc-lost-ground-in-math) | Lead shrank from 26 points (2022) to 15 (2026) | From slightly ahead to about 4 behind | Lost the most in 2023, no recovery since |
+| [PVC math, grades 5-8](#by-school-the-middle-school-lost-most-of-its-ground-after-2023) | Lead fell from 27 points (2023, the first year of the new tests) to 14 (2026) | From about 5 ahead (2022) to about 6 behind (2026) | Kept falling after 2023 |
 | [Top (Level 4) math scores, grades 3-8](#crotons-lead-in-level-4-top-math-scores-shrank) | Lead fell from 20 points (2022) to 8 (2026) | Slightly behind in 2026 | Shrank, mostly in 2023 |
 | [Regents mastery, 2026](#high-school-high-pass-rates-but-mastery-trails-low-need-districts) | — | Behind on every exam except Geometry | Geometry lead fell from 31 points (2022) to about 1 |
 | [Economically disadvantaged students, grades 5-8 math](#economically-disadvantaged-students-fell-behind-in-middle-school-and-in-algebra-i-and-trailed-in-science) | — | From about level (2022) to 32 behind (2026), against the same group | Lost the most ground |
@@ -47,8 +49,8 @@ Points are percentage points of students proficient (at grade level: Level 3 or 
 
 **What the district has said and done**
 
-- **Claims:** the most serious presented a statewide rise as the district’s own gain; “highest ever” claims compared across state test changes ([claims](#superintendents-report-claims-accurate-numbers-misleading-story)).
-- **Initiatives:** only one of nine was followed by a clear improvement, elementary reading ([initiatives](#one-of-nine-district-initiatives-was-followed-by-a-clear-improvement)).
+- **Claims:** claims made to the Board often presented a statewide rise as the district’s own gain; “highest ever” claims compared across state test changes ([claims](#superintendents-report-claims-accurate-numbers-misleading-story)).
+- **Initiatives:** only one of nine academic initiatives was followed by a clear improvement, elementary reading ([initiatives](#one-of-nine-district-initiatives-was-followed-by-a-clear-improvement)).
 - **Strategic plan:** the Vision Map sets no measures and contains no numeric targets and offers no accountability ([the Vision Map](#the-vision-map-sets-no-measures-and-the-results-credited-to-it-were-mostly-statewide-rises-or-levels-croton-already-had)).
 - **Reappointment:** trustees cited no academic results when they gave the superintendent a new term in June 2025, after test scores had come up rarely at board meetings ([reappointment](#the-2025-reappointment-no-trustee-cited-academic-results)).
 - **Board meetings:** “Tiger”, the school mascot, came up more often than words about test scores until mid-2025 ([board meetings](#board-meetings-tiger-came-up-more-often-than-words-about-test-scores-until-mid-2025-talk-about-test-scores-began-rising-in-autumn-2024)).
@@ -57,7 +59,7 @@ Points are percentage points of students proficient (at grade level: Level 3 or 
 
 **What else affects results**
 
-- **The pandemic:** the slide began after it; from 2019 to 2022 Croton’s math fell about as much as low-need districts’ ([the pandemic](#aside-the-slide-began-after-the-pandemic-not-during-it)).
+- **The pandemic:** the slide cannot be attributed to it; from 2019 to 2022 Croton’s math fell about as much as low-need districts’. The relative decline began later ([the pandemic](#aside-the-slide-began-after-the-pandemic-not-during-it)).
 - **National trends:** by a rough estimate, Croton lost about 7-8 points against the nation in grade 4 from 2022 to 2024, and about 2 in grade 8 ([national context](#national-context-croton-lost-ground-against-the-nation-too)).
 - **Wealth:** rising income and education predicted a small math gain against low-need districts since 2022, about 0.1 to 1.6 points; but math fell about 6 instead ([wealth](#math-fell-short-of-what-rising-wealth-predicts)).
 - **Spending:** Croton spends less per pupil than most low-need districts and pays teachers less, while levying an about-average tax burden ([school spending](#school-spending-an-average-tax-burden-but-less-spent-per-pupil)).
@@ -120,7 +122,7 @@ Source: [NYSED School Report Card database 2025-26](https://data.nysed.gov/downl
 
 **CET (grades 3-4) has gained ground on the state in reading since 2023, and its math has recovered from an unusually weak 2023 but is still below its 2022 lead. PVC (grades 5-8) has lost ground in math. In reading, PVC as a whole has stayed roughly level, but its economically disadvantaged students and its girls lost ground (see [economically disadvantaged students](#economically-disadvantaged-students-fell-behind-in-middle-school-and-in-algebra-i-and-trailed-in-science) and [girls and boys](#girls-and-boys-mostly-lost-ground-together)).**
 
-- **Croton is well above the state in both subjects, but behind low-need districts in math since 2023.** Croton’s grades 3-8 math lead over the state shrank from 26 points in 2022 to 15 in 2026, most of it in 2023. Against low-need districts, its math went from slightly ahead in 2022 to 3 to 4 points behind from 2023 to 2026.
+- **Croton is well above the state in both subjects, but behind low-need districts in math since 2023.** Croton’s grades 3-8 math lead over the state shrank every year, from 26 points in 2022 to 15 in 2026, most sharply in 2023. Against low-need districts, its math went from slightly ahead in 2022 to 3 to 4 points behind from 2023 to 2026.
 - **Math lost ground; reading held.** Croton’s grades 3-8 reading stayed about 19-23 points above the state from 2022 to 2026. The big 2025 jump and 2026 drop in reading show up for the state, low-need districts and the other PNW BOCES districts too, so they are not unique to Croton.
 - **CET gained on the state; PVC’s math lead shrank.** From 2023 to 2026, CET’s lead over the state grew from 11 to 20 points in reading and from 5 to 16 in math, though its math is still below its 2022 lead (20 points). PVC’s math lead fell from 27 to 14. Against low-need districts, CET reading went from 7.6 points behind (2023) to 4.9 ahead (2026), and PVC math from 4.5 ahead (2022) to 5.8 behind (2026).
 
@@ -143,7 +145,7 @@ Source: [NYSED School Report Card database 2025-26](https://data.nysed.gov/downl
 | Reading vs state | 21.8 | 22.6 | 21.0 |
 | Reading vs low-need districts | 2.4 | 3.6 | 4.4 |
 
-From 2019 to 2022, on the same test, Croton’s math fell from 71% to 65% proficient, low-need districts’ from 69% to 63% and the state’s from 47% to 39%. Against low-need districts, almost all of the loss came between 2022 and 2023, Superintendent Walker’s first full school year (he started in January 2022). COVID is unlikely to explain the gap with other districts: Croton kept its position against them from 2019 to 2022, and the comparisons are with students in the same grade and year. 2023 is also when the new tests began, but every district took them. The grades 3-8 write-up has the details, including the three classes that have trailed low-need districts in math every year ([the pandemic](../grades-3-8/grades-3-8-report.md#the-slide-began-after-the-pandemic-not-during-it)).
+From 2019 to 2022, on the same test, Croton’s math fell from 71% to 65% proficient, low-need districts’ from 69% to 63% and the state’s from 47% to 39%. Against low-need districts, almost all of the loss came between 2022 and 2023, Superintendent Walker’s first full school year (he started in January 2022), and Croton has not recovered since. COVID is unlikely to explain the gap with other districts: Croton kept its position against them from 2019 to 2022, and the comparisons are with students in the same grade and year. 2023 is also when the new tests began, but every district took them. The grades 3-8 write-up has the details, including the three classes that have trailed low-need districts in math every year ([the pandemic](../grades-3-8/grades-3-8-report.md#the-slide-began-after-the-pandemic-not-during-it)).
 
 ### By school: the middle school lost most of its ground after 2023
 
@@ -497,7 +499,7 @@ Source: Census American Community Survey. Details are in the [wealth write-up](.
 
 ## School spending: an average tax burden, but less spent per pupil
 
-**Croton’s school tax burden is about average for a low-need district, but it spends less per pupil than most of them, and much less on instruction. The instructional gap widened from 2021-22 to 2024-25, while math fell, mostly in 2023, and kept falling at the middle school. Lower spending may still matter, but these data don’t show a link between spending and results in either direction.**
+**Croton’s school tax burden is about average for a low-need district, but it spends less per pupil than most of them, and much less on instruction. The instructional gap widened from 2021-22 to 2024-25, while grades 3-8 math fell, most sharply in 2023, and did not recover; at the middle school it kept falling. Lower spending may still matter, but these data don’t show a link between spending and results in either direction.**
 
 - **Less spent per pupil.** In 2024-25 Croton spent $35,156 per pupil, against a median of $39,145 for low-need districts. It ranked 97th of 135 (1st is highest), and 12th of 14 among Croton and the nearby low-need districts.
 - **Much less spent on instruction.** Instructional spending (NYSED’s measure: teachers and other instructional staff, their benefits, BOCES instructional services, tuition and curriculum) was about $23,500 per pupil, against a median of $29,200. That ranked 115th of 135, and last of 14 among Croton and the nearby low-need districts.
