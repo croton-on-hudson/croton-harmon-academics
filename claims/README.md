@@ -149,6 +149,20 @@ croton.news files some 2026 meetings under a BoardDocs id instead of the YouTube
 
 `positive-claims/catalog.md` lists every positive claim about scores with a verdict, covering all meetings in `claims_v3.csv`, plus a table of what the district itself acknowledged. `positive_claims_checks.ipynb` produces its numbers: AP scores vs the worldwide and New York averages, Regents ranks in the region, and cohort growth against the state. Its outputs are `croton_ap.json` (Croton AP score counts from the Fall 2026 report) and `ap_vs_global.csv`.
 
+## What the board was told about each summary measure
+
+`board_disclosure_by_measure.csv` (12 rows, December 27, 2026) takes each row of the main report's Good news, Bad news and Mixed news tables and records what the board was told about it, judged against the finding as that row states it, including any decline or shortfall against low-need districts. Not yet used in any write-up.
+
+| Category | Meaning |
+|---|---|
+| Told in full | The row's finding, including any decline or shortfall, was presented |
+| True but partial | True statements, but the decline, shortfall or comparison with low-need districts was left out |
+| Understated | The decline was mentioned but made to sound smaller |
+| Misleading or false | As rated in `../trend-adjusted/claims_verdicts.csv` and `positive-claims/catalog.md` |
+| Not reported | Not found in the claims list or the meeting transcripts |
+
+Columns: `table`, `measure`, `report_section` (the anchor the table row links to), `category`, `claims` (claim numbers in `claims_v3.csv`), `basis` (one-line reason) and `how_checked`. The categories are judgments built from the claims' verdicts and notes. A "not reported" row means no claim in `claims_v3.csv` (every board meeting since January 2022 except December 17, 2026) and no district report found by a term search of the transcripts in `../meetings/text/`; it covers only that record. No row is "told in full".
+
 ## v3 all-meetings pass (December 2026)
 - `claims_v3.csv` (84 rows) is built by `scripts/claims_v3.py` from `claims_v2.csv`. It fixes the Fall 2026 report date to October 15, 2026 and the CET deck date to November 6, 2025, and adds 33 rows: 69 to 73 from YouTube captions, 74 and 75 from a second search of the 2024-2025 captions on December 24, 2026 (numbers, ranks, awards, college and score terms; most claims found were already listed), and 76 to 83 for entries in the positive-claims catalog that had no row (slide takeaways from the November 6, 2025 CET deck, the January 8, 2026 CHHS deck and the Fall 2026 report, and two spoken statements from April 9 and October 15, 2026), and 84, the May 2026 budget newsletter's credit to the Vision Map (a district publication, not a statement to the board; see the Vision Map chapter).
 - BoardDocs read through a desktop browser (CloudFront blocks this project's cloud computer). The meeting list came from `BD-GetMeetingsList?open` (committee A9QMJP5B81AB): 134 meetings since January 2022. Agendas came from `BD-GetAgenda?open`, files from `BD-GetPublicFiles?open`, and text from pdf.js 4.4.168 in a clean BoardDocs tab. 106 agenda items were read, including every Superintendent's Report deck from February 2022 to October 2026.
