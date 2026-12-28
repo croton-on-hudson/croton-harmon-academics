@@ -1,5 +1,6 @@
 {{- /* Images are served at their repository paths, so a relative path resolves against the write-up's folder.
-     Width and height come from the file, so the page doesn't shift as lazy images load. */ -}}
+     Width and height come from the file, so the page doesn't shift as lazy images load. Each image links to
+     itself: site.js opens it in the full-screen chart viewer; without JavaScript the link opens the image. */ -}}
 {{- $u := urls.Parse .Destination -}}
 {{- $src := .Destination -}}
 {{- $size := "" -}}
@@ -8,4 +9,4 @@
   {{- $src = $path | relURL -}}
   {{- with resources.Get $path }}{{ $size = printf ` width="%d" height="%d"` .Width .Height }}{{ end -}}
 {{- end -}}
-<img src="{{ $src }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ $size | safeHTMLAttr }} loading="lazy" decoding="async">
+<a class="zoom" href="{{ $src }}" aria-label="View full screen: {{ .PlainText | truncate 120 }}"><img src="{{ $src }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ $size | safeHTMLAttr }} loading="lazy" decoding="async"></a>

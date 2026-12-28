@@ -100,3 +100,89 @@
   addEventListener('resize', spy);
   spy();
 })();
+
+// Chart viewer: clicking a chart opens it full screen. Previous/next buttons, the left and right arrow keys
+// and swipes flip through the charts on this page, stopping at the first and last; Esc, the close button or
+// a click outside the chart closes it, and focus returns to the chart that opened it.
+(() => {
+  const links = [...document.querySelectorAll('.chapter a.zoom')];
+  if (!links.length || !window.HTMLDialogElement) return;
+
+  const dlg = document.createElement('dialog');
+  dlg.className = 'lightbox';
+  dlg.setAttribute('aria-label', 'Chart viewer');
+  dlg.innerHTML = `
+    <p class="lb-count" aria-live="polite"></p>
+    <button type="button" class="lb-btn lb-close" aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <figure class="lb-figure"><img class="lb-img" alt=""><figcaption class="lb-cap"></figcaption></figure>
+    <button type="button" class="lb-btn lb-prev" aria-label="Previous chart">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="lb-btn lb-next" aria-label="Next chart">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>`;
+  document.body.append(dlg);
+  const img = dlg.querySelector('.lb-img'), cap = dlg.querySelector('.lb-cap'), count = dlg.querySelector('.lb-count');
+  const prev = dlg.querySelector('.lb-prev'), next = dlg.querySelector('.lb-next');
+  let at = 0, opener = null;
+
+  // A chart's caption is the "Chart N." paragraph just before or after it; otherwise its alt text.
+  function caption(a) {
+    const block = a.closest('p') || a;
+    for (const el of [block.previousElementSibling, block.nextElementSibling]) {
+      if (el && el.matches('p.caption')) return el.textContent.trim();
+    }
+    return a.querySelector('img')?.alt || '';
+  }
+
+  function show(i) {
+    at = Math.max(0, Math.min(links.length - 1, i));
+    const a = links[at], src = a.querySelector('img');
+    img.src = a.href;
+    img.alt = src?.alt || '';
+    cap.textContent = caption(a);
+    count.textContent = `Chart ${at + 1} of ${links.length}`;
+    prev.disabled = at === 0;
+    next.disabled = at === links.length - 1;
+    // Load the neighbors so flipping is instant.
+    for (const j of [at - 1, at + 1]) if (links[j]) new Image().src = links[j].href;
+  }
+
+  function open(i) {
+    opener = links[i];
+    show(i);
+    document.documentElement.classList.add('lb-open');
+    dlg.showModal();
+    (next.disabled ? dlg.querySelector('.lb-close') : next).focus();
+  }
+
+  links.forEach((a, i) => a.addEventListener('click', e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;  // let "open in new tab" work
+    e.preventDefault();
+    open(i);
+  }));
+  prev.addEventListener('click', () => show(at - 1));
+  next.addEventListener('click', () => show(at + 1));
+  dlg.querySelector('.lb-close').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('close', () => {
+    document.documentElement.classList.remove('lb-open');
+    opener?.focus({ preventScroll: true });
+  });
+  dlg.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); show(at - 1); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); show(at + 1); }
+    else if (e.key === 'Home') { e.preventDefault(); show(0); }
+    else if (e.key === 'End') { e.preventDefault(); show(links.length - 1); }
+  });
+  // A click on the dark backdrop (not the chart, its caption or a button) closes the viewer.
+  dlg.addEventListener('click', e => { if (e.target === dlg || e.target.classList.contains('lb-figure')) dlg.close(); });
+
+  // Swipe left or right on touch screens.
+  let x0 = null, y0 = null;
+  dlg.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  dlg.addEventListener('touchend', e => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > 1.5 * Math.abs(dy)) show(at + (dx < 0 ? 1 : -1));
+    x0 = null;
+  });
+})();

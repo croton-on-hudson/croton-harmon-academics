@@ -273,3 +273,52 @@ sup a, a.footnote-ref { color: var(--orange); text-decoration: none; font-family
   body { padding-top: 0; }
   .sec > h2 { position: static; border: 0; }
 }
+
+/* ---------- Chart viewer (lightbox) ---------- */
+a.zoom { display: block; cursor: zoom-in; text-decoration: none; border-radius: .3rem; }
+a.zoom:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+a.zoom img { margin-left: auto; margin-right: auto; }
+html.lb-open { overflow: hidden; }
+dialog.lightbox {
+  width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none;
+  margin: 0; padding: 0; border: 0; background: #0c0b0a; color: #ece7e2;
+  overscroll-behavior: contain;
+}
+dialog.lightbox::backdrop { background: rgba(12, 11, 10, .6); }
+dialog.lightbox[open] {
+  display: grid; grid-template-columns: 3.5rem 1fr 3.5rem; grid-template-rows: 3.5rem 1fr auto;
+  align-items: center; justify-items: center;
+}
+.lb-count { grid-area: 1 / 1 / 2 / 3; justify-self: start; margin: 0 0 0 1rem; font: 500 .85rem var(--font-sans); color: #cbc4bd; font-variant-numeric: tabular-nums; }
+.lb-close { grid-area: 1 / 3; }
+.lb-figure { grid-area: 2 / 2; margin: 0; min-height: 0; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .75rem; }
+.lb-img {
+  display: block; margin: 0; max-width: 100%; max-height: calc(100dvh - 10rem); width: auto; height: auto;
+  object-fit: contain; background: #fff; padding: .5rem; border-radius: .3rem; filter: none;
+}
+.lb-cap {
+  max-width: 60rem; max-height: 5.5rem; overflow-y: auto; padding: 0 .5rem;
+  font: .85rem/1.45 var(--font-sans); color: #cbc4bd; text-align: center;
+}
+.lb-prev { grid-area: 2 / 1; }
+.lb-next { grid-area: 2 / 3; }
+.lb-btn {
+  display: grid; place-items: center; width: 2.9rem; height: 2.9rem; padding: 0;
+  border: 1px solid rgba(255, 255, 255, .22); border-radius: 50%; background: rgba(255, 255, 255, .08);
+  color: #fff; cursor: pointer;
+}
+.lb-btn:hover:not(:disabled) { background: rgba(255, 255, 255, .18); }
+.lb-btn:focus-visible { outline: 2px solid #f0884a; outline-offset: 2px; }
+.lb-btn:disabled { opacity: .25; cursor: default; }
+.lb-btn svg { width: 1.3rem; height: 1.3rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+/* Phones: the chart takes the full width; previous/next move to a bar along the bottom. */
+@media (max-width: 40rem) {
+  dialog.lightbox[open] { grid-template-columns: 1fr 1fr; grid-template-rows: 3.5rem 1fr auto; }
+  .lb-count { grid-area: 1 / 1; }
+  .lb-close { grid-area: 1 / 2; justify-self: end; margin-right: .6rem; }
+  .lb-figure { grid-area: 2 / 1 / 3 / 3; padding: 0 .4rem; }
+  .lb-img { max-height: calc(100dvh - 13rem); padding: .3rem; }
+  .lb-cap { max-height: 32dvh; }
+  .lb-prev { grid-area: 3 / 1; justify-self: start; margin: .6rem; }
+  .lb-next { grid-area: 3 / 2; justify-self: end; margin: .6rem; }
+}
