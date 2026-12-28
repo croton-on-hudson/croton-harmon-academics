@@ -10,6 +10,13 @@
   const setHeight = () => root.style.setProperty('--hdr', header.offsetHeight + 'px');
   setHeight();
   new ResizeObserver(setHeight).observe(header);
+  // The fixed previous/next bar: keep its height in --pager-h, the space reserved below the page's last line.
+  const pager = document.querySelector('.pager');
+  if (pager) {
+    const setPager = () => root.style.setProperty('--pager-h', pager.offsetHeight + 'px');
+    setPager();
+    new ResizeObserver(setPager).observe(pager);
+  }
 
   // Light/dark: the system setting until the reader picks one. Picking the system's own theme forgets the choice,
   // so the page follows the system again.

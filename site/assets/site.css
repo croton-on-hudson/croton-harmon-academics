@@ -208,16 +208,28 @@ tbody tr:nth-child(even) td { background: var(--fill-stripe); }
 sup a, a.footnote-ref { color: var(--orange); text-decoration: none; font-family: var(--font-sans); font-weight: 600; padding: 0 .1em; }
 .footnote-backref { text-decoration: none; color: var(--ink-3); }
 
-/* ---------- Previous / next ---------- */
-.pager { max-width: var(--measure); margin: 2rem auto 0; display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
-.pager a {
-  display: flex; flex-direction: column; gap: .2rem; padding: .8rem .9rem; min-height: 4.2rem;
-  border: 1px solid var(--rule); border-radius: .5rem; text-decoration: none;
+/* ---------- Previous / next: a slim bar fixed to the bottom, as wide as the sticky section headings ---------- */
+/* Room below the page's last line for the fixed bar, so the whole page can scroll into view. --pager-h is the
+   bar's measured height (site.js); the fallback covers the moment before the script runs. */
+.chapter-page, .contents-page { padding-bottom: calc(var(--pager-h, calc(2.9rem + env(safe-area-inset-bottom))) + .75rem); }
+.pager {
+  position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); z-index: 40;
+  width: min(100%, calc(var(--measure) + 2 * var(--gutter)));
+  display: flex; justify-content: space-between; align-items: stretch; gap: .5rem;
+  padding: 0 var(--gutter) env(safe-area-inset-bottom);
+  background: var(--bg); border-top: 1px solid var(--rule);
+  box-shadow: 0 -4px 8px -6px rgba(var(--shadow-rgb), .18);
 }
-.pager a:hover { border-color: var(--orange); }
-.pager .next { grid-column: 2; text-align: right; }
-.pager .dir { font: 600 .72rem/1.2 var(--font-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--orange); }
-.pager .t { font: var(--w-bold) .95rem/1.3 var(--font-text); }
+.pager a {
+  display: flex; align-items: center; gap: .45rem; min-width: 0; max-width: 49%; min-height: 2.8rem;
+  text-decoration: none; color: var(--ink-2); font: 500 .82rem/1.2 var(--font-sans);
+}
+.pager a:hover { color: var(--ink); }
+.pager a:hover .t { text-decoration: underline; text-decoration-color: var(--orange); }
+.pager .next { margin-left: auto; text-align: right; }
+.pager .t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pager .arrow { flex: none; color: var(--orange); font-weight: 600; }
+html.lb-open .pager { display: none; }
 
 .site-footer {
   max-width: var(--measure); margin: 2.5rem auto 0; padding: 1.25rem var(--gutter) 2rem;
@@ -270,7 +282,7 @@ sup a, a.footnote-ref { color: var(--orange); text-decoration: none; font-family
 
 @media print {
   .site-header, .pager, .skip { display: none; }
-  body { padding-top: 0; }
+  body, .chapter-page { padding-top: 0; padding-bottom: 0; }
   .sec > h2 { position: static; border: 0; }
 }
 
