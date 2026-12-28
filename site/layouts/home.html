@@ -1,4 +1,4 @@
-{{- /* The title page: the first page a reader sees. */ -}}
+{{- /* The title page: the first page a reader sees, and where the logo links. */ -}}
 {{- define "bodyclass" }}title-page{{ end -}}
 {{- define "header" }}{{ partial "header.html" (dict "chapters" (partialCached "chapters.html" . "chapters") "label" "Title page") }}{{ end -}}
 {{- define "main" -}}

@@ -1,4 +1,4 @@
-{{- /* Table of contents: every chapter and its sections. The logo links here. */ -}}
+{{- /* Table of contents: every chapter and its sections. */ -}}
 {{- define "title" }}Contents · Croton-Harmon academic performance{{ end -}}
 {{- define "bodyclass" }}contents-page{{ end -}}
 {{- define "header" }}{{ partial "header.html" (dict "chapters" (partialCached "chapters.html" . "chapters") "label" "Contents") }}{{ end -}}

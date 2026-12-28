@@ -1,7 +1,7 @@
 {{- /* Fixed header. Takes dict: chapters, cur (the current chapter, if any), sections, label (for pages that aren't chapters). */ -}}
 <header class="site-header" id="site-header">
   <div class="bar">
-    <a class="logo" href="{{ "contents/" | relURL }}" title="Contents">{{ partial "logo.html" }}<span class="vh">Contents</span></a>
+    <a class="logo" href="{{ "" | relURL }}" title="Title page">{{ partial "logo.html" }}<span class="vh">Title page</span></a>
     <label class="pick chapter-pick">
       <span class="vh">Go to chapter</span>
       <select data-nav="chapter">
