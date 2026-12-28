@@ -1,0 +1,18 @@
+{{- /* The title page: the first page a reader sees. */ -}}
+{{- define "bodyclass" }}title-page{{ end -}}
+{{- define "header" }}{{ partial "header.html" (dict "chapters" (partialCached "chapters.html" . "chapters") "label" "Title page") }}{{ end -}}
+{{- define "main" -}}
+  {{- $chs := partialCached "chapters.html" . "chapters" -}}
+  <section class="cover">
+    <div class="cover-mark">{{ partial "logo.html" }}</div>
+    <h1>{{ site.Title }}</h1>
+    <p class="sub">{{ site.Params.subtitle }}</p>
+    <p class="author">{{ site.Params.author }}</p>
+    {{- with partialCached "version.html" . "version" }}<p class="version">{{ . }}</p>{{ end }}
+    <div class="actions">
+      <a class="btn primary" href="{{ (index $chs 0).page.RelPermalink }}">Start reading</a>
+      <a class="btn" href="{{ "contents/" | relURL }}">Contents</a>
+      <a class="btn" href="{{ site.Params.pdf | relURL }}">PDF</a>
+    </div>
+  </section>
+{{- end -}}

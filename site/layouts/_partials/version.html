@@ -1,0 +1,6 @@
+{{- /* The report version, from the main report's version line (written by scripts/stamp_version.py). */ -}}
+{{- $v := "" -}}
+{{- with site.GetPage site.Params.versionSource -}}
+  {{- with findRESubmatch `<!-- version -->([\s\S]*?)<!-- /version -->` .RawContent 1 }}{{ $v = index (index . 0) 1 | strings.TrimSpace }}{{ end -}}
+{{- end -}}
+{{- return $v -}}

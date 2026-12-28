@@ -1,6 +1,6 @@
 # Grades 3-8 at Croton-Harmon: CET gained on the state, PVC lost ground in math
 
-December 24, 2026.
+December 27, 2026.
 
 New York’s yearly grades 3-8 reading and math tests are the broadest public measure of how Croton-Harmon’s younger students do, and they show its math decline since 2022. Results for 2016-2026 are compared by school, grade and class, against the state and low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, its Need/Resource group, Croton among them).
 

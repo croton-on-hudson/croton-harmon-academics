@@ -1,6 +1,6 @@
 # Economically disadvantaged students at Croton-Harmon: behind in middle school and in Algebra I, trailing in science, closer at CET
 
-December 24, 2026.
+December 25, 2026.
 
 Croton’s economically disadvantaged students (the state’s label for students from low-income families) are a growing share of its students, about 1 in 7 of those tested in grades 3-8 since 2024. Their results on the grades 3-8 tests, Regents exams, AP and graduation, mainly in 2022-2026, are compared with the same group in low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, its Need/Resource group, Croton among them).
 

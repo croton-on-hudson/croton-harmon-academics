@@ -1,0 +1,16 @@
+{{- /* A chapter's HTML, prepared for the web page: version line removed, tables in scrolling wrappers,
+     chart captions marked, and each h2 and what follows it wrapped in a <section> so the heading can
+     stick under the header while its section is on screen. Takes dict "page" and "label". */ -}}
+{{- $c := string .page.Content -}}
+{{- $c = replaceRE `<!-- version -->[\s\S]*?<!-- /version -->` "" $c -}}
+{{- $c = replaceRE `<table>` `<div class="table-wrap"><table>` $c -}}
+{{- $c = replaceRE `</table>` `</table></div>` $c -}}
+{{- $c = replaceRE `<p><strong>(Chart \d+[a-z]?\.)` `<p class="caption"><strong>$1` $c -}}
+{{- with .label }}{{ $c = replaceRE `<h1` (printf `<div class="chapter-label">%s</div><h1` .) $c 1 }}{{ end -}}
+{{- /* Sections the PDF moves to its appendix ("Where the numbers come from", "Files", ...) stay here but, as in
+     the PDF, are not numbered, so the numbers of the sections around them match the PDF's. Same list as
+     APPENDIX_SECTIONS in scripts/build_pdf.py. */ -}}
+{{- $c = replaceRE `<h2 id="([^"]+)">((?i)where the numbers come from|files|reproduce|files and reproduce|how the search was done)</h2>` `<h2 id="$1" class="apx">$2</h2>` $c -}}
+{{- $c = replaceRE `<h2` `</section><section class="sec"><h2` $c -}}
+{{- $c = replaceRE `<div class="footnotes"` `</section><section class="notes"><div class="footnotes"` $c -}}
+{{- return (printf `<section class="sec intro">%s</section>` $c) -}}

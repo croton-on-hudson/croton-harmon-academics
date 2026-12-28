@@ -1,6 +1,6 @@
 # The Vision Map: Croton-Harmon’s strategic plan, what it sets out and what it can show
 
-December 24, 2026.
+December 27, 2026.
 
 The Vision Map is the Croton-Harmon school district’s strategic plan, drawn up from 2022 by a team of administrators, teachers, staff, students, parents and trustees, and published as a poster and a 7-page document, with a Spanish translation. District leaders call it the “north star” of the budget, and they say it guides hiring, scheduling and course design. They have also credited it for rising test results.
 

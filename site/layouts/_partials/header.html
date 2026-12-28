@@ -1,0 +1,33 @@
+{{- /* Fixed header. Takes dict: chapters, cur (the current chapter, if any), sections, label (for pages that aren't chapters). */ -}}
+<header class="site-header" id="site-header">
+  <div class="bar">
+    <a class="logo" href="{{ "contents/" | relURL }}" title="Contents">{{ partial "logo.html" }}<span class="vh">Contents</span></a>
+    <label class="pick chapter-pick">
+      <span class="vh">Go to chapter</span>
+      <select data-nav="chapter">
+        <option value="{{ "" | relURL }}"{{ if eq .label "Title page" }} selected{{ end }}>Title page</option>
+        <option value="{{ "contents/" | relURL }}"{{ if eq .label "Contents" }} selected{{ end }}>Contents</option>
+        {{- range .chapters }}
+        <option value="{{ .page.RelPermalink }}"{{ if and $.cur (eq .index $.cur.index) }} selected{{ end }}>{{ if .front }}{{ .short }}{{ else }}{{ .num }}. {{ .short }}{{ end }}</option>
+        {{- end }}
+      </select>
+    </label>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+    </button>
+  </div>
+  {{- with .sections }}
+  <div class="bar sub">
+    <label class="pick section-pick">
+      <span class="vh">Jump to section</span>
+      <select data-nav="section">
+        <option value="top">{{ if $.cur.front }}{{ $.cur.short }}{{ else }}{{ $.cur.num }}. {{ $.cur.short }}{{ end }}: top</option>
+        {{- range $i, $s := . }}
+        <option value="{{ .id }}">{{ if and (not $.cur.front) .n }}{{ $.cur.num }}.{{ .n }}  {{ end }}{{ .title }}</option>
+        {{- end }}
+      </select>
+    </label>
+  </div>
+  {{- end }}
+</header>

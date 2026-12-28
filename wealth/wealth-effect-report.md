@@ -1,6 +1,6 @@
 # Rising wealth and Croton-Harmon’s scores: a small expected gain, and a middle school math loss
 
-December 24, 2026.
+December 27, 2026.
 
 Croton-Harmon’s families have grown wealthier, and family income goes with test scores, so rising wealth would be expected to lift its results. The gain that rising wealth would predict is set against how Croton’s grades 3-8 results changed against low-need districts from 2022 to 2026. Low-need districts are the 135 New York districts that the state counts as having few students in poverty relative to their resources (its Need/Resource group); Croton is one of them.
 

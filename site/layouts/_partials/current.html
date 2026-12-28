@@ -1,0 +1,7 @@
+{{- /* The chapter dict for this page, with "label" (e.g. "Chapter 3"; empty for front matter). */ -}}
+{{- $cur := dict -}}
+{{- range partialCached "chapters.html" . "chapters" -}}
+  {{- if eq .page.Path $.Path }}{{ $cur = merge . (dict "label" (cond .front "" (printf "Chapter %d" .num))) }}{{ end -}}
+{{- end -}}
+{{- if not $cur }}{{ errorf "site: %s is not in params.chapters (site/hugo.toml)" .Path }}{{ end -}}
+{{- return $cur -}}

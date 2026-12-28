@@ -1,0 +1,11 @@
+{{- /* Images are served at their repository paths, so a relative path resolves against the write-up's folder.
+     Width and height come from the file, so the page doesn't shift as lazy images load. */ -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $src := .Destination -}}
+{{- $size := "" -}}
+{{- if not $u.Scheme -}}
+  {{- $path := path.Join .Page.File.Dir $u.Path -}}
+  {{- $src = $path | relURL -}}
+  {{- with resources.Get $path }}{{ $size = printf ` width="%d" height="%d"` .Width .Height }}{{ end -}}
+{{- end -}}
+<img src="{{ $src }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ $size | safeHTMLAttr }} loading="lazy" decoding="async">

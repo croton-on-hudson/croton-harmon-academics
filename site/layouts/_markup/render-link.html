@@ -1,0 +1,25 @@
+{{- /* Links to another write-up go to its page; links to other repository files (notebooks, data, GitHub)
+     become plain text, as in the PDF; other links are kept. */ -}}
+{{- $d := .Destination -}}
+{{- $u := urls.Parse $d -}}
+{{- $repoPath := printf "%s/blob/main/" (strings.TrimPrefix "https://github.com" site.Params.repo) -}}
+{{- $path := "" -}}
+{{- $repoFile := false -}}
+{{- if and (eq $u.Host "github.com") (hasPrefix $u.Path $repoPath) -}}
+  {{- $path = strings.TrimPrefix $repoPath $u.Path -}}
+  {{- $repoFile = true -}}
+{{- else if eq $u.Host "github.com" -}}
+  {{- $repoFile = true -}}
+{{- else if and (not $u.Scheme) $u.Path -}}
+  {{- $path = path.Join .Page.File.Dir $u.Path -}}
+  {{- $repoFile = true -}}
+{{- end -}}
+{{- $target := "" -}}
+{{- with $path }}{{ with site.GetPage (printf "/%s" .) }}{{ $target = .RelPermalink }}{{ end }}{{ end -}}
+{{- if $target -}}
+  <a href="{{ $target }}{{ with $u.Fragment }}#{{ . }}{{ end }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}</a>
+{{- else if $repoFile -}}
+  <span class="file">{{ .Text }}</span>
+{{- else -}}
+  <a href="{{ $d | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $u.Scheme }} rel="noopener"{{ end }}>{{ .Text }}</a>
+{{- end -}}

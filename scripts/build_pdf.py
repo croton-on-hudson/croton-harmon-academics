@@ -15,7 +15,9 @@ Needs pandoc (3.x) and Google Chrome or Chromium (headless printing). Each write
 by pandoc to HTML with its own id prefix, so anchors can't collide. Links between write-ups (relative
 paths or the absolute github.com/.../blob/main/... links the write-ups use) are rewritten to jump
 within the PDF; links to other repository files go to GitHub. Chapters are numbered 1, 2, ...
-with sections 1.1, 1.2, ...; a title page carries the calendar version from scripts/stamp_version.py
+with sections 1.1, 1.2, ...; the title, subtitle, author and chapter order come from site/hugo.toml, shared
+with the website; before building, each write-up's date line is set to the date its text last changed
+(stamp_version.stamp_dates); a title page carries the calendar version from scripts/stamp_version.py
 (date and time of the commit, to the minute, New York time, and the short hash; "+ uncommitted
 changes" if the working tree differs from it), and every page footer repeats it.
 """
@@ -27,6 +29,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tomllib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -34,35 +37,16 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import stamp_version  # noqa: E402
 
 REPO = 'https://github.com/croton-on-hudson/croton-harmon-academics'
-AUTHOR = 'Amos Bloomberg'
-TITLE = 'Croton-Harmon academic performance 2022-2026: what public data show'
-
+# The title, subtitle, author and reading order are shared with the website: they live in site/hugo.toml.
+SITE_CONFIG = ROOT / 'site' / 'hugo.toml'
+_site = tomllib.loads(SITE_CONFIG.read_text())
+AUTHOR = _site['params']['author']
+TITLE = _site['title']
+SUBTITLE = _site['params']['subtitle']
 # Chapter order: the overview, then results by level, by group, context and explanations, the district's account.
-CHAPTERS = [
-    ('report', 'reports/academic-performance-report.md'),
-    ('howto', 'reports/how-to-read.md'),
-    ('grades38', 'grades-3-8/grades-3-8-report.md'),
-    ('algebra', 'algebra/algebra-report.md'),
-    ('highschool', 'high-school/high-school-report.md'),
-    ('ap', 'ap/ap-report.md'),
-    ('courses', 'courses/README.md'),
-    ('arts', 'arts/arts-report.md'),
-    ('disadv', 'disadvantaged/economically-disadvantaged-report.md'),
-    ('sex', 'sex/girls-and-boys-report.md'),
-    ('national', 'national/README.md'),
-    ('wealth', 'wealth/wealth-effect-report.md'),
-    ('spending', 'spending/spending-report.md'),
-    ('initiatives', 'initiatives/initiatives-report.md'),
-    ('visionmap', 'vision-map/vision-map-report.md'),
-    ('meetings', 'meetings/meeting-language-report.md'),
-    ('staffing', 'staffing/staffing-report.md'),
-    ('claims', 'claims/positive-claims/catalog.md'),
-    ('reappt', 'reappointment/README.md'),
-]
-# Front matter: after the contents, before Chapter 1; unnumbered, with no chapter label.
-FRONT = [
-    ('preface', 'reports/preface.md'),
-]
+# Front matter goes after the contents, before Chapter 1; unnumbered, with no chapter label.
+CHAPTERS = [(c['key'], c['path'].lstrip('/')) for c in _site['params']['chapters'] if not c.get('front')]
+FRONT = [(c['key'], c['path'].lstrip('/')) for c in _site['params']['chapters'] if c.get('front')]
 PREFIX = {path: key for key, path in FRONT + CHAPTERS}
 
 CHROMES = ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
@@ -78,7 +62,7 @@ def run(cmd, **kw):
 
 def version_text():
     v, when = stamp_version.version('HEAD')
-    dirty = run(['git', 'status', '--porcelain', '--'] + [p for _, p in FRONT + CHAPTERS], cwd=ROOT).stdout.strip()
+    dirty = any(stamp_version.changed_since(p) for _, p in FRONT + CHAPTERS)
     label = v + (' + uncommitted changes' if dirty else '')
     return label, when
 
@@ -156,7 +140,7 @@ def fingerprint():
             if '://' not in src and img.is_file():
                 h.update(f'{img.relative_to(ROOT)}\n'.encode())
                 h.update(img.read_bytes())
-    for f in (Path(__file__).resolve(), Path(__file__).with_name('pdf-style.css')):
+    for f in (Path(__file__).resolve(), Path(__file__).with_name('pdf-style.css'), SITE_CONFIG):
         h.update(f.name.encode())
         h.update(f.read_bytes())
     return h.hexdigest()
@@ -277,6 +261,9 @@ def main():
         sys.exit(check())
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
+    # Each write-up's date line shows when its text last changed, in the PDF and on the website alike.
+    for change in stamp_version.stamp_dates([p for _, p in FRONT + CHAPTERS]):
+        print(f'Date line: {change}')
     label, when = version_text()
     front = [convert(k, p, 0, False, front=True) for k, p in FRONT if (ROOT / p).exists()]
     body, parts = [], []
@@ -292,9 +279,9 @@ def main():
                    input=f'# {APPENDIX_TITLE}\n\n{APPENDIX_INTRO}\n').stdout
         body.append(f'<section class="chapter appendix" id="apx-top"><div class="chapter-label">Appendix</div>\n{head}{"".join(parts)}\n</section>')
     chapters = front + body
+    subtitle = html.escape(SUBTITLE, quote=False).replace('fact-checking', '<span class="nobreak">fact-checking</span>')
     title = (f'<section class="title-page"><h1>{html.escape(TITLE)}</h1>'
-             '<div class="sub">State test results compared with similar districts and the state; '
-             '<span class="nobreak">fact-checking</span> the district\'s own claims about its results; and how the district\'s spending, staffing and community wealth influence academic outcomes. From public data.</div>'
+             f'<div class="sub">{subtitle}</div>'
              f'<div class="author">{AUTHOR}</div>'
              f'<div class="meta">Version {html.escape(label)}<br>'
              f'<strong>{when:%B} {when.day}, {when:%Y}, {when:%-I:%M %p} New York time</strong></div></section>')

@@ -1,0 +1,29 @@
+{{- /* Table of contents: every chapter and its sections. The logo links here. */ -}}
+{{- define "title" }}Contents · Croton-Harmon academic performance{{ end -}}
+{{- define "bodyclass" }}contents-page{{ end -}}
+{{- define "header" }}{{ partial "header.html" (dict "chapters" (partialCached "chapters.html" . "chapters") "label" "Contents") }}{{ end -}}
+{{- define "main" -}}
+  <article class="toc">
+    <h1>Contents</h1>
+    <ol>
+      {{- range partialCached "chapters.html" . "chapters" }}
+      {{- $c := . }}
+      {{- $label := cond .front "" (printf "Chapter %d" .num) }}
+      {{- $body := partialCached "body.html" (dict "page" .page "label" $label) .page.Path }}
+      <li class="{{ if .front }}front{{ else }}ch{{ end }}">
+        <a class="ch-link" href="{{ .page.RelPermalink }}">{{ if not .front }}<span class="num">{{ .num }}</span>{{ end }}<span class="t">{{ .title }}</span></a>
+        {{- with partial "sections.html" $body }}
+        <details>
+          <summary>{{ len . }} sections</summary>
+          <ol class="secs">
+            {{- range $i, $s := . }}
+            <li><a href="{{ $c.page.RelPermalink }}#{{ .id }}">{{ if and (not $c.front) .n }}<span class="num">{{ $c.num }}.{{ .n }}</span>{{ else if not $c.front }}<span class="num"></span>{{ end }}<span class="t">{{ .title }}</span></a></li>
+            {{- end }}
+          </ol>
+        </details>
+        {{- end }}
+      </li>
+      {{- end }}
+    </ol>
+  </article>
+{{- end -}}

@@ -1,6 +1,6 @@
 # What trustees said when they gave Superintendent Walker a new term, June 12, 2025
 
-December 24, 2026.
+December 28, 2026.
 
 On June 12, 2025, the Board of Education gave Superintendent Walker, who has led the district since January 2022, a new five-year term. What trustees said that night is set against the academic results the board had been shown since 2022 and those already public.
 
@@ -40,7 +40,7 @@ On June 12, 2025, the Board of Education gave Superintendent Walker, who has led
 - **James Curran** asked for performance metrics and evaluation criteria to be published first ([26:10](https://www.youtube.com/watch?v=P-88M8ja7EA&t=1570s)).
 - **Nicole Curran** criticized the elementary literacy curriculum and academic rigor ([26:43](https://www.youtube.com/watch?v=P-88M8ja7EA&t=1603s)).
 - **Erica Laudon** said test scores were down and questioned whether he was meeting any benchmarks ([30:20](https://www.youtube.com/watch?v=P-88M8ja7EA&t=1820s)).
-- **Carol Traeger** was troubled by an apparent decline in the focus on academics ([38:48](https://www.youtube.com/watch?v=P-88M8ja7EA&t=2328s)).
+- **Carol Traver** was troubled by an apparent decline in the focus on academics ([38:48](https://www.youtube.com/watch?v=P-88M8ja7EA&t=2328s)).
 - **Don Laird** said 3rd grade reading proficiency had fallen from about 70% in 2018 to 58% ([47:20](https://www.youtube.com/watch?v=P-88M8ja7EA&t=2840s)). State data match: 69% in 2018 and 58% in 2024. The state changed its tests in 2023, so the two years are not strictly comparable.
 
 Gwen Glaser supported the renewal, citing the superintendent's willingness to listen, not results ([40:03](https://www.youtube.com/watch?v=P-88M8ja7EA&t=2403s)). After the vote, Allie Fraise objected to the focus on test scores and academic rigor ([2:20:19](https://www.youtube.com/watch?v=P-88M8ja7EA&t=8419s)).

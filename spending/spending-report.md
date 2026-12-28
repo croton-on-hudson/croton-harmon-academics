@@ -1,6 +1,6 @@
 # School spending in Croton-Harmon: an average tax burden, but less spent per pupil
 
-December 24, 2026.
+December 28, 2026.
 
 How much Croton-Harmon spends on its schools bears on any explanation of its math decline. Croton’s spending per pupil, what the money pays for and its tax burden are set against low-need districts. These are the 135 New York districts that the state counts as having few students in poverty relative to their resources (its Need/Resource group), Croton among them. Most figures are for 2024-25, the latest year of state financial data. Where the gap comes from is also traced against the 13 other low-need districts in PNW BOCES (the Putnam/Northern Westchester Board of Cooperative Educational Services, Croton’s regional cooperative), called nearby low-need districts below. They share Croton’s high cost of living. Across low-need districts, spending is also set against test scores.
 

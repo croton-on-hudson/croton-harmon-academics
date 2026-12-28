@@ -1,0 +1,10 @@
+{{- /* A chapter's h2 sections, in order: list of dicts id, title, n (its number within the chapter; 0 for the
+     unnumbered sections the PDF moves to its appendix). Takes the prepared body HTML. */ -}}
+{{- $out := slice -}}
+{{- $n := 0 -}}
+{{- range findRESubmatch `<h2 id="([^"]+)"( class="apx")?>([\s\S]*?)</h2>` . -}}
+  {{- $apx := ne (index . 2) "" -}}
+  {{- if not $apx }}{{ $n = add $n 1 }}{{ end -}}
+  {{- $out = $out | append (dict "id" (index . 1) "title" (index . 3 | plainify | htmlUnescape | strings.TrimSpace) "n" (cond $apx 0 $n)) -}}
+{{- end -}}
+{{- return $out -}}

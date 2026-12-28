@@ -1,0 +1,299 @@
+# Hugo site for the report: one page per chapter, read straight from the write-ups where they live.
+#   hugo server --source site            # preview at http://localhost:1313/academics/
+#   hugo --source site --minify          # build into site/public/
+# Deployed by .github/workflows/deploy-site.yml. See site/README.md.
+
+baseURL = "https://crotonschools.org/academics/"
+title = "Croton-Harmon academic performance 2022-2026: what public data show"
+locale = "en-US"
+disableKinds = ["section", "taxonomy", "term", "rss"]
+enableRobotsTXT = false
+
+[markup.goldmark.renderer]
+  unsafe = true            # the write-ups use a few raw <a id> anchors
+[markup.goldmark.extensions.typographer]
+  disable = true           # keep the text exactly as written, as the PDF does
+[markup.goldmark.parser]
+  autoHeadingIDType = "github"   # same heading anchors as GitHub, which the write-ups link to
+
+# README chapters get their folder's address instead of /national/readme/.
+[[cascade]]
+  url = "/national/"
+  [cascade.target]
+    path = "/national/readme"
+[[cascade]]
+  url = "/courses/"
+  [cascade.target]
+    path = "/courses/readme"
+[[cascade]]
+  url = "/reappointment/"
+  [cascade.target]
+    path = "/reappointment/readme"
+
+[params]
+  author = "Amos Bloomberg"
+  subtitle = "State test results compared with similar districts and the state; fact-checking the district's own claims about its results; and how the district's spending, staffing and community wealth influence academic outcomes. From public data."
+  repo = "https://github.com/croton-on-hudson/croton-harmon-academics"
+  pdf = "pdf/croton-harmon-academic-performance.pdf"
+  versionSource = "/reports/academic-performance-report.md"
+
+  # The report's title, subtitle and author, and the reading order, for both editions: scripts/build_pdf.py
+  # reads them from here too. Front matter is unnumbered. key prefixes the chapter's anchors in the PDF.
+  [[params.chapters]]
+    key = "preface"
+    path = "/reports/preface.md"
+    front = true
+  [[params.chapters]]
+    key = "report"
+    path = "/reports/academic-performance-report.md"
+  [[params.chapters]]
+    key = "howto"
+    path = "/reports/how-to-read.md"
+  [[params.chapters]]
+    key = "grades38"
+    path = "/grades-3-8/grades-3-8-report.md"
+  [[params.chapters]]
+    key = "algebra"
+    path = "/algebra/algebra-report.md"
+  [[params.chapters]]
+    key = "highschool"
+    path = "/high-school/high-school-report.md"
+  [[params.chapters]]
+    key = "ap"
+    path = "/ap/ap-report.md"
+  [[params.chapters]]
+    key = "courses"
+    path = "/courses/README.md"
+  [[params.chapters]]
+    key = "arts"
+    path = "/arts/arts-report.md"
+  [[params.chapters]]
+    key = "disadv"
+    path = "/disadvantaged/economically-disadvantaged-report.md"
+  [[params.chapters]]
+    key = "sex"
+    path = "/sex/girls-and-boys-report.md"
+  [[params.chapters]]
+    key = "national"
+    path = "/national/README.md"
+  [[params.chapters]]
+    key = "wealth"
+    path = "/wealth/wealth-effect-report.md"
+  [[params.chapters]]
+    key = "spending"
+    path = "/spending/spending-report.md"
+  [[params.chapters]]
+    key = "initiatives"
+    path = "/initiatives/initiatives-report.md"
+  [[params.chapters]]
+    key = "visionmap"
+    path = "/vision-map/vision-map-report.md"
+  [[params.chapters]]
+    key = "meetings"
+    path = "/meetings/meeting-language-report.md"
+  [[params.chapters]]
+    key = "staffing"
+    path = "/staffing/staffing-report.md"
+  [[params.chapters]]
+    key = "claims"
+    path = "/claims/positive-claims/catalog.md"
+  [[params.chapters]]
+    key = "reappt"
+    path = "/reappointment/README.md"
+
+# The write-ups stay where they are; each folder is mounted with only its write-up (content)
+# and its chart folders (static), so Hugo never walks the large data folders.
+[module]
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "layouts"
+    target = "layouts"
+  [[module.mounts]]
+    source = "../pdf"
+    target = "static/pdf"
+    files = ["croton-harmon-academic-performance.pdf"]
+
+  [[module.mounts]]
+    source = "../reports"
+    target = "content/reports"
+    files = ["preface.md", "academic-performance-report.md", "how-to-read.md"]
+  [[module.mounts]]
+    source = "../grades-3-8"
+    target = "content/grades-3-8"
+    files = ["grades-3-8-report.md"]
+  [[module.mounts]]
+    source = "../algebra"
+    target = "content/algebra"
+    files = ["algebra-report.md"]
+  [[module.mounts]]
+    source = "../high-school"
+    target = "content/high-school"
+    files = ["high-school-report.md"]
+  [[module.mounts]]
+    source = "../ap"
+    target = "content/ap"
+    files = ["ap-report.md"]
+  [[module.mounts]]
+    source = "../courses"
+    target = "content/courses"
+    files = ["README.md"]
+  [[module.mounts]]
+    source = "../arts"
+    target = "content/arts"
+    files = ["arts-report.md"]
+  [[module.mounts]]
+    source = "../disadvantaged"
+    target = "content/disadvantaged"
+    files = ["economically-disadvantaged-report.md"]
+  [[module.mounts]]
+    source = "../sex"
+    target = "content/sex"
+    files = ["girls-and-boys-report.md"]
+  [[module.mounts]]
+    source = "../national"
+    target = "content/national"
+    files = ["README.md"]
+  [[module.mounts]]
+    source = "../wealth"
+    target = "content/wealth"
+    files = ["wealth-effect-report.md"]
+  [[module.mounts]]
+    source = "../spending"
+    target = "content/spending"
+    files = ["spending-report.md"]
+  [[module.mounts]]
+    source = "../initiatives"
+    target = "content/initiatives"
+    files = ["initiatives-report.md"]
+  [[module.mounts]]
+    source = "../vision-map"
+    target = "content/vision-map"
+    files = ["vision-map-report.md"]
+  [[module.mounts]]
+    source = "../meetings"
+    target = "content/meetings"
+    files = ["meeting-language-report.md"]
+  [[module.mounts]]
+    source = "../staffing"
+    target = "content/staffing"
+    files = ["staffing-report.md"]
+  [[module.mounts]]
+    source = "../claims/positive-claims"
+    target = "content/claims/positive-claims"
+    files = ["catalog.md"]
+  [[module.mounts]]
+    source = "../reappointment"
+    target = "content/reappointment"
+    files = ["README.md"]
+
+  # Chart and image folders (also mounted under assets, so the image template can read their sizes) the write-ups show, at the same paths as in the repository.
+  [[module.mounts]]
+    source = "../reports/charts/images"
+    target = "static/reports/charts/images"
+  [[module.mounts]]
+    source = "../algebra/charts/images"
+    target = "static/algebra/charts/images"
+  [[module.mounts]]
+    source = "../ap/charts"
+    target = "static/ap/charts"
+    files = ["**.png", "**.jpg"]
+  [[module.mounts]]
+    source = "../arts/charts"
+    target = "static/arts/charts"
+    files = ["**.png", "**.jpg"]
+  [[module.mounts]]
+    source = "../courses/charts/images"
+    target = "static/courses/charts/images"
+  [[module.mounts]]
+    source = "../disadvantaged/charts/images"
+    target = "static/disadvantaged/charts/images"
+  [[module.mounts]]
+    source = "../initiatives/charts/images"
+    target = "static/initiatives/charts/images"
+  [[module.mounts]]
+    source = "../initiatives/images"
+    target = "static/initiatives/images"
+  [[module.mounts]]
+    source = "../meetings/charts"
+    target = "static/meetings/charts"
+    files = ["**.png", "**.jpg"]
+  [[module.mounts]]
+    source = "../national/charts/images"
+    target = "static/national/charts/images"
+  [[module.mounts]]
+    source = "../reappointment/charts/images"
+    target = "static/reappointment/charts/images"
+  [[module.mounts]]
+    source = "../sex/charts/images"
+    target = "static/sex/charts/images"
+  [[module.mounts]]
+    source = "../spending/charts/images"
+    target = "static/spending/charts/images"
+  [[module.mounts]]
+    source = "../staffing/charts/images"
+    target = "static/staffing/charts/images"
+  [[module.mounts]]
+    source = "../vision-map/images"
+    target = "static/vision-map/images"
+  [[module.mounts]]
+    source = "../wealth/charts/images"
+    target = "static/wealth/charts/images"
+  [[module.mounts]]
+    source = "../reports/charts/images"
+    target = "assets/reports/charts/images"
+  [[module.mounts]]
+    source = "../algebra/charts/images"
+    target = "assets/algebra/charts/images"
+  [[module.mounts]]
+    source = "../ap/charts"
+    target = "assets/ap/charts"
+    files = ["**.png", "**.jpg"]
+  [[module.mounts]]
+    source = "../arts/charts"
+    target = "assets/arts/charts"
+    files = ["**.png", "**.jpg"]
+  [[module.mounts]]
+    source = "../courses/charts/images"
+    target = "assets/courses/charts/images"
+  [[module.mounts]]
+    source = "../disadvantaged/charts/images"
+    target = "assets/disadvantaged/charts/images"
+  [[module.mounts]]
+    source = "../initiatives/charts/images"
+    target = "assets/initiatives/charts/images"
+  [[module.mounts]]
+    source = "../initiatives/images"
+    target = "assets/initiatives/images"
+  [[module.mounts]]
+    source = "../meetings/charts"
+    target = "assets/meetings/charts"
+    files = ["**.png", "**.jpg"]
+  [[module.mounts]]
+    source = "../national/charts/images"
+    target = "assets/national/charts/images"
+  [[module.mounts]]
+    source = "../reappointment/charts/images"
+    target = "assets/reappointment/charts/images"
+  [[module.mounts]]
+    source = "../sex/charts/images"
+    target = "assets/sex/charts/images"
+  [[module.mounts]]
+    source = "../spending/charts/images"
+    target = "assets/spending/charts/images"
+  [[module.mounts]]
+    source = "../staffing/charts/images"
+    target = "assets/staffing/charts/images"
+  [[module.mounts]]
+    source = "../vision-map/images"
+    target = "assets/vision-map/images"
+  [[module.mounts]]
+    source = "../wealth/charts/images"
+    target = "assets/wealth/charts/images"

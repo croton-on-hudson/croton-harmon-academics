@@ -1,0 +1,7 @@
+<footer class="site-footer">
+  <p class="independent">An independent analysis of public data by {{ site.Params.author }}. Not a publication of the Croton-Harmon Union Free School District.</p>
+  <p class="meta">
+    {{- with partialCached "version.html" . "version" }}<span>{{ . }}</span>{{ end }}
+    <a href="{{ site.Params.pdf | relURL }}">Download the PDF</a>
+  </p>
+</footer>

@@ -1,0 +1,14 @@
+{{- /* The reading order (params.chapters) as a list of dicts:
+     page, front, num (chapter number, 0 for front matter), index, title, short (title before any colon). */ -}}
+{{- $out := slice -}}
+{{- $n := 0 -}}
+{{- range $i, $ch := site.Params.chapters -}}
+  {{- $p := site.GetPage $ch.path -}}
+  {{- if not $p }}{{ errorf "site: chapter %s not found; check params.chapters and the mounts in site/hugo.toml" $ch.path }}{{ end -}}
+  {{- $front := $ch.front | default false -}}
+  {{- if not $front }}{{ $n = add $n 1 }}{{ end -}}
+  {{- $title := partial "title.html" $p -}}
+  {{- $out = $out | append (dict "page" $p "front" $front "num" (cond $front 0 $n) "index" $i
+        "title" $title "short" (index (split $title ":") 0)) -}}
+{{- end -}}
+{{- return $out -}}

@@ -1,6 +1,6 @@
 # How Croton students move through their courses
 
-December 24, 2026.
+December 25, 2026.
 
 Croton-Harmon's Regents (New York's high school exams) and AP (Advanced Placement, College Board's college-level courses and exams) results depend on which courses students take and when, and colleges read those courses through the profile the high school sends them. Croton's school profile is compared with those of the other high schools in PNW BOCES (the Putnam/Northern Westchester Board of Cooperative Educational Services, 18 districts including Croton) that, like Croton's, are in low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, its Need/Resource group). Croton's course paths at the middle and high schools, and the changes in 2025 and 2026, are described for Croton alone.
 

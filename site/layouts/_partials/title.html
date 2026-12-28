@@ -1,0 +1,6 @@
+{{- /* A write-up's title: its first "# " heading, as plain text. */ -}}
+{{- $t := .Title -}}
+{{- with findRESubmatch `(?m)^# (.+)$` .RawContent 1 -}}
+  {{- $t = index (index . 0) 1 | markdownify | plainify | htmlUnescape | strings.TrimSpace -}}
+{{- end -}}
+{{- return $t -}}

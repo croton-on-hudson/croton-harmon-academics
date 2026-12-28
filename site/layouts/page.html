@@ -1,0 +1,29 @@
+{{- /* One chapter (or front-matter piece) of the report. */ -}}
+{{- define "title" }}{{ $cur := partial "current.html" . }}{{ $cur.short }} · Croton-Harmon academic performance{{ end -}}
+{{- define "bodyclass" }}chapter-page{{ end -}}
+
+{{- define "header" -}}
+  {{- $cur := partial "current.html" . -}}
+  {{- $body := partialCached "body.html" (dict "page" . "label" $cur.label) .Path -}}
+  {{- partial "header.html" (dict "chapters" (partialCached "chapters.html" . "chapters") "cur" $cur "sections" (partial "sections.html" $body)) -}}
+{{- end -}}
+
+{{- define "main" -}}
+  {{- $cur := partial "current.html" . -}}
+  {{- $chs := partialCached "chapters.html" . "chapters" -}}
+  <article class="chapter{{ if $cur.front }} front{{ end }}" id="top" style="--ch: '{{ $cur.num }}'">
+    {{ partialCached "body.html" (dict "page" . "label" $cur.label) .Path | safeHTML }}
+  </article>
+  <nav class="pager" aria-label="Chapters">
+    {{- if gt $cur.index 0 }}{{ with index $chs (sub $cur.index 1) }}
+    <a class="prev" href="{{ .page.RelPermalink }}" rel="prev"><span class="dir">← Previous</span><span class="t">{{ if not .front }}{{ .num }}. {{ end }}{{ .short }}</span></a>
+    {{- end }}{{ else }}
+    <a class="prev" href="{{ "contents/" | relURL }}" rel="prev"><span class="dir">← Previous</span><span class="t">Contents</span></a>
+    {{- end }}
+    {{- if lt (add $cur.index 1) (len $chs) }}{{ with index $chs (add $cur.index 1) }}
+    <a class="next" href="{{ .page.RelPermalink }}" rel="next"><span class="dir">Next →</span><span class="t">{{ if not .front }}{{ .num }}. {{ end }}{{ .short }}</span></a>
+    {{- end }}{{ else }}
+    <a class="next" href="{{ "contents/" | relURL }}" rel="next"><span class="dir">Back to</span><span class="t">Contents</span></a>
+    {{- end }}
+  </nav>
+{{- end -}}

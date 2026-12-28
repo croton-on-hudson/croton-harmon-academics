@@ -1,6 +1,6 @@
 # What Croton-Harmon’s Board of Education talked about, 2022-2026: test scores, “Tiger” and other topics
 
-December 25, 2026.
+December 26, 2026.
 
 The Croton-Harmon Board of Education meets in public through the year, and most meetings are on video. Text exists for 96 board meetings from January 2022 to December 2026, about 1.8 million words and 200 hours. Counting how often certain words come up in that text shows what took up the board’s time, and how that changed. The counts cover everyone who spoke: trustees, administrators, teachers, students and residents.
 

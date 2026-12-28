@@ -1,0 +1,118 @@
+name: Deploy the website
+
+# Builds the Hugo site in site/ from the write-ups and copies it with rsync over SSH to
+# https://crotonschools.org/academics/. The PDF-stamp commit is marked [skip ci], and GitHub skips
+# push-triggered workflows for such pushes, so this also runs hourly; each deployed site carries
+# build.txt (the commit it was built from), and a run whose commit is already live does nothing.
+#
+# Repository secrets:
+#   DEPLOY_SSH_KEY      private key of a deploy-only SSH key pair (its public key in the host's authorized_keys)
+#   DEPLOY_KNOWN_HOSTS  the host's line(s) for ~/.ssh/known_hosts (ssh-keyscan -p PORT HOST, checked by hand once)
+#   DEPLOY_HOST         SSH host name
+#   DEPLOY_USER         SSH user
+#   DEPLOY_PATH         folder the site is served from; must end in /academics (rsync --delete empties it first)
+# Repository variable (optional):
+#   DEPLOY_PORT         SSH port, if not 22
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.md'
+      - '**/charts/**'
+      - '**/images/**'
+      - pdf/croton-harmon-academic-performance.pdf
+      - site/**
+      - .github/workflows/deploy-site.yml
+  schedule:
+    - cron: '37 * * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Deploy even if this commit is already live
+        type: boolean
+        default: false
+
+concurrency:
+  group: deploy-site
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  SITE_URL: https://crotonschools.org/academics/
+  HUGO_VERSION: 0.173.2
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Is this commit already live?
+        id: live
+        env:
+          HAVE_SECRETS: ${{ secrets.DEPLOY_HOST != '' && secrets.DEPLOY_SSH_KEY != '' }}
+        run: |
+          # Until the deploy secrets are set, do nothing (rather than fail every hour).
+          if [ "$HAVE_SECRETS" != "true" ]; then
+            echo "::notice::Deploy secrets are not set; skipping. See the top of .github/workflows/deploy-site.yml."
+            echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          live=$(curl -fsS "${SITE_URL}build.txt" 2>/dev/null | head -1 || true)
+          echo "Live: ${live:-none}; this commit: $GITHUB_SHA"
+          if [ "$live" = "$GITHUB_SHA" ] && [ "${{ inputs.force }}" != "true" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install Hugo
+        if: steps.live.outputs.skip != 'true'
+        run: |
+          curl -fsSL -o /tmp/hugo.deb \
+            "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_${HUGO_VERSION}_linux-amd64.deb"
+          sudo dpkg -i /tmp/hugo.deb
+          hugo version
+
+      - name: Build
+        if: steps.live.outputs.skip != 'true'
+        run: |
+          hugo --source site --minify --gc
+          echo "$GITHUB_SHA" > site/public/build.txt
+
+      - name: Deploy with rsync
+        if: steps.live.outputs.skip != 'true'
+        env:
+          KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+          HOST: ${{ secrets.DEPLOY_HOST }}
+          USER: ${{ secrets.DEPLOY_USER }}
+          DEST: ${{ secrets.DEPLOY_PATH }}
+          PORT: ${{ vars.DEPLOY_PORT || '22' }}
+        run: |
+          for v in KEY KNOWN_HOSTS HOST USER DEST; do
+            if [ -z "${!v}" ]; then echo "Missing deploy secret for $v; see the top of this file."; exit 1; fi
+          done
+          # rsync --delete makes the folder match the build exactly, so refuse anything but the site's own folder.
+          case "${DEST%/}" in
+            */academics) ;;
+            *) echo "DEPLOY_PATH must end in /academics (got '$DEST')"; exit 1 ;;
+          esac
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/deploy_key && chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          rsync -rlz --checksum --delete --chmod=D755,F644 \
+            -e "ssh -i ~/.ssh/deploy_key -p $PORT -o StrictHostKeyChecking=yes" \
+            site/public/ "$USER@$HOST:${DEST%/}/"
+
+      - name: Check the live site
+        if: steps.live.outputs.skip != 'true'
+        run: |
+          sleep 5
+          live=$(curl -fsS "${SITE_URL}build.txt" | head -1)
+          [ "$live" = "$GITHUB_SHA" ] || { echo "Live site reports '$live', expected $GITHUB_SHA"; exit 1; }
+          # The title page must open at the bare address too (no trailing slash, no further path).
+          bare="${SITE_URL%/}"
+          curl -fsSL "$bare" | grep -q 'class="\?title-page' \
+            || { echo "$bare does not show the title page (check the server's folder redirect / index.html)"; exit 1; }
+          echo "Live at $bare"

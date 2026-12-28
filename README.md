@@ -67,6 +67,7 @@ This repository is the source of truth for the report and every write-up.
 | `reappointment/`  | What each board member praised when extending the superintendent's contract on June 12, 2025, whether academic results came up, and how trustees asked for a yearly performance report that had stopped |
 | `facts/`          | Every key fact and the tags for every claim, as CSVs that generate the [project board](https://github.com/orgs/croton-on-hudson/projects/3) (`scripts/sync_board.py`)                                   |
 | `scripts/`, `.github/` | The script and GitHub Action that build the project board from `facts/`; `stamp_version.py` and its Action, which stamp the report's version; `build_pdf.py`, which builds the whole study as one PDF, `pdf/croton-harmon-academic-performance.pdf`, which is committed and rebuilt whenever a write-up changes (`build_pdf.py --check` and the pre-push hook in `.githooks/` refuse a push with an out-of-date PDF; styled by `pdf-style.css`, following `pdf-design-system.md`) |
+| `site/`           | The report as a website, one page per chapter, built with [Hugo](https://gohugo.io) from the write-ups in place and deployed to crotonschools.org/academics by `.github/workflows/deploy-site.yml`; to preview it, `brew install hugo`, then `hugo server --source site` (see [`site/README.md`](site/README.md)) |
 | `.claude/`        | Instructions for the AI review and writing agents, and the shared review guide |
 
 Each folder has its own README with sources and steps to reproduce its results ([`reports/`](reports/README.md) covers the main report, its charts and its number checks).
@@ -159,6 +160,6 @@ The AI did not invent the methods. It used standard data analysis techniques and
 
 ### How much the person directed the work
 
-As of December 28, 2026, 1:25 PM New York time, the person had sent about 781 messages over about 175 hours: about 214 probing questions, 453 instructions on scope, methods, content and presentation, and 42 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
+As of December 28, 2026, 2:25 PM New York time, the person had sent about 810 messages over about 176 hours: about 216 probing questions, 474 instructions on scope, methods, content and presentation, and 45 corrections of the AI's work. The full count, with what each question and instruction was about, is in [AI-USAGE.md](AI-USAGE.md).
 
 AI can make mistakes. Because every step is in the notebooks and scripts, anyone can re-run the work and check it. If you find an error, please open an issue.

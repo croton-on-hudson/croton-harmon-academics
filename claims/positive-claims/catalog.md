@@ -1,6 +1,6 @@
 # Positive claims about scores made to the board: each one checked, rated and corrected
 
-December 24, 2026.
+December 25, 2026.
 
 The superintendent’s reports and data presentations are how the district reports its students’ results to the Board of Education, so whether their claims hold up is part of the picture of 2022-2026. Every positive claim about student results that the superintendent and other administrators made to the board from January 2022 to December 3, 2026 (the earliest found dates from October 2022) is checked against public data, rated and, where wrong or misleading, corrected with what the data actually show.
 

@@ -43,3 +43,8 @@ meetings/text/
 
 # AI-usage working files (quote the logs)
 ai-usage/work/
+
+# Website build output (hugo --source site)
+site/public/
+site/resources/
+site/.hugo_build.lock
