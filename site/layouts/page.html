@@ -14,13 +14,13 @@
   <article class="chapter{{ if $cur.front }} front{{ end }}" id="top" style="--ch: '{{ $cur.num }}'">
     {{ partialCached "body.html" (dict "page" . "label" $cur.label) .Path | safeHTML }}
   </article>
-  {{- /* Previous and next chapters, in a slim bar fixed to the bottom, as wide as the text column. */}}
+  {{- /* Previous and next chapters, in a bar fixed to the bottom, as wide as the text column. */}}
   <nav class="pager" aria-label="Previous and next chapters">
     {{- if gt $cur.index 0 }}{{ with index $chs (sub $cur.index 1) }}
-    <a class="prev" href="{{ .page.RelPermalink }}" rel="prev" title="Previous: {{ .title }}"><span class="arrow" aria-hidden="true">←</span><span class="t"><span class="vh">Previous: </span>{{ if not .front }}{{ .num }}. {{ end }}{{ .short }}</span></a>
+    <a class="prev" href="{{ .page.RelPermalink }}" rel="prev" title="Previous: {{ .title }}"><span class="dir">← Previous</span><span class="t">{{ if not .front }}{{ .num }}. {{ end }}{{ .short }}</span></a>
     {{- end }}{{ end }}
     {{- if lt (add $cur.index 1) (len $chs) }}{{ with index $chs (add $cur.index 1) }}
-    <a class="next" href="{{ .page.RelPermalink }}" rel="next" title="Next: {{ .title }}"><span class="t"><span class="vh">Next: </span>{{ if not .front }}{{ .num }}. {{ end }}{{ .short }}</span><span class="arrow" aria-hidden="true">→</span></a>
+    <a class="next" href="{{ .page.RelPermalink }}" rel="next" title="Next: {{ .title }}"><span class="dir">Next →</span><span class="t">{{ if not .front }}{{ .num }}. {{ end }}{{ .short }}</span></a>
     {{- end }}{{ end }}
   </nav>
 {{- end -}}

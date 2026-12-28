@@ -29,7 +29,7 @@
   {{- /* The same fixed previous/next bar as the chapters: back to the title page, on to Chapter 1. */}}
   {{- $first := index (where (partialCached "chapters.html" . "chapters") "num" 1) 0 }}
   <nav class="pager" aria-label="Previous and next pages">
-    <a class="prev" href="{{ "" | relURL }}" rel="prev" title="Previous: Title page"><span class="arrow" aria-hidden="true">←</span><span class="t"><span class="vh">Previous: </span>Title page</span></a>
-    <a class="next" href="{{ $first.page.RelPermalink }}" rel="next" title="Next: {{ $first.title }}"><span class="t"><span class="vh">Next: </span>1. {{ $first.short }}</span><span class="arrow" aria-hidden="true">→</span></a>
+    <a class="prev" href="{{ "" | relURL }}" rel="prev" title="Previous: Title page"><span class="dir">← Previous</span><span class="t">Title page</span></a>
+    <a class="next" href="{{ $first.page.RelPermalink }}" rel="next" title="Next: {{ $first.title }}"><span class="dir">Next →</span><span class="t">1. {{ $first.short }}</span></a>
   </nav>
 {{- end -}}
