@@ -211,7 +211,7 @@ sup a, a.footnote-ref { color: var(--orange); text-decoration: none; font-family
 /* ---------- Previous / next: a slim bar fixed to the bottom, as wide as the sticky section headings ---------- */
 /* Room below the page's last line for the fixed bar, so the whole page can scroll into view. --pager-h is the
    bar's measured height (site.js); the fallback covers the moment before the script runs. */
-.chapter-page, .contents-page { padding-bottom: calc(var(--pager-h, calc(2.9rem + env(safe-area-inset-bottom))) + .75rem); }
+.chapter-page, .contents-page, .title-page { padding-bottom: calc(var(--pager-h, calc(2.9rem + env(safe-area-inset-bottom))) + .75rem); }
 .pager {
   position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); z-index: 40;
   width: min(100%, calc(var(--measure) + 2 * var(--gutter)));

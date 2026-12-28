@@ -15,4 +15,10 @@
       <a class="btn" href="{{ site.Params.pdf | relURL }}">PDF</a>
     </div>
   </section>
+  {{- /* The same fixed bar as the chapters, with only a next link: to the first page of the report, like Start reading. */}}
+  {{- with index $chs 0 }}
+  <nav class="pager" aria-label="Next page">
+    <a class="next" href="{{ .page.RelPermalink }}" rel="next" title="Next: {{ .title }}"><span class="dir">Next →</span><span class="t">{{ if not .front }}{{ .num }}. {{ end }}{{ .short }}</span></a>
+  </nav>
+  {{- end }}
 {{- end -}}
