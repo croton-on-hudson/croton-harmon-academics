@@ -43,7 +43,7 @@ On June 12, 2025, the Board of Education gave Superintendent Walker, who has led
 - **Carol Traeger** was troubled by an apparent decline in the focus on academics ([38:48](https://www.youtube.com/watch?v=P-88M8ja7EA&t=2328s)).
 - **Don Laird** said 3rd grade reading proficiency had fallen from about 70% in 2018 to 58% ([47:20](https://www.youtube.com/watch?v=P-88M8ja7EA&t=2840s)). State data match: 69% in 2018 and 58% in 2024. The state changed its tests in 2023, so the two years are not strictly comparable.
 
-Gwen Glaser spoke for the new term, and Allie Fraise defended the district's schools.
+Gwen Glaser supported the renewal, citing the superintendent's willingness to listen, not results ([40:03](https://www.youtube.com/watch?v=P-88M8ja7EA&t=2403s)). After the vote, Allie Fraise objected to the focus on test scores and academic rigor ([2:20:19](https://www.youtube.com/watch?v=P-88M8ja7EA&t=8419s)).
 
 In their remarks on the vote, trustees did not answer the points about scores. Haber addressed the salary question and Teague the call for transparency. After the vote, Susan Skrelja objected that only one of the six had acknowledged the speakers' concerns ([2:26:30](https://www.youtube.com/watch?v=P-88M8ja7EA&t=8790s)).
 
