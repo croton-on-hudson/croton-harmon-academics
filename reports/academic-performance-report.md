@@ -1,8 +1,8 @@
 # Croton-Harmon academic performance 2022-2026: what public data show
 
-December 27, 2026.
+December 28, 2026.
 
-<!-- version -->Version 2026.12.28-1713+b73060c (December 28, 2026, 5:13 PM New York time; commit b73060c)<!-- /version -->
+<!-- version -->Version 2026.12.28-1858+0e2aec3 (December 28, 2026, 6:58 PM New York time; commit 0e2aec3)<!-- /version -->
 
 ## Bottom line
 
