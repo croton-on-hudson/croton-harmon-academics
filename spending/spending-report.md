@@ -285,6 +285,29 @@ New York limits yearly growth in a district’s levy (the total property tax it 
 - **What research finds.** Extra spending improves results mainly for low-income students and districts ([Jackson, Johnson and Persico 2016](https://doi.org/10.1093/qje/qjv036); [Lafortune, Rothstein and Schanzenbach 2018](https://doi.org/10.1257/app.20160567)).
 - **What this means.** With an about-average tax burden, Croton spends less per pupil than most low-need districts, especially on instruction. Its instructional gap widened from 2021-22 to 2024-25, while grades 3-8 math fell, most sharply in 2023, and did not recover; at the middle school it kept falling. That lower spending may matter, and these data can’t rule it out. But they don’t show that low-need districts that spend more, or whose spending grew faster, score higher or gain more, so spending alone doesn’t explain the decline.
 
+### In 2026 Croton scored below expectations on every measure, even counting district size, region and students with disabilities
+
+**Whether district size, region and students with disabilities cause differences in results is unclear and debated, but even counting them, in 2026, the latest year, Croton scored below what its families predict on all seven measures, as it did on family background alone.** Whatever role those factors play, some small low-need districts like Croton, including nearby Bronxville, Rye Neck, Hastings-on-Hudson and Dobbs Ferry, consistently beat what their families predict in grades 3-5 or 6-8. Throughout 2022-2026 Croton was below its family-background expectation on every measure except middle school reading, which was about as expected until 2026, when it fell 3 to 4 points below expectations. The comparison is among the 110 low-need districts with a high school, and “expected” means what family background predicts (the share of economically disadvantaged students, median household income and adults with a bachelor’s degree).
+
+| Croton, points above or below expected | 2026, family background only | 2026, also counting size, region and students with disabilities | Average 2022-2026, also counting those factors |
+|---|---|---|---|
+| Grades 3-5 reading | −4.7 | −5.0 | −6.3 |
+| Grades 3-5 math | −9.8 | −7.8 | −8.2 |
+| Grades 6-8 reading | −3.2 | −3.7 | +2.1 |
+| Grades 6-7 math | −14.6 | −12.5 | −2.9 |
+| Regents passing, all exams | −11.0 | −6.4 | −2.3 |
+| Regents mastery, all exams | −26.1 | −15.0 | −10.4 |
+| English Regents mastery | −16.8 | −6.3 | −5.2 |
+
+*Regents results are compared with low-need districts on the same exams. Math leaves out grade 8, where districts differ in how many 8th graders take the Algebra I Regents instead. Sources: NYSED School Report Card databases, 2021-22 to 2025-26; NYSED fiscal profiles (pupil counts); Census 5-year files, 2018-22 to 2020-24; IRS zip code income data, tax years 2020-2023.*
+
+- **Counting the other factors narrows most of Croton’s shortfalls but doesn’t close them.** Croton was below its family-only expectation in every year from 2022 to 2026 in grades 3-5, grades 6-8 and high school, with reading and math taken together.
+- **Size is counted because small low-need districts score below expected, most clearly in high school.** Over 2022-2026 the smallest third (1,908 pupils or fewer in 2024-25; Croton had 1,636) averaged 3.6 points below in grades 3-5 (larger districts, 0.8), 1.8 below in grades 6-8 (1.2) and 4.3 below on Regents exams (0.0). Why is not clear. One suspect is course breadth: larger low-need districts tend to offer more Advanced Placement (AP) subjects (those with at least 5 exams taken), and among districts of the same size, those with more AP subjects had higher Regents mastery rates in 2025 and 2026, about 0.4 points per extra subject. Counting AP subjects roughly halves the link between size and Regents mastery, but the evidence is mixed: counting other breadth measures as well, such as how widely AP is taken and advanced Regents exams, brings that link back to full strength, so this is a lead, not an explanation. Nor does it set Croton apart: it had 18 AP subjects in 2025, about the low-need median of 19. Another possible reason was ruled out: the Census caps median income at $250,000, understating the richest districts’ wealth, but uncapped measures (Census mean household income, IRS income per tax return) barely change the result.
+- **Being small doesn’t stop a district from beating its prediction.** Of 39 small districts with results, 8 consistently beat it in grades 3-5, 10 in grades 6-8 and, in high school, only 2 (East Aurora and Skaneateles), each ranking in the top quarter of the 110 on average and above expected in at least 4 of 5 years. Nearby, Bronxville and Putnam Valley did so in both grades 3-5 and 6-8; Rye Neck and Hastings-on-Hudson did in grades 3-5, and Dobbs Ferry in grades 6-8.
+- **What sets those districts apart doesn’t set Croton apart.** They have fewer students with disabilities and English learners; spending per pupil, teacher turnover, teachers’ experience and uncapped income did not set them apart once size and those measures are counted. Croton resembles them on these measures but did not match their results: about 14% of its students have disabilities (medians of about 13% for the grades 3-5 over-performers, 16% for other small districts) and 3.1% are English learners (3.4% and 3.6%). On those measures Croton would be expected to score about as its families predict over 2022-2026 (0.3 points below in grades 3-5, 2.3 above in grades 6-8); it averaged 9.5 and 3.8 below. Things no statewide data set records, such as curriculum, teaching and course placement, might account for the gap.
+
+**Limits.** These are patterns across districts, not causes. Many comparisons were made among few districts, and small districts’ results swing more from year to year because few students are tested.
+
 ## Questions for the district
 
 1. Why is instructional spending per pupil among the lowest of the low-need districts, and still low leaving benefits out, while debt service is among the highest?
@@ -293,6 +316,7 @@ New York limits yearly growth in a district’s levy (the total property tax it 
 4. What does the public information spending pay for? At $118 per pupil in 2024-25, it was the highest of the 31 low-need districts of Croton’s size, against a median of $48.
 5. What makes up the teacher salary spending beyond classroom teachers’ pay, such as stipends, extra duties, certified staff who aren’t classroom teachers and Special Aid Fund salaries, and how does that compare with nearby low-need districts? By the state’s figures, Croton’s teacher salary spending was 1.03 times its classroom teachers’ pay in 2024-25, the lowest of the 14 low-need districts in PNW BOCES, against a median of 1.15.
 6. NYSED’s staff data list no social workers at Croton, and 259 students for each counselor, against 192 students per counselor or social worker in nearby low-need districts. Who does the work social workers do in other districts?
+7. Bronxville, Rye Neck, Hastings-on-Hudson and Dobbs Ferry are small low-need districts nearby that consistently scored above what their families predict in grades 3-5 or 6-8. Has the district looked at what they do differently?
 
 ## Where the numbers come from
 
@@ -321,6 +345,13 @@ The comparison with nearby low-need districts ([Why spending is lower than in ne
 
 The salary schedules were read from the teachers’ contracts on SeeThroughNY (`CrotonHarmon_T_2028.pdf`, Schedule A1; `Bedford_T_MoA_2027.pdf`; `BriarcliffManor_T_2028.pdf`; `Somers_T_2026.pdf`), not computed in a notebook.
 
+The comparison of Croton with low-need districts of its size ([In 2026 Croton scored below expectations on every measure](#in-2026-croton-scored-below-expectations-on-every-measure-even-counting-district-size-region-and-students-with-disabilities)) is computed in `spending/small_district_outliers.ipynb`, with tables in `spending/data/small_district_outliers_*.csv`:
+
+- Sections 1 and 2: each district against its family-only prediction, small districts against larger ones, Croton’s gaps with family background only and with size, region and students with disabilities also counted, and the small districts that consistently beat their prediction.
+- Section 4: the over-performers against other small districts; section 4c fits the leading measures together and gives Croton’s expected result on them.
+
+The tests of course breadth (AP subjects offered, how widely AP is taken and advanced Regents exams, against district size and Regents mastery, 2025 and 2026, and Croton’s AP subjects against the low-need median) and of the Census income cap (Census mean household income and IRS income per tax return in place of median income) are in `spending/high_school_spending.ipynb`, section 7a-3.
+
 Copies of the district’s audited financial statements and its preliminary official statement are in `croton-data/debt_docs/`.
 
 ## Sources
@@ -329,11 +360,15 @@ Copies of the district’s audited financial statements and its preliminary offi
 - [Office of the State Comptroller, Financial Data for Local Governments](https://wwe1.osc.state.ny.us/localgov/findata/financial-data-for-local-governments.cfm), school districts, calendar year 2025 (the 2024-25 school year): General Fund spending by administrative office
 - [NYSED Property Tax Report Card data](https://www.p12.nysed.gov/mgtserv/propertytax/), 2014-15 to 2026-27: tax levy limits and proposed levies
 - [NYSED administrative compensation data](https://www.p12.nysed.gov/mgtserv/admincomp/), 2018-19 to 2026-27: superintendent and listed administrators’ salaries
-- [NYSED School Report Card databases](https://data.nysed.gov/downloads.php), 2021-22 to 2025-26: scores, enrollment and student needs; and class size, 2025, and counselors and social workers, 2024-25, from NYSED’s Student and Educator database
+- [NYSED School Report Card databases](https://data.nysed.gov/downloads.php), 2021-22 to 2025-26: scores, enrollment and student needs, including English learners; and, 2021-22 to 2024-25, teachers’ experience (the share of inexperienced teachers), chronic absenteeism and test participation
+- [NYSED Student and Educator databases](https://data.nysed.gov/downloads.php), 2021-22 to 2024-25: teacher turnover, attendance and class size; and counselors and social workers, 2024-25
+- [NYSED AP/IB databases](https://data.nysed.gov/downloads.php), 2024-25: AP exams taken, by district and subject (AP subjects offered)
 - [NYSED Personnel Master File](https://www.nysed.gov/information-reporting-services/personnel-master-file-pmf), statistical runs 2019-20 to 2024-25: classroom teachers’ pay, full-time equivalents, experience and degrees
 - Teachers’ contracts published on SeeThroughNY, with their 2024-25 salary schedules: [Croton-Harmon](https://www.seethroughny.net/contracts/CrotonHarmon_T_2028.pdf) (Schedule A1), [Bedford](https://www.seethroughny.net/contracts/Bedford_T_MoA_2027.pdf) (memorandum of agreement), [Briarcliff Manor](https://www.seethroughny.net/contracts/BriarcliffManor_T_2028.pdf) and [Somers](https://www.seethroughny.net/contracts/Somers_T_2026.pdf)
 - Croton-Harmon UFSD’s [audited financial statements for the year ended June 30, 2026](https://resources.finalsite.net/images/v1793021026/chufsdorg/nsnoktmnqbwijiws9hdw/Final2026CrotonHarmonUFSDFS.pdf) (Note 3, pp. 38-40; General Fund debt service, pp. 67-68; and the Capital Projects Fund project-length schedule, p. 73) and its [preliminary official statement for the 2025 Series A bond anticipation notes](https://capmark.org/wp-content/uploads/2025/05/POS-Croton-Harmon-UFSD-2025-Series-A-BAN.pdf), May 27, 2025 (pp. 1 and A-15 to A-18)
 - Board meetings: the January 18, 2024 work session and June 20, 2024 meeting (the $45.5 million bond); January 9, February 13 and February 27, 2025; the May 2025 trustee candidate forum; and February 12 and February 26, 2026 (YouTube automatic captions and croton.news transcripts, linked above). The transcripts are AI-generated and can contain errors
+- [Census American Community Survey, 5-year files](https://www2.census.gov/programs-surveys/acs/summary_file/), 2018-22 to 2020-24: median and mean household income and adults with a bachelor’s degree
+- [IRS zip code income data](https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-zip-code-data-soi), tax years 2020-2023: average income per tax return
 - Jackson, Johnson and Persico (2016) and Lafortune, Rothstein and Schanzenbach (2018), linked above
 
 **Related:** [main report](../reports/academic-performance-report.md) · [rising wealth and scores](../wealth/wealth-effect-report.md) · [staffing changes](../staffing/staffing-report.md)
