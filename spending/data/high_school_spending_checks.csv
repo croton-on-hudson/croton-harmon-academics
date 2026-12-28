@@ -1,0 +1,71 @@
+check,outcome,spending,district_years,districts,pts_per_10pct,lo,hi,p
+unweighted,"Regents passing, all exams (points vs low-need on the same exams)",log_spend,519,107,-0.4138656903341476,-0.6751679994579118,-0.15256338121038332,0.0019069036895651443
++ region,"Regents passing, all exams (points vs low-need on the same exams)",log_spend,519,107,-0.4246571401574957,-0.7802710286434102,-0.06904325167158126,0.01925595330296255
++ students with disabilities,"Regents passing, all exams (points vs low-need on the same exams)",log_spend,519,107,-0.3301668234246299,-0.679892110907591,0.019558464058331337,0.06425785378262937
++ region + students with disabilities,"Regents passing, all exams (points vs low-need on the same exams)",log_spend,519,107,-0.40228735901318635,-0.7466609912947555,-0.057913726731617265,0.022043612736029092
++ district size,"Regents passing, all exams (points vs low-need on the same exams)",log_spend,519,107,-0.06820966895854011,-0.47211988919057213,0.33570055127349185,0.7406507162370173
++ region + students with disabilities + district size,"Regents passing, all exams (points vs low-need on the same exams)",log_spend,519,107,-0.12989781673830367,-0.5308232338767631,0.27102760040015583,0.5254087627030399
+no family measures,"Regents passing, all exams (points vs low-need on the same exams)",log_spend,548,112,-0.1744544456357752,-0.8104012751222713,0.46149238385072106,0.590803611153739
+unweighted,"Regents passing, all exams (points vs low-need on the same exams)",log_instr,519,107,-0.42004505691938826,-0.7125612237073013,-0.12752889013147517,0.004885236699994246
++ region,"Regents passing, all exams (points vs low-need on the same exams)",log_instr,519,107,-0.32739895372062944,-0.7196174930403842,0.06481958559912537,0.10182228971015508
++ students with disabilities,"Regents passing, all exams (points vs low-need on the same exams)",log_instr,519,107,-0.2637417301889734,-0.6233096281169428,0.095826167738996,0.1505325948685526
++ region + students with disabilities,"Regents passing, all exams (points vs low-need on the same exams)",log_instr,519,107,-0.29423549326342957,-0.6725150063817873,0.08404401985492815,0.12737432271071072
++ district size,"Regents passing, all exams (points vs low-need on the same exams)",log_instr,519,107,-0.05028159646672595,-0.45626218920269446,0.3556989962692426,0.8081988037601923
++ region + students with disabilities + district size,"Regents passing, all exams (points vs low-need on the same exams)",log_instr,519,107,-0.025155006149053687,-0.45329683766656886,0.4029868253684615,0.908320156684031
+no family measures,"Regents passing, all exams (points vs low-need on the same exams)",log_instr,548,112,-0.12949571739819585,-0.7101306265712145,0.4511391917748228,0.6620187349856594
+unweighted,"Regents mastery, all exams (points vs low-need on the same exams)",log_spend,519,107,-1.1553452783187612,-1.688743090901542,-0.6219474657359804,2.1822265339747172e-05
++ region,"Regents mastery, all exams (points vs low-need on the same exams)",log_spend,519,107,-1.314172378499974,-1.9666070257839359,-0.661737731216012,7.882402010996124e-05
++ students with disabilities,"Regents mastery, all exams (points vs low-need on the same exams)",log_spend,519,107,-0.7772983572938872,-1.554948420448454,0.00035170586067967413,0.0500994896291377
++ region + students with disabilities,"Regents mastery, all exams (points vs low-need on the same exams)",log_spend,519,107,-1.180065086896452,-1.840831057522708,-0.5192991162701958,0.00046460701440015524
++ district size,"Regents mastery, all exams (points vs low-need on the same exams)",log_spend,519,107,-0.23054132704551455,-1.195557377781407,0.7344747236903778,0.6396115732585455
++ region + students with disabilities + district size,"Regents mastery, all exams (points vs low-need on the same exams)",log_spend,519,107,-0.5358423406978242,-1.392911896606647,0.3212272152109984,0.22042544596159974
+no family measures,"Regents mastery, all exams (points vs low-need on the same exams)",log_spend,548,112,0.025989421129908003,-1.1270283589630177,1.1790072012228339,0.9647616570500754
+unweighted,"Regents mastery, all exams (points vs low-need on the same exams)",log_instr,519,107,-1.1718635375017965,-1.7931169963960265,-0.5506100786075665,0.0002180538272911369
++ region,"Regents mastery, all exams (points vs low-need on the same exams)",log_instr,519,107,-1.2172920835980294,-2.0032666770572374,-0.4313174901388216,0.00240069749867149
++ students with disabilities,"Regents mastery, all exams (points vs low-need on the same exams)",log_instr,519,107,-0.6595558155372963,-1.5010897662774116,0.18197813520281925,0.12449955023925448
++ region + students with disabilities,"Regents mastery, all exams (points vs low-need on the same exams)",log_instr,519,107,-1.0345883186256744,-1.8327881103765455,-0.23638852687480305,0.011070736646012559
++ district size,"Regents mastery, all exams (points vs low-need on the same exams)",log_instr,519,107,-0.2528786669455402,-1.2269120648415346,0.7211547309504542,0.6108535601961779
++ region + students with disabilities + district size,"Regents mastery, all exams (points vs low-need on the same exams)",log_instr,519,107,-0.40721371998684985,-1.3329997771826072,0.5185723372089075,0.3886213585713174
+no family measures,"Regents mastery, all exams (points vs low-need on the same exams)",log_instr,548,112,0.13567071891976284,-0.9911143995480381,1.2624558373875638,0.8134372696508717
+unweighted,"English Regents, % passing",log_spend,519,107,-0.0744723087063311,-0.3284657701400342,0.179521152727372,0.5655057049971441
++ region,"English Regents, % passing",log_spend,519,107,-0.08625181552745022,-0.34933329053592,0.17682965948101959,0.5204900910985097
++ students with disabilities,"English Regents, % passing",log_spend,519,107,-0.14438271341420175,-0.388400728771617,0.09963530194321349,0.24616692123276362
++ region + students with disabilities,"English Regents, % passing",log_spend,519,107,-0.038307018176411474,-0.3032958495153752,0.22668181316255226,0.7769167376762298
++ district size,"English Regents, % passing",log_spend,519,107,-0.12477454263247507,-0.3808529865351052,0.13130390127015507,0.3395713981085363
++ region + students with disabilities + district size,"English Regents, % passing",log_spend,519,107,-0.04377485678834931,-0.350340539942218,0.26279082636551937,0.7795767899477735
+no family measures,"English Regents, % passing",log_spend,548,112,-0.16532060671513485,-0.5092743106857471,0.1786330972554775,0.3461569168399987
+unweighted,"English Regents, % passing",log_instr,519,107,-0.09785725541354975,-0.34947083531441325,0.15375632448731372,0.44589238405630427
++ region,"English Regents, % passing",log_instr,519,107,-0.011456026171871714,-0.27500106211607994,0.25208900977233656,0.9321030716134315
++ students with disabilities,"English Regents, % passing",log_instr,519,107,-0.10564821108595124,-0.3468997219345179,0.13560329976261543,0.39071693981057865
++ region + students with disabilities,"English Regents, % passing",log_instr,519,107,0.06171821724309054,-0.20251045609106164,0.3259468905772427,0.647085750610422
++ district size,"English Regents, % passing",log_instr,519,107,-0.10289158690597369,-0.34951809943549206,0.14373492562354465,0.41352616906839523
++ region + students with disabilities + district size,"English Regents, % passing",log_instr,519,107,0.08396232140838611,-0.20365842799535927,0.3715830708121315,0.5672110824858778
+no family measures,"English Regents, % passing",log_instr,548,112,-0.10074136056903739,-0.4160552403889118,0.21457251925083706,0.5311764559619382
+unweighted,"English Regents, % at mastery",log_spend,519,107,-0.760507546607532,-1.4842564135014884,-0.03675867971357538,0.03944186958844077
++ region,"English Regents, % at mastery",log_spend,519,107,-0.771738050360772,-1.4682741699168997,-0.07520193080464443,0.029884899606485396
++ students with disabilities,"English Regents, % at mastery",log_spend,519,107,-0.4841767984353429,-1.1818841778988238,0.21353058102813816,0.17378253713768732
++ region + students with disabilities,"English Regents, % at mastery",log_spend,519,107,-0.6184923993229109,-1.3125863294050948,0.0756015307592729,0.08072159235143717
++ district size,"English Regents, % at mastery",log_spend,519,107,-0.3599710454359538,-1.209978695681468,0.49003660480956035,0.4065142402184274
++ region + students with disabilities + district size,"English Regents, % at mastery",log_spend,519,107,-0.4802673131996323,-1.3708435648106985,0.41030893841143384,0.29051935851382826
+no family measures,"English Regents, % at mastery",log_spend,548,112,-0.13590121949230216,-1.082672036272218,0.8108695972876137,0.7784481033192778
+unweighted,"English Regents, % at mastery",log_instr,519,107,-0.7385291159749778,-1.5729906752041753,0.09593244325421968,0.08279892583506396
++ region,"English Regents, % at mastery",log_instr,519,107,-0.6017541645469026,-1.4193913245052827,0.2158829954114777,0.1491625578775993
++ students with disabilities,"English Regents, % at mastery",log_instr,519,107,-0.331343689771995,-1.1142414702217263,0.45155409067773633,0.40680714303811705
++ region + students with disabilities,"English Regents, % at mastery",log_instr,519,107,-0.3780545128746557,-1.19819758582785,0.44208856007853853,0.3662686227023576
++ district size,"English Regents, % at mastery",log_instr,519,107,-0.26897701557615483,-1.1470647298623071,0.6091106987099975,0.5482464510762877
++ region + students with disabilities + district size,"English Regents, % at mastery",log_instr,519,107,-0.16609732874816782,-1.1255896454279406,0.7933949879316049,0.7343876512022713
+no family measures,"English Regents, % at mastery",log_instr,548,112,0.061752524787543214,-0.8638934215887639,0.9873984711638504,0.8959673163390379
+unweighted,AP exams scoring 3+ (points vs low-need on the same subjects),log_spend,405,104,-1.9521440283035085,-2.8343965739389465,-1.0698914826680705,1.445352098259032e-05
++ region,AP exams scoring 3+ (points vs low-need on the same subjects),log_spend,405,104,-0.9844940312644933,-1.7672872412057283,-0.20170082132325817,0.013700199769361642
++ students with disabilities,AP exams scoring 3+ (points vs low-need on the same subjects),log_spend,405,104,-1.1841588170957849,-1.9293335331657455,-0.4389841010258241,0.0018416928002257698
++ region + students with disabilities,AP exams scoring 3+ (points vs low-need on the same subjects),log_spend,405,104,-1.1384737133094631,-1.891025132871516,-0.38592229374741016,0.0030256068378236817
++ district size,AP exams scoring 3+ (points vs low-need on the same subjects),log_spend,405,104,-0.30098724661203474,-1.0456479581247082,0.4436734649006387,0.4282324914493667
++ region + students with disabilities + district size,AP exams scoring 3+ (points vs low-need on the same subjects),log_spend,405,104,-0.11320478199325283,-0.8712450637548271,0.6448354997683216,0.7697484625299871
+no family measures,AP exams scoring 3+ (points vs low-need on the same subjects),log_spend,428,109,-0.403544840017886,-1.507178477686482,0.7000887976507101,0.47357395657441603
+unweighted,AP exams scoring 3+ (points vs low-need on the same subjects),log_instr,405,104,-2.112145537753033,-2.9917365999518433,-1.2325544755542228,2.5199205111038308e-06
++ region,AP exams scoring 3+ (points vs low-need on the same subjects),log_instr,405,104,-0.8447864489001107,-1.6596081806259022,-0.029964717174319033,0.04214574467083291
++ students with disabilities,AP exams scoring 3+ (points vs low-need on the same subjects),log_instr,405,104,-1.1578861820524573,-1.909227968345886,-0.4065443957590287,0.002523254887433726
++ region + students with disabilities,AP exams scoring 3+ (points vs low-need on the same subjects),log_instr,405,104,-1.0822075509400464,-1.8388482724630602,-0.32556682941703263,0.005057515952259584
++ district size,AP exams scoring 3+ (points vs low-need on the same subjects),log_instr,405,104,-0.3650132695140283,-1.096472841089483,0.36644630206142653,0.3280347381087636
++ region + students with disabilities + district size,AP exams scoring 3+ (points vs low-need on the same subjects),log_instr,405,104,-0.21040814875564082,-0.9295079525951802,0.5086916550838985,0.5663097440081079
+no family measures,AP exams scoring 3+ (points vs low-need on the same subjects),log_instr,428,109,-0.38052418848130626,-1.4331743702961928,0.6721259933335805,0.4786202131501497

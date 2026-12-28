@@ -1,0 +1,7 @@
+check,outcome,spending,district_years,districts,pts_per_10pct,lo,hi,p
+as in 4a,AP exams scoring 3+ (points vs low-need on the same subjects),log_spend,405,104,-1.103315814538678,-1.8838671686955237,-0.3227644603818325,0.005597438042353668
++ AP participation,AP exams scoring 3+ (points vs low-need on the same subjects),log_spend,405,104,-1.0806348180673755,-1.845159508697004,-0.3161101274377469,0.005598635576581565
++ AP participation + region + students with disabilities + district size,AP exams scoring 3+ (points vs low-need on the same subjects),log_spend,405,104,-0.12966291781532072,-0.8962387711941151,0.6369129355634737,0.7402477051105145
+as in 4a,AP exams scoring 3+ (points vs low-need on the same subjects),log_instr,405,104,-1.0270931386020163,-1.8211882837294957,-0.2329979934745371,0.011241848385050867
++ AP participation,AP exams scoring 3+ (points vs low-need on the same subjects),log_instr,405,104,-1.0036188749430932,-1.7766348133754866,-0.23060293651069985,0.010937192731902001
++ AP participation + region + students with disabilities + district size,AP exams scoring 3+ (points vs low-need on the same subjects),log_instr,405,104,-0.22445588829887891,-0.9478943478820137,0.49898257128425577,0.5431114223233672
