@@ -140,9 +140,11 @@ def fingerprint():
             if '://' not in src and img.is_file():
                 h.update(f'{img.relative_to(ROOT)}\n'.encode())
                 h.update(img.read_bytes())
-    for f in (Path(__file__).resolve(), Path(__file__).with_name('pdf-style.css'), SITE_CONFIG):
+    for f in (Path(__file__).resolve(), Path(__file__).with_name('pdf-style.css')):
         h.update(f.name.encode())
         h.update(f.read_bytes())
+    # Only the settings the PDF takes from site/hugo.toml, so website-only changes there don't stale the PDF.
+    h.update(json.dumps([TITLE, SUBTITLE, AUTHOR, FRONT, CHAPTERS]).encode())
     return h.hexdigest()
 
 

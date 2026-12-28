@@ -34,7 +34,7 @@ enableRobotsTXT = false
   author = "Amos Bloomberg"
   subtitle = "State test results compared with similar districts and the state; fact-checking the district's own claims about its results; and how the district's spending, staffing and community wealth influence academic outcomes. From public data."
   repo = "https://github.com/croton-on-hudson/croton-harmon-academics"
-  pdf = "pdf/croton-harmon-academic-performance.pdf"
+  pdf = "croton-harmon-academic-performance.pdf"   # served beside the title page
   versionSource = "/reports/academic-performance-report.md"
 
   # The report's title, subtitle and author, and the reading order, for both editions: scripts/build_pdf.py
@@ -116,9 +116,10 @@ enableRobotsTXT = false
   [[module.mounts]]
     source = "layouts"
     target = "layouts"
+  # The committed PDF, at crotonschools.org/academics/croton-harmon-academic-performance.pdf
   [[module.mounts]]
     source = "../pdf"
-    target = "static/pdf"
+    target = "static"
     files = ["croton-harmon-academic-performance.pdf"]
 
   [[module.mounts]]

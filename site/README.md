@@ -21,4 +21,4 @@ hugo --source site --minify                # build into site/public/ (not commit
 
 ## Deploying
 
-`.github/workflows/deploy-site.yml` builds the site and copies it with rsync over SSH on every push that changes a write-up, a chart, the PDF or the site, and hourly. The hourly run catches the PDF-stamp commits marked `[skip ci]`. The secrets it needs are listed at the top of the workflow.
+`.github/workflows/deploy-site.yml` builds the site and copies it, with the committed PDF at https://crotonschools.org/academics/croton-harmon-academic-performance.pdf (where the footer and title page link), with rsync over SSH on every push that changes a write-up, a chart, the PDF or the site, and hourly. The hourly run catches the PDF-stamp commits marked `[skip ci]`. The secrets it needs are listed at the top of the workflow.

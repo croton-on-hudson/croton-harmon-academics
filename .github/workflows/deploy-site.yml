@@ -1,7 +1,8 @@
 name: Deploy the website
 
 # Builds the Hugo site in site/ from the write-ups and copies it with rsync over SSH to
-# https://crotonschools.org/academics/. The PDF-stamp commit is marked [skip ci], and GitHub skips
+# https://crotonschools.org/academics/, with the committed PDF beside the title page at
+# https://crotonschools.org/academics/croton-harmon-academic-performance.pdf (where the footer links). The PDF-stamp commit is marked [skip ci], and GitHub skips
 # push-triggered workflows for such pushes, so this also runs hourly; each deployed site carries
 # build.txt (the commit it was built from), and a run whose commit is already live does nothing.
 #
@@ -79,6 +80,8 @@ jobs:
         run: |
           hugo --source site --minify --gc
           echo "$GITHUB_SHA" > site/public/build.txt
+          # The committed PDF must be in the build, at the top level, where the footer links to it.
+          cmp pdf/croton-harmon-academic-performance.pdf site/public/croton-harmon-academic-performance.pdf
 
       - name: Deploy with rsync
         if: steps.live.outputs.skip != 'true'
@@ -115,4 +118,8 @@ jobs:
           bare="${SITE_URL%/}"
           curl -fsSL "$bare" | grep -q 'class="\?title-page' \
             || { echo "$bare does not show the title page (check the server's folder redirect / index.html)"; exit 1; }
-          echo "Live at $bare"
+          # The PDF the footer links to must be the committed one.
+          pdf="${SITE_URL}croton-harmon-academic-performance.pdf"
+          curl -fsS -o /tmp/live.pdf "$pdf" && cmp /tmp/live.pdf pdf/croton-harmon-academic-performance.pdf \
+            || { echo "$pdf is missing or differs from the committed PDF"; exit 1; }
+          echo "Live at $bare, with the PDF at $pdf"
