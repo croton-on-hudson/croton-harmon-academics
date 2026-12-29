@@ -18,7 +18,7 @@ On June 12, 2025, the Board of Education gave Superintendent Walker, who has led
 
 - **The term:** a new five-year term, June 12, 2025 to June 11, 2030, replacing his earlier appointment, plus an amendment to his July 1, 2023 employment agreement ([minutes, item 5.3][minutes-5-3]).
 - **Pay:** the [amendment][amendment] sets his 2025-26 salary at $282,000. Later raises depend on "a qualitative evaluation of his performance". The amendment names no academic measure. We did not review the underlying 2023 agreement.
-- **The vote:** it passed 6-0, on a motion by Sarah Carrier, seconded by Anamika Bhatnagar. Voting yes were Anamika Bhatnagar, Sarah Carrier, Joshua Diamond, Neal Haber, Theo Oshiro and Ana Teague, the board president. Trustee Omar Mayyasi was absent ([minutes, item 5.3][minutes-5-3]).
+- **The vote:** it passed 6-0. Voting yes were Anamika Bhatnagar, Sarah Carrier, Joshua Diamond, Neal Haber, Theo Oshiro and Ana Teague, the board president. Trustee Omar Mayyasi was absent ([minutes, item 5.3][minutes-5-3]).
 
 ## Trustees praised his leadership, not results
 
