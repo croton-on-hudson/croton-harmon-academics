@@ -45,8 +45,6 @@ The tables below sum up how Croton compares with the state and with low-need dis
 | [AP by subject, 2022-2025](#ap-by-subject-ahead-in-calculus-and-english-language-behind-in-chemistry-comparative-government-macroeconomics-and-biology) | — | Ahead in calculus and English Language; behind in Chemistry, Comparative Government, Macroeconomics and Biology | Ahead in math every year; further behind in history and social science from 2024 |
 | [Art and music](#art-and-music-strong-ap-art-results-but-no-ap-music-theory-and-fewer-high-school-music-students-in-2024-25) | AP art averaged about 4 of 5, against about 3.3 | AP art above them; no AP Music Theory, which most nearby low-need high schools list | High school students in music fell from 26-28% to 17% in 2024-25 |
 
-Points are percentage points of students proficient (at grade level: Level 3 or 4 on the state tests) or passing. Regents exams are New York’s high school subject exams; mastery is their top score level, about 85 or higher. Advanced Designation is a higher-level Regents diploma. Economically disadvantaged is the state’s label for students from low-income families. PNW BOCES (the Putnam/Northern Westchester Board of Cooperative Educational Services) is Croton’s region of 18 districts; nearby low-need districts are the 13 other low-need districts in it. Each measure links to its section.
-
 **What the district has said and done**
 
 - **Claims:** claims made to the Board often presented a statewide rise as the district’s own gain, and four “highest ever” or “highest in a decade” claims compared scores from before and after New York changed its tests, a comparison the state explicitly says should not be made ([claims](#superintendents-report-claims-accurate-numbers-misleading-story)).
