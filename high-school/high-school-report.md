@@ -83,7 +83,7 @@ Mastery fell further. Croton’s mastery rate was 59% in 2022 (low-need district
 | 2025 | New | 88% | 86% | +1 |
 | 2026 | New | 77% | 88% | −10 |
 
-The new exam began in 2024, when Croton was about 1 point behind low-need districts. In 2026, nearly every 8th grader took it under “Algebra for All”, the district’s policy since 2025-26 of placing the whole 8th grade at PVC in Algebra I. PVC takers rose from 82 in 2025 to 122 in 2026, and Croton’s takers from 122 in 2022 to 180 in 2026. Algebra I is now mostly a middle school result: 122 of the 180 takers in 2026 were PVC 8th graders.
+The new exam began in 2024, when Croton was about 1 point behind low-need districts. In 2026, nearly every 8th grader took it under Algebra for All. PVC takers rose from 82 in 2025 to 122 in 2026, and Croton’s takers from 122 in 2022 to 180 in 2026. Algebra I is now mostly a middle school result: 122 of the 180 takers in 2026 were PVC 8th graders.
 
 The 2026 gap is more than chance would explain, but it is one year: over 2024-2026 the gap was not consistent. Part of it reflects who took the exam, because in low-need districts mostly stronger 8th graders take Algebra I. The details, including how many PVC students passed and did not pass, are in the [Algebra I write-up](../algebra/algebra-report.md#about-20-more-students-passed-and-about-20-more-did-not).
 

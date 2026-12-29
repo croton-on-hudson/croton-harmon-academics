@@ -4,7 +4,7 @@ December 28, 2026.
 
 Changes in who teaches and leads Croton-Harmon’s schools are one possible explanation for its math decline. Hiring, departures, teacher turnover and teacher experience at the elementary, middle and high schools are examined for 2020-2026, against low-need districts.
 
-**No hiring or departure found in the public record explains the math decline. Turnover was typical, and two middle school changes in 2025-26 fit the timing of its largest drop, though timing alone doesn’t show either caused it.** Croton’s teacher turnover was close to the typical (median) low-need district’s. CET had a somewhat higher share of inexperienced teachers (the state’s term for teachers with fewer than four years of experience in their positions) than the typical school in low-need districts (14-18%, against 11-12%, in 2022-2025). The two middle school changes were a reworked math curriculum and a new principal.
+**No hiring or departure found in the public record explains the math decline. Turnover was typical, and two middle school changes in 2025-26 fit the timing of its largest drop, though timing alone doesn’t show either caused it.** Croton’s teacher turnover was close to the typical (median) low-need district’s. CET had a somewhat higher share of inexperienced teachers than the typical school in low-need districts (14-18%, against 11-12%, in 2022-2025). The two middle school changes were a reworked math curriculum and a new principal.
 
 Leaders are named because their roles are public. Teachers appear only as counts.
 
