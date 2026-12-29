@@ -1,6 +1,6 @@
 # How to read this report
 
-December 25, 2026.
+December 28, 2026.
 
 Test scores rise and fall with the test itself: an easier test, a scoring change or a statewide recovery lifts every school at once.
 
