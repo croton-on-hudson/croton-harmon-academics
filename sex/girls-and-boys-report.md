@@ -2,16 +2,14 @@
 
 December 25, 2026.
 
-Results by sex show whether Croton-Harmon’s weak spots hit girls and boys alike or one more than the other. Croton’s girls and boys are compared on the grades 3-8 tests, Regents exams, AP and graduation, mainly for 2022-2026, with a longer view back to 2016. Each is compared with the same sex in low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, its Need/Resource group, Croton among them).
+Results by sex show whether Croton-Harmon’s weak spots hit girls and boys alike or one more than the other. Croton’s girls and boys are compared on the grades 3-8 tests, Regents exams, AP and graduation, mainly for 2022-2026, with a longer view back to 2016. Each is compared with the same sex in low-need districts.
 
 **Most of Croton’s weak spots hit girls and boys alike: Chemistry and Algebra I in 2026, and the long slide in grades 3-7 math. Four results stand out for one sex against the same sex in low-need districts, though in all four the difference between girls and boys could be chance.**
 
 - **Boys lost ground in grades 5-7 math:** Croton’s boys lost more ground than boys in all but 3 of 107 other low-need districts. The difference from girls is within chance.
-- **CET boys gained in grades 3-4 reading:** at Carrie E. Tompkins Elementary (CET), boys went from 4 points behind boys in low-need districts in 2022 to 12 ahead in 2026. The difference from girls is within chance.
+- **CET boys gained in grades 3-4 reading:** they went from 4 points behind boys in low-need districts in 2022 to 12 ahead in 2026. The difference from girls is within chance.
 - **Girls lost most of their grades 5-8 reading lead:** from 9 points ahead of girls in low-need districts in 2022 to under 1 in 2026. The difference from boys is within chance.
 - **Boys trailed on the Global History Regents:** boys trailed boys in low-need districts while girls were level. The difference opened only in 2025 and 2026 and, with 7 exams compared, could be chance.
-
-CET is Carrie E. Tompkins Elementary (tested in grades 3-4), PVC is Pierre Van Cortlandt Middle School (grades 5-8) and CHHS is the high school. Points are percentage points. Proficient means Level 3 or 4 on the grades 3-8 state tests. Regents are New York’s high school subject exams; passing is 65 or higher. AP (Advanced Placement) exams are scored 1-5. NYSED is the New York State Education Department. NYSED labels these results by gender; they are called sex here, with its Female and Male groups as girls and boys.
 
 Every comparison is with the same sex in low-need districts, so Croton’s mix of girls and boys doesn’t affect the gaps. Croton’s girls are compared with girls there, and Croton’s boys with boys there. How the comparisons work is described [near the end](#how-the-comparisons-work).
 
@@ -167,10 +165,8 @@ The boys-minus-girls difference is the boys’ gap minus the girls’; a larger 
 
 **Every comparison is with the same sex in low-need districts, so Croton’s mix of girls and boys doesn’t affect the gaps.**
 
-- **Sex:** NYSED labels this field gender. Its Female and Male groups appear as girls and boys, and the comparison as one by sex.
 - **Gap:** Croton’s share proficient (grades 3-8) or passing (Regents, 65 or higher) minus the share for the same sex in low-need districts. Regents results are matched by exam version.
 - **Boys-minus-girls difference:** the boys’ gap minus the girls’ gap. It asks whether a gap belongs to one sex. A larger difference against boys means Croton’s boys trail boys in low-need districts by more, or lead them by less, than Croton’s girls do against girls there.
-- **Allowing for chance:** a 95% range, found by redrawing Croton’s students at random many times: the range the true figure likely falls in given how few students were tested.
 - **Ranks:** these count the other low-need districts with enough students to compare. “Doing better than Croton: 104 of 107” means only 3 of the 107 other districts did worse.
 - **These are patterns, not proof of cause.**
 

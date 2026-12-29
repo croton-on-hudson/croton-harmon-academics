@@ -2,23 +2,21 @@
 
 December 27, 2026.
 
-New York’s yearly grades 3-8 reading and math tests are the broadest public measure of how Croton-Harmon’s younger students do, and they show its math decline since 2022. Results for 2016-2026 are compared by school, grade and class, against the state and low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, its Need/Resource group, Croton among them).
+New York’s yearly grades 3-8 reading and math tests are the broadest public measure of how Croton-Harmon’s younger students do, and they show its math decline since 2022. Results for 2016-2026 are compared by school, grade and class, against the state and low-need districts.
 
 **Since 2023, CET (grades 3-4) has gained on the state, while PVC’s (grades 5-8) math lead has shrunk. Croton came through the pandemic in about the same position it went in with; the math slide began after 2022.**
 
 - **PVC math fell behind low-need districts:** from 5 points ahead of them in 2022 to 6 behind in 2026. Its lead over the state fell from 30 points in 2022 to 14 in 2026.
 - **CET gained in reading and recovered in math:** its reading lead over the state grew from 11 points in 2023 to 20 in 2026. Its math recovered from an unusually weak 2023 but is still below its 2022 lead.
-- **Reading held overall:** Croton’s grades 3-8 reading stayed about 19-23 points above the state from 2022 to 2026, and PVC as a whole stayed roughly level. But PVC’s girls lost most of their lead, and its economically disadvantaged students (the state’s label for students from low-income families) fell further behind than in 2022, their best year.
-- **Fewer top scores:** Croton’s Level 4 (top score) math lead over the state fell from 20 points in 2022 to 8 in 2026.
+- **Reading held overall:** Croton’s grades 3-8 reading stayed about 19-23 points above the state from 2022 to 2026, and PVC as a whole stayed roughly level. But PVC’s girls lost most of their lead, and its economically disadvantaged students fell further behind than in 2022, their best year.
+- **Fewer top scores:** Croton’s Level 4 math lead over the state fell from 20 points in 2022 to 8 in 2026.
 - **Part of PVC’s math drop may reflect which classes are enrolled:** the classes in grades 5-7 in 2026 were already about 7 points behind low-need districts in math in 4th grade. Grade 7 is the exception: each of the last four classes fell further behind there.
-
-The grades 3-8 tests are New York’s yearly reading (English language arts, or ELA) and math tests. Proficient means Level 3 or 4 on the test’s four levels, which the state calls meeting grade-level standards; Level 4 means a student exceeds the standards. CET (Carrie E. Tompkins) is Croton’s K-4 elementary school, tested in grades 3 and 4, and PVC (Pierre Van Cortlandt) is its grades 5-8 middle school. PNW BOCES is the Putnam/Northern Westchester Board of Cooperative Educational Services, 18 districts including Croton. NYSED is the New York State Education Department. A gap is Croton’s rate minus the comparison group’s, in points; a negative gap means Croton is behind. A class (or cohort) is the same group of students followed from year to year, named for the year it is due to finish high school.
 
 ## Croton overall: well above the state in both subjects, behind low-need districts in math since 2023
 
 **Croton scores well above the state in reading and math. In math it was slightly ahead of low-need districts in 2022 and 3 to 4 points behind them from 2023 to 2026.**
 
-**Chart 1. Croton scores well above the state in both subjects; in math it has trailed low-need districts by 3 to 4 points since 2023.** Percent proficient (Level 3 or 4, meaning at grade level), grades 3-8, 2016-2026: Croton, the other PNW BOCES districts (2022-2026), low-need districts and the state, from NYSED School Report Card data. It is Chart 2 in the main report.
+**Chart 1. Croton scores well above the state in both subjects; in math it has trailed low-need districts by 3 to 4 points since 2023.** Percent proficient, grades 3-8, 2016-2026: Croton, the other PNW BOCES districts (2022-2026), low-need districts and the state, from NYSED School Report Card data. It is Chart 2 in the main report.
 
 ![Percent proficient in grades 3-8, 2016-2026. In reading, Croton has stayed about 19 to 23 points above the state since 2016, apart from the optional 2021 tests, and slightly above low-need districts in most years. In math, Croton was well above the state throughout, slightly ahead of low-need districts in 2022 and 3 to 4 points behind them from 2023 to 2026. The other PNW BOCES districts sit between Croton and the state.](../reports/charts/images/f1_grades38_by_school.png)
 
@@ -103,8 +101,6 @@ Possible staffing explanations for grade 3’s 2023 math drop are weighed in the
 
 **Croton’s Level 4 math lead over the state fell from 20 points in 2022 to 8 in 2026. 2022 was a high year: the lead was 12 in 2019. Since 2023 Croton has been at or slightly behind low-need districts in three of four years. Its Level 4 reading lead dipped in 2023 and mostly recovered.**
 
-The state tests have four levels. Level 3 or 4 counts as proficient, and Level 4 means a student exceeds the standards.
-
 | Croton’s Level 4 lead, in points | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
 | Math vs state | 19.9 | 9.7 | 13.1 | 10.5 | 8.0 |
@@ -141,7 +137,7 @@ Figures combine grades 3-8 for all students who took the grade-level tests (8th 
 
 **Of five ways of grouping the results, grouping by school shows the direction of change most clearly: since 2023, CET gained on the state and PVC lost about 4 points a year in math. Grade and class together best explain the size of the lead in any one year.**
 
-We tested five ways of grouping the 2022-2026 results: by school, by grade band, by single grade, by cohort (the same class of students followed from year to year) and by year. We then checked which one best explained how far Croton was ahead of the state.
+We tested five ways of grouping the 2022-2026 results: by school, by grade band, by single grade, by cohort and by year. We then checked which one best explained how far Croton was ahead of the state.
 
 - **For the direction of change since 2023, school wins.** CET gained about 3 points a year on the state in reading, and in math from an unusually low 2023 (within chance). PVC lost about 4 points a year in math (a reliable result, not chance) and held flat in reading. Splitting further by grade adds nothing.
 - **For the size of the lead in any one year, grade plus cohort explains the most.** Some grades are always strong (grade 6 reading, for example), and some classes are stronger than others. Once those two are accounted for, what’s left is about what chance alone would produce.

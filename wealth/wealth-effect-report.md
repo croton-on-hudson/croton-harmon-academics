@@ -2,11 +2,9 @@
 
 December 27, 2026.
 
-Croton-Harmon’s families have grown wealthier, and family income goes with test scores, so rising wealth would be expected to lift its results. The gain that rising wealth would predict is set against how Croton’s grades 3-8 results changed against low-need districts from 2022 to 2026. Low-need districts are the 135 New York districts that the state counts as having few students in poverty relative to their resources (its Need/Resource group); Croton is one of them.
+Croton-Harmon’s families have grown wealthier, and family income goes with test scores, so rising wealth would be expected to lift its results. The gain that rising wealth would predict is set against how Croton’s grades 3-8 results changed against low-need districts from 2022 to 2026.
 
-**Rising wealth would be expected to add only a point or so to Croton’s math scores, and there is little sign that a larger gain is still on its way. What needs explaining is a loss at the middle school: grades 5-8 math fell 10 points against low-need districts between 2022 and 2026.** Economically disadvantaged students (the state’s label for students from low-income families, based on their families’ enrollment in aid programs; poorer, for short) lost the most ground, but other students lost ground too. The data show where the loss happened. They don’t show why.
-
-Points are percentage points of students scoring proficient (Level 3 or 4 on the state’s grades 3-8 tests).
+**Rising wealth would be expected to add only a point or so to Croton’s math scores, and there is little sign that a larger gain is still on its way. What needs explaining is a loss at the middle school: grades 5-8 math fell 10 points against low-need districts between 2022 and 2026.** Economically disadvantaged students (poorer, for short) lost the most ground, but other students lost ground too. The data show where the loss happened. They don’t show why.
 
 **Chart 1. Rising income predicted a gain of 0.1 to 1.6 points in grades 3-8 math against low-need districts from 2022 to 2026 (about 1.3 counting parents’ education and poverty); grades 3-8 math fell 5.7 instead. Grades 5-8 math fell 10 points and grades 5-8 reading 3, while grades 3-4 gained 2 in math and 10 in reading.** Croton minus low-need districts, change from 2022 to 2026, in points, from NYSED assessment databases, 2022-2026. The 0.1 uses income growth by state tax records and the 1.6 by Census income; they are two estimates, not a margin of error.
 
@@ -128,7 +126,7 @@ One other explanation remains open: lower-income households leaving would also r
 
 *Sources: NYSED assessment databases, 2022-2026. How these gaps differ slightly from the main report’s is under Limits.*
 
-Grade 8 math comparisons overstate Croton’s standing against other districts, because many districts’ strongest 8th graders skip that test (see the main report’s [Algebra I section](../reports/academic-performance-report.md#algebra-i-testing-inflates-crotons-grade-8-math-lead)). At the high school, mastery rates on the Geometry, Algebra I and English Regents (New York’s high school exams; mastery is a score of about 85 or higher) and the Chemistry pass rate also lost ground from 2022 to 2026, as the [main report](../reports/academic-performance-report.md) shows. Part of the Algebra I drop reflects nearly every 8th grader now taking the exam.
+Grade 8 math comparisons overstate Croton’s standing against other districts, because many districts’ strongest 8th graders skip that test (see the main report’s [Algebra I section](../reports/academic-performance-report.md#algebra-i-testing-inflates-crotons-grade-8-math-lead)). At the high school, mastery rates on the Geometry, Algebra I and English Regents and the Chemistry pass rate also lost ground from 2022 to 2026, as the [main report](../reports/academic-performance-report.md) shows. Part of the Algebra I drop reflects nearly every 8th grader now taking the exam.
 
 By sex, boys and girls in grades 5-7 both lost ground in math against the same group in low-need districts, and boys’ loss was not reliably larger than girls’. With grade 8 included, each lost about 10 points. The results by sex are in the [girls and boys write-up](../sex/girls-and-boys-report.md).
 
@@ -184,7 +182,7 @@ The 4-point difference between the two groups of low-need districts is larger th
 
 Across New York districts, one whose Census income grew 10% faster than others gained about 0.8 more points in math and 0.6 in reading from 2022 to 2026 (1.2 and 0.6 from 2019). By state tax records the link is weaker: 0.3 in math and about 0 in reading (0.4 and 0.1 from 2019). Applying each to Croton’s extra growth by the same measure gives the expected effect, so the low end of each pair of estimates here (0.1 to 1.6 since 2022, 0.2 to 2.4 since 2019) comes from state tax records and the high end from Census income. The actual change is the change in Croton’s gap with the low-need group, counting every student tested (the main report’s gaps). The 2022 figures still use income growth over the whole period, because Census data are too coarse to isolate 2022 to 2026.
 
-“Counting education and poverty” uses a Census measure of income, adults’ education, child poverty, unemployment, SNAP (food stamps) and single-mother families (like the one in [Reardon 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6545991/)), fitted across low-need districts only, with its 95% range. An extended version that adds the state’s economically disadvantaged share and state tax income gives +1.4 in math and +1.5 in reading since 2022.
+“Counting education and poverty” uses a Census measure of income, adults’ education, child poverty, unemployment, SNAP and single-mother families (like the one in [Reardon 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6545991/)), fitted across low-need districts only, with its 95% range. An extended version that adds the state’s economically disadvantaged share and state tax income gives +1.4 in math and +1.5 in reading since 2022.
 
 Measured from 2019, reading rose 1.9, slightly above the 0.1 to 1.2 that income alone predicts, but within the range counting education and poverty (−2.4 to +4.2).
 

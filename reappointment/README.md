@@ -4,13 +4,13 @@ December 28, 2026.
 
 On June 12, 2025, the Board of Education gave Superintendent Walker, who has led the district since January 2022, a new five-year term. What trustees said that night is set against the academic results the board had been shown since 2022 and those already public.
 
-**None of the six trustees who spoke before the vote cited an academic result.** None mentioned test scores, Regents (state high school exams) or AP (Advanced Placement, College Board's college-level courses and exams) results, graduation, or any other measure of achievement. They praised his listening, collaboration, vision, openness to new ideas and devotion to all students, and the value of stable leadership.
+**None of the six trustees who spoke before the vote cited an academic result.** None mentioned test scores, Regents or AP results, graduation, or any other measure of achievement. They praised his listening, collaboration, vision, openness to new ideas and devotion to all students, and the value of stable leadership.
 
 **Trustees asked for results in public, and no yearly performance report followed before the vote.** The district used to give the board a yearly performance report, listed on agendas as the "Annual Report". The last one we found was on October 21, 2021, before Walker started. Trustees asked for it at four meetings between September and December 2022, and for year-over-year AP results in June 2024. No agenda or minutes from January 2022 through the vote show a report being given.
 
 **The board was shown few academic results before the vote.** From February 2022 the superintendent's report slides gave no state test or Regents results in their text. The main academic result shown was College Board's AP honor roll award, which Walker called "as good as it gets" on the night of the vote.
 
-**Results already public at the vote showed Croton's math lead over the state shrinking, and its economically disadvantaged students falling far behind in middle school math. No trustee mentioned them.** Economically disadvantaged students are the state's label for students from low-income families, based on their families' enrollment in aid programs. The record doesn't show whether trustees knew.
+**Results already public at the vote showed Croton's math lead over the state shrinking, and its economically disadvantaged students falling far behind in middle school math. No trustee mentioned them.** The record doesn't show whether trustees knew.
 
 ## The board voted 6-0 for a new five-year term
 
@@ -62,7 +62,7 @@ We rate the June 12, 2025 presentation misleading by omission, not false: the aw
 
 In the captioned meetings before the vote, no administrator or trustee gave figures for the grades 3-8 state tests. The only staff comment on them came on November 3, 2022, when an administrator called them "very very favorable" (see below). Residents raised them on the night of the vote, before the trustees spoke (see [Academics did come up, from the public](#academics-did-come-up-from-the-public)). We read the official minutes of all 95 board meetings from January 2022 to the vote and searched the captions of 64 of them; the other 31 have minutes only (see [Limits](#limits)).
 
-For context on how often results came up, the chapter on [what the Board of Education talked about](../meetings/meeting-language-report.md#tiger-came-up-more-often-than-words-about-test-scores-until-mid-2025-and-less-often-since) counts "Tiger" (the school mascot, also used in greetings and program names) against words about test scores at 96 board meetings from January 2022 to December 2026. It finds "Tiger" ahead in six of the seven half-years before mid-2025, and behind in all three since. Talk about test scores began rising in autumn 2024, before the vote. An earlier count of the captions of the 64 meetings before the vote, with a broader list of words, is under [How the search was done](#how-the-search-was-done).
+For context on how often results came up, the chapter on [what the Board of Education talked about](../meetings/meeting-language-report.md#tiger-came-up-more-often-than-words-about-test-scores-until-mid-2025-and-less-often-since) counts "Tiger" against words about test scores at 96 board meetings from January 2022 to December 2026. It finds "Tiger" ahead in six of the seven half-years before mid-2025, and behind in all three since. Talk about test scores began rising in autumn 2024, before the vote. An earlier count of the captions of the 64 meetings before the vote, with a broader list of words, is under [How the search was done](#how-the-search-was-done).
 
 ## The yearly performance report stopped, and trustees asked for it
 
@@ -91,7 +91,7 @@ The AP award shown in October 2024 is the closest thing we found to an answer to
 
 The spring 2025 results were not yet released at the time of the vote, so spring 2024 was the latest full year the board could have used.
 
-The table gives the percent proficient (Level 3 or 4 on the state tests, meaning at grade level) in grades 3-8, from NYSED report card data. Low-need districts are the state's group of 135 districts with few students in poverty relative to their resources (NYSED's Need/Resource group), which includes Croton.
+The table gives the percent proficient in grades 3-8, from NYSED report card data.
 
 | | 2022 | 2023 | 2024 |
 |---|---|---|---|
@@ -122,7 +122,7 @@ The November 3, 2022 remark that state results looked "very very favorable" agai
 | Grades 3-4 reading | 30.5 behind | 18.4 behind |
 | Living Environment Regents (biology) | 12 behind | 13 behind |
 
-NYSED report card data, 2022 and 2024; the gaps are our calculations from state data. In grades 5-8 math, 21 of 60 were proficient in 2022 and 16 of 65 in 2024. NYSED withheld the 2023 grades 5-8 math value. On the Living Environment Regents, which nearly all 8th graders at PVC (Pierre Van Cortlandt, the grades 5-8 middle school) took through 2024-25, they were 4 points behind in 2023; only 19-22 of them took it each year (district count), so one student moves the rate by about 5 points, and the swings from year to year are within chance.
+NYSED report card data, 2022 and 2024; the gaps are our calculations from state data. In grades 5-8 math, 21 of 60 were proficient in 2022 and 16 of 65 in 2024. NYSED withheld the 2023 grades 5-8 math value. On the Living Environment Regents, which nearly all 8th graders at PVC took through 2024-25, they were 4 points behind in 2023; only 19-22 of them took it each year (district count), so one student moves the rate by about 5 points, and the swings from year to year are within chance.
 
 - **Public seven months before the vote.** The state released the 2024 results on [November 14, 2024](https://www.nysed.gov/news/2024/statement-jp-ohare-education-department-spokesperson). We found no record of these gaps being presented to the board in the minutes of any meeting from 2022 to the vote, or in the captions we searched.
 - **Elementary students went the other way.** In grades 3-4 reading, economically disadvantaged students were already improving by 2024.
@@ -150,7 +150,7 @@ NYSED report card data, 2022 and 2024; the gaps are our calculations from state 
 
 - **Search method:** captions were searched for about 40 terms with `reappointment/search_captions.py`, not read in full. Captions often mishear "Regents" and "annual report". The search allows for the common errors, but may have missed some.
 - **Word count before the vote:** in the automatic captions of the 64 board meetings from January 6, 2022 to the vote, we counted two kinds of words. "Tiger" came up more often than the terms for results in 42 of the 64 meetings; much of it was greetings and school spirit.
-  - **"Tiger" or "Tigers": 264 times.** 63 were names of programs and places: Tiger Day (a multi-disciplinary day at CET, Carrie E. Tompkins elementary school, begun in January 2025), Tiger Den (a learning space), Tiger Tuesday (a new schedule block at Croton-Harmon High School), the Tiger Sports Showcase, Tiger Tech night and the "Tiger welcome" for new staff. The other 201 were the mascot and greetings ("good evening, Tigers", "Tiger students", "once a tiger always a tiger") and athletics.
+  - **"Tiger" or "Tigers": 264 times.** 63 were names of programs and places: Tiger Day (a multi-disciplinary day at CET, begun in January 2025), Tiger Den (a learning space), Tiger Tuesday (a new schedule block at Croton-Harmon High School), the Tiger Sports Showcase, Tiger Tech night and the "Tiger welcome" for new staff. The other 201 were the mascot and greetings ("good evening, Tigers", "Tiger students", "once a tiger always a tiger") and athletics.
   - **The terms the caption search uses to find talk of results: 134 times.** These are proficiency, test scores, Regents exams, AP scores, graduation rates, rankings, Blue Ribbon, academic achievement or rigor, and similar. The count includes everyone who spoke: administrators, trustees and public commenters. Some matches are not measured results, such as the phrases "student achievement", "academic achievement", "academic excellence" and "academic rigor" (13 together) and "Blue Ribbon" (14), so not all 134 are mentions of measured results. The keyword search can also miss some.
 - **Coverage of the word count:** the count of "tiger" and of the terms for results covers all 64 captioned meetings the search used, from January 6, 2022 to June 12, 2025. The captions of the 2022-2023 meetings were downloaded again on December 26, 2026 with `meetings/scripts/download_captions.py`. The June 12, 2025 meeting is counted only up to the vote, and the May 2025 candidate forum is left out. Words were counted by keyword, not read in full, and captions can mishear words.
 - **Quotes and speakers:** quotes come from YouTube's automatic captions, which contain errors, and were not checked by ear. Speakers were identified by matching the captions to the order and content of the [official minutes][minutes].

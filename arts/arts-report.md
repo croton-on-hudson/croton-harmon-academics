@@ -2,9 +2,9 @@
 
 December 25, 2026.
 
-Art and music are taught in all three Croton-Harmon schools, and the high school requires a credit of art or music to graduate. Every student at Carrie E. Tompkins (CET, grades K-4) and Pierre Van Cortlandt (PVC, grades 5-8) took an arts course in each year from 2020-21 to 2024-25, and about 6 in 10 high school students took one each year. The state doesn’t test the arts, so the public record is thinner than for reading or math: Advanced Placement (AP) art exams, counts of arts teachers, the high school’s course lists, and the state’s arts course enrollment figures as shown on an online dashboard.
+Art and music are taught in all three Croton-Harmon schools, and the high school requires a credit of art or music to graduate. Every student at CET and PVC took an arts course in each year from 2020-21 to 2024-25, and about 6 in 10 high school students took one each year. The state doesn’t test the arts, so the public record is thinner than for reading or math: AP art exams, counts of arts teachers, the high school’s course lists, and the state’s arts course enrollment figures as shown on an online dashboard.
 
-AP courses are college-level courses that end in a College Board exam in May, scored 1 to 5. Low-need districts are the New York districts that the state counts as having few students in poverty relative to their resources (its Need/Resource group). “Nearby low-need districts” are the 13 other low-need districts in PNW BOCES (the Putnam/Northern Westchester Board of Cooperative Educational Services), the same group used in the [spending](../spending/spending-report.md), [staffing](../staffing/staffing-report.md) and [course](../courses/README.md) chapters. Croton is left out of every comparison group in this chapter.
+Croton is left out of every comparison group in this chapter.
 
 **Croton’s AP art students averaged about 4 out of 5 every year from 2022 to 2026, above low-need districts, New York and the world, and Croton takes more AP arts exams per student than most nearby low-need districts, though it offers no AP Music Theory, which most of them do. Its arts teaching posts per student fell from above nearby low-need districts to slightly below by 2024-25. In 2024-25 the share of high school students in a music course fell from 26-28% in earlier years to 17%, while visual arts kept rising.**
 

@@ -2,9 +2,9 @@
 
 December 25, 2026.
 
-Changes in who teaches and leads Croton-Harmon’s schools are one possible explanation for its math decline. Hiring, departures, teacher turnover and teacher experience at the elementary, middle and high schools are examined for 2020-2026, against low-need districts (the 135 New York districts that the state counts as having few students in poverty relative to their resources, its Need/Resource group, Croton among them).
+Changes in who teaches and leads Croton-Harmon’s schools are one possible explanation for its math decline. Hiring, departures, teacher turnover and teacher experience at the elementary, middle and high schools are examined for 2020-2026, against low-need districts.
 
-**No hiring or departure found in the public record explains the math decline. Turnover was typical, and two middle school changes in 2025-26 fit the timing of its largest drop, though timing alone doesn’t show either caused it.** Croton’s teacher turnover was close to the typical (median) low-need district’s. Carrie E. Tompkins (CET) had a somewhat higher share of inexperienced teachers (the state’s term for teachers with fewer than four years of experience in their positions) than the typical school in low-need districts (14-18%, against 11-12%, in 2022-2025). The two middle school changes were a reworked math curriculum and a new principal.
+**No hiring or departure found in the public record explains the math decline. Turnover was typical, and two middle school changes in 2025-26 fit the timing of its largest drop, though timing alone doesn’t show either caused it.** Croton’s teacher turnover was close to the typical (median) low-need district’s. CET had a somewhat higher share of inexperienced teachers (the state’s term for teachers with fewer than four years of experience in their positions) than the typical school in low-need districts (14-18%, against 11-12%, in 2022-2025). The two middle school changes were a reworked math curriculum and a new principal.
 
 Leaders are named because their roles are public. Teachers appear only as counts.
 
@@ -15,13 +15,13 @@ Leaders are named because their roles are public. Teachers appear only as counts
 | Drop | When | Size | How unusual |
 | --- | --- | --- | --- |
 | 3rd grade math (CET) | Spring 2023 only | From 66% to 47% proficient, while low-need districts gained about 6 points; back to 67% a year later | None of 114 low-need districts had a larger fall |
-| Grades 5-8 math (Pierre Van Cortlandt Middle School, PVC) | 2022 to 2026, the largest single-year loss in 2026 | About 10 points lost against low-need districts, from ahead of them to about 6 behind. In 2026 Croton fell from 74% to 68% while low-need districts slipped about half a point, so the gap widened by about 5 points | Only 6 of 104 low-need districts had a larger fall from 2025 to 2026 |
+| Grades 5-8 math (PVC) | 2022 to 2026, the largest single-year loss in 2026 | About 10 points lost against low-need districts, from ahead of them to about 6 behind. In 2026 Croton fell from 74% to 68% while low-need districts slipped about half a point, so the gap widened by about 5 points | Only 6 of 104 low-need districts had a larger fall from 2025 to 2026 |
 
-Proficiency is the share of students scoring at Level 3 or 4. The comparisons use low-need districts with at least 30 students tested in both years (3rd graders for CET; grades 5-8 for PVC, with results for every grade). The elementary drop was 3rd grade math alone.
+The comparisons use low-need districts with at least 30 students tested in both years (3rd graders for CET; grades 5-8 for PVC, with results for every grade). The elementary drop was 3rd grade math alone.
 
-The loss in grades 5-8 was largest among economically disadvantaged students (the state’s label for students from low-income families); see the [wealth write-up](../wealth/wealth-effect-report.md#economically-disadvantaged-students-lost-the-most-in-middle-school-math) and the [girls and boys write-up](../sex/girls-and-boys-report.md) for the results by group.
+The loss in grades 5-8 was largest among economically disadvantaged students; see the [wealth write-up](../wealth/wealth-effect-report.md#economically-disadvantaged-students-lost-the-most-in-middle-school-math) and the [girls and boys write-up](../sex/girls-and-boys-report.md) for the results by group.
 
-**Chart 1. Croton’s math fell behind low-need districts in grades 3-4 in 2023 and then recovered. Grades 5-8 lost ground from 2022 to 2026, most of all in 2026.** Lines: Croton minus low-need districts in math, in points, grades 3-4 (CET) and 5-8 (Pierre Van Cortlandt Middle School, PVC), 2022-2026, from NYSED grades 3-8 results. Circles mark each school’s leadership, curriculum and staffing changes in the month they took effect. Changes before the 2023 tests sit level with the 2022 result. Squares on the year axis mark high school changes. Changes are from Board of Education votes and meetings, June 2020 to August 2026. Grade 8 math overstates Croton’s standing (see below). It is Chart 23 in the main report.
+**Chart 1. Croton’s math fell behind low-need districts in grades 3-4 in 2023 and then recovered. Grades 5-8 lost ground from 2022 to 2026, most of all in 2026.** Lines: Croton minus low-need districts in math, in points, grades 3-4 (CET) and 5-8 (PVC), 2022-2026, from NYSED grades 3-8 results. Circles mark each school’s leadership, curriculum and staffing changes in the month they took effect. Changes before the 2023 tests sit level with the 2022 result. Squares on the year axis mark high school changes. Changes are from Board of Education votes and meetings, June 2020 to August 2026. Grade 8 math overstates Croton’s standing (see below). It is Chart 23 in the main report.
 
 ![A line chart of Croton minus low-need districts in math. Grades 3-4 went from 3.3 points behind low-need districts in 2022 to 16.3 behind in 2023, then to 1.2 behind in 2026. Grades 5-8 went from 4.5 ahead in 2022 to 2.5 ahead in 2023 and 5.8 behind in 2026. Labeled circles mark each school’s changes in the month they took effect: on the school’s line, or level with its 2022 result for changes before the 2023 tests. At CET: the principal change (shown before the 2022 point), the assistant principal post filled and 4 new teachers for 2022-23, and 8 new staff for 2024-25. At PVC: the assistant principal change (2022), and one circle for the reworked math curriculum (September 2025) and principal change (October 2025). Labeled squares on the year axis mark high school math changes: 1 teacher resigned in November 2025, and more left after the 2026 tests.](charts/images/math_gaps_and_staffing_timeline.png)
 
@@ -31,7 +31,7 @@ Grade 8 math comparisons overstate Croton’s standing against other districts. 
 
 **The same 3rd graders’ reading held up in 2023 and their math recovered within a year, which points away from a general staffing problem.**
 
-### What changed at Carrie E. Tompkins (CET)
+### What changed at CET
 
 **CET’s principal changed in 2020-21, and several new teachers arrived for 2022-23.**
 
@@ -58,7 +58,7 @@ This points to something specific to 3rd grade math that year, such as what was 
 
 **A reworked math curriculum (September 2025) and a principal change (October 2025) fit the timing of the 2026 drop, but timing alone doesn’t show either caused it, and the decline began years earlier.**
 
-| Change at Pierre Van Cortlandt (PVC) | When | Does the timing fit? |
+| Change at PVC | When | Does the timing fit? |
 | --- | --- | --- |
 | Assistant principal Lauren Scollins left; Nichole Kelly succeeded her | Before 2022-23 | Weakly. The grades 5-8 lead shrank from 4.5 points in 2022 to 2.5 in 2023, but most of the loss came later |
 | Principal Michael Plotkin resigned (from the board votes). Kelly became interim principal ([croton.news report of the October 9, 2025 meeting](https://croton.news/article/321)). No vote filling her assistant principal job was found | October 2025 | Yes, for the 2026 drop only |

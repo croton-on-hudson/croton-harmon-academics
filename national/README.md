@@ -2,11 +2,11 @@
 
 December 25, 2026.
 
-New York’s own tests have changed several times, so a national test is a check on what they show. The national test, NAEP (the National Assessment of Educational Progress), reports only state results. So New York is compared with the nation for 2019-2024, and Croton-Harmon’s change against the nation from 2022 to 2024 is estimated from its standing against New York.
+New York’s own tests have changed several times, so a national test is a check on what they show. The national test, NAEP, reports only state results. So New York is compared with the nation for 2019-2024, and Croton-Harmon’s change against the nation from 2022 to 2024 is estimated from its standing against New York.
 
 **By a rough estimate that adds New York’s standing on the national test to Croton-Harmon’s lead over New York, Croton-Harmon lost about 7-8 points against the nation in grade 4 reading and math from 2022 to 2024. In grade 8 the estimate moved by only about 2 points, too little to tell apart from chance. By 2026, on the state tests, Croton’s grade 4 lead over New York was back near its 2022 level, while its grade 8 math lead fell from 35 points in 2024 to 22. New York scores at about the national average. On the national test its 2024 results were at or below 2019 in every grade and subject, while its own state tests showed gains in three of the four.**
 
-NAEP, the “Nation’s Report Card”, is the only test given the same way in every state: reading and math, grades 4 and 8, every two years. It samples whole states, not districts, so Croton-Harmon has no NAEP score. 2026 NAEP results have not been released yet, so the latest year is 2024. On New York’s grades 3-8 state tests, proficient means Level 3 or 4 (at grade level). NAEP’s “proficient” is a much higher bar, so levels on the two tests can’t be compared, only the direction of change. A gap is one group’s percent proficient minus another’s, in points. NYSED is the New York State Education Department.
+2026 NAEP results have not been released yet, so the latest year is 2024. NAEP’s “proficient” is a much higher bar than the state tests’, so levels on the two tests can’t be compared, only the direction of change.
 
 ## Rough national position: Croton lost ground against the nation from 2022 to 2024
 

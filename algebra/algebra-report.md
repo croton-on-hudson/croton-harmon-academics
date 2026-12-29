@@ -2,16 +2,16 @@
 
 December 25, 2026.
 
-Grade 8 math is where comparisons between Croton-Harmon and other districts are least like for like, because many districts move their strongest 8th graders out of the grade 8 test and into the Algebra I Regents exam. It is also where the district made a major change: from 2025-26, under Algebra for All, nearly every 8th grader takes Algebra I. Both are examined for 2022-2026, against the state and low-need districts. Low-need districts are the 135 New York districts that the state counts as having few students in poverty relative to their resources (its Need/Resource group), Croton among them.
+Grade 8 math is where comparisons between Croton-Harmon and other districts are least like for like, because many districts move their strongest 8th graders out of the grade 8 test and into the Algebra I Regents exam. It is also where the district made a major change: from 2025-26, under Algebra for All, nearly every 8th grader takes Algebra I. Both are examined for 2022-2026, against the state and low-need districts.
 
 **Grade 8 math comparisons make Croton-Harmon’s 8th graders look stronger than they are. In 2026, under Algebra for All, Croton put essentially its whole 8th grade into Algebra I.**
 
 - **Why grade 8 is skewed:** many other districts’ strongest 8th graders skip the grade 8 test, while Croton counts nearly all of its 8th graders on it (93-98% of the 8th graders the state counts, 2022-2026). In 2026, about 60% of low-need districts’ 8th graders took only a Regents math exam, against 7% at Croton.
 - **Counted fairly, Croton trails:** with grade 8 left out, Croton trails low-need districts by about 4 points in grades 3-7 math (2026), about the same as its grades 3-8 gap as reported. Scored the same way, its 8th graders were about 2 points behind low-need districts in 2026, not about 2 points ahead as reported.
-- **Algebra for All:** about 20 more students at the middle school passed Algebra I than in 2025, about 20 more did not, and the number reaching mastery (the top score level) stayed within its usual range.
+- **Algebra for All:** about 20 more students at the middle school passed Algebra I than in 2025, about 20 more did not, and the number reaching mastery stayed within its usual range.
 - **Not for economically disadvantaged students:** the share passing rose for girls, for boys and for students who aren’t economically disadvantaged, but not for economically disadvantaged students (8 of 21 passed in 2025, 6 of 17 in 2026).
 
-The Algebra I Regents is New York’s high school algebra exam; passing is a score of 65 or higher, and mastery is the top level, a score of about 85 or higher. On the grades 3-8 state tests, proficient means Level 3 or 4. PNW BOCES is the Putnam/Northern Westchester Board of Cooperative Educational Services, 18 districts including Croton. PVC (Pierre Van Cortlandt) is Croton’s grades 5-8 middle school. Algebra for All is the district’s policy, since 2025-26, of placing the whole 8th grade at PVC in Algebra I. The state’s *combined* grade 8 math count counts each 8th grader once: on the grade 8 math test or, for students who took only a Regents math exam, on that exam. Two Algebra I rates appear below. The *pass rate* counts only the students who took the exam. The *share passing* counts every 8th grader, whether or not they took it. Economically disadvantaged is the state’s label for students from low-income families. A gap is Croton’s rate minus the comparison group’s, in points; a negative gap means Croton is behind.
+Two Algebra I rates appear below: the *pass rate* counts only the students who took the exam, and the *share passing* counts every 8th grader, whether or not they took it.
 
 ## Grade 8 comparisons overstate Croton, because other districts’ top 8th graders skip the grade 8 test
 
@@ -142,7 +142,7 @@ The administrator said so on April 9, 2026 ([video](https://www.youtube.com/watc
 
 **Under Algebra for All, the share of PVC 8th graders passing Algebra I rose for girls, for boys and for students who aren’t economically disadvantaged. It did not rise for economically disadvantaged students: 6 of 17 passed in 2026, against 8 of 21 in 2025. They were 14% of 8th graders but 8 of the 20 who did not pass, and none reached mastery.**
 
-This is the one place the project gives PVC’s 8th-grade Algebra I results for groups of students. As above, the *share passing* counts every 8th grader in the group, whether or not they took the exam, and the *pass rate* counts only those who took it. For groups, the number of 8th graders is the grade 8 math test’s enrollment count (124 in 2026), not the state’s combined count used above (121). On this count, 82% passed in 2026 (102 of 124); the figure differs from the 84% above only because the count of 8th graders differs. NYSED labels the male/female field gender; it is called sex here.
+This is the one place the project gives PVC’s 8th-grade Algebra I results for groups of students. For groups, the number of 8th graders is the grade 8 math test’s enrollment count (124 in 2026), not the state’s combined count used above (121). On this count, 82% passed in 2026 (102 of 124); the figure differs from the 84% above only because the count of 8th graders differs.
 
 | Share of PVC 8th graders passing Algebra I | 2025 | 2026 |
 | --- | --- | --- |
