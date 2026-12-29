@@ -16,9 +16,9 @@ On June 12, 2025, the Board of Education gave Superintendent Walker, who has led
 
 **The board approved a new five-year term 6-0, and the contract amendment names no academic measure.**
 
-- **The term:** a new five-year term, June 12, 2025 to June 11, 2030, replacing his earlier appointment, plus an amendment to his July 1, 2023 employment agreement ([minutes, item 5.3][minutes]).
+- **The term:** a new five-year term, June 12, 2025 to June 11, 2030, replacing his earlier appointment, plus an amendment to his July 1, 2023 employment agreement ([minutes, item 5.3][minutes-5-3]).
 - **Pay:** the [amendment][amendment] sets his 2025-26 salary at $282,000. Later raises depend on "a qualitative evaluation of his performance". The amendment names no academic measure. We did not review the underlying 2023 agreement.
-- **The vote:** it passed 6-0. Trustee Omar Mayyasi was absent.
+- **The vote:** it passed 6-0, on a motion by Sarah Carrier, seconded by Anamika Bhatnagar. Voting yes were Anamika Bhatnagar, Sarah Carrier, Joshua Diamond, Neal Haber, Theo Oshiro and Ana Teague, the board president. Trustee Omar Mayyasi was absent ([minutes, item 5.3][minutes-5-3]).
 
 ## Trustees praised his leadership, not results
 
@@ -184,5 +184,6 @@ Which file gives which figure: the table of percent proficient in grades 3-8 is 
 **Related:** [main report](../reports/academic-performance-report.md) · [claims checked](../reports/academic-performance-report.md#superintendents-report-claims-accurate-numbers-misleading-story) · [district initiatives](../initiatives/initiatives-report.md) · [board meeting language](../meetings/meeting-language-report.md)
 
 [minutes]: https://go.boarddocs.com/ny/chufsd/Board.nsf/goto?open&id=DH6QUM6B0669
+[minutes-5-3]: https://go.boarddocs.com/ny/chufsd/Board.nsf/goto?open&id=DHBM38593D0E
 [amendment]: https://go.boarddocs.com/ny/chufsd/Board.nsf/files/DHKKPK52C683/$file/Stephen%20Walker%20Contract%20Amendment%206.12.25%20FINAL.pdf
 [review]: https://go.boarddocs.com/ny/chufsd/Board.nsf/files/DHKVEL806662/$file/2024-25%20Year%20in%20Review%20-%20Superintendent's%20Report%20-%20June%2012%2C%202025%20.pdf
