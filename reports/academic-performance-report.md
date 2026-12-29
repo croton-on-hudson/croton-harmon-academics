@@ -34,7 +34,7 @@ The tables below sum up how Croton compares with the state and with low-need dis
 | [Top (Level 4) math scores, grades 3-8](#crotons-lead-in-level-4-top-math-scores-shrank) | Lead fell from 20 points (2022) to 8 (2026) | Slightly behind in 2026 | Shrank, mostly in 2023 |
 | [Regents mastery, 2026](#high-school-high-pass-rates-but-mastery-trails-low-need-districts) | — | Behind on every exam except Geometry | Geometry lead fell from 31 points (2022) to about 1 |
 | [Economically disadvantaged students, grades 5-8 math](#economically-disadvantaged-students-fell-behind-in-middle-school-and-in-algebra-i-and-trailed-in-science) | — | From about level (2022) to 32 behind (2026), against the same group | Lost the most ground |
-| [Advanced Designation, classes of 2017-2025](#why-almost-no-one-earns-advanced-designation) | 0-1.5% every year; about 1% in 2025, against 31% | About 1%, against 55% (2025); most PNW BOCES districts also 0-1% | Near zero since the class of 2017, down from 36% the year before |
+| [Advanced Designation, classes of 2017-2025](#why-almost-no-one-earns-advanced-designation) | 0-1.5% every year; about 1% in 2025, against 31% | About 1%, against 55% (2025); most districts in PNW BOCES (Putnam/Northern Westchester Board of Cooperative Educational Services, Croton’s region) also 0-1% | Near zero since the class of 2017, down from 36% the year before |
 
 **Mixed news**
 
