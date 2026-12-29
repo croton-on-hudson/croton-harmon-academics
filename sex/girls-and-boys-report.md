@@ -1,6 +1,6 @@
 # Girls and boys at Croton-Harmon: results by sex, 2016-2026
 
-December 25, 2026.
+December 28, 2026.
 
 Results by sex show whether Croton-Harmon’s weak spots hit girls and boys alike or one more than the other. Croton’s girls and boys are compared on the grades 3-8 tests, Regents exams, AP and graduation, mainly for 2022-2026, with a longer view back to 2016. Each is compared with the same sex in low-need districts.
 

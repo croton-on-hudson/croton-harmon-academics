@@ -1,6 +1,6 @@
 # Art and music at Croton-Harmon: strong AP art results, no AP Music Theory, and fewer high school music students in 2024-25
 
-December 25, 2026.
+December 28, 2026.
 
 Art and music are taught in all three Croton-Harmon schools, and the high school requires a credit of art or music to graduate. Every student at CET and PVC took an arts course in each year from 2020-21 to 2024-25, and about 6 in 10 high school students took one each year. The state doesn’t test the arts, so the public record is thinner than for reading or math: AP art exams, counts of arts teachers, the high school’s course lists, and the state’s arts course enrollment figures as shown on an online dashboard.
 

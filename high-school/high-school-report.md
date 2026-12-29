@@ -1,6 +1,6 @@
 # High school results at Croton-Harmon: high pass rates, but mastery trails low-need districts
 
-December 25, 2026.
+December 28, 2026.
 
 Regents exams and graduation are public measures of how Croton-Harmon High School’s students do. Results on the Regents exams, graduation, college-going and the Advanced Designation diploma, mainly for 2018-2026, are compared with low-need districts.
 

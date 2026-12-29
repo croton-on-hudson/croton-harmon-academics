@@ -1,6 +1,6 @@
 # Algebra I at Croton-Harmon: grade 8 math comparisons overstate Croton’s standing, and nearly every 8th grader now takes Algebra I
 
-December 25, 2026.
+December 28, 2026.
 
 Grade 8 math is where comparisons between Croton-Harmon and other districts are least like for like, because many districts move their strongest 8th graders out of the grade 8 test and into the Algebra I Regents exam. It is also where the district made a major change: from 2025-26, under Algebra for All, nearly every 8th grader takes Algebra I. Both are examined for 2022-2026, against the state and low-need districts.
 

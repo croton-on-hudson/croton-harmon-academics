@@ -1,6 +1,6 @@
 # Croton-Harmon academic initiatives, 2022-2026: what changed
 
-December 27, 2026.
+December 28, 2026.
 
 From 2022 to 2026 the district adopted a series of academic initiatives, from teacher training and coaching to a middle school redesign and Algebra for All. Nine initiatives, or groups of initiatives, are each matched to the results they should move, and Croton’s change on those results is compared with low-need districts.
 

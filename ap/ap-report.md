@@ -1,6 +1,6 @@
 # AP results at Croton-Harmon: above the worldwide average, but the 2025 rise partly came from new scoring and fell back in 2026
 
-December 25, 2026.
+December 28, 2026.
 
 AP exams show how Croton-Harmon High School’s students do in its most advanced courses. Croton’s scores are compared with low-need districts and nearby low-need districts for 2022-2025, with worldwide averages for 2024-2026 and with New York averages for 2026, overall, by subject and by group of students. The district [showed the board](../reappointment/README.md#the-superintendents-report-slides-gave-no-state-test-or-regents-results-in-their-text) College Board’s AP Honor Roll award on October 10, 2024 and June 12, 2025.
 

@@ -1,6 +1,6 @@
 # Staffing changes and Croton-Harmon’s math decline
 
-December 25, 2026.
+December 28, 2026.
 
 Changes in who teaches and leads Croton-Harmon’s schools are one possible explanation for its math decline. Hiring, departures, teacher turnover and teacher experience at the elementary, middle and high schools are examined for 2020-2026, against low-need districts.
 

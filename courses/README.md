@@ -1,6 +1,6 @@
 # How Croton students move through their courses
 
-December 25, 2026.
+December 28, 2026.
 
 Croton-Harmon's Regents and AP results depend on which courses students take and when, and colleges read those courses through the profile the high school sends them. Croton's school profile is compared with those of the other high schools in nearby low-need districts. Croton's course paths at the middle and high schools, and the changes in 2025 and 2026, are described for Croton alone.
 
